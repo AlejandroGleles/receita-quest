@@ -1,7 +1,9 @@
 export type Origin = 'original_ai' | 'adapted' | 'official_fgv'
 export interface Source { id: string; title: string; url: string; type: string }
 export interface Lesson {
-  id: string; subjectId: string; topicCode: string; title: string; objectives: string[]
+  id: string; subjectId: string; topicCode: string
+  /** Itens do edital efetivamente ensinados (padrão: só o topicCode). */
+  covers?: string[]; title: string; objectives: string[]
   sections: { heading: string; body: string }[]; example: { title: string; body: string }
   pitfalls: string[]; summary: string[]; sourceIds: string[]; reviewedAt: string
   verification: 'conferida' | 'memoria'

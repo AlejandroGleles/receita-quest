@@ -1,5 +1,12 @@
 import type { Attempt, Confidence, ReviewState } from './types'
 
+/** Questões cuja última resposta foi errada. */
+export function openErrors(attempts: { questionId: string; correct: boolean; at: string }[]) {
+  const last = new Map<string, boolean>()
+  for (const a of [...attempts].sort((x, y) => x.at.localeCompare(y.at))) last.set(a.questionId, a.correct)
+  return new Set([...last].filter(([, ok]) => !ok).map(([id]) => id))
+}
+
 export const INTERVALS = [1, 3, 7, 14, 30, 60]
 export const SLOW_MS = 4 * 60_000
 

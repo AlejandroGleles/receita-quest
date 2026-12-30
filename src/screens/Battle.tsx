@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { lessonById } from '../domain/content'
 import { shuffle, usable } from '../domain/exam'
 import { bossReady } from '../domain/game'
+import { openErrors } from '../domain/review'
 import { subjectById } from '../domain/syllabus'
 import { Bar, Page } from '../ui/common'
 import { QuestionView } from '../ui/QuestionView'
@@ -9,17 +10,19 @@ import { useApp } from '../ui/state'
 
 export function BattleScreen({ kind, id }: { kind: string; id: string }) {
   const { progress, bank, answer } = useApp()
+  const errors = kind === 'erros'
   const boss = kind === 'chefe'
   const subjectId = kind === 'aula' ? lessonById(id)?.subjectId : id
   const [round, setRound] = useState(0)
   const [state, setState] = useState(() => ({ deck: pick(), i: 0, lives: 3, hits: 0, answered: 0 }))
 
   function pick() {
-    const pool = bank.filter((q) => usable(q) && (kind === 'aula' ? q.lessonId === id : q.subjectId === id && (kind !== 'importadas' || !q.lessonId)))
+    const pool = bank.filter((q) => usable(q) && (errors ? openErrors(progress.attempts).has(q.id) && (id === 'todos' || q.lessonId === id) : kind === 'aula' ? q.lessonId === id : q.subjectId === id && (kind !== 'importadas' || !q.lessonId)))
+    if (errors) return shuffle(pool).slice(0, 20)
     // Dificuldade crescente nas missões; chefe mistura tudo.
     return boss ? shuffle(pool).slice(0, 12) : shuffle(pool).sort((a, b) => a.difficulty - b.difficulty)
   }
-  const back = `disciplina/${subjectId}`
+  const back = errors ? 'revisao' : `disciplina/${subjectId}`
   if (boss && !bossReady(id, progress, bank).ready && state.answered === 0)
     return <Page title="Chefe selado"><a className="btn" href={`#/${back}`}>Cumprir as missões primeiro</a></Page>
   if (!state.deck.length) return <Page title="Sem desafios aqui"><a className="btn" href="#/mapa">Voltar ao mapa</a></Page>
@@ -28,7 +31,7 @@ export function BattleScreen({ kind, id }: { kind: string; id: string }) {
   const need = Math.ceil(total * 0.7)
   const over = state.i >= total
   const q = state.deck[Math.min(state.i, total - 1)]
-  const title = boss ? `Guardião de ${subjectById(id)?.region}` : lessonById(id)?.title ?? 'Treino'
+  const title = boss ? `Guardião de ${subjectById(id)?.region}` : errors ? 'Caderno de erros' : lessonById(id)?.title ?? 'Treino'
 
   if (over) {
     const won = state.hits >= need && (!boss || state.lives > 0)
@@ -41,7 +44,7 @@ export function BattleScreen({ kind, id }: { kind: string; id: string }) {
           <div className="row center">
             <button className="btn ghost" onClick={() => { setState({ deck: pick(), i: 0, lives: 3, hits: 0, answered: 0 }); setRound(round + 1) }}>Lutar de novo</button>
             {kind === 'aula' && <a className="btn ghost" href={`#/aula/${id}`}>Reler a aula</a>}
-            <a className="btn" href={`#/${back}`}>Voltar à região</a>
+            <a className="btn" href={`#/${back}`}>{errors ? 'Voltar às revisões' : 'Voltar à região'}</a>
           </div>
         </section>
       </Page>

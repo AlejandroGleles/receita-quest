@@ -80,7 +80,7 @@ table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left
 td .bar{width:6rem}
 details{border-bottom:1px solid var(--line);padding:.5rem 0}summary{cursor:pointer}
 label{display:block;margin:.6rem 0}label.check{display:flex;gap:.6rem;align-items:baseline}
-textarea,input[type=date],input[type=file]{display:block;width:100%;font:inherit;color:var(--text);background:#0006;border:1px solid var(--line);border-radius:6px;padding:.6rem}
+select,textarea,input[type=text],input[type=url],input[type=number],input[type=date],input[type=file]{display:block;width:100%;font:inherit;color:var(--text);background:#0006;border:1px solid var(--line);border-radius:6px;padding:.6rem}
 textarea{font-family:var(--read);line-height:1.7;resize:vertical}
 input[type=range]{display:block;width:100%;accent-color:var(--bronze)}
 .medal{border:1px solid var(--line);border-radius:10px;padding:.8rem;opacity:.55}.medal span{display:block;font-size:.85rem}.medal.done{opacity:1;border-color:var(--gold);background:#c79a5420}
@@ -100,3 +100,6 @@ input[type=range]{display:block;width:100%;accent-color:var(--bronze)}
 }
 .calm *,.calm *::before{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+select option{background:#17131f;color:var(--text)}
+blockquote{margin:1rem 0;padding:.8rem 1rem;border-left:3px solid var(--bronze);background:#0004}
+.list .row{gap:1rem}

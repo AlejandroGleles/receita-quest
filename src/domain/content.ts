@@ -11,4 +11,6 @@ export const SOURCES: (Source & { subjectId: string })[] = packs.flatMap((p) => 
 export const lessonsOf = (subjectId: string) => LESSONS.filter((l) => l.subjectId === subjectId)
 export const lessonById = (id: string) => LESSONS.find((l) => l.id === id)
 export const bank = (imported: Question[]) => [...QUESTIONS, ...imported]
+export const coversOf = (l: Lesson) => l.covers ?? [l.topicCode]
+export const lessonForTopic = (subjectId: string, code: string) => LESSONS.find((l) => l.subjectId === subjectId && coversOf(l).includes(code))
 export const questionsOfLesson = (lessonId: string) => QUESTIONS.filter((q) => q.lessonId === lessonId)

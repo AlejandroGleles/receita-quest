@@ -1,7 +1,7 @@
-import { lessonsOf } from '../domain/content'
+import { lessonForTopic, lessonsOf } from '../domain/content'
 import { bossReady, isUnlocked } from '../domain/game'
 import { dayKey, lessonMastery, MASTERY_LABEL } from '../domain/review'
-import { isUnder, subjectById, topicsOf } from '../domain/syllabus'
+import { subjectById, topicsOf } from '../domain/syllabus'
 import { Bar, Page } from '../ui/common'
 import { useApp } from '../ui/state'
 
@@ -13,7 +13,7 @@ export function SubjectScreen({ id }: { id: string }) {
   const reviews = new Map(p.reviews.map((r) => [r.key, r]))
   const boss = bossReady(id, p, bank)
   const topics = topicsOf(id)
-  const covered = topics.filter((t) => lessons.some((l) => isUnder(t.code, l.topicCode))).length
+  const covered = topics.filter((t) => lessonForTopic(id, t.code)).length
   const extra = bank.filter((q) => q.subjectId === id && !q.lessonId).length
 
   return (
@@ -47,10 +47,10 @@ export function SubjectScreen({ id }: { id: string }) {
       {extra > 0 && <p><a className="btn" href={`#/batalha/importadas/${id}`}>Treinar {extra} questão(ões) importada(s)</a></p>}
       <section className="panel">
         <h2>Tópicos do edital</h2>
-        <p className="small">{covered} de {topics.length} itens têm aula que os aborda (ao menos em nível introdutório).</p>
+        <p className="small">{covered} de {topics.length} itens do edital são ensinados em alguma aula (nível introdutório a intermediário).</p>
         <ul className="topics">
           {topics.map((t) => {
-            const lesson = lessons.find((l) => isUnder(t.code, l.topicCode))
+            const lesson = lessonForTopic(id, t.code)
             return (
               <li key={t.code} style={{ paddingLeft: `${t.depth * 1.2}rem` }} className={lesson ? 'covered' : ''}>
                 <b>{t.label}</b> {t.title} {lesson ? <a href={`#/aula/${lesson.id}`}>aula</a> : <em>sem aula</em>}

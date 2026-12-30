@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { CARDS, lessonById } from '../domain/content'
-import { dueQueue } from '../domain/review'
+import { dueQueue, openErrors } from '../domain/review'
 import { Page } from '../ui/common'
 import { QuestionView } from '../ui/QuestionView'
 import { useApp } from '../ui/state'
@@ -40,6 +40,10 @@ export function ReviewScreen() {
     </section>
   )
 
+  const wrong = openErrors(progress.attempts)
+  const byLesson = new Map<string, number>()
+  for (const q of bank) if (wrong.has(q.id)) byLesson.set(q.lessonId, (byLesson.get(q.lessonId) ?? 0) + 1)
+
   return (
     <Page title="Revisões" kicker="Intervalos de 1, 3, 7, 14, 30 e 60 dias">
       {deck.length ? cardView : item ? (
@@ -56,6 +60,24 @@ export function ReviewScreen() {
           <p>Questões respondidas reaparecem aqui na data certa.</p>
           {fresh.length > 0 && <button className="btn" onClick={() => setDeck(fresh.slice(0, 15))}>Estudar {Math.min(15, fresh.length)} carta(s) nova(s)</button>}
           <a className="btn ghost" href="#/mapa">Ir ao mapa</a>
+        </section>
+      )}
+      {byLesson.size > 0 && !deck.length && !item && (
+        <section className="panel">
+          <h2>Caderno de erros</h2>
+          <p className="small">Questões cuja última resposta foi errada, agrupadas pela aula que explica o assunto. Saem daqui quando você acertar.</p>
+          <a className="btn" href="#/batalha/erros/todos">Refazer meus erros</a>
+          <ul className="list">
+            {[...byLesson].sort((a, b) => b[1] - a[1]).map(([lessonId, n]) => (
+              <li key={lessonId}>
+                <span>{lessonById(lessonId)?.title ?? 'Questões importadas'} — {n} erro(s)</span>
+                <span className="row">
+                  {lessonId && <a href={`#/aula/${lessonId}`}>Reler a aula</a>}
+                  {lessonId && <a href={`#/batalha/erros/${lessonId}`}>Refazer</a>}
+                </span>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
     </Page>

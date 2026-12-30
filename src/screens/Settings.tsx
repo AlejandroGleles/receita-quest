@@ -3,6 +3,7 @@ import { MAX_IMPORT_BYTES, parseBackup, parseQuestions, serialize } from '../dom
 import { emptyProgress, type Progress } from '../domain/types'
 import { Page } from '../ui/common'
 import { useApp } from '../ui/state'
+import { ImportExam } from './ImportExam'
 
 export function SettingsScreen() {
   const { progress: p, update, replace } = useApp()
@@ -57,8 +58,9 @@ export function SettingsScreen() {
           </div>
         )}
       </section>
+      <ImportExam />
       <section className="panel">
-        <h2>Importar questões de prova</h2>
+        <h2>Importar questões por arquivo JSON</h2>
         <p>Lista JSON com <code>id, subjectId, origin ("official_fgv" ou "adapted"), stem, options (5), answer (0–4), exam {'{'}banca, orgao, cargo, ano, url{'}'}</code>. Use o gabarito definitivo; marque <code>annulled: true</code> nas anuladas. Opcional: <code>explanation</code>, <code>lessonId</code>, <code>difficulty</code>.</p>
         <label>Arquivo de questões<input type="file" accept=".json,application/json" onChange={read((t) => {
           const list = parseQuestions(JSON.parse(t))
