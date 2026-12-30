@@ -1,32 +1,18 @@
-# React + TypeScript + Vite
+# Receita Quest
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+RPG de estudos para o concurso de Auditor-Fiscal da Receita Federal (edital 2026, FGV). Roda no navegador, sem servidor, com o progresso salvo no próprio aparelho (IndexedDB) e uso offline (PWA).
 
-Currently, two official plugins are available:
+## Como rodar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev               # desenvolvimento
+npm run build && npm run preview
+npm test                  # testes unitários
+npm run validate:content  # estrutura do conteúdo (não atesta correção jurídica)
+npm run e2e               # ponta a ponta (exige Python e Playwright; rode o build antes)
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+As questões autorais do jogo foram geradas por IA e não são da FGV. Questões oficiais só entram pelo importador em Ajustes, a partir do caderno e do gabarito que você baixar.
+
+Situação e próximos passos: [docs/estado-do-projeto.md](docs/estado-do-projeto.md). Formato do conteúdo: [docs/formato-conteudo.md](docs/formato-conteudo.md).

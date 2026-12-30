@@ -6,7 +6,9 @@ export interface Lesson {
   covers?: string[]; title: string; objectives: string[]
   sections: { heading: string; body: string }[]; example: { title: string; body: string }
   pitfalls: string[]; summary: string[]; sourceIds: string[]; reviewedAt: string
-  verification: 'conferida' | 'memoria'
+  verification: 'conferida' | 'parcial' | 'memoria'
+  /** O que foi efetivamente conferido em fontes externas (aulas 'parcial'). */
+  checked?: string
 }
 export interface Card { id: string; lessonId: string; subjectId: string; front: string; back: string }
 export interface Question {

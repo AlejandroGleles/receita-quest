@@ -12,6 +12,12 @@
    "title": "Lei nº 5.172/1966 (Código Tributário Nacional)",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
    "type": "norma"
+  },
+  {
+   "id": "dtri-lc225",
+   "title": "Lei Complementar nº 225/2026 (Código de Defesa do Contribuinte)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp225.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -440,6 +446,54 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "dtri-l10",
+   "topicCode": "18",
+   "covers": [
+    "18"
+   ],
+   "title": "Código de Defesa do Contribuinte (LC 225/2026)",
+   "objectives": [
+    "Identificar os três requisitos do devedor contumaz",
+    "Conhecer consequências, programas de conformidade e vigência"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "A LC 225, de 8 de janeiro de 2026, institui o Código de Defesa do Contribuinte: normas gerais sobre direitos e deveres na relação entre fisco e contribuinte, com premissas de boa-fé, cooperação e redução de litígios. União, Estados, DF e Municípios têm até um ano para adaptar suas legislações (art. 57)."
+    },
+    {
+     "heading": "Devedor contumaz (art. 11)",
+     "body": "É quem tem inadimplência de tributos substancial, reiterada e injustificada.\n- Substancial (âmbito federal): créditos em situação irregular de R$ 15 milhões ou mais E acima de 100% do patrimônio conhecido. Estados e Municípios podem fixar valores próprios.\n- Reiterada: irregularidade em pelo menos 4 períodos de apuração consecutivos ou 6 alternados, em 12 meses.\n- Injustificada: ausência de motivos objetivos que afastem a contumácia; a lei admite alegar, por exemplo, calamidade ou prejuízo no exercício atual e no anterior.\nHá notificação prévia e processo, com prazo de 30 dias para pagar, parcelar, demonstrar patrimônio ou se defender (art. 12)."
+    },
+    {
+     "heading": "Consequências",
+     "body": "O art. 13 veda, entre outras coisas, benefícios fiscais, participação em licitações, vínculos com a administração pública e recuperação judicial, e permite declarar a inaptidão no cadastro, com ressalvas. O pagamento integral encerra o procedimento; a negociação integral com parcelas em dia o suspende (art. 14). No Código Penal (arts. 168-A e 337-A), a extinção da punibilidade deixa de se aplicar ao devedor contumaz com decisão administrativa definitiva e inscrito no Cadin."
+    },
+    {
+     "heading": "Conformidade e vigência",
+     "body": "Confia (conformidade cooperativa, voluntário, exige governança tributária), Sintonia (classifica os contribuintes pela regularidade) e OEA (programa aduaneiro, vedado ao devedor contumaz), com selos próprios. A regra geral é a vigência na publicação; Confia, Sintonia e selos valem a partir de 90 dias depois (art. 58)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa tem R$ 20 milhões em créditos irregulares, patrimônio conhecido de R$ 50 milhões: não há inadimplência substancial no critério federal, porque a dívida não supera o patrimônio."
+   },
+   "pitfalls": [
+    "Os requisitos do art. 11 são cumulativos.",
+    "Atraso isolado não é contumácia."
+   ],
+   "summary": [
+    "Substancial + reiterada + injustificada.",
+    "Federal: R$ 15 milhões e mais de 100% do patrimônio; 4 consecutivos ou 6 alternados em 12 meses."
+   ],
+   "sourceIds": [
+    "dtri-lc225"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "definição e critérios do devedor contumaz, prazo de defesa, consequências, regra penal, programas e vigência, em resumo obtido da página oficial do Planalto; o texto literal da lei não foi transcrito nem revisado artigo por artigo"
   }
  ],
  "cards": [
@@ -604,6 +658,30 @@
    "lessonId": "dtri-l9",
    "front": "Prazo de prescrição?",
    "back": "5 anos da constituição definitiva."
+  },
+  {
+   "id": "dtri-c28",
+   "lessonId": "dtri-l10",
+   "front": "Três requisitos do devedor contumaz?",
+   "back": "Inadimplência substancial, reiterada e injustificada."
+  },
+  {
+   "id": "dtri-c29",
+   "lessonId": "dtri-l10",
+   "front": "Critério federal de substancial?",
+   "back": "R$ 15 milhões ou mais e acima de 100% do patrimônio conhecido."
+  },
+  {
+   "id": "dtri-c30",
+   "lessonId": "dtri-l10",
+   "front": "Critério de reiteração?",
+   "back": "4 períodos consecutivos ou 6 alternados em 12 meses."
+  },
+  {
+   "id": "dtri-c31",
+   "lessonId": "dtri-l10",
+   "front": "Prazo após a notificação?",
+   "back": "30 dias."
   }
  ],
  "questions": [
@@ -1614,6 +1692,126 @@
     "Prazo é de cinco anos."
    ],
    "trap": "Usar sempre o art. 173."
+  },
+  {
+   "id": "dtri-q43",
+   "lessonId": "dtri-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Segundo a LC 225/2026, o devedor contumaz caracteriza-se por inadimplência",
+   "options": [
+    "eventual e de pequeno valor.",
+    "discutida com depósito integral.",
+    "de qualquer valor, desde que antiga.",
+    "exclusivamente de obrigações acessórias.",
+    "substancial, reiterada e injustificada."
+   ],
+   "answer": 4,
+   "explanation": "Três requisitos cumulativos.",
+   "optionNotes": [
+    "Não é contumácia.",
+    "A exigibilidade está suspensa.",
+    "Exige os três requisitos.",
+    "A definição trata de inadimplência de tributos.",
+    "Correta: art. 11."
+   ],
+   "trap": "Achar que todo devedor é contumaz."
+  },
+  {
+   "id": "dtri-q44",
+   "lessonId": "dtri-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No âmbito federal, a inadimplência substancial exige créditos irregulares de",
+   "options": [
+    "R$ 15 milhões ou mais, qualquer que seja o patrimônio.",
+    "R$ 1 milhão ou mais e 30% do patrimônio.",
+    "R$ 15 milhões ou mais e superiores a 100% do patrimônio conhecido.",
+    "100% do faturamento anual.",
+    "R$ 50 milhões ou mais, sem outro requisito."
+   ],
+   "answer": 2,
+   "explanation": "Valor e proporção juntos.",
+   "optionNotes": [
+    "Os requisitos são cumulativos.",
+    "Não são os parâmetros federais.",
+    "Correta.",
+    "A comparação é com o patrimônio.",
+    "Valor e regra incorretos."
+   ],
+   "trap": "Exigir só o valor."
+  },
+  {
+   "id": "dtri-q45",
+   "lessonId": "dtri-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para a inadimplência reiterada, a irregularidade deve ocorrer, em 12 meses, em no mínimo",
+   "options": [
+    "4 períodos consecutivos ou 6 alternados.",
+    "2 períodos consecutivos ou 3 alternados.",
+    "6 períodos consecutivos ou 8 alternados.",
+    "12 períodos consecutivos.",
+    "1 período, se o valor for alto."
+   ],
+   "answer": 0,
+   "explanation": "4 seguidos ou 6 salteados.",
+   "optionNotes": [
+    "Correta.",
+    "Abaixo do exigido.",
+    "Acima do exigido.",
+    "Não é necessário o ano todo.",
+    "Valor é outro requisito."
+   ],
+   "trap": "Trocar os números."
+  },
+  {
+   "id": "dtri-q46",
+   "lessonId": "dtri-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não é um dos programas de conformidade disciplinados pela LC 225/2026 o",
+   "options": [
+    "Confia.",
+    "Sintonia.",
+    "OEA.",
+    "Remessa Conforme.",
+    "programa de conformidade cooperativa fiscal."
+   ],
+   "answer": 3,
+   "explanation": "Confia, Sintonia e OEA.",
+   "optionNotes": [
+    "É um dos três.",
+    "É um dos três.",
+    "É um dos três.",
+    "Correta.",
+    "É o Confia."
+   ],
+   "trap": "Incluir todo programa da Receita."
+  },
+  {
+   "id": "dtri-q47",
+   "lessonId": "dtri-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Empresa com créditos federais irregulares de R$ 18 milhões e patrimônio conhecido de R$ 40 milhões, em atraso há 8 meses seguidos, sem justificativa,",
+   "options": [
+    "é contumaz, pois passa de R$ 15 milhões.",
+    "não preenche o requisito da inadimplência substancial no critério federal.",
+    "é contumaz, pois há reiteração.",
+    "só não é contumaz se depositar o valor.",
+    "não é contumaz porque o atraso é menor que 12 meses."
+   ],
+   "answer": 1,
+   "explanation": "Falta um dos requisitos.",
+   "optionNotes": [
+    "Falta a proporção.",
+    "Correta: a dívida não supera 100% do patrimônio.",
+    "Os requisitos são cumulativos.",
+    "Já falta um requisito.",
+    "Bastam 4 consecutivos."
+   ],
+   "trap": "Parar no primeiro número."
   }
  ]
 }

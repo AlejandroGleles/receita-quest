@@ -23,7 +23,9 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.json') && (!only.len
     if (!codes[d.subjectId]?.has(l.topicCode)) e(`${l.id}: topicCode ${l.topicCode} inexistente`)
     for (const k of ['title', 'objectives', 'sections', 'example', 'pitfalls', 'summary', 'sourceIds', 'reviewedAt']) if (!l[k]?.length && !l[k]?.title) e(`${l.id}: falta ${k}`)
     for (const s of l.sourceIds ?? []) if (!src.has(s)) e(`${l.id}: fonte ${s} inexistente`)
-    if (!['conferida', 'memoria'].includes(l.verification)) e(`${l.id}: verification`)
+    if (!['conferida', 'parcial', 'memoria'].includes(l.verification)) e(`${l.id}: verification`)
+    if (l.verification === 'parcial' && !l.checked) e(`${l.id}: 'parcial' exige o campo checked`)
+    if ((d.questions ?? []).filter((q) => q.lessonId === l.id).length < 3) e(`${l.id}: menos de 3 questões`)
   }
   for (const c of d.cards ?? []) { C++; uniq(c.id); if (!lessons.has(c.lessonId) || !c.front || !c.back) e(`${c.id}: cartão inválido`) }
   for (const q of d.questions ?? []) {

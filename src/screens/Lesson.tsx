@@ -25,6 +25,7 @@ export function LessonScreen({ id }: { id: string }) {
     <Page title={l.title} kicker={`${subjectById(l.subjectId)?.name} · item ${l.topicCode} do edital`}>
       <article className="parchment">
         {l.verification === 'memoria' && <p className="banner">Conteúdo ainda não conferido em fonte oficial. Confirme normas e números nas referências ao final.</p>}
+        {l.verification === 'parcial' && <p className="banner">Conferida apenas em parte: {l.checked}. O restante não foi conferido em fonte oficial.</p>}
         <h2>Objetivos</h2>
         <ul>{l.objectives.map((o) => <li key={o}>{o}</li>)}</ul>
         {l.sections.map((s) => <section key={s.heading}><h2>{s.heading}</h2><Prose text={s.body} /></section>)}

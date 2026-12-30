@@ -12,6 +12,12 @@
    "title": "Mercosul — documentos",
    "url": "https://www.mercosur.int/",
    "type": "tratado"
+  },
+  {
+   "id": "comex-bcb",
+   "title": "Banco Central — Balanço de pagamentos e câmbio",
+   "url": "https://www.bcb.gov.br/estatisticas/notasmetodologicas",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -125,6 +131,96 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "comex-l4",
+   "topicCode": "1.4",
+   "covers": [
+    "1.4",
+    "4.2"
+   ],
+   "title": "Balanço de pagamentos e taxa de câmbio",
+   "objectives": [
+    "Ler as contas do BPM6",
+    "Prever o efeito de uma desvalorização"
+   ],
+   "sections": [
+    {
+     "heading": "As contas",
+     "body": "O balanço de pagamentos registra as transações entre residentes e não residentes. Transações correntes: balança comercial de bens, serviços, renda primária (juros, lucros, salários) e renda secundária (transferências). Conta capital: transferências de capital e ativos não financeiros não produzidos. Conta financeira: investimento direto, em carteira, derivativos, outros investimentos e ativos de reserva. Erros e omissões fecham a conta."
+    },
+    {
+     "heading": "Leitura",
+     "body": "Déficit em transações correntes significa que o país usa poupança externa, financiada pela conta financeira."
+    },
+    {
+     "heading": "Câmbio",
+     "body": "No Brasil, a taxa é cotada como reais por dólar. Subir a taxa é desvalorização do real: favorece exportar e encarece importar. Regimes: fixo (o banco central defende uma paridade), flutuante (mercado) e administrado ou de flutuação suja (flutua com intervenções). Taxa real corrige a nominal pela inflação dos dois países."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "O dólar passa de R$ 5,00 para R$ 5,50: um produto de US$ 100 importado passa de R$ 500 para R$ 550; o exportador recebe R$ 50 a mais por US$ 100."
+   },
+   "pitfalls": [
+    "Remessa de lucros é renda primária, não conta financeira.",
+    "Alta do dólar é queda do real."
+   ],
+   "summary": [
+    "Correntes + capital ≈ variação financeira líquida.",
+    "Desvalorizar ajuda exportar."
+   ],
+   "sourceIds": [
+    "comex-bcb"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l5",
+   "topicCode": "4.3",
+   "covers": [
+    "4.3",
+    "4.6",
+    "5.1",
+    "5.3"
+   ],
+   "title": "Modalidades de pagamento e transporte internacional",
+   "objectives": [
+    "Ordenar as modalidades por risco",
+    "Reconhecer os documentos"
+   ],
+   "sections": [
+    {
+     "heading": "Modalidades",
+     "body": "Pagamento antecipado: o importador paga antes; risco é dele. Remessa direta (sem saque): o exportador envia a mercadoria e os documentos; risco é dele. Cobrança documentária: bancos entregam documentos contra pagamento ou contra aceite, sem garantir o pagamento. Carta de crédito: o banco emissor se obriga a pagar contra documentos conformes; é autônoma em relação ao contrato de venda, e os bancos examinam documentos, não a mercadoria."
+    },
+    {
+     "heading": "Documentos",
+     "body": "Fatura proforma (oferta), fatura comercial, romaneio de carga (packing list), certificado de origem e conhecimento de transporte: marítimo (bill of lading, título de crédito), aéreo (air waybill) e rodoviário (CRT)."
+    },
+    {
+     "heading": "Transporte e carga",
+     "body": "Marítimo domina o volume. Carga geral, granel sólido ou líquido, contêiner. FCL: contêiner cheio de um embarcador; LCL: consolidado. Operadores: agente de carga e NVOCC (transportador sem navio)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresas que nunca negociaram entre si escolhem carta de crédito: o exportador confia no banco, não no comprador."
+   },
+   "pitfalls": [
+    "Na cobrança, o banco não garante pagamento.",
+    "Na carta de crédito, defeito da mercadoria não suspende o pagamento de documentos conformes."
+   ],
+   "summary": [
+    "Antecipado → risco do importador; remessa direta → do exportador.",
+    "Carta de crédito: obrigação bancária."
+   ],
+   "sourceIds": [
+    "comex-bcb"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -181,6 +277,42 @@
    "lessonId": "comex-l3",
    "front": "Incoterm de menor obrigação do vendedor?",
    "back": "EXW."
+  },
+  {
+   "id": "comex-c10",
+   "lessonId": "comex-l4",
+   "front": "Remessa de lucros entra onde?",
+   "back": "Renda primária."
+  },
+  {
+   "id": "comex-c11",
+   "lessonId": "comex-l4",
+   "front": "Real desvalorizado favorece?",
+   "back": "Exportações."
+  },
+  {
+   "id": "comex-c12",
+   "lessonId": "comex-l4",
+   "front": "Investimento direto entra onde?",
+   "back": "Conta financeira."
+  },
+  {
+   "id": "comex-c13",
+   "lessonId": "comex-l5",
+   "front": "Quem garante na carta de crédito?",
+   "back": "O banco emissor."
+  },
+  {
+   "id": "comex-c14",
+   "lessonId": "comex-l5",
+   "front": "BL é o quê?",
+   "back": "Conhecimento de embarque marítimo."
+  },
+  {
+   "id": "comex-c15",
+   "lessonId": "comex-l5",
+   "front": "LCL?",
+   "back": "Carga consolidada."
   }
  ],
  "questions": [
@@ -471,6 +603,150 @@
     "Não há essa regra."
    ],
    "trap": "Associar pagamento do frete ao risco."
+  },
+  {
+   "id": "comex-q13",
+   "lessonId": "comex-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O pagamento de juros a credor no exterior é registrado em",
+   "options": [
+    "balança comercial.",
+    "renda secundária.",
+    "conta capital.",
+    "investimento direto.",
+    "renda primária."
+   ],
+   "answer": 4,
+   "explanation": "Remuneração de capital.",
+   "optionNotes": [
+    "Só bens.",
+    "Transferências.",
+    "Não.",
+    "É o principal investido, não a renda.",
+    "Correta."
+   ],
+   "trap": "Pôr na conta financeira."
+  },
+  {
+   "id": "comex-q14",
+   "lessonId": "comex-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma desvalorização do real tende a",
+   "options": [
+    "baratear importações.",
+    "reduzir o preço em reais das exportações recebidas.",
+    "encarecer importações e estimular exportações.",
+    "não afetar o comércio.",
+    "eliminar o déficit imediatamente."
+   ],
+   "answer": 2,
+   "explanation": "Preços relativos.",
+   "optionNotes": [
+    "Oposto.",
+    "Aumenta.",
+    "Correta.",
+    "Afeta.",
+    "Há defasagens."
+   ],
+   "trap": "Confundir alta do dólar com real forte."
+  },
+  {
+   "id": "comex-q15",
+   "lessonId": "comex-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No regime de flutuação suja,",
+   "options": [
+    "a taxa flutua, com intervenções ocasionais da autoridade monetária.",
+    "a taxa é fixada em lei.",
+    "não há reservas.",
+    "o mercado de câmbio é proibido.",
+    "a taxa acompanha rigidamente outra moeda."
+   ],
+   "answer": 0,
+   "explanation": "Meio-termo.",
+   "optionNotes": [
+    "Correta.",
+    "É fixo.",
+    "Há intervenção.",
+    "Não.",
+    "É fixo."
+   ],
+   "trap": "Chamar de fixo."
+  },
+  {
+   "id": "comex-q16",
+   "lessonId": "comex-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A modalidade mais segura para o exportador é",
+   "options": [
+    "a remessa sem saque.",
+    "a cobrança à vista.",
+    "a cobrança a prazo.",
+    "o pagamento antecipado.",
+    "a consignação."
+   ],
+   "answer": 3,
+   "explanation": "Recebe antes de embarcar.",
+   "optionNotes": [
+    "A mais arriscada para ele.",
+    "Sem garantia bancária.",
+    "Mais risco ainda.",
+    "Correta.",
+    "Só recebe se vender."
+   ],
+   "trap": "Escolher carta de crédito quando há antecipado."
+  },
+  {
+   "id": "comex-q17",
+   "lessonId": "comex-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na carta de crédito, os bancos examinam",
+   "options": [
+    "a qualidade física da mercadoria.",
+    "documentos.",
+    "o contrato de venda em todos os termos.",
+    "o estoque do importador.",
+    "o navio."
+   ],
+   "answer": 1,
+   "explanation": "Princípio da autonomia.",
+   "optionNotes": [
+    "Não.",
+    "Correta.",
+    "É autônoma.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Misturar com o contrato."
+  },
+  {
+   "id": "comex-q18",
+   "lessonId": "comex-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contêiner compartilhado por vários embarcadores é operação",
+   "options": [
+    "FCL.",
+    "granel.",
+    "breakbulk.",
+    "trânsito aduaneiro.",
+    "LCL."
+   ],
+   "answer": 4,
+   "explanation": "Less than container load.",
+   "optionNotes": [
+    "Contêiner cheio de um só.",
+    "Sem unitização.",
+    "Carga solta.",
+    "Regime.",
+    "Correta."
+   ],
+   "trap": "Inverter siglas."
   }
  ]
 }

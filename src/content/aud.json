@@ -128,6 +128,99 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "aud-l4",
+   "topicCode": "1.2",
+   "covers": [
+    "1.2",
+    "1.8"
+   ],
+   "title": "Amostragem e documentação de auditoria",
+   "objectives": [
+    "Distinguir riscos da amostragem",
+    "Saber o que e quando documentar"
+   ],
+   "sections": [
+    {
+     "heading": "Amostragem (NBC TA 530)",
+     "body": "Aplicar procedimentos a menos de 100% da população para concluir sobre o todo. Na estatística, a seleção é aleatória e usa probabilidade para avaliar o resultado; na não estatística, usa julgamento. Métodos: aleatória, sistemática (intervalo fixo), por unidade monetária, ao acaso e em bloco (este em regra inadequado)."
+    },
+    {
+     "heading": "Riscos e tamanho",
+     "body": "Risco de amostragem: a conclusão da amostra diferir da conclusão sobre toda a população. Tamanho cresce quando cresce o risco avaliado, o desvio esperado ou a confiança desejada; cai quando aumenta a distorção tolerável. A estratificação divide a população em grupos homogêneos e melhora a eficiência."
+    },
+    {
+     "heading": "Documentação (NBC TA 230)",
+     "body": "Os papéis de trabalho permitem que auditor experiente, sem ligação com o trabalho, entenda o que foi feito, os resultados e as conclusões. A montagem final do arquivo deve ocorrer, em regra, em até 60 dias após a data do relatório, e a guarda é de no mínimo cinco anos. São propriedade do auditor."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Se a distorção tolerável cai pela metade, o auditor precisa de amostra maior para ter a mesma confiança."
+   },
+   "pitfalls": [
+    "Amostra maior reduz o risco de amostragem, mas não elimina erro humano.",
+    "Papel de trabalho não pertence à entidade auditada."
+   ],
+   "summary": [
+    "Tolerável ↑ → amostra ↓; risco ↑ → amostra ↑.",
+    "Arquivo: 60 dias; guarda: 5 anos."
+   ],
+   "sourceIds": [
+    "aud-cfc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l5",
+   "topicCode": "2.2",
+   "covers": [
+    "2",
+    "2.1",
+    "2.2",
+    "2.3"
+   ],
+   "title": "Auditoria do ativo: caixa, recebíveis, estoques e imobilizado",
+   "objectives": [
+    "Ligar cada conta ao procedimento principal"
+   ],
+   "sections": [
+    {
+     "heading": "Caixa e bancos",
+     "body": "Contagem de caixa de surpresa na presença do responsável; confirmação bancária; conciliação, investigando itens pendentes antigos."
+    },
+    {
+     "heading": "Recebíveis e estoques",
+     "body": "Circularização de clientes (positiva pede resposta sempre; negativa só se discordar, sendo evidência mais fraca) e recebimentos posteriores. Estoques: acompanhar o inventário físico (NBC TA 501), testar o corte das entradas e saídas e a mensuração pelo menor entre custo e valor realizável."
+    },
+    {
+     "heading": "Ativo não circulante",
+     "body": "Inspeção física, documentos de propriedade, recálculo da depreciação, teste de recuperabilidade e exame de gastos capitalizados que deveriam ser despesa (e o inverso)."
+    },
+    {
+     "heading": "Fraudes típicas",
+     "body": "Venda fictícia no fim do período; lapping (encobrir desvio com recebimento de outro cliente); estoque inflado; despesa ativada."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um funcionário embolsa o pagamento do cliente A e o baixa depois com o dinheiro do cliente B. A circularização e a comparação das datas de depósito revelam o lapping."
+   },
+   "pitfalls": [
+    "Confirmação prova existência melhor que valor recuperável.",
+    "Acompanhar inventário não substitui testar a mensuração."
+   ],
+   "summary": [
+    "Caixa: contagem. Banco: confirmação.",
+    "Estoque: inventário e corte."
+   ],
+   "sourceIds": [
+    "aud-cfc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -184,6 +277,42 @@
    "lessonId": "aud-l3",
    "front": "Aporte de sócio se comprova com?",
    "back": "Origem e efetiva entrega dos recursos."
+  },
+  {
+   "id": "aud-c10",
+   "lessonId": "aud-l4",
+   "front": "Seleção sistemática?",
+   "back": "Intervalo fixo a partir de um ponto inicial."
+  },
+  {
+   "id": "aud-c11",
+   "lessonId": "aud-l4",
+   "front": "Prazo de montagem do arquivo?",
+   "back": "Até 60 dias do relatório."
+  },
+  {
+   "id": "aud-c12",
+   "lessonId": "aud-l4",
+   "front": "Dono dos papéis de trabalho?",
+   "back": "O auditor."
+  },
+  {
+   "id": "aud-c13",
+   "lessonId": "aud-l5",
+   "front": "Lapping?",
+   "back": "Encobrir desvio com recebimentos posteriores de outros clientes."
+  },
+  {
+   "id": "aud-c14",
+   "lessonId": "aud-l5",
+   "front": "Circularização positiva?",
+   "back": "Pede resposta em qualquer caso."
+  },
+  {
+   "id": "aud-c15",
+   "lessonId": "aud-l5",
+   "front": "Teste de corte verifica?",
+   "back": "Registro no período correto."
   }
  ],
  "questions": [
@@ -474,6 +603,150 @@
     "Não mostra dívidas."
    ],
    "trap": "Testar só o que já está no balanço."
+  },
+  {
+   "id": "aud-q13",
+   "lessonId": "aud-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Selecionar um item a cada 50, a partir de um ponto inicial, é amostragem",
+   "options": [
+    "em bloco.",
+    "ao acaso.",
+    "por julgamento puro.",
+    "censitária.",
+    "sistemática."
+   ],
+   "answer": 4,
+   "explanation": "Intervalo constante.",
+   "optionNotes": [
+    "Itens contíguos.",
+    "Sem estrutura.",
+    "Não.",
+    "Seria 100%.",
+    "Correta."
+   ],
+   "trap": "Chamar de aleatória simples."
+  },
+  {
+   "id": "aud-q14",
+   "lessonId": "aud-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Aumentando a distorção tolerável, o tamanho da amostra tende a",
+   "options": [
+    "aumentar.",
+    "ficar igual.",
+    "diminuir.",
+    "igualar a população.",
+    "ser irrelevante."
+   ],
+   "answer": 2,
+   "explanation": "Aceita-se mais erro.",
+   "optionNotes": [
+    "Relação inversa.",
+    "Muda.",
+    "Correta.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "aud-q15",
+   "lessonId": "aud-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a documentação de auditoria, é correto afirmar que",
+   "options": [
+    "deve permitir que auditor experiente sem envolvimento prévio compreenda o trabalho.",
+    "pertence ao auditado.",
+    "pode ser descartada após o relatório.",
+    "dispensa registrar conclusões.",
+    "é montada em até um ano."
+   ],
+   "answer": 0,
+   "explanation": "Teste do auditor experiente.",
+   "optionNotes": [
+    "Correta.",
+    "É do auditor.",
+    "Guarda de cinco anos.",
+    "Exige.",
+    "Em regra, 60 dias."
+   ],
+   "trap": "Confundir guarda com montagem."
+  },
+  {
+   "id": "aud-q16",
+   "lessonId": "aud-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O procedimento principal para obter evidência da existência de saldo bancário é a",
+   "options": [
+    "indagação ao tesoureiro.",
+    "soma do razão.",
+    "leitura do orçamento.",
+    "confirmação direta com o banco.",
+    "observação do caixa."
+   ],
+   "answer": 3,
+   "explanation": "Fonte externa.",
+   "optionNotes": [
+    "Fraca.",
+    "Só exatidão aritmética.",
+    "Não.",
+    "Correta.",
+    "Não se refere ao banco."
+   ],
+   "trap": "Aceitar extrato entregue pelo auditado."
+  },
+  {
+   "id": "aud-q17",
+   "lessonId": "aud-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na confirmação negativa, o terceiro responde",
+   "options": [
+    "sempre.",
+    "apenas se discordar da informação.",
+    "nunca.",
+    "apenas se concordar.",
+    "só ao auditado."
+   ],
+   "answer": 1,
+   "explanation": "Evidência menos persuasiva.",
+   "optionNotes": [
+    "É a positiva.",
+    "Correta.",
+    "Responde se discordar.",
+    "Invertido.",
+    "Responde ao auditor."
+   ],
+   "trap": "Trocar os tipos."
+  },
+  {
+   "id": "aud-q18",
+   "lessonId": "aud-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Lançar como imobilizado gastos de simples manutenção",
+   "options": [
+    "subavalia o ativo.",
+    "superavalia despesas.",
+    "não afeta o lucro.",
+    "reduz o patrimônio líquido no período.",
+    "superavalia o ativo e o resultado do período."
+   ],
+   "answer": 4,
+   "explanation": "Despesa vira ativo.",
+   "optionNotes": [
+    "Aumenta.",
+    "Deixa de reconhecer.",
+    "Afeta.",
+    "Aumenta.",
+    "Correta."
+   ],
+   "trap": "Ignorar o efeito no lucro."
   }
  ]
 }

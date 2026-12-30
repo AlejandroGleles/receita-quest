@@ -76,6 +76,19 @@ try:
         g.get_by_role('button', name='Iniciar simulado').click()
         expect(g.get_by_role('button', name='Questão 140, em branco')).to_be_visible()
         g.get_by_role('button', name='Abandonar').click(); g.get_by_role('button', name='Confirmar').click()
+        # todas as aulas do banco abrem com título; a dtri-l10 tem treino com questões
+        import glob
+        lessons = [l for p in sorted(glob.glob('src/content/*.json')) for l in json.load(open(p))['lessons']]
+        g.goto(URL + '#/ajustes')
+        g.get_by_label('Modo livre').check()
+        for l in lessons:
+            g.goto(URL + '#/aula/' + l['id'])
+            expect(g.get_by_role('heading', name=l['title'], exact=True).first).to_be_visible()
+        print('aulas abertas:', len(lessons))
+        g.goto(URL + '#/aula/dtri-l10')
+        expect(g.get_by_text('Conferida apenas em parte')).to_be_visible()
+        g.goto(URL + '#/batalha/aula/dtri-l10')
+        expect(g.locator('.question')).to_be_visible()
         # backup -> zerar -> restaurar
         g.goto(URL + '#/ajustes')
         with g.expect_download() as dl:

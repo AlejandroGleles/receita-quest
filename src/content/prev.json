@@ -131,6 +131,84 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "prev-l4",
+   "topicCode": "2.3",
+   "covers": [
+    "2.3"
+   ],
+   "title": "Princípios constitucionais da Seguridade",
+   "objectives": [
+    "Identificar cada objetivo do art. 194 num caso"
+   ],
+   "sections": [
+    {
+     "heading": "Os sete objetivos",
+     "body": "Universalidade da cobertura (riscos) e do atendimento (pessoas); uniformidade e equivalência para urbanos e rurais; seletividade e distributividade; irredutibilidade do valor dos benefícios; equidade na participação no custeio; diversidade da base de financiamento; caráter democrático e descentralizado da gestão, quadripartite (trabalhadores, empregadores, aposentados e Governo)."
+    },
+    {
+     "heading": "Regras ligadas",
+     "body": "Preexistência de custeio (contrapartida): nenhum benefício é criado, majorado ou estendido sem fonte (art. 195, § 5º). Contribuições da seguridade: anterioridade de 90 dias (art. 195, § 6º). Saúde: direito de todos; previdência: contributiva e de filiação obrigatória; assistência: a quem precisar, sem contribuição."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Priorizar um benefício a famílias de baixa renda é seletividade e distributividade. Cobrar mais de quem tem maior capacidade é equidade no custeio."
+   },
+   "pitfalls": [
+    "Universalidade não torna a previdência gratuita.",
+    "Irredutibilidade: art. 201, § 4º, garante ainda reajuste para preservar o valor real nos benefícios previdenciários."
+   ],
+   "summary": [
+    "Sete objetivos; gestão quadripartite.",
+    "Sem custeio, sem benefício novo."
+   ],
+   "sourceIds": [
+    "prev-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l5",
+   "topicCode": "5.7",
+   "covers": [
+    "5.7",
+    "5.8"
+   ],
+   "title": "Qualidade de segurado e dependentes",
+   "objectives": [
+    "Calcular o período de graça",
+    "Ordenar as classes de dependentes"
+   ],
+   "sections": [
+    {
+     "heading": "Período de graça",
+     "body": "Mantém-se a qualidade sem contribuir: sem limite para quem está em benefício (exceto auxílio-acidente); 12 meses após cessar o benefício por incapacidade ou as contribuições; 24 meses com mais de 120 contribuições sem perda da qualidade; mais 12 meses se o desemprego for comprovado; 12 meses após cessar segregação por doença; 3 meses para quem é licenciado do serviço militar; 6 meses para o facultativo. A perda ocorre no dia seguinte ao vencimento da contribuição do mês posterior ao fim do prazo."
+    },
+    {
+     "heading": "Dependentes (art. 16 da Lei 8.213)",
+     "body": "1ª classe: cônjuge, companheiro e filho não emancipado menor de 21 anos, inválido ou com deficiência intelectual, mental ou grave. 2ª: pais. 3ª: irmão nas mesmas condições do filho. A existência de uma classe exclui as seguintes. Na 1ª classe a dependência econômica é presumida; nas demais precisa ser comprovada. Enteado e menor tutelado equiparam-se a filho, com declaração e comprovação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empregado com 130 contribuições, demitido e comprovadamente desempregado: 12 + 12 + 12 = 36 meses de graça."
+   },
+   "pitfalls": [
+    "Pais nada recebem se houver esposa ou filho.",
+    "Facultativo tem só 6 meses."
+   ],
+   "summary": [
+    "12, 24 com 120+, +12 desemprego.",
+    "Três classes excludentes."
+   ],
+   "sourceIds": [
+    "prev-l8213"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -187,6 +265,42 @@
    "lessonId": "prev-l3",
    "front": "Descontar e não recolher?",
    "back": "Pode ser apropriação indébita previdenciária."
+  },
+  {
+   "id": "prev-c10",
+   "lessonId": "prev-l4",
+   "front": "Gestão quadripartite inclui?",
+   "back": "Trabalhadores, empregadores, aposentados e Governo."
+  },
+  {
+   "id": "prev-c11",
+   "lessonId": "prev-l4",
+   "front": "Regra da contrapartida?",
+   "back": "Não há benefício sem fonte de custeio."
+  },
+  {
+   "id": "prev-c12",
+   "lessonId": "prev-l4",
+   "front": "Assistência exige contribuição?",
+   "back": "Não."
+  },
+  {
+   "id": "prev-c13",
+   "lessonId": "prev-l5",
+   "front": "Graça do facultativo?",
+   "back": "6 meses."
+  },
+  {
+   "id": "prev-c14",
+   "lessonId": "prev-l5",
+   "front": "Dependência presumida em qual classe?",
+   "back": "1ª."
+  },
+  {
+   "id": "prev-c15",
+   "lessonId": "prev-l5",
+   "front": "Irmão é de qual classe?",
+   "back": "3ª."
   }
  ],
  "questions": [
@@ -477,6 +591,150 @@
     "Vinculada a obra."
    ],
    "trap": "Misturar impostos patrimoniais."
+  },
+  {
+   "id": "prev-q13",
+   "lessonId": "prev-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Cobrança diferenciada segundo a capacidade de cada contribuinte realiza o objetivo de",
+   "options": [
+    "universalidade do atendimento.",
+    "irredutibilidade.",
+    "uniformidade rural-urbana.",
+    "preexistência de custeio.",
+    "equidade na forma de participação no custeio."
+   ],
+   "answer": 4,
+   "explanation": "Art. 194, V.",
+   "optionNotes": [
+    "Trata de quem é atendido.",
+    "Valor do benefício.",
+    "Outro tema.",
+    "Fonte do benefício.",
+    "Correta."
+   ],
+   "trap": "Confundir com seletividade."
+  },
+  {
+   "id": "prev-q14",
+   "lessonId": "prev-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei que amplia benefício sem indicar a fonte de custeio",
+   "options": [
+    "é válida pela universalidade.",
+    "é válida se aprovada por maioria simples.",
+    "viola a regra da contrapartida.",
+    "só exige noventena.",
+    "depende apenas de decreto."
+   ],
+   "answer": 2,
+   "explanation": "Equilíbrio financeiro.",
+   "optionNotes": [
+    "Não dispensa fonte.",
+    "Não.",
+    "Correta: art. 195, § 5º.",
+    "É para contribuições.",
+    "Não."
+   ],
+   "trap": "Invocar universalidade."
+  },
+  {
+   "id": "prev-q15",
+   "lessonId": "prev-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A assistência social é prestada",
+   "options": [
+    "a quem dela necessitar, independentemente de contribuição.",
+    "apenas a segurados.",
+    "a todos, indistintamente.",
+    "mediante contribuição mínima.",
+    "somente a aposentados."
+   ],
+   "answer": 0,
+   "explanation": "Critério é a necessidade.",
+   "optionNotes": [
+    "Correta: art. 203.",
+    "É previdência.",
+    "Essa é a saúde.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Trocar com saúde."
+  },
+  {
+   "id": "prev-q16",
+   "lessonId": "prev-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O segurado facultativo que deixa de contribuir mantém a qualidade por",
+   "options": [
+    "3 meses.",
+    "12 meses.",
+    "24 meses.",
+    "6 meses.",
+    "36 meses."
+   ],
+   "answer": 3,
+   "explanation": "Art. 15, VI.",
+   "optionNotes": [
+    "Serviço militar.",
+    "Regra geral dos demais.",
+    "Com mais de 120 contribuições.",
+    "Correta.",
+    "Soma máxima de obrigatório."
+   ],
+   "trap": "Aplicar a regra geral."
+  },
+  {
+   "id": "prev-q17",
+   "lessonId": "prev-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Falecido deixa companheira e mãe que dependia dele. A pensão cabe",
+   "options": [
+    "às duas em partes iguais.",
+    "somente à companheira.",
+    "somente à mãe.",
+    "à mãe, pois comprovou dependência.",
+    "a nenhuma."
+   ],
+   "answer": 1,
+   "explanation": "1ª classe exclui a 2ª.",
+   "optionNotes": [
+    "Classes distintas se excluem.",
+    "Correta.",
+    "Classe inferior.",
+    "Irrelevante.",
+    "A companheira tem direito."
+   ],
+   "trap": "Ratear entre classes."
+  },
+  {
+   "id": "prev-q18",
+   "lessonId": "prev-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Empregado com 60 contribuições é demitido e comprova o desemprego. O período de graça é de",
+   "options": [
+    "12 meses.",
+    "36 meses.",
+    "6 meses.",
+    "indefinido.",
+    "24 meses."
+   ],
+   "answer": 4,
+   "explanation": "Soma as prorrogações cabíveis.",
+   "optionNotes": [
+    "Há prorrogação por desemprego.",
+    "Exige mais de 120 contribuições.",
+    "Facultativo.",
+    "Não.",
+    "Correta: 12 + 12."
+   ],
+   "trap": "Dar 24 meses por 60 contribuições sozinhas."
   }
  ]
 }

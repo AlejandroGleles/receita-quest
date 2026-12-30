@@ -12,6 +12,30 @@
    "title": "Decreto-Lei nº 37/1966",
    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm",
    "type": "norma"
+  },
+  {
+   "id": "adua-l14651",
+   "title": "Lei nº 14.651/2023 (processo de perdimento)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14651.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-lc227",
+   "title": "Lei Complementar nº 227/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l15502",
+   "title": "Lei nº 15.502/2026 (remessas internacionais)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15502.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-lc225",
+   "title": "Lei Complementar nº 225/2026 (conformidade e OEA)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp225.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -128,6 +152,193 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "adua-l4",
+   "topicCode": "1.2",
+   "covers": [
+    "1.2",
+    "1.3",
+    "2"
+   ],
+   "title": "Recintos alfandegados, veículos e intervenientes",
+   "objectives": [
+    "Distinguir zona primária de secundária",
+    "Saber quem controla o quê"
+   ],
+   "sections": [
+    {
+     "heading": "Onde a aduana atua",
+     "body": "Zona primária: portos, aeroportos e pontos de fronteira alfandegados (área terrestre, aquática ou aérea contínua). Zona secundária: o restante do território aduaneiro. Recinto alfandegado é o local autorizado a movimentar, armazenar e despachar mercadorias sob controle aduaneiro, como terminais e portos secos (zona secundária)."
+    },
+    {
+     "heading": "Veículos",
+     "body": "A entrada e saída de veículos procedentes do exterior só pode ocorrer por porto, aeroporto ou ponto de fronteira alfandegado. O transportador presta informações antecipadas e apresenta o manifesto de carga; a visita ou busca aduaneira pode ser feita pela autoridade, que tem precedência sobre as demais na zona primária."
+    },
+    {
+     "heading": "Intervenientes",
+     "body": "Importador, exportador, adquirente por conta e ordem, encomendante, transportador, depositário, despachante aduaneiro e operador portuário. Importar exige habilitação (Radar). Na importação por conta e ordem, o adquirente paga e a trading presta o serviço; por encomenda, a importadora compra com recursos próprios para revender ao encomendante predeterminado. Ambos respondem solidariamente."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma trading importa com o dinheiro do cliente, que é o real dono da compra: é conta e ordem. Se a trading usa o próprio dinheiro e revende ao cliente já definido: é encomenda."
+   },
+   "pitfalls": [
+    "Porto seco é zona secundária.",
+    "Ocultar o real adquirente é infração grave, sujeita a perdimento."
+   ],
+   "summary": [
+    "Primária: entrada e saída. Secundária: o resto.",
+    "Conta e ordem x encomenda."
+   ],
+   "sourceIds": [
+    "adua-ra"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l5",
+   "topicCode": "4.1",
+   "covers": [
+    "4",
+    "4.1"
+   ],
+   "title": "Regimes aduaneiros especiais",
+   "objectives": [
+    "Entender a suspensão de tributos e os principais regimes"
+   ],
+   "sections": [
+    {
+     "heading": "Lógica",
+     "body": "Nos regimes especiais, a regra é suspender (ou isentar) tributos enquanto a mercadoria cumpre uma finalidade, com termo de responsabilidade e prazo. Descumprida a condição, os tributos são exigidos."
+    },
+    {
+     "heading": "Principais",
+     "body": "Trânsito aduaneiro: transporte sob controle de um ponto a outro. Admissão temporária: bem estrangeiro permanece por prazo certo e volta (total ou proporcional, quando há uso econômico). Drawback: desonera insumos de produto exportado, nas modalidades suspensão, isenção e restituição. Entreposto aduaneiro: armazenar sem pagar até decidir o destino. RECOF: industrialização sob controle informatizado. Exportação temporária: bem nacional sai e retorna sem pagar II."
+    },
+    {
+     "heading": "Áreas especiais",
+     "body": "Zona Franca de Manaus, Áreas de Livre Comércio e Zonas de Processamento de Exportação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Máquinas estrangeiras vêm para uma feira e voltam: admissão temporária com suspensão total. Máquina arrendada para produzir aqui por um ano: admissão temporária para utilização econômica, com pagamento proporcional."
+   },
+   "pitfalls": [
+    "Drawback é incentivo à exportação, não regime de importação para consumo.",
+    "Suspensão não é isenção: há condição a cumprir."
+   ],
+   "summary": [
+    "Suspende e exige se descumprir.",
+    "Drawback: suspensão, isenção, restituição."
+   ],
+   "sourceIds": [
+    "adua-ra"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l6",
+   "topicCode": "6.3",
+   "covers": [
+    "6",
+    "6.1",
+    "6.3"
+   ],
+   "title": "Infrações, perdimento e a mudança das multas em 2026",
+   "objectives": [
+    "Reconhecer perdimento e seu rito",
+    "Saber o que a LC 227/2026 revogou"
+   ],
+   "sections": [
+    {
+     "heading": "Infração",
+     "body": "É toda ação ou omissão que importe inobservância de norma aduaneira. Em regra, a responsabilidade independe de intenção. Penalidades: perdimento (de veículo, mercadoria ou moeda), multas e sanções administrativas a intervenientes (advertência, suspensão, cancelamento)."
+    },
+    {
+     "heading": "Perdimento",
+     "body": "É a sanção mais grave, ligada a dano ao erário: por exemplo, importação clandestina, falsificação de documento necessário ao desembaraço, ocultação do real adquirente por fraude ou simulação (interposição fraudulenta), mercadoria abandonada. Quando a mercadoria não é localizada ou foi consumida, converte-se em multa equivalente ao valor aduaneiro."
+    },
+    {
+     "heading": "Rito",
+     "body": "A Lei 14.651/2023 reformulou o processo de perdimento, com impugnação e recurso, julgado em segunda instância por um centro de julgamento da Receita (Cejul)."
+    },
+    {
+     "heading": "Mudança de 2026",
+     "body": "A LC 227/2026 revogou a antiga multa de 1% sobre o valor aduaneiro (classificação incorreta e informações inexatas, art. 84 da MP 2.158-35 e art. 69 da Lei 10.833) e passou a tratar infrações de obrigações acessórias do IBS e da CBS em novo regramento. Há debate sobre a aplicação retroativa benigna a processos pendentes."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Importador declara que comprou para si, mas apenas empresta o nome para um terceiro oculto, simulando a operação: interposição fraudulenta, sujeita a perdimento."
+   },
+   "pitfalls": [
+    "Material anterior a 2026 ainda cita a multa de 1%: está desatualizado.",
+    "Perdimento não é confisco tributário: é sanção."
+   ],
+   "summary": [
+    "Perdimento: dano ao erário.",
+    "Multa de 1% revogada pela LC 227/2026."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-l14651",
+    "adua-lc227"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "a revogação, pela LC 227/2026, do art. 84 da MP 2.158-35 e do art. 69 da Lei 10.833"
+  },
+  {
+   "id": "adua-l7",
+   "topicCode": "10.1",
+   "covers": [
+    "10",
+    "10.1",
+    "10.2"
+   ],
+   "title": "OEA e Remessa Conforme",
+   "objectives": [
+    "Entender os programas de conformidade aduaneira",
+    "Calcular o II numa remessa no programa"
+   ],
+   "sections": [
+    {
+     "heading": "OEA",
+     "body": "Operador Econômico Autorizado: certificação voluntária de intervenientes que demonstram segurança da cadeia e cumprimento das normas, em troca de facilidades (menos conferência, prioridade, reconhecimento mútuo com outros países). Segue o Marco SAFE da OMA. A LC 225/2026 passou a prever o OEA em lei, ao lado dos programas Confia e Sintonia, com selos de conformidade."
+    },
+    {
+     "heading": "Remessa Conforme",
+     "body": "Programa para plataformas de comércio eletrônico que informam e recolhem os tributos antecipadamente, permitindo despacho mais rápido."
+    },
+    {
+     "heading": "Imposto de importação nas remessas",
+     "body": "Desde 12/05/2026 (MP 1.357/2026, convertida na Lei 15.502/2026, e Portaria MF 1.342/2026), para pessoa física que compra em empresa do programa: alíquota zero até US$ 50 e 60% de US$ 50,01 a US$ 3.000, com dedução de US$ 30 do imposto. Fora do programa: 60%, sem a dedução. O ICMS continua sendo cobrado. A Lei 15.502/2026 permite ao Ministério da Fazenda alterar essas alíquotas por portaria (zerar até US$ 50 e reduzir até 30% a faixa até US$ 3.000): confira a portaria vigente."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Compra de US$ 100 no programa: II = 60% × 100 − 30 = US$ 30. Fora do programa: US$ 60."
+   },
+   "pitfalls": [
+    "Zerar o II não zera o ICMS.",
+    "A regra antiga (20% até US$ 50) vigorou até 11/05/2026."
+   ],
+   "summary": [
+    "OEA: confiança em troca de facilidade.",
+    "PRC: 0 até 50; 60% menos 30 acima."
+   ],
+   "sourceIds": [
+    "adua-l15502",
+    "adua-lc225"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "alíquotas das remessas, dedução de US$ 30, datas e Lei 15.502/2026, em fontes públicas; a portaria não foi lida na íntegra"
   }
  ],
  "cards": [
@@ -184,6 +395,78 @@
    "lessonId": "adua-l3",
    "front": "Drawback suspensão?",
    "back": "Suspende tributos de insumos destinados a produto exportado."
+  },
+  {
+   "id": "adua-c10",
+   "lessonId": "adua-l4",
+   "front": "Porto seco fica em qual zona?",
+   "back": "Secundária."
+  },
+  {
+   "id": "adua-c11",
+   "lessonId": "adua-l4",
+   "front": "Conta e ordem usa recurso de quem?",
+   "back": "Do adquirente."
+  },
+  {
+   "id": "adua-c12",
+   "lessonId": "adua-l4",
+   "front": "Precedência na zona primária?",
+   "back": "Da autoridade aduaneira."
+  },
+  {
+   "id": "adua-c13",
+   "lessonId": "adua-l5",
+   "front": "Três modalidades de drawback?",
+   "back": "Suspensão, isenção, restituição."
+  },
+  {
+   "id": "adua-c14",
+   "lessonId": "adua-l5",
+   "front": "Bem em feira?",
+   "back": "Admissão temporária."
+  },
+  {
+   "id": "adua-c15",
+   "lessonId": "adua-l5",
+   "front": "Armazenar sem pagar até decidir destino?",
+   "back": "Entreposto."
+  },
+  {
+   "id": "adua-c16",
+   "lessonId": "adua-l6",
+   "front": "Mercadoria consumida: o perdimento vira?",
+   "back": "Multa igual ao valor aduaneiro."
+  },
+  {
+   "id": "adua-c17",
+   "lessonId": "adua-l6",
+   "front": "Multa de 1% por classificação errada em 2026?",
+   "back": "Revogada pela LC 227/2026."
+  },
+  {
+   "id": "adua-c18",
+   "lessonId": "adua-l6",
+   "front": "Ocultar o real adquirente gera?",
+   "back": "Perdimento."
+  },
+  {
+   "id": "adua-c19",
+   "lessonId": "adua-l7",
+   "front": "II até US$ 50 no PRC (pessoa física)?",
+   "back": "Zero."
+  },
+  {
+   "id": "adua-c20",
+   "lessonId": "adua-l7",
+   "front": "Dedução acima de US$ 50?",
+   "back": "US$ 30."
+  },
+  {
+   "id": "adua-c21",
+   "lessonId": "adua-l7",
+   "front": "ICMS incide?",
+   "back": "Sim."
   }
  ],
  "questions": [
@@ -474,6 +757,294 @@
     "Sem sentido."
    ],
    "trap": "Tratar suspensão como dispensa."
+  },
+  {
+   "id": "adua-q13",
+   "lessonId": "adua-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Um porto seco é recinto alfandegado situado na",
+   "options": [
+    "zona primária.",
+    "zona contígua marítima.",
+    "zona econômica exclusiva.",
+    "área de livre comércio obrigatoriamente.",
+    "zona secundária."
+   ],
+   "answer": 4,
+   "explanation": "Interior do país.",
+   "optionNotes": [
+    "Primária é o ponto de entrada ou saída.",
+    "É faixa de mar.",
+    "Idem.",
+    "Regime distinto.",
+    "Correta."
+   ],
+   "trap": "Associar 'porto' à primária."
+  },
+  {
+   "id": "adua-q14",
+   "lessonId": "adua-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na importação por encomenda, a importadora",
+   "options": [
+    "age como mandatária com dinheiro do cliente.",
+    "importa sem saber o destinatário.",
+    "adquire com recursos próprios para revenda a encomendante predeterminado.",
+    "é dispensada de habilitação.",
+    "não responde por tributos."
+   ],
+   "answer": 2,
+   "explanation": "Lei 11.281/2006.",
+   "optionNotes": [
+    "É conta e ordem.",
+    "Há encomendante.",
+    "Correta.",
+    "Não.",
+    "Há responsabilidade."
+   ],
+   "trap": "Trocar as modalidades."
+  },
+  {
+   "id": "adua-q15",
+   "lessonId": "adua-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a entrada de veículo procedente do exterior, é correto afirmar que",
+   "options": [
+    "deve ocorrer por local alfandegado.",
+    "pode ocorrer em qualquer ponto do litoral.",
+    "dispensa manifesto.",
+    "é controlada apenas pela Marinha.",
+    "só exige controle se houver carga tributada."
+   ],
+   "answer": 0,
+   "explanation": "Controle do veículo.",
+   "optionNotes": [
+    "Correta.",
+    "Vedado.",
+    "É exigido.",
+    "A aduana controla.",
+    "Controle é geral."
+   ],
+   "trap": "Achar que carga isenta dispensa."
+  },
+  {
+   "id": "adua-q16",
+   "lessonId": "adua-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O regime que desonera insumos usados em produtos exportados é o",
+   "options": [
+    "trânsito aduaneiro.",
+    "entreposto.",
+    "exportação temporária.",
+    "drawback.",
+    "perdimento."
+   ],
+   "answer": 3,
+   "explanation": "Estímulo à exportação.",
+   "optionNotes": [
+    "É transporte.",
+    "É armazenagem.",
+    "Bem que retorna.",
+    "Correta.",
+    "É penalidade."
+   ],
+   "trap": "Confundir com entreposto."
+  },
+  {
+   "id": "adua-q17",
+   "lessonId": "adua-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Equipamento estrangeiro arrendado para uso produtivo no país por prazo certo submete-se à admissão temporária com",
+   "options": [
+    "suspensão total.",
+    "pagamento proporcional dos tributos.",
+    "isenção definitiva.",
+    "pagamento integral como consumo.",
+    "perdimento ao fim."
+   ],
+   "answer": 1,
+   "explanation": "Proporcional ao tempo.",
+   "optionNotes": [
+    "Há uso econômico.",
+    "Correta.",
+    "Não.",
+    "Não é despacho para consumo.",
+    "Deve retornar."
+   ],
+   "trap": "Tratar como feira."
+  },
+  {
+   "id": "adua-q18",
+   "lessonId": "adua-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Mercadoria segue de um porto a um porto seco antes do despacho para consumo. O regime aplicável é",
+   "options": [
+    "drawback.",
+    "admissão temporária.",
+    "exportação temporária.",
+    "RECOF.",
+    "trânsito aduaneiro."
+   ],
+   "answer": 4,
+   "explanation": "Deslocamento sob controle.",
+   "optionNotes": [
+    "Não há exportação.",
+    "Não há retorno.",
+    "É saída.",
+    "É industrialização.",
+    "Correta."
+   ],
+   "trap": "Chamar de entreposto."
+  },
+  {
+   "id": "adua-q19",
+   "lessonId": "adua-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A ocultação do real comprador mediante simulação, na importação, sujeita a mercadoria a",
+   "options": [
+    "mera advertência.",
+    "apenas cobrança do II.",
+    "perdimento.",
+    "isenção condicionada.",
+    "trânsito aduaneiro."
+   ],
+   "answer": 2,
+   "explanation": "Interposição fraudulenta.",
+   "optionNotes": [
+    "É infração grave.",
+    "Há sanção própria.",
+    "Correta.",
+    "Sem sentido.",
+    "É regime."
+   ],
+   "trap": "Achar que basta pagar o tributo."
+  },
+  {
+   "id": "adua-q20",
+   "lessonId": "adua-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mercadoria sujeita a perdimento que já foi revendida e não é localizada gera",
+   "options": [
+    "multa equivalente ao valor aduaneiro.",
+    "extinção da infração.",
+    "multa de 1%.",
+    "apenas o II em dobro.",
+    "perdimento de outra mercadoria qualquer."
+   ],
+   "answer": 0,
+   "explanation": "Conversão em pecúnia.",
+   "optionNotes": [
+    "Correta.",
+    "Não.",
+    "Revogada e era outra hipótese.",
+    "Sem previsão.",
+    "Não."
+   ],
+   "trap": "Achar que some a sanção."
+  },
+  {
+   "id": "adua-q21",
+   "lessonId": "adua-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Após a LC 227/2026, a multa de 1% sobre o valor aduaneiro por classificação fiscal incorreta",
+   "options": [
+    "subiu para 2%.",
+    "passou a valer só para exportação.",
+    "permanece sem alteração.",
+    "foi revogada.",
+    "virou perdimento."
+   ],
+   "answer": 3,
+   "explanation": "Atenção a material antigo.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Mudou.",
+    "Correta: art. 181 da LC 227.",
+    "Não."
+   ],
+   "trap": "Usar apostila de 2025."
+  },
+  {
+   "id": "adua-q22",
+   "lessonId": "adua-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O programa OEA é",
+   "options": [
+    "um imposto sobre exportação.",
+    "uma certificação voluntária que concede facilidades a intervenientes confiáveis.",
+    "um regime de perdimento.",
+    "obrigatório para todo importador.",
+    "uma zona franca."
+   ],
+   "answer": 1,
+   "explanation": "Conformidade.",
+   "optionNotes": [
+    "Não.",
+    "Correta.",
+    "Não.",
+    "Voluntário.",
+    "Não."
+   ],
+   "trap": "Achar obrigatório."
+  },
+  {
+   "id": "adua-q23",
+   "lessonId": "adua-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Pessoa física compra US$ 40 em plataforma do Remessa Conforme em dezembro de 2026. Quanto aos tributos,",
+   "options": [
+    "não há tributo algum.",
+    "o II é de 20%.",
+    "o II é de 60%.",
+    "incide apenas IPI.",
+    "o II é zero, mas há ICMS."
+   ],
+   "answer": 4,
+   "explanation": "Lei 15.502/2026.",
+   "optionNotes": [
+    "ICMS permanece.",
+    "Regra anterior a maio de 2026.",
+    "Acima de US$ 50 ou fora do programa.",
+    "Não é a regra da remessa.",
+    "Correta."
+   ],
+   "trap": "Usar a regra antiga."
+  },
+  {
+   "id": "adua-q24",
+   "lessonId": "adua-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Compra de US$ 200 no programa, por pessoa física. O Imposto de Importação é",
+   "options": [
+    "US$ 120.",
+    "US$ 40.",
+    "US$ 90.",
+    "US$ 100.",
+    "US$ 0."
+   ],
+   "answer": 2,
+   "explanation": "60% com dedução de 30.",
+   "optionNotes": [
+    "Sem dedução.",
+    "Alíquota antiga de 20%.",
+    "Correta: 120 − 30.",
+    "Dedução de 20, regra antiga.",
+    "Só até 50."
+   ],
+   "trap": "Deduzir os 30 da base."
   }
  ]
 }

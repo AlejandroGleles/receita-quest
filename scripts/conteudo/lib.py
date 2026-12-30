@@ -4,10 +4,10 @@ import json, pathlib
 def Q(d, stem, right, rnote, wrongs, why, trap):
     return (d, stem, right, rnote, wrongs, why, trap)
 
-def L(topic, title, objectives, sections, example, pitfalls, summary, src, cards, questions, covers=None, verification="memoria"):
+def L(topic, title, objectives, sections, example, pitfalls, summary, src, cards, questions, covers=None, verification="memoria", checked=""):
     return dict(topic=topic, title=title, objectives=objectives, sections=sections, example=example,
                 pitfalls=pitfalls, summary=summary, src=src, cards=cards, questions=questions,
-                covers=covers or [topic], verification=verification)
+                covers=covers or [topic], verification=verification, checked=checked)
 
 def write(sid, sources, lessons):
     out = dict(subjectId=sid, sources=[dict(id=f"{sid}-{k}", title=t, url=u, type=ty) for k, t, u, ty in sources], lessons=[], cards=[], questions=[])
@@ -48,7 +48,7 @@ def append(sid, sources, lessons):
         out["lessons"].append(dict(id=lid, topicCode=l["topic"], covers=l["covers"], title=l["title"], objectives=l["objectives"],
             sections=[dict(heading=h, body=b) for h, b in l["sections"]], example=dict(title="Exemplo resolvido", body=l["example"]),
             pitfalls=l["pitfalls"], summary=l["summary"], sourceIds=[f"{sid}-{k}" for k in l["src"]], reviewedAt="2026-12-30",
-            verification=l["verification"]))
+            verification=l["verification"], **({"checked": l["checked"]} if l["checked"] else {})))
         for front, back in l["cards"]:
             nc += 1
             out["cards"].append(dict(id=f"{sid}-c{nc}", lessonId=lid, front=front, back=back))
