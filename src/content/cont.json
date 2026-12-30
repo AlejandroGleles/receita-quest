@@ -12,6 +12,42 @@
    "title": "Lei nº 6.404/1976",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm",
    "type": "norma"
+  },
+  {
+   "id": "cont-tg48",
+   "title": "NBC TG 48 / CPC 48 — Instrumentos Financeiros (IFRS 9)",
+   "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_48_Rev_17.pdf",
+   "type": "norma"
+  },
+  {
+   "id": "cont-tg18",
+   "title": "NBC TG 18 (R4) / CPC 18 — Investimento em Coligada e Empreendimento Controlado em Conjunto",
+   "url": "https://www.legisweb.com.br/legislacao/?id=465500",
+   "type": "norma"
+  },
+  {
+   "id": "cont-itg09",
+   "title": "ITG 09 (R2) — Demonstrações individuais, separadas, consolidadas e equivalência patrimonial",
+   "url": "https://www.legisweb.com.br/legislacao/?id=465498",
+   "type": "norma"
+  },
+  {
+   "id": "cont-tg01",
+   "title": "CPC 01 (R1) / NBC TG 01 (R4) — Redução ao Valor Recuperável de Ativos",
+   "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_01_R1_rev_12.pdf",
+   "type": "norma"
+  },
+  {
+   "id": "cont-tg04",
+   "title": "CPC 04 / NBC TG 04 (R4) — Ativo Intangível",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-tg06",
+   "title": "CPC 06 (R2) / NBC TG 06 (R3) — Arrendamentos (IFRS 16)",
+   "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_06_R2_rev_18.pdf",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -441,6 +477,333 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "cont-l11",
+   "topicCode": "6",
+   "covers": [
+    "6"
+   ],
+   "title": "Instrumentos financeiros: classificação, mensuração e perda esperada (NBC TG 48)",
+   "objectives": [
+    "Reconhecer um instrumento financeiro",
+    "Classificar ativos financeiros nas três categorias",
+    "Calcular custo amortizado e perda de crédito esperada"
+   ],
+   "sections": [
+    {
+     "heading": "O que é um instrumento financeiro",
+     "body": "É um contrato que cria um ATIVO financeiro para uma parte e, ao mesmo tempo, um PASSIVO financeiro ou um instrumento patrimonial para a outra.\n- Ativo financeiro: caixa; instrumento patrimonial de outra entidade (ações); direito contratual de receber caixa (duplicatas, empréstimos concedidos, títulos).\n- Passivo financeiro: obrigação contratual de entregar caixa (fornecedores, empréstimos, debêntures).\n- NÃO são: estoques, imobilizado, intangível, despesas antecipadas (dão direito a um serviço, não a caixa) e tributos (nascem da lei, não de contrato)."
+    },
+    {
+     "heading": "Reconhecimento e mensuração inicial",
+     "body": "Reconhece-se quando a entidade se torna parte do contrato. A medida inicial é o VALOR JUSTO.\n- Se a categoria NÃO é valor justo por meio do resultado, os custos de transação entram no valor (somam no ativo, reduzem o passivo).\n- Se É valor justo por meio do resultado, os custos de transação vão direto para despesa.\n- Contas a receber comerciais sem componente de financiamento significativo são medidas pelo preço da transação."
+    },
+    {
+     "heading": "As três categorias de ativos",
+     "body": "A classificação depende de DOIS testes: o modelo de negócios (para que a entidade mantém o ativo) e o teste SPPJ (os fluxos contratuais são somente pagamentos de principal e juros?).\n1) Custo amortizado (CA): modelo de manter para receber os fluxos + passa no SPPJ.\n2) Valor justo por meio de outros resultados abrangentes (VJORA): modelo de receber os fluxos E vender + passa no SPPJ.\n3) Valor justo por meio do resultado (VJR): categoria residual. Tudo o que não se encaixa: negociação, derivativos, ações em geral.\nExceções: ação que não é mantida para negociação pode, no reconhecimento inicial e de forma irrevogável, ser designada a VJORA; e um ativo pode ser designado a VJR para eliminar um descasamento contábil."
+    },
+    {
+     "heading": "Para onde vai cada variação",
+     "body": "- CA: juros pelo método da taxa efetiva no resultado; oscilação de mercado é ignorada.\n- VJORA (dívida): juros efetivos, câmbio e perdas de crédito no resultado; a diferença até o valor justo vai para ORA, no PL. Na venda, o saldo de ORA é reciclado para o resultado.\n- VJORA (ação designada): variação em ORA, SEM reciclagem na venda; dividendos vão ao resultado.\n- VJR: tudo no resultado."
+    },
+    {
+     "heading": "Método da taxa de juros efetiva",
+     "body": "A taxa efetiva é a que iguala o valor inicial ao valor presente dos fluxos futuros. A cada período: receita (ou despesa) = saldo inicial x taxa efetiva. O saldo aumenta com os juros e diminui com os pagamentos."
+    },
+    {
+     "heading": "Passivos financeiros",
+     "body": "Regra geral: custo amortizado. Vão a VJR os mantidos para negociação, os derivativos e os designados. No passivo designado a VJR, a variação causada pelo risco de crédito da PRÓPRIA entidade vai, em regra, para ORA."
+    },
+    {
+     "heading": "Perda de crédito esperada (três estágios)",
+     "body": "Aplica-se a ativos a CA, a dívidas em VJORA, a recebíveis de arrendamento e a certos compromissos de empréstimo. Não se aplica a VJR nem a ações. Não se espera o calote acontecer.\n- Estágio 1: sem aumento significativo do risco. Perda esperada de 12 meses; juros sobre o valor bruto.\n- Estágio 2: risco aumentou significativamente. Perda para a vida inteira do ativo; juros sobre o valor bruto. Há presunção refutável com atraso superior a 30 dias.\n- Estágio 3: ativo com problema de recuperação (presunção de inadimplência em regra aos 90 dias). Perda para a vida inteira; juros sobre o valor LÍQUIDO da provisão.\nPara recebíveis comerciais há abordagem simplificada: sempre perda para a vida inteira."
+    },
+    {
+     "heading": "Desreconhecimento e reclassificação",
+     "body": "O ativo sai do balanço quando os direitos aos fluxos expiram ou são transferidos com os riscos e benefícios. Desconto de duplicatas em que a entidade continua responsável pelo calote NÃO baixa o ativo: registra-se um passivo. O passivo sai quando é extinto. Ativos só são reclassificados se o modelo de negócios mudar; passivos não são reclassificados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma empresa paga R$ 100.000 por um título que devolve R$ 121.000 em parcela única após 2 anos (taxa efetiva de 10% ao ano).\nAno 1: receita = 100.000 x 10% = 10.000; saldo 110.000.\nAno 2: receita = 110.000 x 10% = 11.000; saldo 121.000, que é recebido.\nAgora suponha valor justo de 113.000 no fim do ano 1:\n- CA: ativo 110.000; resultado 10.000.\n- VJORA: ativo 113.000; resultado 10.000 e ORA 3.000.\n- VJR: ativo 113.000; resultado 13.000.\nPerda esperada: exposição de 500.000, perda dado o calote de 40%, probabilidade de calote de 2% em 12 meses e 10% na vida inteira. Estágio 1: 500.000 x 2% x 40% = 4.000. No estágio 2: 500.000 x 10% x 40% = 20.000, com despesa complementar de 16.000."
+   },
+   "pitfalls": [
+    "Despesa antecipada e tributo a recuperar não são instrumentos financeiros.",
+    "Custo de transação em VJR é despesa, não ativo.",
+    "Em VJORA, ação designada não recicla o ORA para o resultado; título de dívida recicla.",
+    "O modelo é de perda ESPERADA, não de perda incorrida."
+   ],
+   "summary": [
+    "Três categorias: CA, VJORA e VJR.",
+    "Classificação: modelo de negócios + SPPJ.",
+    "Perda esperada: 12 meses no estágio 1; vida inteira nos estágios 2 e 3.",
+    "Passivos: regra geral custo amortizado."
+   ],
+   "sourceIds": [
+    "cont-tg48"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidas em 30/12/2026, por trechos de busca, apenas as três categorias de mensuração e o modelo de perda esperada em três estágios. Itens da norma, presunções de 30 e 90 dias e exceções não foram conferidos no texto integral."
+  },
+  {
+   "id": "cont-l12",
+   "topicCode": "8",
+   "covers": [
+    "8"
+   ],
+   "title": "Participações societárias: coligadas, controladas e equivalência patrimonial",
+   "objectives": [
+    "Distinguir coligada, controlada e investimento sem influência",
+    "Calcular a equivalência patrimonial",
+    "Eliminar lucros não realizados"
+   ],
+   "sections": [
+    {
+     "heading": "Três níveis de relação",
+     "body": "- Controlada: a investidora tem o CONTROLE (poder sobre a investida, exposição a retornos variáveis e capacidade de usar o poder para afetá-los; na lei societária, preponderância nas deliberações e poder de eleger a maioria dos administradores de modo permanente). É consolidada.\n- Coligada: a investidora tem INFLUÊNCIA SIGNIFICATIVA, sem controle.\n- Sem influência: é um instrumento financeiro, tratado pela NBC TG 48 (em regra, valor justo)."
+    },
+    {
+     "heading": "Influência significativa",
+     "body": "É o poder de PARTICIPAR das decisões financeiras e operacionais, sem controlá-las. A Lei 6.404 (art. 243) e a NBC TG 18 presumem influência com 20% ou mais do poder de voto. A presunção é relativa: pode haver influência com menos (assento no conselho, participação nas políticas, operações relevantes entre as partes, intercâmbio de administradores, informação técnica essencial) e pode não haver com mais, se isso for demonstrado. Ações preferenciais sem voto não contam para o percentual."
+    },
+    {
+     "heading": "Quando usar a equivalência patrimonial (MEP)",
+     "body": "Pelo art. 248 da Lei 6.404, avaliam-se pelo MEP os investimentos em coligadas, controladas e sociedades do mesmo grupo ou sob controle comum. No balanço individual, a controlada é avaliada pelo MEP; no consolidado, seus ativos e passivos são somados (consolidação, NBC TG 36). Empreendimento controlado em conjunto também usa MEP."
+    },
+    {
+     "heading": "A mecânica do MEP",
+     "body": "Reconhece-se inicialmente pelo custo. Depois o investimento acompanha o PL da investida:\n- Lucro da investida: D Investimento, C Receita de equivalência patrimonial.\n- Prejuízo: D Despesa de equivalência, C Investimento.\n- Dividendos declarados: D Dividendos a receber, C Investimento. NÃO são receita, pois o lucro já foi reconhecido.\n- Outros resultados abrangentes da investida: a parcela vai para ORA da investidora, sem passar pelo resultado.\nSe a participação for avaliada ao custo ou valor justo (sem MEP), o dividendo é receita."
+    },
+    {
+     "heading": "Ágio na aquisição",
+     "body": "O preço pago é desdobrado: parcela no PL contábil, mais-valia (diferença entre valor justo e contábil dos ativos líquidos) e goodwill (o que excede o valor justo). No MEP, a mais-valia é baixada conforme os ativos correspondentes são depreciados ou vendidos, reduzindo o resultado de equivalência. O goodwill não é amortizado e, na coligada, fica dentro do próprio investimento, sujeito a teste de recuperabilidade do investimento como um todo."
+    },
+    {
+     "heading": "Lucros não realizados",
+     "body": "Lucro em venda entre investidora e investida cujo bem ainda está dentro do grupo não foi realizado com terceiros. (Efeitos tributários ignorados aqui.)\n- Coligada ou controlado em conjunto: elimina-se apenas a PARTE da investidora, seja a venda dela para a coligada, seja o contrário.\n- Controlada, venda da controladora para a controlada: elimina-se 100% no balanço individual da controladora.\n- Controlada, venda da controlada para a controladora: a controladora elimina via equivalência a proporção da sua participação.\nQuando o bem é vendido a terceiros ou depreciado, o lucro se realiza e é reconhecido."
+    },
+    {
+     "heading": "Prejuízos e perda de influência",
+     "body": "O investimento não fica negativo: ao chegar a zero, a investidora para de reconhecer perdas, salvo se tiver obrigação legal ou construtiva de cobri-las (aí reconhece um passivo). Ao perder a influência, para de usar o MEP, remensura a participação que restar a valor justo e leva a diferença ao resultado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A empresa A compra 30% da B por R$ 300.000 (PL de B: R$ 1.000.000; sem mais-valia nem goodwill). No ano, B lucra 200.000, declara dividendos de 50.000 e apura ORA de 20.000.\nEquivalência no resultado: 30% x 200.000 = 60.000.\nDividendos: 30% x 50.000 = 15.000 (reduzem o investimento).\nORA: 30% x 20.000 = 6.000.\nSaldo final: 300.000 + 60.000 - 15.000 + 6.000 = R$ 351.000.\nLucro não realizado: A vende a B, por 100.000, mercadoria que custou 60.000 e metade continua no estoque de B. Lucro não realizado = 40.000 x 50% = 20.000. Sendo B coligada, A elimina 30% = 6.000. Se B fosse controlada com 80%: venda A para B elimina 20.000; venda B para A elimina, na equivalência de A, 80% = 16.000."
+   },
+   "pitfalls": [
+    "Dividendo de investida avaliada pelo MEP não é receita.",
+    "20% é de capital VOTANTE e é presunção, não regra absoluta.",
+    "Na coligada, o lucro não realizado é eliminado só na proporção, mesmo na venda da investidora para ela.",
+    "Goodwill de coligada não é testado separadamente; testa-se o investimento."
+   ],
+   "summary": [
+    "Controle: consolida (e MEP no individual).",
+    "Influência significativa: MEP.",
+    "Sem influência: NBC TG 48.",
+    "MEP: custo + parte no lucro e no ORA - dividendos."
+   ],
+   "sourceIds": [
+    "cont-l6404",
+    "cont-tg18",
+    "cont-itg09"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidas em 30/12/2026, por trechos de busca, a versão NBC TG 18 (R4), a presunção de 20% dos votos e a existência das regras de lucros não realizados na ITG 09 (R2). Os percentuais de eliminação e demais detalhes não foram conferidos no texto integral."
+  },
+  {
+   "id": "cont-l13",
+   "topicCode": "10",
+   "covers": [
+    "10"
+   ],
+   "title": "Redução ao valor recuperável de ativos (impairment, NBC TG 01)",
+   "objectives": [
+    "Calcular o valor recuperável",
+    "Registrar e reverter a perda",
+    "Distribuir a perda em unidade geradora de caixa"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia central",
+     "body": "Nenhum ativo pode ficar no balanço por mais do que se consegue recuperar dele. Há duas formas de recuperar: vender ou usar. Se o valor contábil supera o valor recuperável, há perda por desvalorização.\nValor contábil = custo - depreciação ou amortização acumulada - perdas acumuladas."
+    },
+    {
+     "heading": "Valor recuperável",
+     "body": "É o MAIOR entre:\n- valor justo líquido das despesas de venda; e\n- valor em uso (valor presente dos fluxos de caixa futuros esperados, descontados a uma taxa antes de tributos que reflita o risco).\nÉ o maior porque a entidade, racionalmente, escolhe a melhor alternativa. Se um dos dois já superar o valor contábil, não há perda e não é preciso calcular o outro."
+    },
+    {
+     "heading": "Quando testar",
+     "body": "Em cada data de balanço, verificar se há INDÍCIOS (queda de valor de mercado, mudanças adversas, alta das taxas de juros, obsolescência, dano, desempenho pior que o esperado, PL maior que o valor de mercado). Havendo indício, calcular.\nTeste ANUAL obrigatório, mesmo sem indício: intangível de vida útil indefinida, intangível ainda não disponível para uso e goodwill de combinação de negócios.\nA norma não se aplica a estoques, ativos de contrato, tributos diferidos, ativos financeiros da NBC TG 48 e ativos mantidos para venda, que têm regras próprias."
+    },
+    {
+     "heading": "Registro",
+     "body": "D Despesa com perda por desvalorização (resultado)\nC (-) Perdas estimadas (conta retificadora do ativo)\nDepois da perda, a depreciação é recalculada sobre o novo valor contábil, menos o residual, pela vida útil remanescente."
+    },
+    {
+     "heading": "Unidade geradora de caixa (UGC)",
+     "body": "Se o ativo sozinho não gera caixa de forma independente, testa-se o menor grupo que gera: a UGC. A perda da UGC é distribuída:\n1) primeiro, contra o goodwill alocado à unidade;\n2) depois, entre os demais ativos, na proporção do valor contábil de cada um.\nNenhum ativo pode ser reduzido abaixo do maior entre seu valor justo líquido, seu valor em uso e zero."
+    },
+    {
+     "heading": "Reversão",
+     "body": "Se as estimativas melhorarem, a perda é revertida no resultado, com dois limites:\n- o valor contábil após a reversão não pode superar o que existiria se a perda nunca tivesse sido reconhecida (já descontada a depreciação);\n- perda de GOODWILL nunca é revertida.\nSó a passagem do tempo (o aumento do valor presente) não justifica reversão."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Máquina: custo 500.000, depreciação acumulada 200.000, valor contábil 300.000. Valor justo líquido: 240.000. Fluxos de caixa: 100.000 por ano durante 3 anos; taxa 10%.\nValor em uso = 90.909 + 82.645 + 75.131 = 248.685.\nValor recuperável = maior(240.000; 248.685) = 248.685. Perda = 300.000 - 248.685 = 51.315.\nDepreciação nova (3 anos, sem residual): 248.685 / 3 = 82.895.\nUm ano depois: valor contábil 165.790. Sem a perda seria 300.000 - 100.000 = 200.000. Se o valor recuperável subir para 230.000, reverte-se só 34.210, até 200.000.\nUGC: goodwill 100, máquina 300 e prédio 600 (total 1.000); recuperável 810; perda 190. Zera o goodwill (100) e rateia 90 na proporção 300:600: máquina 30, prédio 60."
+   },
+   "pitfalls": [
+    "Recuperável é o MAIOR, não o menor nem a média.",
+    "A reversão tem teto: o valor que o ativo teria sem a perda.",
+    "Perda de goodwill não se reverte.",
+    "Na UGC, o goodwill absorve primeiro."
+   ],
+   "summary": [
+    "Perda = valor contábil - valor recuperável.",
+    "Recuperável = maior entre valor justo líquido e valor em uso.",
+    "Teste anual: goodwill, intangível indefinido e intangível não disponível.",
+    "UGC: goodwill primeiro, depois rateio."
+   ],
+   "sourceIds": [
+    "cont-tg01"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferida em 30/12/2026, por trechos de busca, a estrutura da norma (UGC, goodwill, reversão). Definições e limites não foram conferidos no texto integral."
+  },
+  {
+   "id": "cont-l14",
+   "topicCode": "21",
+   "covers": [
+    "21"
+   ],
+   "title": "Ativo intangível: reconhecimento, pesquisa e desenvolvimento (NBC TG 04)",
+   "objectives": [
+    "Aplicar os critérios de reconhecimento",
+    "Separar pesquisa de desenvolvimento",
+    "Amortizar conforme a vida útil"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Ativo NÃO MONETÁRIO, IDENTIFICÁVEL e SEM SUBSTÂNCIA FÍSICA. Exemplos: patentes, softwares, marcas adquiridas, licenças, concessões, direitos autorais. A Lei 6.404 (art. 179, VI) classifica no intangível os direitos sobre bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido."
+    },
+    {
+     "heading": "Três requisitos da definição",
+     "body": "1) Identificabilidade: é separável (pode ser vendido, licenciado, trocado) OU resulta de direito contratual ou legal.\n2) Controle: a entidade obtém os benefícios e restringe o acesso de terceiros. Por isso a equipe treinada não é intangível: os empregados podem sair.\n3) Benefícios econômicos futuros.\nReconhece-se quando os benefícios são prováveis e o custo é mensurável com confiabilidade. Mensuração inicial: custo."
+    },
+    {
+     "heading": "Aquisição separada",
+     "body": "Custo = preço de compra (com tributos não recuperáveis, menos descontos) + gastos diretamente atribuíveis para deixar o ativo pronto (honorários, testes). Na combinação de negócios, o intangível identificável da adquirida é registrado a valor justo, mesmo que ela não o tivesse no balanço."
+    },
+    {
+     "heading": "Geração interna: duas fases",
+     "body": "PESQUISA (busca de conhecimento, avaliação de alternativas): sempre DESPESA.\nDESENVOLVIMENTO (aplicação para criar produto ou processo novo): ATIVA somente se demonstrados TODOS:\n- viabilidade técnica para concluir;\n- intenção de concluir e usar ou vender;\n- capacidade de usar ou vender;\n- forma como gerará benefícios (mercado ou utilidade interna);\n- recursos técnicos e financeiros disponíveis;\n- mensuração confiável dos gastos.\nSe não der para separar as fases, trata-se tudo como pesquisa. Gasto que já foi despesa não pode ser ativado depois."
+    },
+    {
+     "heading": "O que nunca se ativa",
+     "body": "Goodwill gerado internamente; marcas, títulos de publicações, listas de clientes e itens semelhantes gerados internamente; gastos pré-operacionais, de treinamento, de publicidade e promoção e de reorganização ou mudança."
+    },
+    {
+     "heading": "Depois do reconhecimento",
+     "body": "Modelo de custo: custo - amortização - perdas. A reavaliação é vedada no Brasil pela legislação societária.\n- Vida útil DEFINIDA: amortiza desde que disponível para uso, com valor residual em regra zero; método reflete o consumo dos benefícios (se não der, linear). Revisar ao menos a cada exercício.\n- Vida útil INDEFINIDA (sem limite previsível): NÃO amortiza; teste anual de recuperabilidade. Indefinida não é infinita. Se passar a definida, a mudança é de estimativa (prospectiva).\nDireito contratual limita a vida útil ao prazo, salvo renovação sem custo significativo."
+    },
+    {
+     "heading": "Baixa",
+     "body": "Na alienação ou quando não se esperam mais benefícios. O ganho ou perda vai ao resultado e o ganho não é classificado como receita."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Projeto de um novo software para vender: pesquisa 80.000; desenvolvimento antes de cumprir os critérios 50.000; desenvolvimento depois de cumpri-los 200.000; registro legal 10.000; publicidade de lançamento 30.000; treinamento de usuários internos 20.000.\nAtivo intangível = 200.000 + 10.000 = 210.000.\nDespesas = 80.000 + 50.000 + 30.000 + 20.000 = 180.000.\nVida útil de 10 anos, linear, sem residual: amortização de 21.000 por ano, a partir de quando o ativo está disponível para uso."
+   },
+   "pitfalls": [
+    "Marca criada internamente não vai ao ativo; marca comprada vai.",
+    "Indefinida não amortiza, mas testa todo ano.",
+    "Gasto já lançado como despesa não volta ao ativo.",
+    "Treinamento e publicidade são sempre despesa."
+   ],
+   "summary": [
+    "Intangível: não monetário, identificável, sem substância física.",
+    "Pesquisa: despesa. Desenvolvimento: ativa se cumprir os seis critérios.",
+    "Vida definida amortiza; indefinida testa anualmente."
+   ],
+   "sourceIds": [
+    "cont-l6404",
+    "cont-tg04"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l15",
+   "topicCode": "19",
+   "covers": [
+    "19"
+   ],
+   "title": "Arrendamentos: direito de uso e passivo (NBC TG 06)",
+   "objectives": [
+    "Identificar um arrendamento",
+    "Mensurar passivo e direito de uso",
+    "Calcular juros e depreciação"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Contrato que transfere o direito de CONTROLAR o uso de um ativo identificado por um período em troca de contraprestação. Há controle quando o cliente obtém substancialmente todos os benefícios e decide como e para que o ativo é usado. Se o fornecedor pode trocar o bem livremente (substituição substantiva), não há ativo identificado: é um serviço."
+    },
+    {
+     "heading": "A mudança para o arrendatário",
+     "body": "Não existe mais, para o arrendatário, a separação entre arrendamento operacional e financeiro. Em regra, todo arrendamento gera:\n- ATIVO de direito de uso; e\n- PASSIVO de arrendamento."
+    },
+    {
+     "heading": "Isenções (opcionais)",
+     "body": "O arrendatário pode lançar os pagamentos como despesa, em base linear, nos casos de:\n- curto prazo: até 12 meses e SEM opção de compra (escolha por classe de ativo);\n- ativo de baixo valor quando novo (a base para conclusões do IFRS 16 menciona ordem de US$ 5.000): tablets, computadores pessoais, móveis pequenos (escolha item a item). Um carro não é de baixo valor, mesmo usado."
+    },
+    {
+     "heading": "Mensuração inicial do passivo",
+     "body": "Valor presente dos pagamentos ainda não feitos, pela taxa implícita no contrato; se ela não puder ser determinada prontamente, pela taxa incremental de empréstimo do arrendatário.\nEntram: pagamentos fixos (menos incentivos), variáveis que dependem de índice ou taxa, valores de garantia de valor residual esperados, preço de opção de compra se houver certeza razoável de exercício e multas de rescisão quando o prazo considerar a rescisão.\nNÃO entram: pagamentos variáveis por uso ou faturamento (ex.: % das vendas), que são despesa quando ocorrem.\nPrazo: período não cancelável mais renovações razoavelmente certas."
+    },
+    {
+     "heading": "Mensuração inicial do direito de uso",
+     "body": "Passivo inicial + pagamentos feitos até o início - incentivos recebidos + custos diretos iniciais + estimativa de desmontagem ou restauração."
+    },
+    {
+     "heading": "Depois",
+     "body": "Passivo: acresce juros (saldo x taxa) e diminui com os pagamentos.\nDireito de uso: depreciado. Se houver transferência de propriedade ou opção de compra razoavelmente certa, pela vida útil do bem; caso contrário, pelo menor entre prazo e vida útil. Também passa por teste de recuperabilidade.\nResultado: despesa de depreciação + despesa de juros (maior no começo, menor no fim). Mudanças de prazo ou de índice levam a remensurar o passivo, ajustando o direito de uso."
+    },
+    {
+     "heading": "Arrendador",
+     "body": "Para o arrendador a dupla classificação continua: FINANCEIRO, se transfere substancialmente riscos e benefícios (baixa o bem e reconhece recebível), ou OPERACIONAL (mantém o bem, deprecia e reconhece receita de aluguel)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Arrendamento de 3 anos, 3 parcelas anuais de 10.000 ao fim de cada ano, taxa de 10%, custos diretos iniciais de 1.000.\nPassivo = 9.090,91 + 8.264,46 + 7.513,15 = 24.868,52.\nDireito de uso = 24.868,52 + 1.000 = 25.868,52. Depreciação = 8.622,84 por ano.\nAno 1: juros 2.486,85; paga 10.000; saldo 17.355,37.\nAno 2: juros 1.735,54; saldo 9.090,91.\nAno 3: juros 909,09; saldo zero.\nDespesa total no ano 1 = 8.622,84 + 2.486,85 = 11.109,69, maior que os 10.000 pagos."
+   },
+   "pitfalls": [
+    "O arrendatário não classifica mais em operacional ou financeiro; o arrendador ainda classifica.",
+    "Parcela variável por faturamento não entra no passivo.",
+    "Curto prazo com opção de compra não tem isenção.",
+    "O passivo é o valor PRESENTE, não a soma das parcelas."
+   ],
+   "summary": [
+    "Arrendatário: direito de uso e passivo.",
+    "Passivo a valor presente; taxa implícita ou incremental.",
+    "Resultado: depreciação + juros.",
+    "Isenções: até 12 meses ou baixo valor."
+   ],
+   "sourceIds": [
+    "cont-tg06",
+    "cont-l6404"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidas em 30/12/2026, por trechos de busca, as isenções de curto prazo e baixo valor, o modelo de direito de uso e passivo e as taxas de desconto. Demais detalhes não foram conferidos no texto integral."
   }
  ],
  "cards": [
@@ -623,6 +986,186 @@
    "lessonId": "cont-l10",
    "front": "Análise horizontal?",
    "back": "Evolução entre períodos."
+  },
+  {
+   "id": "cont-c31",
+   "lessonId": "cont-l11",
+   "front": "Quais dois testes definem a categoria de um ativo financeiro de dívida?",
+   "back": "Modelo de negócios e SPPJ (somente pagamentos de principal e juros)."
+  },
+  {
+   "id": "cont-c32",
+   "lessonId": "cont-l11",
+   "front": "Custos de transação de um ativo a VJR vão para onde?",
+   "back": "Despesa no resultado."
+  },
+  {
+   "id": "cont-c33",
+   "lessonId": "cont-l11",
+   "front": "Onde vai a variação de valor justo de um título a VJORA?",
+   "back": "Outros resultados abrangentes, no PL; recicla para o resultado na venda."
+  },
+  {
+   "id": "cont-c34",
+   "lessonId": "cont-l11",
+   "front": "Estágio 1 x estágio 2 da perda esperada",
+   "back": "Estágio 1: perda de 12 meses. Estágio 2: perda da vida inteira (aumento significativo de risco)."
+  },
+  {
+   "id": "cont-c35",
+   "lessonId": "cont-l11",
+   "front": "Sobre que base se calculam os juros no estágio 3?",
+   "back": "Sobre o valor contábil líquido da provisão para perdas."
+  },
+  {
+   "id": "cont-c36",
+   "lessonId": "cont-l11",
+   "front": "Ação designada a VJORA: o ORA é reciclado na venda?",
+   "back": "Não; pode ser transferido dentro do PL, sem passar pelo resultado."
+  },
+  {
+   "id": "cont-c37",
+   "lessonId": "cont-l12",
+   "front": "Percentual que presume influência significativa",
+   "back": "20% ou mais do poder de voto (presunção relativa)."
+  },
+  {
+   "id": "cont-c38",
+   "lessonId": "cont-l12",
+   "front": "Como se contabiliza dividendo declarado por coligada?",
+   "back": "D Dividendos a receber, C Investimento."
+  },
+  {
+   "id": "cont-c39",
+   "lessonId": "cont-l12",
+   "front": "Para onde vai a parte do ORA da investida?",
+   "back": "Para o ORA da investidora (PL), sem passar pelo resultado."
+  },
+  {
+   "id": "cont-c40",
+   "lessonId": "cont-l12",
+   "front": "Venda da controladora para a controlada: quanto do lucro não realizado eliminar no individual?",
+   "back": "100%."
+  },
+  {
+   "id": "cont-c41",
+   "lessonId": "cont-l12",
+   "front": "Venda para coligada: quanto eliminar?",
+   "back": "Apenas a proporção da investidora."
+  },
+  {
+   "id": "cont-c42",
+   "lessonId": "cont-l12",
+   "front": "Investimento pelo MEP pode ficar negativo?",
+   "back": "Não; para em zero, salvo obrigação legal ou construtiva, que gera passivo."
+  },
+  {
+   "id": "cont-c43",
+   "lessonId": "cont-l13",
+   "front": "Definição de valor recuperável",
+   "back": "O maior entre o valor justo líquido das despesas de venda e o valor em uso."
+  },
+  {
+   "id": "cont-c44",
+   "lessonId": "cont-l13",
+   "front": "Três ativos com teste anual obrigatório",
+   "back": "Goodwill, intangível de vida indefinida e intangível ainda não disponível para uso."
+  },
+  {
+   "id": "cont-c45",
+   "lessonId": "cont-l13",
+   "front": "Ordem de alocação da perda na UGC",
+   "back": "Primeiro o goodwill; depois os demais ativos, proporcionalmente ao valor contábil."
+  },
+  {
+   "id": "cont-c46",
+   "lessonId": "cont-l13",
+   "front": "Limite da reversão",
+   "back": "O valor contábil que existiria se a perda não tivesse sido reconhecida."
+  },
+  {
+   "id": "cont-c47",
+   "lessonId": "cont-l13",
+   "front": "Pode reverter perda de goodwill?",
+   "back": "Não."
+  },
+  {
+   "id": "cont-c48",
+   "lessonId": "cont-l13",
+   "front": "O que é UGC?",
+   "back": "O menor grupo de ativos que gera entradas de caixa em grande parte independentes."
+  },
+  {
+   "id": "cont-c49",
+   "lessonId": "cont-l14",
+   "front": "Três atributos do intangível",
+   "back": "Não monetário, identificável e sem substância física."
+  },
+  {
+   "id": "cont-c50",
+   "lessonId": "cont-l14",
+   "front": "Quando um ativo é identificável?",
+   "back": "Quando é separável ou resulta de direito contratual ou legal."
+  },
+  {
+   "id": "cont-c51",
+   "lessonId": "cont-l14",
+   "front": "Gastos de pesquisa são...",
+   "back": "Despesa do período, sempre."
+  },
+  {
+   "id": "cont-c52",
+   "lessonId": "cont-l14",
+   "front": "Quais itens internos nunca são ativados?",
+   "back": "Goodwill, marcas, títulos, listas de clientes e semelhantes gerados internamente."
+  },
+  {
+   "id": "cont-c53",
+   "lessonId": "cont-l14",
+   "front": "Intangível de vida indefinida é amortizado?",
+   "back": "Não; faz-se teste anual de recuperabilidade."
+  },
+  {
+   "id": "cont-c54",
+   "lessonId": "cont-l14",
+   "front": "Reavaliação de intangível no Brasil",
+   "back": "Vedada pela legislação societária."
+  },
+  {
+   "id": "cont-c55",
+   "lessonId": "cont-l15",
+   "front": "O que o arrendatário reconhece no início?",
+   "back": "Ativo de direito de uso e passivo de arrendamento."
+  },
+  {
+   "id": "cont-c56",
+   "lessonId": "cont-l15",
+   "front": "Que taxa desconta o passivo?",
+   "back": "A implícita no contrato; se não determinável, a incremental de empréstimo do arrendatário."
+  },
+  {
+   "id": "cont-c57",
+   "lessonId": "cont-l15",
+   "front": "Duas isenções do arrendatário",
+   "back": "Curto prazo (até 12 meses, sem opção de compra) e ativo de baixo valor."
+  },
+  {
+   "id": "cont-c58",
+   "lessonId": "cont-l15",
+   "front": "Parcela calculada sobre as vendas entra no passivo?",
+   "back": "Não; é despesa quando incorrida."
+  },
+  {
+   "id": "cont-c59",
+   "lessonId": "cont-l15",
+   "front": "Como o arrendador classifica?",
+   "back": "Em financeiro ou operacional."
+  },
+  {
+   "id": "cont-c60",
+   "lessonId": "cont-l15",
+   "front": "Despesas do arrendatário no resultado",
+   "back": "Depreciação do direito de uso e juros sobre o passivo."
   }
  ],
  "questions": [
@@ -1729,6 +2272,798 @@
     "Geral sem RLP."
    ],
    "trap": "Esquecer RLP ou PNC."
+  },
+  {
+   "id": "cont-q47",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Qual item é um ativo financeiro?",
+   "options": [
+    "Estoque de mercadorias.",
+    "Duplicata a receber de cliente.",
+    "Seguro pago antecipadamente.",
+    "Máquina em uso.",
+    "ICMS a recuperar."
+   ],
+   "answer": 1,
+   "explanation": "Instrumento financeiro pressupõe contrato com direito de receber caixa ou outro ativo financeiro.",
+   "optionNotes": [
+    "Gera caixa só depois de vendido; não há direito contratual.",
+    "É direito contratual de receber caixa.",
+    "Dá direito a cobertura, não a caixa.",
+    "É imobilizado.",
+    "Nasce da lei, não de contrato."
+   ],
+   "trap": "Confundir qualquer conta a receber ou antecipação com instrumento financeiro."
+  },
+  {
+   "id": "cont-q48",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma entidade mantém títulos para receber os fluxos contratuais e também para vendê-los. Os fluxos são só principal e juros. A categoria é:",
+   "options": [
+    "Custo amortizado.",
+    "Valor justo por meio do resultado.",
+    "Equivalência patrimonial.",
+    "Custo histórico sem atualização.",
+    "Valor justo por meio de outros resultados abrangentes."
+   ],
+   "answer": 4,
+   "explanation": "Receber + vender + SPPJ = VJORA.",
+   "optionNotes": [
+    "Exige modelo de apenas manter para receber os fluxos.",
+    "É a categoria residual; aqui há enquadramento em VJORA.",
+    "É método para coligadas e controladas, não para títulos.",
+    "Não existe essa categoria na norma.",
+    "Modelo de receber e vender com SPPJ aprovado."
+   ],
+   "trap": "Achar que a intenção de vender leva sempre a VJR."
+  },
+  {
+   "id": "cont-q49",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa paga R$ 200.000 por um título a custo amortizado, taxa efetiva de 8% ao ano, sem pagamentos intermediários. No fim do 2º ano o saldo contábil bruto é:",
+   "options": [
+    "R$ 232.000.",
+    "R$ 216.000.",
+    "R$ 233.280.",
+    "R$ 200.000.",
+    "R$ 251.942."
+   ],
+   "answer": 2,
+   "explanation": "Os juros de cada período incidem sobre o saldo atualizado.",
+   "optionNotes": [
+    "Usa juros simples; o método da taxa efetiva é composto.",
+    "É o saldo após apenas 1 ano.",
+    "200.000 x 1,08 = 216.000; x 1,08 = 233.280.",
+    "Ignora a apropriação dos juros.",
+    "Capitalizou três períodos."
+   ],
+   "trap": "Usar juros simples."
+  },
+  {
+   "id": "cont-q50",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ao comprar ações para negociação por R$ 50.000, a empresa pagou R$ 600 de corretagem. O registro inicial é:",
+   "options": [
+    "Ativo de R$ 50.000 e despesa de R$ 600.",
+    "Ativo de R$ 50.600.",
+    "Ativo de R$ 49.400 e despesa de R$ 600.",
+    "Ativo de R$ 50.000 e ORA de R$ 600.",
+    "Passivo de R$ 600 até a venda."
+   ],
+   "answer": 0,
+   "explanation": "VJR: custo de transação é despesa imediata.",
+   "optionNotes": [
+    "Em VJR os custos de transação vão ao resultado.",
+    "Isso vale para categorias diferentes de VJR.",
+    "A corretagem não reduz o valor justo pago.",
+    "Corretagem não é ajuste de valor justo.",
+    "A corretagem já foi paga."
+   ],
+   "trap": "Ativar a corretagem sem olhar a categoria."
+  },
+  {
+   "id": "cont-q51",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a perda de crédito esperada, está correto afirmar:",
+   "options": [
+    "A provisão só é feita quando há inadimplência comprovada.",
+    "No estágio 1 não se reconhece nenhuma perda.",
+    "Aplica-se também a ações mantidas a VJR.",
+    "No estágio 2, reconhece-se a perda esperada para a vida inteira do ativo.",
+    "No estágio 2 os juros são calculados sobre o valor líquido."
+   ],
+   "answer": 3,
+   "explanation": "Estágios 2 e 3 usam perda da vida inteira.",
+   "optionNotes": [
+    "Esse era o modelo de perda incorrida.",
+    "Há a perda esperada de 12 meses.",
+    "Ativos a VJR não têm teste de perda esperada.",
+    "O aumento significativo do risco muda o horizonte de 12 meses para a vida toda.",
+    "Isso ocorre só no estágio 3."
+   ],
+   "trap": "Trocar a base dos juros do estágio 3 para o estágio 2."
+  },
+  {
+   "id": "cont-q52",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Título de dívida a VJORA: custo amortizado de R$ 110.000 e valor justo de R$ 104.000 na data do balanço (sem perda de crédito). É correto:",
+   "options": [
+    "Ativo por R$ 110.000, sem ajuste.",
+    "Ativo por R$ 104.000 e ORA negativo de R$ 6.000.",
+    "Ativo por R$ 104.000 e despesa de R$ 6.000.",
+    "Ativo por R$ 110.000 e ORA negativo de R$ 6.000.",
+    "Passivo de R$ 6.000."
+   ],
+   "answer": 1,
+   "explanation": "VJORA combina resultado de custo amortizado com balanço a valor justo.",
+   "optionNotes": [
+    "Seria o tratamento a custo amortizado.",
+    "O ativo vai a valor justo e a diferença fica no PL.",
+    "Seria o tratamento a VJR.",
+    "O ativo tem de ser apresentado a valor justo.",
+    "A redução é do próprio ativo, sem obrigação."
+   ],
+   "trap": "Levar a variação ao resultado."
+  },
+  {
+   "id": "cont-q53",
+   "lessonId": "cont-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Uma companhia desconta duplicatas em banco e permanece obrigada a pagar caso o cliente não pague. Contabilmente:",
+   "options": [
+    "Baixa as duplicatas sem registrar passivo.",
+    "Reconhece receita de venda das duplicatas.",
+    "Transfere as duplicatas para o PL.",
+    "Lança o valor recebido como receita financeira.",
+    "Mantém as duplicatas no ativo e reconhece um passivo."
+   ],
+   "answer": 4,
+   "explanation": "A essência é de empréstimo com garantia.",
+   "optionNotes": [
+    "Exigiria transferência substancial dos riscos.",
+    "A operação é um financiamento.",
+    "Direito de crédito não é PL.",
+    "O dinheiro recebido é empréstimo.",
+    "Os riscos não foram transferidos, então não há desreconhecimento."
+   ],
+   "trap": "Tratar desconto com coobrigação como venda definitiva."
+  },
+  {
+   "id": "cont-q54",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A Cia. X tem 25% das ações com voto da Cia. Y, sem controlá-la e sem prova em contrário. Y é:",
+   "options": [
+    "Controlada de X, sujeita à consolidação.",
+    "Ativo financeiro a valor justo.",
+    "Coligada de X, avaliada pela equivalência patrimonial.",
+    "Coligada avaliada pelo custo, com dividendos como receita.",
+    "Controlada em conjunto."
+   ],
+   "answer": 2,
+   "explanation": "Influência significativa sem controle define coligada.",
+   "optionNotes": [
+    "Não há controle.",
+    "Há influência presumida.",
+    "Com 20% ou mais dos votos presume-se influência significativa.",
+    "Coligada usa MEP.",
+    "Exigiria acordo de controle compartilhado."
+   ],
+   "trap": "Exigir mais de 50% para aplicar o MEP."
+  },
+  {
+   "id": "cont-q55",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Pelo MEP, o recebimento de dividendos de uma coligada:",
+   "options": [
+    "Reduz o valor do investimento.",
+    "Gera receita de dividendos.",
+    "Aumenta o investimento.",
+    "Vai para ORA.",
+    "Reduz o goodwill obrigatoriamente."
+   ],
+   "answer": 0,
+   "explanation": "Dividendo é realização em caixa de um valor já reconhecido.",
+   "optionNotes": [
+    "O lucro já entrou no investimento quando foi apurado.",
+    "Reconheceria o mesmo lucro duas vezes.",
+    "A investida distribuiu PL; a participação diminui.",
+    "Não é resultado abrangente.",
+    "Reduz o investimento como um todo."
+   ],
+   "trap": "Tratar dividendo sempre como receita."
+  },
+  {
+   "id": "cont-q56",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A adquire 40% de B por R$ 400.000, igual à parte no PL. No ano B tem prejuízo de R$ 150.000 e não há outras mutações. Saldo do investimento:",
+   "options": [
+    "R$ 250.000.",
+    "R$ 400.000.",
+    "R$ 460.000.",
+    "R$ 340.000.",
+    "R$ 310.000."
+   ],
+   "answer": 3,
+   "explanation": "A investidora absorve só a sua fração.",
+   "optionNotes": [
+    "Baixou o prejuízo inteiro.",
+    "O MEP reflete o prejuízo.",
+    "Somou a parcela em vez de subtrair.",
+    "400.000 - 40% x 150.000 = 340.000.",
+    "O cálculo usaria 60%, percentual dos outros sócios."
+   ],
+   "trap": "Aplicar o percentual errado."
+  },
+  {
+   "id": "cont-q57",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Controladora com 70% vende à controlada, por R$ 90.000, mercadoria que custou R$ 60.000; nada foi revendido. No balanço individual, o lucro não realizado a eliminar é:",
+   "options": [
+    "R$ 21.000.",
+    "R$ 30.000.",
+    "R$ 9.000.",
+    "R$ 90.000.",
+    "Zero."
+   ],
+   "answer": 1,
+   "explanation": "No sentido controladora para controlada elimina-se 100%.",
+   "optionNotes": [
+    "Proporção de 70% vale para a venda em sentido contrário ou para coligada.",
+    "Venda da controladora para a controlada: eliminação integral.",
+    "Usou a parte dos não controladores.",
+    "Elimina-se o lucro, não o preço.",
+    "O grupo não vendeu a terceiros."
+   ],
+   "trap": "Aplicar a proporção em todos os casos."
+  },
+  {
+   "id": "cont-q58",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Investidora com 30% (coligada) recebe, por R$ 80.000, mercadoria que custou à coligada R$ 50.000; um terço permanece no estoque da investidora. Lucro não realizado a eliminar na equivalência:",
+   "options": [
+    "R$ 10.000.",
+    "R$ 9.000.",
+    "R$ 6.000.",
+    "R$ 30.000.",
+    "R$ 3.000."
+   ],
+   "answer": 4,
+   "explanation": "Calcule primeiro o lucro ainda em estoque e depois a fração da investidora.",
+   "optionNotes": [
+    "Faltou aplicar a participação.",
+    "Ignorou que só um terço está em estoque.",
+    "Eliminou a parte já vendida (dois terços).",
+    "Eliminou todo o lucro.",
+    "Lucro 30.000 x 1/3 = 10.000; x 30% = 3.000."
+   ],
+   "trap": "Pular uma das duas proporções."
+  },
+  {
+   "id": "cont-q59",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O PL de uma coligada ficou negativo e a investidora não assumiu obrigação nem fez pagamentos por ela. A investidora deve:",
+   "options": [
+    "Manter investimento negativo no ativo.",
+    "Reconhecer passivo pelo total do PL negativo.",
+    "Reduzir o investimento a zero e parar de reconhecer perdas adicionais.",
+    "Voltar ao custo de aquisição.",
+    "Passar a consolidar a coligada."
+   ],
+   "answer": 2,
+   "explanation": "O risco da sócia se limita ao que investiu, salvo obrigação.",
+   "optionNotes": [
+    "Ativo não fica negativo.",
+    "Só caberia com obrigação legal ou construtiva, e na sua fração.",
+    "Sem obrigação, não há passivo a registrar.",
+    "Superavaliaria o ativo.",
+    "Prejuízo não dá controle."
+   ],
+   "trap": "Criar passivo automaticamente."
+  },
+  {
+   "id": "cont-q60",
+   "lessonId": "cont-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A respeito da influência significativa, é correto:",
+   "options": [
+    "Pode existir com menos de 20% dos votos, se claramente demonstrada.",
+    "Exige participação mínima de 20% sem exceções.",
+    "É o mesmo que controle.",
+    "É medida pelo capital total, inclusive ações sem voto.",
+    "Só existe quando há dividendos."
+   ],
+   "answer": 0,
+   "explanation": "Indícios como assento no conselho podem demonstrar influência.",
+   "optionNotes": [
+    "O percentual é apenas presunção relativa.",
+    "A presunção admite prova.",
+    "Influência é participar, não dirigir.",
+    "Considera o poder de voto.",
+    "Distribuição não define influência."
+   ],
+   "trap": "Tratar o percentual como regra absoluta."
+  },
+  {
+   "id": "cont-q61",
+   "lessonId": "cont-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Ativo com valor contábil de R$ 80.000, valor justo líquido de R$ 70.000 e valor em uso de R$ 75.000. A perda é:",
+   "options": [
+    "R$ 10.000.",
+    "R$ 7.500.",
+    "Zero.",
+    "R$ 5.000.",
+    "R$ 15.000."
+   ],
+   "answer": 3,
+   "explanation": "80.000 - 75.000 = 5.000.",
+   "optionNotes": [
+    "Usou o menor dos dois valores.",
+    "Usou a média, que não existe na norma.",
+    "O valor contábil supera os dois valores.",
+    "Recuperável é 75.000, o maior.",
+    "Somou as duas diferenças."
+   ],
+   "trap": "Escolher o menor valor por prudência."
+  },
+  {
+   "id": "cont-q62",
+   "lessonId": "cont-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Deve ser testado anualmente, mesmo sem indícios de desvalorização:",
+   "options": [
+    "Toda máquina do imobilizado.",
+    "O goodwill adquirido em combinação de negócios.",
+    "O estoque de mercadorias.",
+    "Um software amortizado em 5 anos já em uso.",
+    "Um prédio alugado a terceiros medido ao custo."
+   ],
+   "answer": 1,
+   "explanation": "Goodwill, intangível indefinido e intangível em andamento.",
+   "optionNotes": [
+    "Só com indícios.",
+    "A norma exige o teste anual.",
+    "Segue a norma de estoques.",
+    "Vida definida: só com indícios.",
+    "Testa-se quando há indício."
+   ],
+   "trap": "Achar que todo ativo tem teste anual."
+  },
+  {
+   "id": "cont-q63",
+   "lessonId": "cont-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ativo tem valor contábil de R$ 120.000 e valor justo líquido de R$ 130.000; o valor em uso não foi calculado. Conclui-se:",
+   "options": [
+    "Há perda de R$ 10.000.",
+    "O ativo deve subir para R$ 130.000.",
+    "É obrigatório calcular o valor em uso antes de concluir.",
+    "Reconhece-se ganho de R$ 10.000.",
+    "Não há perda e não é necessário calcular o valor em uso."
+   ],
+   "answer": 4,
+   "explanation": "Como o recuperável é o maior, já é no mínimo 130.000.",
+   "optionNotes": [
+    "O valor justo está acima, não abaixo.",
+    "O teste não autoriza aumentar o ativo acima do contábil original.",
+    "Não mudaria a conclusão.",
+    "Não há ganho no teste de recuperabilidade.",
+    "Basta um dos dois superar o contábil."
+   ],
+   "trap": "Reavaliar o ativo para cima."
+  },
+  {
+   "id": "cont-q64",
+   "lessonId": "cont-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "UGC com goodwill de R$ 40.000, terreno de R$ 100.000 e equipamentos de R$ 300.000, sem limites individuais aplicáveis. Perda de R$ 80.000. Quanto vai para os equipamentos?",
+   "options": [
+    "R$ 54.545.",
+    "R$ 60.000.",
+    "R$ 30.000.",
+    "R$ 40.000.",
+    "R$ 80.000."
+   ],
+   "answer": 2,
+   "explanation": "Goodwill primeiro, depois rateio por valor contábil.",
+   "optionNotes": [
+    "Rateou a perda toda, inclusive com o goodwill na proporção.",
+    "Rateou os 80.000 ignorando o goodwill.",
+    "40.000 no goodwill; restam 40.000 x 300/400 = 30.000.",
+    "O restante é dividido com o terreno.",
+    "A perda se distribui na unidade."
+   ],
+   "trap": "Ratear o goodwill junto."
+  },
+  {
+   "id": "cont-q65",
+   "lessonId": "cont-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um ativo teve perda. Depois, o valor recuperável sobe para R$ 90.000; o contábil atual é R$ 60.000 e, sem a perda, seria R$ 75.000. A reversão é de:",
+   "options": [
+    "R$ 15.000.",
+    "R$ 30.000.",
+    "Zero.",
+    "R$ 90.000.",
+    "R$ 25.000."
+   ],
+   "answer": 0,
+   "explanation": "Reverte até o menor entre recuperável e o valor sem perda.",
+   "optionNotes": [
+    "O teto é 75.000.",
+    "Ultrapassa o valor sem perda.",
+    "Reversão é permitida para ativo que não é goodwill.",
+    "Esse é o recuperável, não a reversão.",
+    "Não corresponde a nenhum limite."
+   ],
+   "trap": "Levar o ativo até o novo recuperável."
+  },
+  {
+   "id": "cont-q66",
+   "lessonId": "cont-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A perda por desvalorização de um ativo medido ao custo é registrada:",
+   "options": [
+    "Diretamente no PL, sem passar pelo resultado.",
+    "Como passivo de provisão.",
+    "Como aumento da depreciação acumulada de anos anteriores.",
+    "Como despesa no resultado, com conta retificadora do ativo.",
+    "Como ajuste de exercícios anteriores."
+   ],
+   "answer": 3,
+   "explanation": "D despesa, C retificadora.",
+   "optionNotes": [
+    "Isso ocorreria com ativo reavaliado, não admitido no custo.",
+    "Não há obrigação com terceiros.",
+    "Não se refaz o passado.",
+    "É o lançamento padrão.",
+    "Mudança de estimativa é prospectiva."
+   ],
+   "trap": "Confundir perda estimada com provisão do passivo."
+  },
+  {
+   "id": "cont-q67",
+   "lessonId": "cont-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Os gastos da fase de pesquisa de um novo medicamento devem ser:",
+   "options": [
+    "Ativados no intangível.",
+    "Reconhecidos como despesa quando incorridos.",
+    "Registrados em despesas antecipadas.",
+    "Lançados contra o PL.",
+    "Mantidos no estoque."
+   ],
+   "answer": 1,
+   "explanation": "Pesquisa é sempre despesa.",
+   "optionNotes": [
+    "Só o desenvolvimento pode ser ativado, com critérios.",
+    "Na pesquisa não se demonstra benefício futuro provável.",
+    "Não há serviço a receber.",
+    "São despesa do resultado.",
+    "Não são custo de produção."
+   ],
+   "trap": "Ativar porque o projeto parece promissor."
+  },
+  {
+   "id": "cont-q68",
+   "lessonId": "cont-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Pode ser reconhecida no ativo intangível:",
+   "options": [
+    "A marca construída pela própria empresa.",
+    "A competência da equipe.",
+    "A campanha publicitária.",
+    "O goodwill criado pela boa reputação.",
+    "A patente comprada de outra empresa."
+   ],
+   "answer": 4,
+   "explanation": "Aquisição separada atende aos critérios.",
+   "optionNotes": [
+    "Marca interna não se ativa.",
+    "Falta controle.",
+    "Publicidade é despesa.",
+    "Goodwill interno não se ativa.",
+    "Há direito legal, controle e custo confiável."
+   ],
+   "trap": "Confundir marca adquirida com marca gerada."
+  },
+  {
+   "id": "cont-q69",
+   "lessonId": "cont-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Gastos: pesquisa R$ 40.000; desenvolvimento que atende a todos os critérios R$ 90.000; treinamento R$ 15.000. Vai ao intangível:",
+   "options": [
+    "R$ 130.000.",
+    "R$ 105.000.",
+    "R$ 90.000.",
+    "R$ 145.000.",
+    "R$ 40.000."
+   ],
+   "answer": 2,
+   "explanation": "Pesquisa e treinamento são despesa.",
+   "optionNotes": [
+    "Incluiu a pesquisa.",
+    "Incluiu o treinamento.",
+    "Só o desenvolvimento qualificado.",
+    "Ativou tudo.",
+    "Ativou justamente a pesquisa."
+   ],
+   "trap": "Somar todo o gasto do projeto."
+  },
+  {
+   "id": "cont-q70",
+   "lessonId": "cont-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre intangível com vida útil indefinida:",
+   "options": [
+    "Não é amortizado e passa por teste anual de recuperabilidade.",
+    "É amortizado em no máximo 10 anos.",
+    "Nunca sofre perda.",
+    "É reavaliado anualmente.",
+    "É baixado em cinco anos."
+   ],
+   "answer": 0,
+   "explanation": "Sem amortização, o teste anual protege o valor.",
+   "optionNotes": [
+    "É a regra da norma.",
+    "Não há prazo presumido.",
+    "Deve ser testado.",
+    "Reavaliação é vedada.",
+    "Só se deixar de gerar benefícios."
+   ],
+   "trap": "Confundir indefinida com infinita."
+  },
+  {
+   "id": "cont-q71",
+   "lessonId": "cont-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Empresa lançou como despesa R$ 60.000 em 2025 num projeto que ainda não atendia aos critérios. Em 2026 passou a atendê-los e gastou mais R$ 100.000. O ativo em 2026 será:",
+   "options": [
+    "R$ 160.000.",
+    "R$ 60.000.",
+    "Zero.",
+    "R$ 100.000.",
+    "R$ 40.000."
+   ],
+   "answer": 3,
+   "explanation": "A ativação começa na data em que os critérios são atendidos.",
+   "optionNotes": [
+    "Reverteu despesa de exercício anterior, o que é vedado.",
+    "São os gastos que ficaram em despesa.",
+    "Após cumprir os critérios, ativa-se.",
+    "Despesa anterior não volta ao ativo.",
+    "Não há compensação entre os valores."
+   ],
+   "trap": "Reativar gastos antigos."
+  },
+  {
+   "id": "cont-q72",
+   "lessonId": "cont-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma licença adquirida por R$ 120.000, com prazo legal de 6 anos sem renovação, está disponível desde 1º de julho. Amortização no primeiro ano (linear):",
+   "options": [
+    "R$ 20.000.",
+    "R$ 10.000.",
+    "Zero.",
+    "R$ 12.000.",
+    "R$ 120.000."
+   ],
+   "answer": 1,
+   "explanation": "Amortiza-se a partir da disponibilidade para uso.",
+   "optionNotes": [
+    "Considerou o ano inteiro.",
+    "120.000 / 6 = 20.000 ao ano; 6 meses = 10.000.",
+    "Vida definida amortiza.",
+    "Usou 10 anos.",
+    "Baixou o ativo inteiro como despesa."
+   ],
+   "trap": "Ignorar o pro rata."
+  },
+  {
+   "id": "cont-q73",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Pela norma atual, o arrendatário de um imóvel por 5 anos, sem isenção aplicável, reconhece:",
+   "options": [
+    "Apenas despesa de aluguel mensal.",
+    "O imóvel pelo valor de mercado.",
+    "Somente notas explicativas.",
+    "Um ativo sem passivo.",
+    "Ativo de direito de uso e passivo de arrendamento."
+   ],
+   "answer": 4,
+   "explanation": "Todo arrendamento relevante vai ao balanço.",
+   "optionNotes": [
+    "Era o tratamento do antigo operacional.",
+    "Reconhece o direito de uso, não o bem a valor de mercado.",
+    "Há registro no balanço.",
+    "A obrigação de pagar é passivo.",
+    "Modelo único do arrendatário."
+   ],
+   "trap": "Aplicar a antiga classificação."
+  },
+  {
+   "id": "cont-q74",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Qual contrato pode usar a isenção de reconhecimento?",
+   "options": [
+    "Aluguel por 10 meses com opção de compra.",
+    "Arrendamento de caminhão por 4 anos.",
+    "Aluguel de equipamento por 10 meses, sem opção de compra.",
+    "Arrendamento de prédio por 24 meses.",
+    "Arrendamento de carro usado por 3 anos."
+   ],
+   "answer": 2,
+   "explanation": "Até 12 meses e sem opção de compra.",
+   "optionNotes": [
+    "A opção afasta o curto prazo.",
+    "Nem curto nem baixo valor.",
+    "É de curto prazo.",
+    "Passa de 12 meses.",
+    "O valor se mede pelo bem novo e carro não é de baixo valor."
+   ],
+   "trap": "Esquecer a opção de compra."
+  },
+  {
+   "id": "cont-q75",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Duas parcelas anuais de R$ 11.000 e R$ 12.100, ao fim de cada ano, taxa de 10%. Passivo inicial:",
+   "options": [
+    "R$ 20.000.",
+    "R$ 23.100.",
+    "R$ 21.000.",
+    "R$ 19.091.",
+    "R$ 25.410."
+   ],
+   "answer": 0,
+   "explanation": "Cada parcela é descontada pelo seu prazo.",
+   "optionNotes": [
+    "11.000/1,1 = 10.000; 12.100/1,21 = 10.000.",
+    "Somou sem descontar.",
+    "Descontou as duas por um só período.",
+    "Descontou a primeira parcela por dois períodos.",
+    "Capitalizou em vez de descontar."
+   ],
+   "trap": "Registrar o total nominal."
+  },
+  {
+   "id": "cont-q76",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Passivo de arrendamento de R$ 50.000, taxa 8% ao ano, pagamento de R$ 15.000 no fim do ano. Saldo após o pagamento:",
+   "options": [
+    "R$ 35.000.",
+    "R$ 54.000.",
+    "R$ 37.800.",
+    "R$ 39.000.",
+    "R$ 46.000."
+   ],
+   "answer": 3,
+   "explanation": "Primeiro acrescem os juros, depois se abate o pagamento de fim de período.",
+   "optionNotes": [
+    "Ignorou os juros.",
+    "Ignorou o pagamento.",
+    "Aplicou juros depois de abater o pagamento.",
+    "50.000 + 4.000 - 15.000.",
+    "Reduziu só os juros."
+   ],
+   "trap": "Abater antes de calcular juros em parcela postecipada."
+  },
+  {
+   "id": "cont-q77",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Aluguel de loja com parcela fixa mensal e adicional de 3% sobre as vendas. O adicional:",
+   "options": [
+    "É estimado e somado ao passivo.",
+    "É despesa quando ocorre e não integra o passivo.",
+    "Reduz o direito de uso.",
+    "Vai para ORA.",
+    "Impede o reconhecimento do arrendamento."
+   ],
+   "answer": 1,
+   "explanation": "Pagamentos ligados a vendas ou uso ficam fora.",
+   "optionNotes": [
+    "Só entram variáveis por índice ou taxa.",
+    "Variável por desempenho não entra.",
+    "Não há incentivo aqui.",
+    "É despesa do resultado.",
+    "A parte fixa é reconhecida."
+   ],
+   "trap": "Incluir toda parcela prevista."
+  },
+  {
+   "id": "cont-q78",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sem opção de compra nem transferência de propriedade, um direito de uso com prazo de 4 anos, de bem com vida útil de 10 anos, será depreciado em:",
+   "options": [
+    "10 anos.",
+    "7 anos.",
+    "1 ano.",
+    "Não é depreciado.",
+    "4 anos."
+   ],
+   "answer": 4,
+   "explanation": "O direito acaba com o contrato.",
+   "optionNotes": [
+    "Valeria se a propriedade fosse transferida ou a compra razoavelmente certa.",
+    "Não se usa média.",
+    "Não há essa regra.",
+    "O direito de uso é consumido no tempo.",
+    "Menor entre prazo e vida útil."
+   ],
+   "trap": "Usar sempre a vida útil do bem."
+  },
+  {
+   "id": "cont-q79",
+   "lessonId": "cont-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quanto ao arrendador, a norma:",
+   "options": [
+    "Obriga a reconhecer ativo de direito de uso.",
+    "Acaba com a receita de aluguel.",
+    "Mantém a classificação em arrendamento financeiro ou operacional.",
+    "Manda baixar o bem em qualquer contrato.",
+    "Dispensa qualquer registro."
+   ],
+   "answer": 2,
+   "explanation": "A assimetria entre arrendador e arrendatário é pegadinha comum.",
+   "optionNotes": [
+    "Isso é do arrendatário.",
+    "O operacional continua gerando receita.",
+    "O modelo do arrendador pouco mudou.",
+    "Só no financeiro.",
+    "Há registro nas duas formas."
+   ],
+   "trap": "Estender o modelo único ao arrendador."
   }
  ]
 }
