@@ -1,0 +1,79 @@
+"""Fluxos principais no build de produção. Uso: npm run build && npm run e2e"""
+import json, subprocess, sys, time
+from playwright.sync_api import sync_playwright, expect
+
+URL = 'http://localhost:4173/'
+server = subprocess.Popen(['node_modules/.bin/vite', 'preview', '--port', '4173', '--strictPort'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+errors = []
+try:
+    time.sleep(2.5)
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        ctx = b.new_context(viewport={'width': 1280, 'height': 900}, accept_downloads=True)
+        g = ctx.new_page()
+        g.on('pageerror', lambda e: errors.append(str(e)))
+        g.on('console', lambda m: m.type == 'error' and errors.append(m.text))
+        g.goto(URL)
+        expect(g.get_by_role('heading', name='Quartel-General')).to_be_visible()
+        g.screenshot(path='/tmp/home.png')
+        # disciplina -> aula -> batalha -> feedback
+        g.goto(URL + '#/disciplina/port')
+        g.get_by_role('link', name='Estudar').first.click()
+        g.screenshot(path='/tmp/aula.png')
+        g.get_by_role('link', name='Partir para a batalha').click()
+        for n in range(4):
+            g.locator('.option').first.click()
+            g.get_by_role('button', name='Tenho certeza').click()
+            expect(g.locator('.feedback')).to_be_visible()
+            if n == 0: g.screenshot(path='/tmp/batalha.png', full_page=True)
+            g.locator('.feedback button').click()
+        expect(g.locator('h1')).to_have_text(__import__('re').compile('Vitória|Recuo'))
+        # persiste após recarregar
+        g.goto(URL + '#/desempenho'); g.reload()
+        expect(g.locator('.stats')).to_contain_text('4')
+        # diagnóstico completo até o relatório
+        g.goto(URL + '#/simulados')
+        g.get_by_role('button', name='Iniciar diagnóstico').click()
+        g.locator('.option').first.click()
+        g.screenshot(path='/tmp/prova.png', full_page=True)
+        g.get_by_role('button', name='Entregar prova').click()
+        g.get_by_role('button', name='Confirmar').click()
+        expect(g.get_by_text('Correção comentada')).to_be_visible()
+        # discursiva
+        g.goto(URL + '#/discursivas/dtri-lancamento')
+        g.fill('#essay', 'palavra ' * 210)
+        g.get_by_role('button', name='Salvar e avaliar').click()
+        g.locator('.check input').first.check()
+        expect(g.get_by_text('Estimativa: 6 / 30')).to_be_visible()
+        # revisão, mapa, inventário, biblioteca
+        for route, title in [('revisao', 'Revisões'), ('mapa', 'Mapa de Campanha'), ('inventario', 'Inventário'), ('biblioteca', 'Biblioteca')]:
+            g.goto(URL + '#/' + route)
+            expect(g.get_by_role('heading', name=title, level=1)).to_be_visible()
+        g.goto(URL + '#/mapa'); g.screenshot(path='/tmp/mapa.png')
+        # backup -> zerar -> restaurar
+        g.goto(URL + '#/ajustes')
+        with g.expect_download() as dl:
+            g.get_by_role('button', name='Exportar backup').click()
+        path = '/tmp/backup.json'; dl.value.save_as(path)
+        total = len(json.load(open(path))['data']['attempts'])
+        assert total >= 5, total
+        g.get_by_role('button', name='Zerar progresso').click(); g.get_by_role('button', name='Confirmar').click()
+        expect(g.get_by_text('Feito.')).to_be_visible()
+        g.locator('input[type=file]').first.set_input_files(path)
+        g.get_by_role('button', name='Confirmar').click()
+        expect(g.get_by_text('Feito.')).to_be_visible()
+        g.reload(); g.goto(URL + '#/desempenho')
+        expect(g.locator('.stats')).to_contain_text(str(total))
+        # offline e celular
+        g.goto(URL); g.evaluate('navigator.serviceWorker.ready.then(()=>true)'); g.reload()
+        ctx.set_offline(True); g.reload()
+        expect(g.get_by_role('heading', name='Quartel-General')).to_be_visible()
+        g.set_viewport_size({'width': 390, 'height': 800}); g.goto(URL + '#/aula/eco-l1'); g.screenshot(path='/tmp/mobile.png')
+        g.goto(URL + '#/disciplina/dadm')
+        assert g.evaluate('document.documentElement.scrollWidth') <= 390, 'rolagem horizontal no celular'
+        b.close()
+finally:
+    server.terminate()
+real = [e for e in errors if 'ERR_INTERNET_DISCONNECTED' not in e]
+if real: print('ERROS DE CONSOLE:', real); sys.exit(1)
+print('E2E OK')
