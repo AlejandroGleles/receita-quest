@@ -138,6 +138,308 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "dtri-l4",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "4",
+    "5",
+    "6"
+   ],
+   "title": "Competência tributária",
+   "objectives": [
+    "Distinguir competência, capacidade ativa e destinação",
+    "Localizar os tributos de cada ente"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Competência tributária é o poder, dado pela Constituição, de CRIAR tributos por lei. É indelegável, irrenunciável e não caduca pelo não uso. Capacidade tributária ativa é a função de arrecadar, fiscalizar e executar, que pode ser delegada a outra pessoa de direito público (art. 7º do CTN)."
+    },
+    {
+     "heading": "Quem pode o quê",
+     "body": "União: II, IE, IR, IPI, IOF, ITR, imposto sobre grandes fortunas, imposto seletivo, CBS, empréstimos compulsórios, contribuições especiais, residual (art. 154, I) e extraordinário de guerra (154, II).\nEstados e DF: ICMS, IPVA, ITCMD.\nMunicípios e DF: IPTU, ITBI, ISS, e contribuição de iluminação pública (COSIP).\nIBS: competência compartilhada entre estados, DF e municípios, substituindo gradualmente ICMS e ISS."
+    },
+    {
+     "heading": "Comuns",
+     "body": "Taxas e contribuições de melhoria podem ser instituídas por qualquer ente, conforme suas atribuições."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A União pode atribuir ao Município a fiscalização e cobrança do ITR (art. 153, § 4º, III), sem que o imposto deixe de ser federal: delegou-se a capacidade, não a competência."
+   },
+   "pitfalls": [
+    "Repartir receita não transfere competência.",
+    "Só a União cria empréstimo compulsório e, em regra, contribuições especiais."
+   ],
+   "summary": [
+    "Competência: criar; indelegável.",
+    "Capacidade: arrecadar; delegável."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l5",
+   "topicCode": "2.1",
+   "covers": [
+    "2",
+    "2.1"
+   ],
+   "title": "Imunidades tributárias",
+   "objectives": [
+    "Distinguir imunidade, isenção e não incidência",
+    "Aplicar as imunidades do art. 150, VI"
+   ],
+   "sections": [
+    {
+     "heading": "Três figuras",
+     "body": "Imunidade: a Constituição proíbe a tributação (limita a própria competência). Isenção: a lei dispensa o pagamento de um tributo que o ente poderia cobrar. Não incidência: o fato simplesmente não está na hipótese da norma."
+    },
+    {
+     "heading": "As do art. 150, VI (valem para IMPOSTOS)",
+     "body": "a) recíproca: patrimônio, renda e serviços uns dos outros (estende-se a autarquias e fundações públicas nas finalidades essenciais);\nb) templos de qualquer culto e suas organizações assistenciais e beneficentes;\nc) partidos, suas fundações, sindicatos de trabalhadores, instituições de educação e de assistência social sem fins lucrativos, atendidos os requisitos da lei;\nd) livros, jornais, periódicos e o papel destinado à impressão (inclusive livro eletrônico, segundo o STF);\ne) fonogramas e videofonogramas musicais produzidos no Brasil com obras ou intérpretes brasileiros."
+    },
+    {
+     "heading": "Alcance",
+     "body": "Imunidade de impostos não dispensa taxas nem as obrigações acessórias. A Súmula Vinculante 52 mantém a imunidade de IPTU do imóvel alugado por entidade da alínea c quando o aluguel é aplicado nas finalidades essenciais."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma universidade sem fins lucrativos aluga uma sala a uma loja e usa o aluguel em bolsas: o IPTU segue imune. Mas pode ter de pagar a taxa de coleta de lixo."
+   },
+   "pitfalls": [
+    "Imunidade do art. 150, VI não alcança taxas e contribuições.",
+    "Imunidade recíproca não protege quem explora atividade econômica com cobrança de preço."
+   ],
+   "summary": [
+    "Imunidade: Constituição. Isenção: lei.",
+    "Art. 150, VI: impostos."
+   ],
+   "sourceIds": [
+    "dtri-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l6",
+   "topicCode": "7",
+   "covers": [
+    "7",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4"
+   ],
+   "title": "Legislação tributária: fontes, vigência, aplicação e interpretação",
+   "objectives": [
+    "Saber o que exige lei e o que exige lei complementar",
+    "Aplicar as regras de retroatividade e interpretação"
+   ],
+   "sections": [
+    {
+     "heading": "Fontes",
+     "body": "A expressão 'legislação tributária' (art. 96) abrange leis, tratados, decretos e normas complementares. Só LEI institui ou majora tributo, define fato gerador, alíquota, base, sujeito passivo, multas, e hipóteses de exclusão, suspensão e extinção (art. 97). Atualizar monetariamente a base não é majorar. Normas complementares (art. 100): atos normativos, decisões com eficácia normativa, práticas reiteradas e convênios. Quem as observa fica livre de multa, juros e atualização."
+    },
+    {
+     "heading": "Lei complementar (art. 146 CF)",
+     "body": "Conflitos de competência, limitações ao poder de tributar e normas gerais: fato gerador, base e contribuintes dos impostos, obrigação, lançamento, crédito, prescrição e decadência."
+    },
+    {
+     "heading": "Aplicação no tempo",
+     "body": "A lei aplica-se a fatos geradores futuros e pendentes (art. 105). Retroage (art. 106) quando for expressamente interpretativa, sem punir pela interpretação, ou, para ato não definitivamente julgado, quando deixar de tratar como infração ou cominar penalidade menos severa. Já no lançamento (art. 144), aplica-se a lei da data do fato gerador; novas regras de fiscalização e garantias formais se aplicam de imediato."
+    },
+    {
+     "heading": "Interpretação e integração",
+     "body": "Interpreta-se literalmente a lei sobre suspensão ou exclusão do crédito, isenção e dispensa de acessórias (art. 111). Na dúvida sobre penalidade, favorece-se o acusado (art. 112). Na falta de disposição, usam-se, nesta ordem: analogia, princípios de direito tributário, princípios de direito público e equidade (art. 108). Analogia não cria tributo; equidade não dispensa tributo devido."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Multa de 100% é reduzida por lei nova para 75% enquanto o auto de infração ainda está em julgamento: aplica-se 75%. A alíquota do tributo, porém, continua sendo a da data do fato."
+   },
+   "pitfalls": [
+    "Retroatividade benigna atinge penalidade, não o valor do tributo.",
+    "Remissão, anistia e isenção: interpretação literal para isenção; dúvida em penalidade favorece o infrator."
+   ],
+   "summary": [
+    "Art. 97: reserva legal.",
+    "Art. 106: retroage a multa mais branda.",
+    "Art. 108: analogia, princípios, equidade."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l7",
+   "topicCode": "9",
+   "covers": [
+    "8",
+    "9",
+    "10",
+    "10.1",
+    "10.2",
+    "11"
+   ],
+   "title": "Fato gerador, sujeitos, solidariedade e domicílio",
+   "objectives": [
+    "Ler um caso identificando quem deve, o quê e onde"
+   ],
+   "sections": [
+    {
+     "heading": "Principal e acessória",
+     "body": "Principal: pagar tributo ou penalidade. Acessória: fazer ou não fazer no interesse da fiscalização (declarar, emitir nota, tolerar exame). Descumprida a acessória, a multa converte-se em obrigação principal."
+    },
+    {
+     "heading": "Fato gerador",
+     "body": "É a situação necessária e suficiente para surgir a obrigação (art. 114). Se for situação de fato, considera-se ocorrido quando presentes as circunstâncias materiais; se situação jurídica, quando definitivamente constituída. Condição suspensiva: ocorre no implemento; resolutória: desde o ato. A definição é interpretada sem considerar a validade do ato nem seus efeitos (art. 118): renda de atividade ilícita é tributável. O parágrafo único do art. 116 permite desconsiderar atos que dissimulem o fato gerador."
+    },
+    {
+     "heading": "Sujeitos",
+     "body": "Ativo: pessoa jurídica de direito público titular da capacidade de exigir. Passivo: contribuinte (relação pessoal e direta) ou responsável (obrigado por lei). Convenções particulares não mudam o sujeito passivo perante o fisco, salvo lei em contrário (art. 123)."
+    },
+    {
+     "heading": "Solidariedade, capacidade e domicílio",
+     "body": "São solidários os que têm interesse comum no fato gerador e os que a lei designar; não há benefício de ordem. Pagamento de um aproveita aos demais. A capacidade tributária passiva independe de capacidade civil ou de a empresa estar regularmente constituída (art. 126). Sem eleição de domicílio: residência habitual da pessoa física; sede da pessoa jurídica; repartição do ente, para pessoa de direito público. O fisco pode recusar domicílio que dificulte a arrecadação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "No contrato de locação o inquilino assume o IPTU. Se não pagar, o Município cobra do proprietário: o contrato não altera o sujeito passivo perante o fisco."
+   },
+   "pitfalls": [
+    "Obrigação acessória existe mesmo para imunes e isentos.",
+    "Solidariedade tributária não admite benefício de ordem."
+   ],
+   "summary": [
+    "Contribuinte x responsável.",
+    "Art. 123: contrato particular não vale contra o fisco.",
+    "Art. 126: capacidade independe da civil."
+   ],
+   "sourceIds": [
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l8",
+   "topicCode": "12",
+   "covers": [
+    "12",
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5"
+   ],
+   "title": "Responsabilidade tributária",
+   "objectives": [
+    "Identificar sucessão, responsabilidade de terceiros e infrações",
+    "Entender substituição tributária e denúncia espontânea"
+   ],
+   "sections": [
+    {
+     "heading": "Sucessores",
+     "body": "Imóvel: o adquirente responde pelos tributos sobre a propriedade, salvo se o título provar a quitação; na arrematação em hasta pública, sub-roga-se no preço (art. 130). São responsáveis o adquirente ou remitente de bens móveis, o sucessor e o cônjuge meeiro (até o quinhão) e o espólio (art. 131). Fusão, transformação ou incorporação: a sucessora responde pelos tributos anteriores (art. 132). Aquisição de fundo de comércio com continuação da atividade: responsabilidade integral se o alienante cessar a exploração; subsidiária se ele continuar ou recomeçar em 6 meses (art. 133). Em alienação judicial na falência ou recuperação, há exceção a essa sucessão."
+    },
+    {
+     "heading": "Terceiros",
+     "body": "Art. 134: impossível cobrar do contribuinte, respondem (em caráter subsidiário, segundo o entendimento dominante) pais, tutores, administradores de bens, inventariante, síndico, tabeliães e sócios de sociedade de pessoas liquidada, pelos atos em que intervierem ou omissões. Art. 135: respondem pessoalmente mandatários, empregados, diretores e gerentes por créditos de atos com excesso de poderes ou infração de lei, contrato ou estatuto. O mero inadimplemento não basta (Súmula 430 do STJ); a dissolução irregular autoriza o redirecionamento ao sócio-gerente (Súmula 435)."
+    },
+    {
+     "heading": "Infrações e denúncia espontânea",
+     "body": "A responsabilidade por infração independe de intenção, salvo lei em contrário (art. 136). A denúncia espontânea, com pagamento do tributo e juros antes de qualquer procedimento fiscal, exclui a responsabilidade (art. 138). Não se aplica a tributo declarado e pago com atraso (Súmula 360 do STJ)."
+    },
+    {
+     "heading": "Substituição",
+     "body": "A lei pode atribuir a terceiro vinculado ao fato o dever de pagar (art. 128). Na substituição 'para frente', recolhe-se antes do fato presumido, com direito à restituição se ele não ocorrer (art. 150, § 7º, CF)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ana compra uma padaria e segue a atividade; o antigo dono se aposenta e não volta: Ana responde integralmente pelos tributos anteriores do estabelecimento. Se ele abrir outra padaria em 4 meses, ela responde só subsidiariamente."
+   },
+   "pitfalls": [
+    "Deixar de pagar não torna o sócio responsável.",
+    "Parcelamento não é denúncia espontânea."
+   ],
+   "summary": [
+    "130-133: sucessão.",
+    "134 subsidiária; 135 pessoal.",
+    "138: paga antes da fiscalização."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l9",
+   "topicCode": "13.4",
+   "covers": [
+    "13",
+    "13.4",
+    "13.4.1",
+    "13.5",
+    "13.5.1",
+    "13.6",
+    "13.6.1"
+   ],
+   "title": "Suspensão, extinção e exclusão do crédito",
+   "objectives": [
+    "Memorizar e distinguir os três grupos do CTN"
+   ],
+   "sections": [
+    {
+     "heading": "Suspensão (art. 151): não se pode cobrar, por ora",
+     "body": "Moratória; depósito do montante integral; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; parcelamento. Não dispensa as obrigações acessórias."
+    },
+    {
+     "heading": "Extinção (art. 156): o crédito acaba",
+     "body": "Pagamento; compensação; transação; remissão; prescrição e decadência; conversão de depósito em renda; pagamento antecipado com homologação; consignação em pagamento; decisão administrativa irreformável; decisão judicial transitada em julgado; dação em pagamento em imóveis, na forma da lei."
+    },
+    {
+     "heading": "Exclusão (art. 175): impede que o crédito se constitua",
+     "body": "Isenção (do tributo) e anistia (das penalidades, por infrações anteriores à lei, sem alcançar crimes, dolo, fraude ou simulação)."
+    },
+    {
+     "heading": "Prazos",
+     "body": "Decadência: 5 anos para lançar, em regra do 1º dia do exercício seguinte (art. 173, I); no lançamento por homologação com pagamento antecipado, do fato gerador (art. 150, § 4º). Prescrição: 5 anos para cobrar, da constituição definitiva (art. 174); interrompe-se pelo despacho que ordena a citação, protesto judicial ou extrajudicial, ato que constitua em mora ou reconhecimento do débito."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Contribuinte deposita o valor integral e discute a cobrança: exigibilidade suspensa. Perdendo, o depósito é convertido em renda: crédito extinto. Lei que perdoa multas passadas é anistia; que perdoa o tributo já lançado é remissão."
+   },
+   "pitfalls": [
+    "Depósito parcial ou fiança não suspendem a exigibilidade.",
+    "Remissão extingue crédito; anistia exclui penalidade."
+   ],
+   "summary": [
+    "Suspende: MODERECOPA (moratória, depósito, reclamações, liminares, parcelamento).",
+    "Exclui: isenção e anistia."
+   ],
+   "sourceIds": [
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -194,6 +496,114 @@
    "lessonId": "dtri-l3",
    "front": "Decadência x prescrição?",
    "back": "Perder o direito de lançar x perder o direito de cobrar."
+  },
+  {
+   "id": "dtri-c10",
+   "lessonId": "dtri-l4",
+   "front": "Competência pode ser delegada?",
+   "back": "Não."
+  },
+  {
+   "id": "dtri-c11",
+   "lessonId": "dtri-l4",
+   "front": "Capacidade ativa pode?",
+   "back": "Sim."
+  },
+  {
+   "id": "dtri-c12",
+   "lessonId": "dtri-l4",
+   "front": "Quem institui o residual?",
+   "back": "A União, por lei complementar."
+  },
+  {
+   "id": "dtri-c13",
+   "lessonId": "dtri-l5",
+   "front": "Imunidade é prevista onde?",
+   "back": "Na Constituição."
+  },
+  {
+   "id": "dtri-c14",
+   "lessonId": "dtri-l5",
+   "front": "Art. 150, VI alcança taxas?",
+   "back": "Não."
+  },
+  {
+   "id": "dtri-c15",
+   "lessonId": "dtri-l5",
+   "front": "Livro eletrônico é imune?",
+   "back": "Sim, segundo o STF."
+  },
+  {
+   "id": "dtri-c16",
+   "lessonId": "dtri-l6",
+   "front": "Atualizar base de cálculo é majorar?",
+   "back": "Não."
+  },
+  {
+   "id": "dtri-c17",
+   "lessonId": "dtri-l6",
+   "front": "Multa menor retroage?",
+   "back": "Sim, se o ato não está definitivamente julgado."
+  },
+  {
+   "id": "dtri-c18",
+   "lessonId": "dtri-l6",
+   "front": "Primeiro meio de integração?",
+   "back": "Analogia."
+  },
+  {
+   "id": "dtri-c19",
+   "lessonId": "dtri-l7",
+   "front": "Acessória descumprida vira?",
+   "back": "Obrigação principal quanto à multa."
+  },
+  {
+   "id": "dtri-c20",
+   "lessonId": "dtri-l7",
+   "front": "Menor pode ser contribuinte?",
+   "back": "Sim."
+  },
+  {
+   "id": "dtri-c21",
+   "lessonId": "dtri-l7",
+   "front": "Solidariedade tem benefício de ordem?",
+   "back": "Não."
+  },
+  {
+   "id": "dtri-c22",
+   "lessonId": "dtri-l8",
+   "front": "Inadimplência responsabiliza o gerente?",
+   "back": "Não (Súmula 430 STJ)."
+  },
+  {
+   "id": "dtri-c23",
+   "lessonId": "dtri-l8",
+   "front": "Alienante continua no ramo: sucessão é?",
+   "back": "Subsidiária."
+  },
+  {
+   "id": "dtri-c24",
+   "lessonId": "dtri-l8",
+   "front": "Denúncia espontânea exige?",
+   "back": "Pagamento e juros antes de procedimento fiscal."
+  },
+  {
+   "id": "dtri-c25",
+   "lessonId": "dtri-l9",
+   "front": "Parcelamento faz o quê?",
+   "back": "Suspende a exigibilidade."
+  },
+  {
+   "id": "dtri-c26",
+   "lessonId": "dtri-l9",
+   "front": "Anistia alcança o quê?",
+   "back": "Penalidades."
+  },
+  {
+   "id": "dtri-c27",
+   "lessonId": "dtri-l9",
+   "front": "Prazo de prescrição?",
+   "back": "5 anos da constituição definitiva."
   }
  ],
  "questions": [
@@ -484,6 +894,726 @@
     "Não é isenção nem anistia."
    ],
    "trap": "Propor ação não basta."
+  },
+  {
+   "id": "dtri-q13",
+   "lessonId": "dtri-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A competência para instituir o IPVA é",
+   "options": [
+    "da União.",
+    "dos Municípios.",
+    "compartilhada entre os três níveis.",
+    "do Comitê Gestor do IBS.",
+    "dos Estados e do Distrito Federal."
+   ],
+   "answer": 4,
+   "explanation": "Art. 155, III.",
+   "optionNotes": [
+    "Não é imposto federal.",
+    "Eles recebem parte da receita, mas não instituem.",
+    "Não.",
+    "Trata só do IBS.",
+    "Correta."
+   ],
+   "trap": "Confundir repartição de receita com competência."
+  },
+  {
+   "id": "dtri-q14",
+   "lessonId": "dtri-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O não exercício da competência tributária por um ente",
+   "options": [
+    "permite que a União a exerça.",
+    "extingue a competência em cinco anos.",
+    "não a transfere a outro ente.",
+    "autoriza delegação automática.",
+    "torna o tributo inconstitucional."
+   ],
+   "answer": 2,
+   "explanation": "Competência é facultativa quanto ao exercício no plano do CTN.",
+   "optionNotes": [
+    "Vedado.",
+    "Não caduca.",
+    "Correta: art. 8º do CTN.",
+    "Indelegável.",
+    "Sem relação."
+   ],
+   "trap": "Imaginar prazo."
+  },
+  {
+   "id": "dtri-q15",
+   "lessonId": "dtri-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A atribuição, a uma autarquia, das funções de arrecadar e fiscalizar um tributo é",
+   "options": [
+    "delegação de capacidade tributária ativa.",
+    "delegação de competência.",
+    "repartição de receita.",
+    "isenção.",
+    "substituição tributária."
+   ],
+   "answer": 0,
+   "explanation": "Art. 7º.",
+   "optionNotes": [
+    "Correta.",
+    "Competência é indelegável.",
+    "Não trata de destinar dinheiro.",
+    "Sem relação.",
+    "Trata do sujeito passivo."
+   ],
+   "trap": "Chamar de delegação de competência."
+  },
+  {
+   "id": "dtri-q16",
+   "lessonId": "dtri-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O imposto residual da União exige",
+   "options": [
+    "lei ordinária e qualquer base.",
+    "medida provisória.",
+    "resolução do Senado.",
+    "lei complementar, não cumulatividade e base e fato gerador não discriminados na Constituição.",
+    "emenda constitucional sempre."
+   ],
+   "answer": 3,
+   "explanation": "Art. 154, I.",
+   "optionNotes": [
+    "Requisitos do art. 154, I.",
+    "Matéria de LC não admite MP.",
+    "Não cria imposto.",
+    "Correta.",
+    "A competência já existe."
+   ],
+   "trap": "Esquecer a não cumulatividade."
+  },
+  {
+   "id": "dtri-q17",
+   "lessonId": "dtri-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Município que não institui ISS e um Estado que pretende fazê-lo em seu lugar: o Estado",
+   "options": [
+    "pode, por competência supletiva.",
+    "não pode, pois a competência é privativa e não se transfere.",
+    "pode, se o Senado autorizar.",
+    "pode, com convênio.",
+    "pode após prazo de um exercício."
+   ],
+   "answer": 1,
+   "explanation": "Art. 8º do CTN.",
+   "optionNotes": [
+    "Não existe.",
+    "Correta.",
+    "Não.",
+    "Convênio não transfere competência.",
+    "Sem previsão."
+   ],
+   "trap": "Aplicar lógica de competência legislativa concorrente."
+  },
+  {
+   "id": "dtri-q18",
+   "lessonId": "dtri-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A dispensa de pagamento de um imposto concedida por lei estadual é",
+   "options": [
+    "imunidade.",
+    "não incidência pura.",
+    "anistia.",
+    "remissão.",
+    "isenção."
+   ],
+   "answer": 4,
+   "explanation": "Lei dispensa o que poderia cobrar.",
+   "optionNotes": [
+    "Imunidade está na Constituição.",
+    "Há norma que dispensa.",
+    "Anistia perdoa infrações.",
+    "Perdoa crédito constituído.",
+    "Correta."
+   ],
+   "trap": "Chamar de imunidade."
+  },
+  {
+   "id": "dtri-q19",
+   "lessonId": "dtri-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A imunidade recíproca impede a cobrança, entre os entes, de",
+   "options": [
+    "qualquer tributo.",
+    "taxas.",
+    "impostos sobre patrimônio, renda e serviços.",
+    "contribuições de melhoria.",
+    "tarifas."
+   ],
+   "answer": 2,
+   "explanation": "Art. 150, VI, a.",
+   "optionNotes": [
+    "Só impostos.",
+    "Não alcança.",
+    "Correta.",
+    "Não alcança.",
+    "Nem são tributos."
+   ],
+   "trap": "Estender a taxas."
+  },
+  {
+   "id": "dtri-q20",
+   "lessonId": "dtri-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Imóvel de instituição de assistência social sem fins lucrativos, locado a terceiro, com renda aplicada em suas finalidades,",
+   "options": [
+    "permanece imune ao IPTU.",
+    "perde a imunidade pela locação.",
+    "paga metade do IPTU.",
+    "é isento apenas se lei municipal previr.",
+    "paga IPTU, mas não IR sobre o aluguel."
+   ],
+   "answer": 0,
+   "explanation": "Destino da renda.",
+   "optionNotes": [
+    "Correta: SV 52.",
+    "Importa a aplicação da renda.",
+    "Não há meio-termo.",
+    "É imunidade constitucional.",
+    "Ambos protegidos."
+   ],
+   "trap": "Olhar só o uso físico."
+  },
+  {
+   "id": "dtri-q21",
+   "lessonId": "dtri-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A imunidade dos livros alcança",
+   "options": [
+    "a renda da editora.",
+    "todas as contribuições da editora.",
+    "o imóvel da livraria.",
+    "o papel destinado à sua impressão e o livro digital.",
+    "o salário dos autores."
+   ],
+   "answer": 3,
+   "explanation": "Imunidade objetiva.",
+   "optionNotes": [
+    "É objetiva: protege o bem.",
+    "Só impostos.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Estender à empresa."
+  },
+  {
+   "id": "dtri-q22",
+   "lessonId": "dtri-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre entidades imunes, é correto afirmar que",
+   "options": [
+    "ficam dispensadas de escrituração.",
+    "continuam sujeitas a obrigações acessórias.",
+    "não podem ser fiscalizadas.",
+    "são imunes a taxas de polícia.",
+    "podem distribuir lucros livremente."
+   ],
+   "answer": 1,
+   "explanation": "Imunidade não afasta controle.",
+   "optionNotes": [
+    "O CTN a exige.",
+    "Correta: art. 14, III, e art. 194, parágrafo único, do CTN.",
+    "Podem.",
+    "Não.",
+    "Vedado pelo art. 14, I."
+   ],
+   "trap": "Achar que imune não presta informações."
+  },
+  {
+   "id": "dtri-q23",
+   "lessonId": "dtri-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Somente a lei pode",
+   "options": [
+    "atualizar monetariamente a base de cálculo.",
+    "fixar prazo de recolhimento.",
+    "instituir formulário de declaração.",
+    "expedir instrução de preenchimento.",
+    "majorar tributo."
+   ],
+   "answer": 4,
+   "explanation": "Art. 97, II.",
+   "optionNotes": [
+    "Pode ser por decreto, nos índices legais.",
+    "O STF admite norma infralegal.",
+    "Acessória pode vir da legislação.",
+    "Ato normativo.",
+    "Correta."
+   ],
+   "trap": "Achar que todo detalhe exige lei."
+  },
+  {
+   "id": "dtri-q24",
+   "lessonId": "dtri-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei nova que reduz a alíquota de um imposto aplica-se a fato gerador ocorrido no ano anterior?",
+   "options": [
+    "Sim, pois é mais benéfica.",
+    "Sim, se não houver lançamento.",
+    "Não; o lançamento segue a lei vigente no fato gerador.",
+    "Sim, se houver processo pendente.",
+    "Depende de decreto."
+   ],
+   "answer": 2,
+   "explanation": "Tributo: lei da época.",
+   "optionNotes": [
+    "A benignidade é só para penalidades.",
+    "Irrelevante.",
+    "Correta: art. 144.",
+    "Vale para multa, não alíquota.",
+    "Não."
+   ],
+   "trap": "Aplicar lógica penal ao tributo."
+  },
+  {
+   "id": "dtri-q25",
+   "lessonId": "dtri-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A legislação que outorga isenção deve ser interpretada",
+   "options": [
+    "literalmente.",
+    "por analogia.",
+    "por equidade.",
+    "da forma mais favorável sempre.",
+    "extensivamente a situações parecidas."
+   ],
+   "answer": 0,
+   "explanation": "Exceção se lê estritamente.",
+   "optionNotes": [
+    "Correta: art. 111, II.",
+    "Vedada a ampliação.",
+    "Não.",
+    "Isso é para penalidades.",
+    "Contraria a literalidade."
+   ],
+   "trap": "Confundir com art. 112."
+  },
+  {
+   "id": "dtri-q26",
+   "lessonId": "dtri-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na ausência de disposição expressa, o primeiro instrumento de integração é",
+   "options": [
+    "a equidade.",
+    "os princípios gerais de direito público.",
+    "os princípios de direito tributário.",
+    "a analogia.",
+    "o costume privado."
+   ],
+   "answer": 3,
+   "explanation": "Ordem do art. 108.",
+   "optionNotes": [
+    "É o último.",
+    "Terceiro.",
+    "Segundo.",
+    "Correta.",
+    "Não figura."
+   ],
+   "trap": "Trocar a ordem."
+  },
+  {
+   "id": "dtri-q27",
+   "lessonId": "dtri-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Contribuinte seguiu prática reiteradamente observada pela administração, depois considerada errada. Poderá ser exigido",
+   "options": [
+    "o tributo com multa reduzida.",
+    "o tributo, sem multa, juros ou atualização.",
+    "nada.",
+    "somente os juros.",
+    "tributo, juros e correção, sem multa."
+   ],
+   "answer": 1,
+   "explanation": "Proteção da confiança.",
+   "optionNotes": [
+    "Exclui penalidades.",
+    "Correta: art. 100, parágrafo único.",
+    "O tributo continua devido.",
+    "Também excluídos.",
+    "O CTN exclui os três."
+   ],
+   "trap": "Achar que o tributo também cai."
+  },
+  {
+   "id": "dtri-q28",
+   "lessonId": "dtri-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A entrega de uma declaração ao fisco é obrigação",
+   "options": [
+    "principal.",
+    "solidária.",
+    "por substituição.",
+    "civil.",
+    "acessória."
+   ],
+   "answer": 4,
+   "explanation": "Prestação de fazer.",
+   "optionNotes": [
+    "Não há pagamento.",
+    "Trata de pluralidade de devedores.",
+    "Trata de responsável.",
+    "É tributária.",
+    "Correta."
+   ],
+   "trap": "Ligar toda obrigação a dinheiro."
+  },
+  {
+   "id": "dtri-q29",
+   "lessonId": "dtri-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Criança de 5 anos proprietária de imóvel urbano",
+   "options": [
+    "não é contribuinte por ser incapaz.",
+    "só se emancipada.",
+    "é contribuinte do IPTU.",
+    "transfere a sujeição ao município.",
+    "é apenas responsável."
+   ],
+   "answer": 2,
+   "explanation": "Capacidade passiva independe da civil.",
+   "optionNotes": [
+    "Irrelevante.",
+    "Não.",
+    "Correta: art. 126, I.",
+    "Sem sentido.",
+    "Tem relação direta."
+   ],
+   "trap": "Aplicar regra do Código Civil."
+  },
+  {
+   "id": "dtri-q30",
+   "lessonId": "dtri-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Cláusula contratual que atribui o pagamento de tributo ao comprador",
+   "options": [
+    "não é oponível à Fazenda, salvo lei em contrário.",
+    "altera o contribuinte.",
+    "extingue a obrigação do vendedor.",
+    "cria solidariedade automática.",
+    "é nula entre as partes."
+   ],
+   "answer": 0,
+   "explanation": "Eficácia só privada.",
+   "optionNotes": [
+    "Correta.",
+    "Art. 123.",
+    "Não.",
+    "Depende de lei ou interesse comum.",
+    "Vale entre elas."
+   ],
+   "trap": "Achar que o contrato é nulo."
+  },
+  {
+   "id": "dtri-q31",
+   "lessonId": "dtri-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em negócio jurídico com condição suspensiva, o fato gerador considera-se ocorrido",
+   "options": [
+    "na assinatura.",
+    "no vencimento do tributo.",
+    "no lançamento.",
+    "quando a condição se implementa.",
+    "nunca."
+   ],
+   "answer": 3,
+   "explanation": "Suspensiva: espera.",
+   "optionNotes": [
+    "Regra da condição resolutória.",
+    "Posterior.",
+    "Lançamento declara.",
+    "Correta: art. 117, I.",
+    "Ocorre no implemento."
+   ],
+   "trap": "Trocar com resolutória."
+  },
+  {
+   "id": "dtri-q32",
+   "lessonId": "dtri-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre rendimento obtido em atividade ilícita, o imposto de renda",
+   "options": [
+    "não incide, para não legitimar o ilícito.",
+    "é devido, pois o fato gerador independe da licitude.",
+    "incide só após condenação.",
+    "é substituído por multa penal.",
+    "incide com alíquota agravada."
+   ],
+   "answer": 1,
+   "explanation": "O dinheiro não tem cheiro.",
+   "optionNotes": [
+    "Princípio do non olet.",
+    "Correta: art. 118.",
+    "Não.",
+    "São coisas distintas.",
+    "Tributo não é sanção."
+   ],
+   "trap": "Confundir tributo com punição."
+  },
+  {
+   "id": "dtri-q33",
+   "lessonId": "dtri-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na incorporação de empresas, os tributos devidos pela incorporada são de responsabilidade",
+   "options": [
+    "dos antigos sócios, sempre.",
+    "do Estado.",
+    "de ninguém, pois a devedora deixou de existir.",
+    "do contador.",
+    "da incorporadora."
+   ],
+   "answer": 4,
+   "explanation": "Sucessão empresarial.",
+   "optionNotes": [
+    "Não é a regra.",
+    "Sem cabimento.",
+    "Há sucessão.",
+    "Não.",
+    "Correta: art. 132."
+   ],
+   "trap": "Achar que a extinção apaga a dívida."
+  },
+  {
+   "id": "dtri-q34",
+   "lessonId": "dtri-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O simples não pagamento de tributo pela sociedade",
+   "options": [
+    "gera responsabilidade pessoal automática.",
+    "gera solidariedade de todos os sócios.",
+    "não gera responsabilidade do sócio-gerente.",
+    "autoriza penhora imediata dos bens do sócio.",
+    "transfere a dívida ao administrador."
+   ],
+   "answer": 2,
+   "explanation": "Art. 135 exige conduta.",
+   "optionNotes": [
+    "Precisa de excesso ou infração.",
+    "Não.",
+    "Correta: Súmula 430.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir inadimplência com infração de lei."
+  },
+  {
+   "id": "dtri-q35",
+   "lessonId": "dtri-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Há denúncia espontânea quando o contribuinte",
+   "options": [
+    "confessa a infração e paga tributo e juros antes de qualquer fiscalização.",
+    "parcela o débito após o auto de infração.",
+    "declara e paga com atraso tributo já declarado.",
+    "apenas comunica, sem pagar.",
+    "paga após o início da fiscalização."
+   ],
+   "answer": 0,
+   "explanation": "Art. 138.",
+   "optionNotes": [
+    "Correta.",
+    "Já houve procedimento.",
+    "Súmula 360.",
+    "Exige pagamento.",
+    "Perde a espontaneidade."
+   ],
+   "trap": "Achar que declarar atrasado basta."
+  },
+  {
+   "id": "dtri-q36",
+   "lessonId": "dtri-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Comprado um imóvel em hasta pública, os débitos de IPTU anteriores",
+   "options": [
+    "passam ao arrematante.",
+    "são extintos.",
+    "ficam com o leiloeiro.",
+    "sub-rogam-se no preço da arrematação.",
+    "são pagos pelo juiz."
+   ],
+   "answer": 3,
+   "explanation": "Art. 130, parágrafo único.",
+   "optionNotes": [
+    "É a regra da compra comum.",
+    "Cobram-se do preço.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Aplicar o caput."
+  },
+  {
+   "id": "dtri-q37",
+   "lessonId": "dtri-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Adquirente de estabelecimento continua a atividade; o vendedor inicia novo negócio em outro ramo após três meses. A responsabilidade do adquirente é",
+   "options": [
+    "integral.",
+    "subsidiária.",
+    "inexistente.",
+    "solidária.",
+    "limitada a 50%."
+   ],
+   "answer": 1,
+   "explanation": "Basta retomar qualquer atividade empresarial em 6 meses.",
+   "optionNotes": [
+    "Vale se o alienante cessar a exploração.",
+    "Correta: art. 133, II.",
+    "Há sucessão.",
+    "O CTN fala em subsidiária.",
+    "Sem previsão."
+   ],
+   "trap": "Exigir o mesmo ramo."
+  },
+  {
+   "id": "dtri-q38",
+   "lessonId": "dtri-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É causa de suspensão da exigibilidade do crédito tributário",
+   "options": [
+    "a remissão.",
+    "a anistia.",
+    "a compensação.",
+    "a isenção.",
+    "o parcelamento."
+   ],
+   "answer": 4,
+   "explanation": "Art. 151, VI.",
+   "optionNotes": [
+    "Extingue.",
+    "Exclui.",
+    "Extingue.",
+    "Exclui.",
+    "Correta."
+   ],
+   "trap": "Achar que parcelar extingue."
+  },
+  {
+   "id": "dtri-q39",
+   "lessonId": "dtri-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Isenção e anistia são modalidades de",
+   "options": [
+    "extinção.",
+    "suspensão.",
+    "exclusão do crédito tributário.",
+    "imunidade.",
+    "responsabilidade."
+   ],
+   "answer": 2,
+   "explanation": "Art. 175.",
+   "optionNotes": [
+    "Art. 156 não as lista.",
+    "Não.",
+    "Correta.",
+    "Está na Constituição.",
+    "Outro tema."
+   ],
+   "trap": "Misturar com remissão."
+  },
+  {
+   "id": "dtri-q40",
+   "lessonId": "dtri-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O depósito que suspende a exigibilidade deve ser",
+   "options": [
+    "integral e em dinheiro.",
+    "de qualquer valor.",
+    "substituível por fiança bancária, com o mesmo efeito.",
+    "de 30% do débito.",
+    "feito após o trânsito em julgado."
+   ],
+   "answer": 0,
+   "explanation": "Integral e em dinheiro.",
+   "optionNotes": [
+    "Correta: Súmula 112 do STJ.",
+    "Deve ser integral.",
+    "O STJ não equipara para suspender.",
+    "Sem previsão.",
+    "Perde a utilidade."
+   ],
+   "trap": "Aceitar fiança."
+  },
+  {
+   "id": "dtri-q41",
+   "lessonId": "dtri-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei que perdoa o valor de imposto já constituído concede",
+   "options": [
+    "anistia.",
+    "isenção.",
+    "moratória.",
+    "remissão.",
+    "transação."
+   ],
+   "answer": 3,
+   "explanation": "Perdão de crédito.",
+   "optionNotes": [
+    "Alcança só penalidades.",
+    "Impede a constituição.",
+    "Só adia.",
+    "Correta.",
+    "Exige concessões mútuas."
+   ],
+   "trap": "Chamar de anistia."
+  },
+  {
+   "id": "dtri-q42",
+   "lessonId": "dtri-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Tributo por homologação, com pagamento antecipado parcial e sem fraude, fato gerador em março de 2022. O prazo para o fisco lançar a diferença termina em",
+   "options": [
+    "dezembro de 2027.",
+    "março de 2027.",
+    "janeiro de 2028.",
+    "março de 2032.",
+    "março de 2024."
+   ],
+   "answer": 1,
+   "explanation": "Houve pagamento: conta do fato gerador.",
+   "optionNotes": [
+    "Seria a regra do 173, I, sem pagamento.",
+    "Correta: art. 150, § 4º.",
+    "Cálculo do 173 mal aplicado.",
+    "Não há prazo de dez anos.",
+    "Prazo é de cinco anos."
+   ],
+   "trap": "Usar sempre o art. 173."
   }
  ]
 }

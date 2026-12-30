@@ -135,6 +135,312 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "cont-l4",
+   "topicCode": "2",
+   "covers": [
+    "2"
+   ],
+   "title": "Fatos contábeis: permutativos, modificativos e mistos",
+   "objectives": [
+    "Classificar um fato pelo efeito no patrimônio líquido",
+    "Diferenciar ato de fato contábil"
+   ],
+   "sections": [
+    {
+     "heading": "Ato x fato",
+     "body": "Ato administrativo que não altera o patrimônio (assinar um contrato de aluguel, dar um aval) não gera lançamento patrimonial, embora possa ser registrado em contas de compensação ou em notas. Fato contábil é o que altera a composição ou o valor do patrimônio e por isso é escriturado."
+    },
+    {
+     "heading": "A pergunta que resolve",
+     "body": "Sempre pergunte: o patrimônio líquido (PL) mudou?\n- Não mudou: fato PERMUTATIVO (troca entre ativos e passivos). Ex.: compra à vista de mercadoria, pagamento de fornecedor.\n- Mudou e houve só receita ou despesa: fato MODIFICATIVO. Aumentativo (receita de serviço) ou diminutivo (despesa de energia).\n- Mudou e também houve troca: fato MISTO. Ex.: pagar duplicata com juros (sai caixa, baixa a dívida e há despesa)."
+    },
+    {
+     "heading": "Atenção aos aportes",
+     "body": "Integralizar capital em dinheiro aumenta o PL sem ser receita: é uma transação com sócios. Muitas provas tratam esse caso como modificativo aumentativo por alterar o PL; o que ele nunca é, é receita."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa vende por R$ 1.500, à vista, mercadoria que custou R$ 1.000. O caixa aumenta 1.500 e o estoque diminui 1.000: há troca e, além dela, o PL cresce 500. Fato misto aumentativo."
+   },
+   "pitfalls": [
+    "Juros e descontos quase sempre tornam o fato misto.",
+    "Receber de cliente sem juros é permutativo: a receita já foi reconhecida na venda."
+   ],
+   "summary": [
+    "PL igual: permutativo.",
+    "PL muda sem troca: modificativo.",
+    "Troca e resultado juntos: misto."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l5",
+   "topicCode": "18",
+   "covers": [
+    "18"
+   ],
+   "title": "Operações com mercadorias e o CMV",
+   "objectives": [
+    "Calcular CMV e lucro bruto",
+    "Entender o efeito de PEPS, média ponderada e tributos recuperáveis"
+   ],
+   "sections": [
+    {
+     "heading": "A fórmula",
+     "body": "CMV = Estoque inicial + Compras líquidas − Estoque final. Lucro bruto = Receita líquida − CMV. Nas compras líquidas entram o preço, o frete e o seguro pagos pelo comprador e os tributos NÃO recuperáveis; saem devoluções, abatimentos e descontos comerciais. Tributo recuperável (como ICMS que gera crédito) vai para uma conta de ativo a recuperar, não para o estoque."
+    },
+    {
+     "heading": "Critérios de custo",
+     "body": "PEPS (primeiro que entra, primeiro que sai): o estoque final fica pelos preços mais recentes. Custo médio ponderado: recalcula o custo unitário a cada entrada (média móvel). UEPS (último que entra, primeiro que sai) não é aceito pelo CPC 16 nem, em regra, pela legislação do IR. Com preços em alta, PEPS gera CMV menor e lucro maior que a média."
+    },
+    {
+     "heading": "Mensuração final",
+     "body": "O CPC 16 manda avaliar o estoque pelo MENOR entre o custo e o valor realizável líquido (preço de venda estimado menos custos para concluir e vender). A perda é reconhecida no resultado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Estoque inicial zero. Compra 10 un. a R$ 20 e depois 10 un. a R$ 30. Vende 12 un. PEPS: CMV = 10×20 + 2×30 = 260. Média: custo 25; CMV = 12×25 = 300. O lucro é R$ 40 maior no PEPS."
+   },
+   "pitfalls": [
+    "Frete sobre vendas é despesa de venda, não custo do estoque.",
+    "Desconto financeiro (por pagar antes) é receita financeira, não reduz o custo da compra."
+   ],
+   "summary": [
+    "CMV = EI + C − EF.",
+    "Recuperável fora do estoque.",
+    "Menor entre custo e VRL."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l6",
+   "topicCode": "25.1",
+   "covers": [
+    "25.1"
+   ],
+   "title": "Balanço Patrimonial pela Lei 6.404/76",
+   "objectives": [
+    "Montar os grupos do balanço",
+    "Aplicar o critério do ciclo operacional e da liquidez"
+   ],
+   "sections": [
+    {
+     "heading": "A estrutura",
+     "body": "Ativo Circulante e Ativo Não Circulante (realizável a longo prazo, investimentos, imobilizado e intangível). Passivo Circulante, Passivo Não Circulante e Patrimônio Líquido (capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados). O antigo ativo diferido e o grupo 'resultados de exercícios futuros' foram extintos."
+    },
+    {
+     "heading": "Ordem e prazo",
+     "body": "No ativo, as contas aparecem em ordem decrescente de liquidez. É circulante o que se realiza até o fim do exercício social seguinte; se o ciclo operacional for maior que o exercício, vale o ciclo. Créditos com coligadas, controladas, diretores, acionistas ou participantes no lucro, vindos de negócios não usuais, vão para o realizável a longo prazo mesmo que vençam logo."
+    },
+    {
+     "heading": "Lucros",
+     "body": "Na sociedade por ações, o saldo de lucros deve ser destinado (reservas ou dividendos): não se apresenta 'lucros acumulados' positivo no balanço. Prejuízos acumulados, sim."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa empresta dinheiro ao próprio diretor, para pagar em 3 meses, sem ser seu negócio habitual. Apesar do prazo curto, o crédito vai para o Ativo Não Circulante, realizável a longo prazo."
+   },
+   "pitfalls": [
+    "Ações em tesouraria reduzem o PL; não são ativo.",
+    "Investimentos (participações permanentes) não são a mesma coisa que aplicações financeiras do circulante."
+   ],
+   "summary": [
+    "AC e ANC (RLP, investimentos, imobilizado, intangível).",
+    "Empréstimo não usual a pessoas ligadas: longo prazo."
+   ],
+   "sourceIds": [
+    "cont-l6404"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l7",
+   "topicCode": "25.2",
+   "covers": [
+    "25",
+    "25.2",
+    "25.3"
+   ],
+   "title": "DRE e resultado abrangente",
+   "objectives": [
+    "Seguir a cascata da DRE",
+    "Separar resultado do período de outros resultados abrangentes"
+   ],
+   "sections": [
+    {
+     "heading": "A cascata",
+     "body": "Receita bruta\n(−) deduções: devoluções, abatimentos, tributos sobre vendas\n= Receita líquida\n(−) CMV ou CSP\n= Lucro bruto\n(−) despesas com vendas, gerais e administrativas; (+/−) outras receitas e despesas; resultado de equivalência patrimonial\n(+/−) resultado financeiro\n= Resultado antes dos tributos sobre o lucro\n(−) IRPJ e CSLL\n(−) participações de debêntures, empregados, administradores e partes beneficiárias\n= Lucro líquido do exercício (e o lucro por ação)."
+    },
+    {
+     "heading": "Competência",
+     "body": "Receitas entram quando ganhas e despesas quando incorridas, independentemente do dinheiro (art. 187, § 1º)."
+    },
+    {
+     "heading": "Resultado abrangente (DRA)",
+     "body": "Parte do lucro líquido e acrescenta os outros resultados abrangentes: variações que vão direto ao PL, como certos ajustes de avaliação patrimonial, ganhos atuariais e diferenças de conversão de investimentos no exterior. Alguns itens são depois reclassificados para o resultado, outros não."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Receita bruta 100, ICMS 18, devoluções 2, CMV 50: receita líquida 80, lucro bruto 30. Despesas 10 e financeiras 4 levam a 16 antes dos tributos sobre o lucro."
+   },
+   "pitfalls": [
+    "Equivalência patrimonial é operacional, antes do financeiro.",
+    "Dividendo distribuído não é despesa: não passa pela DRE."
+   ],
+   "summary": [
+    "Bruta → líquida → lucro bruto → antes dos tributos → líquido.",
+    "DRA = lucro + outros resultados abrangentes."
+   ],
+   "sourceIds": [
+    "cont-l6404",
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l8",
+   "topicCode": "25.5",
+   "covers": [
+    "25.5"
+   ],
+   "title": "Demonstração dos Fluxos de Caixa",
+   "objectives": [
+    "Classificar fluxos em operacional, investimento e financiamento",
+    "Fazer o ajuste do método indireto"
+   ],
+   "sections": [
+    {
+     "heading": "O que mostra",
+     "body": "A DFC explica a variação de caixa e equivalentes (aplicações de curtíssimo prazo, alta liquidez e risco insignificante de mudança de valor)."
+    },
+    {
+     "heading": "Três atividades",
+     "body": "Operacionais: recebimentos de clientes, pagamentos a fornecedores e empregados, tributos sobre o lucro (em regra). Investimento: compra e venda de ativos de longo prazo e de participações. Financiamento: captação e amortização de empréstimos, aumento de capital, pagamento a sócios. Juros e dividendos têm alternativas permitidas pelo CPC 03; a entidade deve ser consistente. Transações sem caixa (compra financiada, conversão de dívida em capital) ficam fora, só em nota."
+    },
+    {
+     "heading": "Método indireto",
+     "body": "Parte do lucro líquido e: soma despesas sem caixa (depreciação); tira ganhos que pertencem a outra atividade; soma reduções de ativos operacionais e aumentos de passivos operacionais; subtrai o contrário. Regra curta: ativo operacional subiu, caixa caiu; passivo operacional subiu, caixa subiu."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lucro 100, depreciação 20, clientes +30, fornecedores +10. Caixa operacional = 100 + 20 − 30 + 10 = 100."
+   },
+   "pitfalls": [
+    "Depreciação não gera caixa; é apenas estornada.",
+    "Venda de imobilizado é investimento; o ganho é retirado do lucro no indireto."
+   ],
+   "summary": [
+    "Operacional, investimento, financiamento.",
+    "Ativo operacional ↑ subtrai; passivo ↑ soma."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l9",
+   "topicCode": "7",
+   "covers": [
+    "7"
+   ],
+   "title": "Provisões e contingências (CPC 25)",
+   "objectives": [
+    "Decidir entre provisionar, divulgar ou ignorar"
+   ],
+   "sections": [
+    {
+     "heading": "Provisão",
+     "body": "É um passivo de prazo ou valor incertos. Só se reconhece quando há, juntos: obrigação presente (legal ou não formalizada) por evento passado, saída de recursos provável e estimativa confiável. O lançamento é despesa a provisão."
+    },
+    {
+     "heading": "Contingências",
+     "body": "Passivo contingente (obrigação possível, ou presente sem saída provável ou sem estimativa confiável): não se reconhece; divulga-se, salvo se a saída for remota. Ativo contingente: nunca se reconhece enquanto incerto; divulga-se quando a entrada for provável. Se o ganho se tornar praticamente certo, deixa de ser contingente e é reconhecido."
+    },
+    {
+     "heading": "Termômetro",
+     "body": "- Perda provável: provisiona.\n- Perda possível: só nota.\n- Perda remota: nada.\n- Ganho provável: só nota.\n- Ganho praticamente certo: ativo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ação trabalhista com perda provável estimada em 40 mil: provisiona 40 mil. Ação fiscal de 1 milhão com perda possível: só nota explicativa."
+   },
+   "pitfalls": [
+    "Provisão não é reserva: reserva é parcela do PL.",
+    "Não se provisionam perdas operacionais futuras."
+   ],
+   "summary": [
+    "Provável + estimável = provisão.",
+    "Possível = nota.",
+    "Ganho só quando praticamente certo."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l10",
+   "topicCode": "27",
+   "covers": [
+    "27"
+   ],
+   "title": "Análise das demonstrações: índices essenciais",
+   "objectives": [
+    "Calcular liquidez, endividamento e rentabilidade",
+    "Ler análise vertical e horizontal"
+   ],
+   "sections": [
+    {
+     "heading": "Liquidez",
+     "body": "Corrente = AC / PC. Seca = (AC − estoques) / PC. Imediata = disponível / PC. Geral = (AC + RLP) / (PC + PNC). Capital circulante líquido = AC − PC."
+    },
+    {
+     "heading": "Estrutura e rentabilidade",
+     "body": "Participação de capital de terceiros = (PC + PNC) / PL. Composição do endividamento = PC / (PC + PNC). Margem líquida = lucro / receita líquida. Giro do ativo = receita / ativo. Retorno sobre ativo (ROA) = margem × giro. Retorno sobre PL (ROE) = lucro / PL."
+    },
+    {
+     "heading": "Vertical e horizontal",
+     "body": "Análise vertical mostra o peso de cada item no total (no balanço, o ativo; na DRE, a receita líquida). Horizontal mostra a evolução entre períodos. Índice sozinho diz pouco: compare com anos anteriores e com o setor."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "AC 200, estoques 80, PC 100: liquidez corrente 2,0 e seca 1,2. Se a empresa paga 50 de PC com caixa, a corrente vai a 150/50 = 3,0."
+   },
+   "pitfalls": [
+    "Pagar dívida de curto prazo aumenta a liquidez corrente quando ela já é maior que 1 e reduz quando é menor que 1.",
+    "Comprar estoque a prazo aproxima a corrente de 1."
+   ],
+   "summary": [
+    "Corrente, seca, imediata, geral.",
+    "ROA = margem × giro."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -191,6 +497,132 @@
    "lessonId": "cont-l3",
    "front": "Perda de goodwill reverte?",
    "back": "Não."
+  },
+  {
+   "id": "cont-c10",
+   "lessonId": "cont-l4",
+   "front": "Pagar fornecedor sem juros é qual fato?",
+   "back": "Permutativo."
+  },
+  {
+   "id": "cont-c11",
+   "lessonId": "cont-l4",
+   "front": "Receber duplicata com juros?",
+   "back": "Misto aumentativo."
+  },
+  {
+   "id": "cont-c12",
+   "lessonId": "cont-l4",
+   "front": "Assinar contrato de locação?",
+   "back": "Ato, sem lançamento patrimonial."
+  },
+  {
+   "id": "cont-c13",
+   "lessonId": "cont-l5",
+   "front": "Fórmula do CMV?",
+   "back": "Estoque inicial + compras líquidas − estoque final."
+  },
+  {
+   "id": "cont-c14",
+   "lessonId": "cont-l5",
+   "front": "UEPS é aceito no CPC 16?",
+   "back": "Não."
+  },
+  {
+   "id": "cont-c15",
+   "lessonId": "cont-l5",
+   "front": "Estoque é avaliado por?",
+   "back": "Menor entre custo e valor realizável líquido."
+  },
+  {
+   "id": "cont-c16",
+   "lessonId": "cont-l6",
+   "front": "Quatro subgrupos do ANC?",
+   "back": "Realizável a LP, investimentos, imobilizado, intangível."
+  },
+  {
+   "id": "cont-c17",
+   "lessonId": "cont-l6",
+   "front": "Ações em tesouraria ficam onde?",
+   "back": "Redutoras do PL."
+  },
+  {
+   "id": "cont-c18",
+   "lessonId": "cont-l6",
+   "front": "Prazo do circulante?",
+   "back": "Até o fim do exercício seguinte, ou o ciclo operacional se maior."
+  },
+  {
+   "id": "cont-c19",
+   "lessonId": "cont-l7",
+   "front": "Onde entram devoluções de vendas?",
+   "back": "Deduções da receita bruta."
+  },
+  {
+   "id": "cont-c20",
+   "lessonId": "cont-l7",
+   "front": "Dividendos passam pela DRE?",
+   "back": "Não."
+  },
+  {
+   "id": "cont-c21",
+   "lessonId": "cont-l7",
+   "front": "DRA é?",
+   "back": "Lucro líquido mais outros resultados abrangentes."
+  },
+  {
+   "id": "cont-c22",
+   "lessonId": "cont-l8",
+   "front": "Empréstimo captado é?",
+   "back": "Financiamento."
+  },
+  {
+   "id": "cont-c23",
+   "lessonId": "cont-l8",
+   "front": "Compra de máquina à vista é?",
+   "back": "Investimento."
+  },
+  {
+   "id": "cont-c24",
+   "lessonId": "cont-l8",
+   "front": "Aumento de clientes no método indireto?",
+   "back": "Subtrai."
+  },
+  {
+   "id": "cont-c25",
+   "lessonId": "cont-l9",
+   "front": "Perda possível?",
+   "back": "Divulga em nota, sem reconhecer."
+  },
+  {
+   "id": "cont-c26",
+   "lessonId": "cont-l9",
+   "front": "Ganho provável?",
+   "back": "Divulga, sem reconhecer."
+  },
+  {
+   "id": "cont-c27",
+   "lessonId": "cont-l9",
+   "front": "Perdas operacionais futuras?",
+   "back": "Não geram provisão."
+  },
+  {
+   "id": "cont-c28",
+   "lessonId": "cont-l10",
+   "front": "Liquidez seca retira?",
+   "back": "Os estoques."
+  },
+  {
+   "id": "cont-c29",
+   "lessonId": "cont-l10",
+   "front": "ROE?",
+   "back": "Lucro líquido / patrimônio líquido."
+  },
+  {
+   "id": "cont-c30",
+   "lessonId": "cont-l10",
+   "front": "Análise horizontal?",
+   "back": "Evolução entre períodos."
   }
  ],
  "questions": [
@@ -481,6 +913,822 @@
     "Não há carência."
    ],
    "trap": "Esperar o uso efetivo ou o pagamento."
+  },
+  {
+   "id": "cont-q13",
+   "lessonId": "cont-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A compra de um veículo à vista é um fato contábil",
+   "options": [
+    "modificativo aumentativo.",
+    "modificativo diminutivo.",
+    "misto aumentativo.",
+    "misto diminutivo.",
+    "permutativo."
+   ],
+   "answer": 4,
+   "explanation": "Troca caixa por imobilizado.",
+   "optionNotes": [
+    "O PL não aumenta.",
+    "Não há despesa na compra.",
+    "Não há resultado.",
+    "Não há despesa.",
+    "Correta: ativo por ativo."
+   ],
+   "trap": "Achar que saída de caixa é sempre despesa."
+  },
+  {
+   "id": "cont-q14",
+   "lessonId": "cont-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O reconhecimento da despesa de salários do mês, a pagar no mês seguinte, é um fato",
+   "options": [
+    "permutativo.",
+    "misto diminutivo.",
+    "modificativo diminutivo.",
+    "modificativo aumentativo.",
+    "que não se registra até o pagamento."
+   ],
+   "answer": 2,
+   "explanation": "Surge passivo e despesa.",
+   "optionNotes": [
+    "O PL diminui.",
+    "Não há troca de ativo junto.",
+    "Correta.",
+    "É despesa.",
+    "Competência exige o registro."
+   ],
+   "trap": "Regime de caixa."
+  },
+  {
+   "id": "cont-q15",
+   "lessonId": "cont-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma duplicata de R$ 2.000 é paga com R$ 100 de juros. O fato é",
+   "options": [
+    "misto diminutivo.",
+    "permutativo.",
+    "modificativo diminutivo.",
+    "misto aumentativo.",
+    "modificativo aumentativo."
+   ],
+   "answer": 0,
+   "explanation": "Baixa de passivo (troca) mais despesa.",
+   "optionNotes": [
+    "Correta.",
+    "Os juros reduzem o PL.",
+    "Há também a baixa da dívida.",
+    "Juros pagos são despesa.",
+    "PL cai."
+   ],
+   "trap": "Olhar só o principal."
+  },
+  {
+   "id": "cont-q16",
+   "lessonId": "cont-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O pagamento, com desconto de 5%, de um título a fornecedor é um fato",
+   "options": [
+    "misto diminutivo.",
+    "permutativo.",
+    "modificativo aumentativo puro.",
+    "misto aumentativo.",
+    "modificativo diminutivo."
+   ],
+   "answer": 3,
+   "explanation": "Sai menos caixa que a dívida baixada.",
+   "optionNotes": [
+    "Desconto obtido beneficia a empresa.",
+    "O desconto altera o PL.",
+    "Há a baixa do passivo.",
+    "Correta: há receita financeira.",
+    "Não há despesa."
+   ],
+   "trap": "Inverter desconto obtido com concedido."
+  },
+  {
+   "id": "cont-q17",
+   "lessonId": "cont-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Em um único período ocorreram: compra de estoque a prazo (8.000), receita de serviços à vista (3.000) e pagamento de dívida de 2.000 com 200 de juros. A variação líquida do PL foi de",
+   "options": [
+    "R$ 3.000.",
+    "R$ 2.800.",
+    "R$ 10.800.",
+    "R$ 800.",
+    "R$ 5.000."
+   ],
+   "answer": 1,
+   "explanation": "Só receita e despesa mexem no PL.",
+   "optionNotes": [
+    "Ignora os juros.",
+    "Correta: 3.000 − 200.",
+    "Soma a compra, que é permutativa.",
+    "Subtrai o principal pago.",
+    "Soma o principal."
+   ],
+   "trap": "Tratar pagamento de principal como despesa."
+  },
+  {
+   "id": "cont-q18",
+   "lessonId": "cont-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Estoque inicial 5.000, compras líquidas 20.000 e estoque final 7.000. O CMV é",
+   "options": [
+    "R$ 22.000.",
+    "R$ 32.000.",
+    "R$ 8.000.",
+    "R$ 13.000.",
+    "R$ 18.000."
+   ],
+   "answer": 4,
+   "explanation": "5.000+20.000−7.000.",
+   "optionNotes": [
+    "Soma o final e subtrai o inicial.",
+    "Soma tudo.",
+    "Ignora parte das compras.",
+    "Subtrai o inicial das compras.",
+    "Correta."
+   ],
+   "trap": "Trocar os sinais."
+  },
+  {
+   "id": "cont-q19",
+   "lessonId": "cont-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mercadoria: preço 10.000, com ICMS recuperável de 1.800 incluído no preço, e frete de 500 pago pelo comprador (sem tributo). O custo registrado no estoque é",
+   "options": [
+    "R$ 10.500.",
+    "R$ 8.200.",
+    "R$ 8.700.",
+    "R$ 12.300.",
+    "R$ 7.700."
+   ],
+   "answer": 2,
+   "explanation": "Recuperável sai; frete de compra entra.",
+   "optionNotes": [
+    "Não retira o imposto recuperável.",
+    "Esquece o frete.",
+    "Correta: 10.000 − 1.800 + 500.",
+    "Soma o imposto.",
+    "Subtrai o frete."
+   ],
+   "trap": "Incluir o crédito no custo."
+  },
+  {
+   "id": "cont-q20",
+   "lessonId": "cont-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em cenário de preços crescentes, comparado à média ponderada, o PEPS produz",
+   "options": [
+    "CMV menor e estoque final maior.",
+    "CMV maior e lucro menor.",
+    "o mesmo lucro.",
+    "estoque final menor.",
+    "CMV menor e estoque final menor."
+   ],
+   "answer": 0,
+   "explanation": "Saem os lotes antigos, mais baratos.",
+   "optionNotes": [
+    "Correta.",
+    "É o contrário.",
+    "O critério altera a distribuição do custo.",
+    "Restam as compras mais caras.",
+    "Custo total é fixo."
+   ],
+   "trap": "Confundir o que sai com o que fica."
+  },
+  {
+   "id": "cont-q21",
+   "lessonId": "cont-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O frete sobre vendas suportado pelo vendedor é registrado como",
+   "options": [
+    "custo do estoque.",
+    "dedução da receita bruta.",
+    "ativo recuperável.",
+    "despesa de venda.",
+    "despesa financeira."
+   ],
+   "answer": 3,
+   "explanation": "Ocorre para vender.",
+   "optionNotes": [
+    "Não é custo de aquisição.",
+    "Não é abatimento nem tributo.",
+    "Não gera direito.",
+    "Correta.",
+    "Não decorre de capital."
+   ],
+   "trap": "Misturar com frete de compra."
+  },
+  {
+   "id": "cont-q22",
+   "lessonId": "cont-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um item tem custo de 900, preço de venda estimado de 950 e despesas para vender de 120. No balanço ele figura por",
+   "options": [
+    "R$ 900.",
+    "R$ 830.",
+    "R$ 950.",
+    "R$ 780.",
+    "R$ 1.020."
+   ],
+   "answer": 1,
+   "explanation": "Menor entre 900 e 830.",
+   "optionNotes": [
+    "Ignora o VRL menor.",
+    "Correta: VRL = 950 − 120.",
+    "Preço de venda não é base.",
+    "Subtrai duas vezes.",
+    "Soma as despesas."
+   ],
+   "trap": "Comparar custo com preço bruto."
+  },
+  {
+   "id": "cont-q23",
+   "lessonId": "cont-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Marcas e patentes adquiridas são classificadas no",
+   "options": [
+    "ativo imobilizado.",
+    "ativo investimentos.",
+    "ativo circulante.",
+    "patrimônio líquido.",
+    "ativo intangível."
+   ],
+   "answer": 4,
+   "explanation": "Bens incorpóreos.",
+   "optionNotes": [
+    "Imobilizado são bens corpóreos.",
+    "Não são participações.",
+    "Não serão realizadas no curto prazo.",
+    "São ativos.",
+    "Correta."
+   ],
+   "trap": "Chamar de imobilizado."
+  },
+  {
+   "id": "cont-q24",
+   "lessonId": "cont-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Ações da própria companhia mantidas em tesouraria são apresentadas como",
+   "options": [
+    "ativo circulante.",
+    "investimentos.",
+    "redução do patrimônio líquido.",
+    "passivo circulante.",
+    "reserva de capital."
+   ],
+   "answer": 2,
+   "explanation": "Devolução de capital aos sócios.",
+   "optionNotes": [
+    "A empresa não é devedora de si.",
+    "Vedado.",
+    "Correta.",
+    "Não há obrigação.",
+    "É redutora, não reserva."
+   ],
+   "trap": "Tratar como aplicação."
+  },
+  {
+   "id": "cont-q25",
+   "lessonId": "cont-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Adiantamento a diretor, fora do objeto da companhia, com vencimento em 90 dias, deve constar do",
+   "options": [
+    "realizável a longo prazo.",
+    "ativo circulante.",
+    "imobilizado.",
+    "patrimônio líquido.",
+    "disponível."
+   ],
+   "answer": 0,
+   "explanation": "Critério específico para partes ligadas.",
+   "optionNotes": [
+    "Correta: art. 179, II.",
+    "A lei excepciona esse crédito.",
+    "Não é bem de uso.",
+    "É direito.",
+    "Não é dinheiro."
+   ],
+   "trap": "Aplicar só o prazo."
+  },
+  {
+   "id": "cont-q26",
+   "lessonId": "cont-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa com ciclo operacional de 30 meses vende estoque com recebimento em 20 meses. O crédito é",
+   "options": [
+    "não circulante.",
+    "investimento.",
+    "metade em cada grupo.",
+    "ativo circulante.",
+    "conta de resultado."
+   ],
+   "answer": 3,
+   "explanation": "Ciclo maior que o exercício.",
+   "optionNotes": [
+    "Ignora o ciclo.",
+    "Não é participação.",
+    "Não há rateio.",
+    "Correta: o ciclo prevalece.",
+    "É direito."
+   ],
+   "trap": "Fixar 12 meses."
+  },
+  {
+   "id": "cont-q27",
+   "lessonId": "cont-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o balanço de uma S.A. após a Lei 11.638/2007, é correto afirmar que",
+   "options": [
+    "o ativo diferido continua permitindo novos registros.",
+    "o saldo de lucros não destinados não permanece em lucros acumulados.",
+    "a reserva de reavaliação pode ser livremente constituída.",
+    "o intangível integra o imobilizado.",
+    "o passivo não circulante inclui o capital social."
+   ],
+   "answer": 1,
+   "explanation": "Lucros devem ser destinados.",
+   "optionNotes": [
+    "Foi extinto.",
+    "Correta.",
+    "Vedada desde 2008.",
+    "É subgrupo próprio.",
+    "Capital é PL."
+   ],
+   "trap": "Generalizar regra das limitadas."
+  },
+  {
+   "id": "cont-q28",
+   "lessonId": "cont-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na DRE, os tributos incidentes sobre as vendas são",
+   "options": [
+    "despesas financeiras.",
+    "parte do CMV.",
+    "participações.",
+    "outros resultados abrangentes.",
+    "deduções da receita bruta."
+   ],
+   "answer": 4,
+   "explanation": "Formam a receita líquida.",
+   "optionNotes": [
+    "Não decorrem de capital.",
+    "Não são custo.",
+    "São parcelas do lucro.",
+    "Vão ao resultado.",
+    "Correta."
+   ],
+   "trap": "Lançar como despesa administrativa."
+  },
+  {
+   "id": "cont-q29",
+   "lessonId": "cont-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Receita bruta 50.000; devoluções 5.000; tributos sobre vendas 9.000; CMV 20.000. O lucro bruto é",
+   "options": [
+    "R$ 30.000.",
+    "R$ 36.000.",
+    "R$ 16.000.",
+    "R$ 21.000.",
+    "R$ 25.000."
+   ],
+   "answer": 2,
+   "explanation": "50−5−9−20.",
+   "optionNotes": [
+    "Ignora as deduções.",
+    "Não desconta o CMV.",
+    "Correta.",
+    "Esquece devoluções.",
+    "Esquece tributos."
+   ],
+   "trap": "Parar na receita líquida."
+  },
+  {
+   "id": "cont-q30",
+   "lessonId": "cont-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Os dividendos declarados aos acionistas",
+   "options": [
+    "são destinação do lucro, fora da DRE.",
+    "são despesa operacional.",
+    "reduzem a receita líquida.",
+    "são despesa financeira.",
+    "integram o CMV."
+   ],
+   "answer": 0,
+   "explanation": "Aparecem na DMPL.",
+   "optionNotes": [
+    "Correta.",
+    "Não são despesa.",
+    "Não são dedução.",
+    "Não remuneram dívida.",
+    "Sem relação."
+   ],
+   "trap": "Confundir com participação de empregados."
+  },
+  {
+   "id": "cont-q31",
+   "lessonId": "cont-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Participações de empregados no lucro, na DRE da Lei 6.404, aparecem",
+   "options": [
+    "antes do lucro bruto.",
+    "como dedução da receita.",
+    "depois do lucro líquido.",
+    "após os tributos sobre o lucro e antes do lucro líquido.",
+    "somente no passivo, sem passar no resultado."
+   ],
+   "answer": 3,
+   "explanation": "Art. 187, VI.",
+   "optionNotes": [
+    "Não são custo.",
+    "Não.",
+    "Entram no cálculo dele.",
+    "Correta.",
+    "Passam."
+   ],
+   "trap": "Pôr junto das despesas gerais."
+  },
+  {
+   "id": "cont-q32",
+   "lessonId": "cont-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Constitui item de outros resultados abrangentes, sem transitar pelo resultado no momento do reconhecimento,",
+   "options": [
+    "a receita de vendas.",
+    "o ajuste de conversão de investimento no exterior.",
+    "a depreciação do período.",
+    "o ganho na venda de imobilizado.",
+    "a despesa de juros incorrida."
+   ],
+   "answer": 1,
+   "explanation": "Registrado no PL.",
+   "optionNotes": [
+    "É resultado.",
+    "Correta.",
+    "É despesa.",
+    "Vai ao resultado.",
+    "É resultado."
+   ],
+   "trap": "Achar que todo ganho vai à DRE."
+  },
+  {
+   "id": "cont-q33",
+   "lessonId": "cont-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O pagamento de compra de máquina para uso é fluxo de atividade de",
+   "options": [
+    "financiamento.",
+    "operacional.",
+    "equivalente de caixa.",
+    "nenhuma, por ser ativo.",
+    "investimento."
+   ],
+   "answer": 4,
+   "explanation": "Ativo de longo prazo.",
+   "optionNotes": [
+    "Não é fonte de recursos.",
+    "Não é rotina de vendas.",
+    "Não é aplicação líquida.",
+    "Há saída de caixa.",
+    "Correta."
+   ],
+   "trap": "Classificar como operacional."
+  },
+  {
+   "id": "cont-q34",
+   "lessonId": "cont-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A integralização de capital em dinheiro é fluxo de",
+   "options": [
+    "investimento.",
+    "operacional.",
+    "financiamento.",
+    "não caixa.",
+    "resultado abrangente."
+   ],
+   "answer": 2,
+   "explanation": "Recursos dos sócios.",
+   "optionNotes": [
+    "Do ponto de vista da empresa é captação.",
+    "Não é venda.",
+    "Correta.",
+    "Entrou dinheiro.",
+    "Não é DRA."
+   ],
+   "trap": "Olhar do ponto de vista do sócio."
+  },
+  {
+   "id": "cont-q35",
+   "lessonId": "cont-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No método indireto, o aumento do saldo de fornecedores",
+   "options": [
+    "é somado ao lucro líquido.",
+    "é subtraído.",
+    "é ignorado.",
+    "vai para investimento.",
+    "vai para financiamento."
+   ],
+   "answer": 0,
+   "explanation": "A empresa comprou e não pagou.",
+   "optionNotes": [
+    "Correta.",
+    "Passivo maior preserva caixa.",
+    "Ajusta o caixa.",
+    "É operacional.",
+    "Fornecedor comercial é operacional."
+   ],
+   "trap": "Inverter o sinal."
+  },
+  {
+   "id": "cont-q36",
+   "lessonId": "cont-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Lucro 500; depreciação 80; ganho na venda de imobilizado 50; estoques +120; salários a pagar −30. O caixa operacional é",
+   "options": [
+    "R$ 480.",
+    "R$ 620.",
+    "R$ 430.",
+    "R$ 380.",
+    "R$ 440."
+   ],
+   "answer": 3,
+   "explanation": "Cada ajuste tem sinal próprio.",
+   "optionNotes": [
+    "Não retira o ganho e erra um ajuste.",
+    "Soma o estoque.",
+    "Ignora o ganho.",
+    "Correta: 500+80−50−120−30.",
+    "Soma os salários."
+   ],
+   "trap": "Somar o ganho."
+  },
+  {
+   "id": "cont-q37",
+   "lessonId": "cont-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A aquisição de um terreno totalmente financiada pelo vendedor",
+   "options": [
+    "é saída de investimento e entrada de financiamento.",
+    "não aparece nos fluxos e é divulgada em nota.",
+    "é fluxo operacional.",
+    "reduz equivalentes de caixa.",
+    "é entrada de financiamento apenas."
+   ],
+   "answer": 1,
+   "explanation": "Transação sem caixa.",
+   "optionNotes": [
+    "Não houve caixa.",
+    "Correta.",
+    "Não é.",
+    "Não há saída.",
+    "Não entrou dinheiro."
+   ],
+   "trap": "Registrar duas pernas fictícias."
+  },
+  {
+   "id": "cont-q38",
+   "lessonId": "cont-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma ação com perda provável e valor estimado com confiabilidade exige",
+   "options": [
+    "apenas nota explicativa.",
+    "nenhuma providência.",
+    "constituição de reserva de lucros apenas.",
+    "reconhecimento de ativo contingente.",
+    "o reconhecimento de provisão."
+   ],
+   "answer": 4,
+   "explanation": "Três requisitos presentes.",
+   "optionNotes": [
+    "É o caso de perda possível.",
+    "É o caso remoto.",
+    "Reserva não substitui passivo.",
+    "É perda.",
+    "Correta."
+   ],
+   "trap": "Confundir provável com possível."
+  },
+  {
+   "id": "cont-q39",
+   "lessonId": "cont-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Perda classificada como possível deve ser",
+   "options": [
+    "provisionada pelo total.",
+    "omitida.",
+    "divulgada em notas explicativas.",
+    "provisionada pela metade.",
+    "lançada no PL."
+   ],
+   "answer": 2,
+   "explanation": "Passivo contingente.",
+   "optionNotes": [
+    "Só se provável.",
+    "Só a remota.",
+    "Correta.",
+    "Não há meio-termo.",
+    "Não é lançada."
+   ],
+   "trap": "Provisionar por prudência."
+  },
+  {
+   "id": "cont-q40",
+   "lessonId": "cont-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A empresa espera ganhar uma ação, com entrada provável mas não certa. Deve",
+   "options": [
+    "divulgar o ativo contingente, sem reconhecê-lo.",
+    "reconhecer o ativo e a receita.",
+    "não mencionar.",
+    "reduzir provisões com o valor.",
+    "registrar em reservas."
+   ],
+   "answer": 0,
+   "explanation": "Assimetria prudente.",
+   "optionNotes": [
+    "Correta.",
+    "Exige praticamente certo.",
+    "Provável se divulga.",
+    "Sem compensação.",
+    "Não."
+   ],
+   "trap": "Tratar ganho como perda."
+  },
+  {
+   "id": "cont-q41",
+   "lessonId": "cont-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Prejuízos operacionais esperados para o próximo ano",
+   "options": [
+    "são provisionados se prováveis.",
+    "são passivo circulante.",
+    "reduzem o capital.",
+    "não geram provisão.",
+    "são ativo diferido."
+   ],
+   "answer": 3,
+   "explanation": "Não há evento passado obrigante.",
+   "optionNotes": [
+    "Falta obrigação presente.",
+    "Não há obrigação.",
+    "Não.",
+    "Correta.",
+    "Extinto."
+   ],
+   "trap": "Provisionar o futuro."
+  },
+  {
+   "id": "cont-q42",
+   "lessonId": "cont-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Há três processos: A, perda provável de 300; B, perda possível de 500; C, perda remota de 900. A provisão no balanço será de",
+   "options": [
+    "R$ 800.",
+    "R$ 300.",
+    "R$ 1.700.",
+    "R$ 500.",
+    "R$ 0."
+   ],
+   "answer": 1,
+   "explanation": "Só o provável.",
+   "optionNotes": [
+    "Inclui o possível.",
+    "Correta.",
+    "Inclui todos.",
+    "Troca os critérios.",
+    "A é provável."
+   ],
+   "trap": "Somar contingências."
+  },
+  {
+   "id": "cont-q43",
+   "lessonId": "cont-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "AC = 600, PC = 300. A liquidez corrente é",
+   "options": [
+    "0,5.",
+    "300.",
+    "1,5.",
+    "3,0.",
+    "2,0."
+   ],
+   "answer": 4,
+   "explanation": "600/300.",
+   "optionNotes": [
+    "Invertida.",
+    "É o capital circulante líquido.",
+    "Cálculo errado.",
+    "Cálculo errado.",
+    "Correta."
+   ],
+   "trap": "Confundir índice com CCL."
+  },
+  {
+   "id": "cont-q44",
+   "lessonId": "cont-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com liquidez corrente maior que 1, o pagamento de fornecedor de curto prazo com caixa",
+   "options": [
+    "diminui o índice.",
+    "não altera o índice.",
+    "aumenta a liquidez corrente.",
+    "reduz o capital circulante líquido.",
+    "aumenta o endividamento."
+   ],
+   "answer": 2,
+   "explanation": "Ex.: 200/100 → 150/50.",
+   "optionNotes": [
+    "Ocorreria se fosse menor que 1.",
+    "Altera, pois não é soma.",
+    "Correta.",
+    "CCL fica igual.",
+    "Reduz."
+   ],
+   "trap": "Achar que índice não muda porque CCL não muda."
+  },
+  {
+   "id": "cont-q45",
+   "lessonId": "cont-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Margem líquida de 10% e giro do ativo de 1,5 resultam em ROA de",
+   "options": [
+    "15%.",
+    "11,5%.",
+    "6,7%.",
+    "8,5%.",
+    "150%."
+   ],
+   "answer": 0,
+   "explanation": "Produto dos dois.",
+   "optionNotes": [
+    "Correta.",
+    "Soma indevida.",
+    "Divisão indevida.",
+    "Subtração.",
+    "Erro de escala."
+   ],
+   "trap": "Somar."
+  },
+  {
+   "id": "cont-q46",
+   "lessonId": "cont-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "AC 500 (estoques 200), RLP 100, PC 250, PNC 150. As liquidezes seca e geral são, respectivamente,",
+   "options": [
+    "2,0 e 1,5.",
+    "1,2 e 2,0.",
+    "0,8 e 1,5.",
+    "1,2 e 1,5.",
+    "1,2 e 1,25."
+   ],
+   "answer": 3,
+   "explanation": "Atenção a cada fórmula.",
+   "optionNotes": [
+    "A seca não retirou estoques.",
+    "Geral sem PNC.",
+    "Invertida.",
+    "Correta: 300/250; 600/400.",
+    "Geral sem RLP."
+   ],
+   "trap": "Esquecer RLP ou PNC."
   }
  ]
 }
