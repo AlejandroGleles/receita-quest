@@ -1,0 +1,486 @@
+{
+ "subjectId": "dados",
+ "sources": [
+  {
+   "id": "dados-lgpd",
+   "title": "Lei nº 13.709/2018 (LGPD)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dados-pg",
+   "title": "PostgreSQL — Tutorial de SQL",
+   "url": "https://www.postgresql.org/docs/current/tutorial.html",
+   "type": "documentação"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "dados-l1",
+   "topicCode": "7.1",
+   "title": "SQL do zero",
+   "objectives": [
+    "Ler consultas SELECT",
+    "Usar WHERE, GROUP BY, HAVING e JOIN"
+   ],
+   "sections": [
+    {
+     "heading": "Tabelas",
+     "body": "Um banco relacional guarda dados em tabelas: linhas são registros, colunas são atributos. A chave primária identifica cada linha; a chave estrangeira aponta para a chave de outra tabela."
+    },
+    {
+     "heading": "Consulta básica",
+     "body": "SELECT colunas FROM tabela WHERE condição ORDER BY coluna. WHERE filtra linhas antes do agrupamento. GROUP BY agrupa; COUNT, SUM, AVG, MIN e MAX resumem cada grupo; HAVING filtra os grupos."
+    },
+    {
+     "heading": "Junções e nulos",
+     "body": "INNER JOIN traz só o que casa nas duas tabelas. LEFT JOIN mantém todas as linhas da esquerda, com NULL onde não houver par. NULL significa desconhecido: testa-se com IS NULL, não com = NULL. COUNT(*) conta linhas; COUNT(coluna) ignora nulos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Total importado por empresa, somente acima de 1.000:\nSELECT empresa, SUM(valor) FROM importacoes GROUP BY empresa HAVING SUM(valor) > 1000."
+   },
+   "pitfalls": [
+    "Usar WHERE com função de agregação.",
+    "Comparar com = NULL."
+   ],
+   "summary": [
+    "WHERE filtra linhas; HAVING filtra grupos.",
+    "LEFT JOIN preserva a esquerda."
+   ],
+   "sourceIds": [
+    "dados-pg"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l2",
+   "topicCode": "16.1",
+   "title": "Segurança da informação",
+   "objectives": [
+    "Dominar confidencialidade, integridade, disponibilidade e autenticidade",
+    "Reconhecer criptografia e engenharia social"
+   ],
+   "sections": [
+    {
+     "heading": "Os pilares",
+     "body": "- Confidencialidade: só quem pode, vê.\n- Integridade: o dado não é alterado indevidamente.\n- Disponibilidade: está acessível quando necessário.\n- Autenticidade: a origem é quem diz ser."
+    },
+    {
+     "heading": "Proteções",
+     "body": "Criptografia simétrica usa a mesma chave para cifrar e decifrar. A assimétrica usa par de chaves: a pública cifra para o dono da privada; a privada assina, e a pública verifica. Hash gera um resumo que ajuda a verificar integridade e não serve para recuperar o conteúdo. HTTPS protege dados em trânsito."
+    },
+    {
+     "heading": "O fator humano",
+     "body": "Phishing é a isca por e-mail; smishing, por SMS; vishing, por voz. Autenticação multifator reduz o dano de senha roubada. Desconfie de urgência e pedidos fora do canal oficial."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um servidor publica junto do arquivo o seu hash. Quem baixa recalcula o hash: se for diferente, o arquivo foi alterado ou corrompido. O objetivo testado é a integridade."
+   },
+   "pitfalls": [
+    "Hash não é criptografia reversível.",
+    "Backup protege disponibilidade, não sigilo."
+   ],
+   "summary": [
+    "CIA + autenticidade.",
+    "Privada assina; pública verifica."
+   ],
+   "sourceIds": [
+    "dados-lgpd"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l3",
+   "topicCode": "13",
+   "title": "IA generativa: capacidades, limites e uso responsável",
+   "objectives": [
+    "Entender o que é um LLM",
+    "Reconhecer alucinação, viés e cuidados com sigilo"
+   ],
+   "sections": [
+    {
+     "heading": "O que faz um LLM",
+     "body": "Um modelo de linguagem de grande escala aprende padrões estatísticos em muito texto e gera a continuação mais plausível, pedaço por pedaço (tokens). Ele não consulta a verdade por si: produz texto provável."
+    },
+    {
+     "heading": "Limites",
+     "body": "Alucinação é afirmar com fluência algo falso ou inexistente, como uma norma que não existe. Viés é a reprodução de distorções dos dados ou do desenho do sistema. O conhecimento pode estar desatualizado. Fornecer fontes ao modelo (recuperação de documentos) reduz, mas não elimina, o erro."
+    },
+    {
+     "heading": "Uso no serviço público",
+     "body": "Um bom prompt informa contexto, tarefa, restrições e formato. A saída deve ser verificada em fonte oficial. A decisão continua sendo do agente humano. Dados pessoais ou protegidos por sigilo fiscal não devem ser inseridos em ferramentas não autorizadas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um assistente cita um artigo de lei para justificar uma autuação. Antes de usar, o auditor confere o texto no portal oficial. Se o artigo não existir, foi uma alucinação."
+   },
+   "pitfalls": [
+    "Texto convincente não é texto correto.",
+    "Anonimizar mal ainda pode identificar pessoas."
+   ],
+   "summary": [
+    "LLM prevê texto.",
+    "Verificar e supervisionar.",
+    "Sigilo vale também no prompt."
+   ],
+   "sourceIds": [
+    "dados-lgpd"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "dados-c1",
+   "lessonId": "dados-l1",
+   "front": "WHERE x HAVING?",
+   "back": "Linhas antes do agrupamento x grupos depois."
+  },
+  {
+   "id": "dados-c2",
+   "lessonId": "dados-l1",
+   "front": "Como testar nulo?",
+   "back": "IS NULL."
+  },
+  {
+   "id": "dados-c3",
+   "lessonId": "dados-l1",
+   "front": "LEFT JOIN faz?",
+   "back": "Mantém todas as linhas da tabela à esquerda."
+  },
+  {
+   "id": "dados-c4",
+   "lessonId": "dados-l2",
+   "front": "Hash serve para?",
+   "back": "Verificar integridade."
+  },
+  {
+   "id": "dados-c5",
+   "lessonId": "dados-l2",
+   "front": "Quem assina digitalmente usa qual chave?",
+   "back": "A privada."
+  },
+  {
+   "id": "dados-c6",
+   "lessonId": "dados-l2",
+   "front": "Smishing?",
+   "back": "Phishing por SMS."
+  },
+  {
+   "id": "dados-c7",
+   "lessonId": "dados-l3",
+   "front": "Alucinação?",
+   "back": "Conteúdo falso gerado com aparência de certo."
+  },
+  {
+   "id": "dados-c8",
+   "lessonId": "dados-l3",
+   "front": "Quem responde pela decisão?",
+   "back": "O agente humano."
+  },
+  {
+   "id": "dados-c9",
+   "lessonId": "dados-l3",
+   "front": "Prompt bom contém?",
+   "back": "Contexto, tarefa, restrições e formato."
+  }
+ ],
+ "questions": [
+  {
+   "id": "dados-q1",
+   "lessonId": "dados-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Qual comando consulta dados sem modificá-los?",
+   "options": [
+    "INSERT.",
+    "UPDATE.",
+    "DELETE.",
+    "SELECT.",
+    "DROP."
+   ],
+   "answer": 3,
+   "explanation": "SELECT é consulta.",
+   "optionNotes": [
+    "Insere.",
+    "Altera.",
+    "Remove.",
+    "Correta.",
+    "Elimina objetos."
+   ],
+   "trap": "Comandos de escrita."
+  },
+  {
+   "id": "dados-q2",
+   "lessonId": "dados-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para listar apenas os CNPJs com mais de 10 declarações, após GROUP BY cnpj, usa-se",
+   "options": [
+    "WHERE COUNT(*) > 10.",
+    "HAVING COUNT(*) > 10.",
+    "ORDER BY COUNT(*) > 10.",
+    "LIMIT 10.",
+    "DISTINCT 10."
+   ],
+   "answer": 1,
+   "explanation": "HAVING atua sobre grupos.",
+   "optionNotes": [
+    "Agregação não vale no WHERE.",
+    "Correta: filtra grupos.",
+    "Só ordena.",
+    "Corta a saída.",
+    "Sintaxe inválida."
+   ],
+   "trap": "WHERE com COUNT."
+  },
+  {
+   "id": "dados-q3",
+   "lessonId": "dados-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Deseja-se listar todos os importadores, inclusive os sem nenhuma declaração. A junção adequada, com importadores à esquerda, é",
+   "options": [
+    "INNER JOIN.",
+    "CROSS JOIN.",
+    "RIGHT JOIN.",
+    "UNION.",
+    "LEFT JOIN."
+   ],
+   "answer": 4,
+   "explanation": "Preserva a tabela da esquerda.",
+   "optionNotes": [
+    "Exclui quem não tem declaração.",
+    "Combina tudo com tudo.",
+    "Preservaria as declarações.",
+    "Empilha resultados, não relaciona.",
+    "Correta."
+   ],
+   "trap": "INNER esconde os ausentes."
+  },
+  {
+   "id": "dados-q4",
+   "lessonId": "dados-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Uma tabela tem 5 linhas e a coluna desconto é NULL em 2 delas. SELECT COUNT(*), COUNT(desconto) retorna",
+   "options": [
+    "5 e 5.",
+    "3 e 3.",
+    "5 e 3.",
+    "5 e 2.",
+    "3 e 5."
+   ],
+   "answer": 2,
+   "explanation": "Nulo não é contado na coluna.",
+   "optionNotes": [
+    "COUNT(coluna) ignora nulos.",
+    "COUNT(*) conta todas.",
+    "Correta.",
+    "Contou os nulos.",
+    "Invertido."
+   ],
+   "trap": "Tratar NULL como zero."
+  },
+  {
+   "id": "dados-q5",
+   "lessonId": "dados-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Um ataque torna o sistema de declarações inacessível. O atributo diretamente afetado é a",
+   "options": [
+    "disponibilidade.",
+    "confidencialidade.",
+    "integridade.",
+    "autenticidade.",
+    "não repúdio."
+   ],
+   "answer": 0,
+   "explanation": "Indisponível.",
+   "optionNotes": [
+    "Correta.",
+    "Não houve exposição.",
+    "Não houve alteração.",
+    "Origem não está em questão.",
+    "Trata de negar autoria."
+   ],
+   "trap": "Associar todo ataque a vazamento."
+  },
+  {
+   "id": "dados-q6",
+   "lessonId": "dados-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para que apenas o destinatário leia uma mensagem em criptografia assimétrica, o remetente a cifra com a",
+   "options": [
+    "chave privada do destinatário.",
+    "chave privada do remetente.",
+    "chave pública do remetente.",
+    "chave pública do destinatário.",
+    "função hash."
+   ],
+   "answer": 3,
+   "explanation": "Só a privada correspondente decifra.",
+   "optionNotes": [
+    "O remetente não a possui.",
+    "Qualquer um com a pública leria.",
+    "Só o remetente leria.",
+    "Correta.",
+    "Não permite recuperar."
+   ],
+   "trap": "Confundir sigilo com assinatura."
+  },
+  {
+   "id": "dados-q7",
+   "lessonId": "dados-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mensagem de texto urgente pede que o contribuinte clique em um link para evitar bloqueio do CPF. Trata-se de",
+   "options": [
+    "vishing.",
+    "smishing.",
+    "força bruta.",
+    "negação de serviço.",
+    "backup."
+   ],
+   "answer": 1,
+   "explanation": "Engenharia social por SMS.",
+   "optionNotes": [
+    "É por voz.",
+    "Correta.",
+    "Testa senhas.",
+    "Sobrecarrega sistema.",
+    "Não é ataque."
+   ],
+   "trap": "Trocar o canal."
+  },
+  {
+   "id": "dados-q8",
+   "lessonId": "dados-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O mecanismo mais adequado para detectar alteração de um arquivo, sem a finalidade de ocultar o conteúdo, é",
+   "options": [
+    "cifrar com chave simétrica.",
+    "usar VPN.",
+    "duplicar o arquivo no mesmo disco.",
+    "compactar.",
+    "comparar o hash criptográfico."
+   ],
+   "answer": 4,
+   "explanation": "Mudança mínima altera o resumo.",
+   "optionNotes": [
+    "Visa sigilo.",
+    "Protege o tráfego.",
+    "Não detecta por si.",
+    "Sem função de segurança.",
+    "Correta."
+   ],
+   "trap": "Tratar toda proteção como criptografia."
+  },
+  {
+   "id": "dados-q9",
+   "lessonId": "dados-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Quando um modelo gerativo inventa uma jurisprudência inexistente, ocorre",
+   "options": [
+    "overclocking.",
+    "normalização.",
+    "alucinação.",
+    "criptografia.",
+    "versionamento."
+   ],
+   "answer": 2,
+   "explanation": "Fluência sem veracidade.",
+   "optionNotes": [
+    "É hardware.",
+    "É modelagem de dados.",
+    "Correta.",
+    "É proteção.",
+    "Controla versões."
+   ],
+   "trap": "Confiar pelo tom seguro."
+  },
+  {
+   "id": "dados-q10",
+   "lessonId": "dados-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A conduta adequada ao receber de um assistente de IA um fundamento legal é",
+   "options": [
+    "conferi-lo na fonte oficial antes de usar.",
+    "usá-lo se o texto for coerente.",
+    "pedir ao mesmo modelo que confirme e basta.",
+    "dispensar revisão se houver número de artigo.",
+    "transferir a responsabilidade ao fornecedor."
+   ],
+   "answer": 0,
+   "explanation": "Verificação independente.",
+   "optionNotes": [
+    "Correta.",
+    "Coerência não é prova.",
+    "Pode repetir o erro.",
+    "Números também são inventados.",
+    "A decisão é do agente."
+   ],
+   "trap": "Autoconfirmação do modelo."
+  },
+  {
+   "id": "dados-q11",
+   "lessonId": "dados-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um servidor cola dados de declaração identificada em ferramenta pública de IA para resumir. O principal risco é",
+   "options": [
+    "aumento do custo de armazenamento.",
+    "perda de formatação.",
+    "indisponibilidade da rede.",
+    "exposição de informação protegida por sigilo e de dado pessoal.",
+    "redundância no banco de dados."
+   ],
+   "answer": 3,
+   "explanation": "O dado sai do controle da administração.",
+   "optionNotes": [
+    "Irrelevante.",
+    "Menor.",
+    "Sem relação.",
+    "Correta.",
+    "Sem relação."
+   ],
+   "trap": "Pensar que o prompt é privado."
+  },
+  {
+   "id": "dados-q12",
+   "lessonId": "dados-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um modelo treinado com autuações históricas concentradas em um grupo passa a priorizá-lo na seleção. Esse é um problema de",
+   "options": [
+    "disponibilidade.",
+    "viés nos dados, a ser mitigado e supervisionado.",
+    "integridade referencial.",
+    "criptografia fraca.",
+    "latência."
+   ],
+   "answer": 1,
+   "explanation": "O modelo repete o padrão da amostra.",
+   "optionNotes": [
+    "O sistema funciona.",
+    "Correta.",
+    "É de banco de dados.",
+    "Sem relação.",
+    "É desempenho."
+   ],
+   "trap": "Achar que algoritmo é neutro."
+  }
+ ]
+}

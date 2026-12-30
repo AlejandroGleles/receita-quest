@@ -1,0 +1,480 @@
+{
+ "subjectId": "rlm",
+ "sources": [
+  {
+   "id": "rlm-kit",
+   "title": "OpenStax — Introductory Statistics (referência aberta)",
+   "url": "https://openstax.org/details/books/introductory-statistics",
+   "type": "livro"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "rlm-l1",
+   "topicCode": "1.1",
+   "title": "Lógica: proposições e conectivos",
+   "objectives": [
+    "Reconhecer proposições",
+    "Negar e reescrever condicionais"
+   ],
+   "sections": [
+    {
+     "heading": "Proposição",
+     "body": "Proposição é uma frase declarativa que só pode ser verdadeira (V) ou falsa (F). 'O porto está aberto' é proposição; 'Feche o porto!' e 'Que horas são?' não são."
+    },
+    {
+     "heading": "Conectivos",
+     "body": "- Conjunção (p e q): V só quando as duas são V.\n- Disjunção (p ou q): F só quando as duas são F.\n- Condicional (se p, então q): F só quando p é V e q é F.\n- Bicondicional (p se e somente se q): V quando têm o mesmo valor."
+    },
+    {
+     "heading": "Equivalências e negações",
+     "body": "- Se p então q equivale a: se não q então não p (contrapositiva); e também a: não p ou q.\n- Negação de 'se p então q': p e não q.\n- De Morgan: não (p e q) é não p ou não q; não (p ou q) é não p e não q.\n- Negação de 'todo A é B': existe A que não é B. Negação de 'algum A é B': nenhum A é B."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Negue: 'Se a carga é perecível, então tem prioridade'. A negação de um condicional mantém a primeira parte e nega a segunda: 'A carga é perecível e não tem prioridade'."
+   },
+   "pitfalls": [
+    "A negação de um condicional não é outro condicional.",
+    "Recíproca (se q então p) não é equivalente."
+   ],
+   "summary": [
+    "Condicional só é falso em V→F.",
+    "Contrapositiva equivale.",
+    "Negação: p e não q."
+   ],
+   "sourceIds": [
+    "rlm-kit"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l2",
+   "topicCode": "1.3",
+   "title": "Porcentagem e juros",
+   "objectives": [
+    "Calcular variações sucessivas",
+    "Diferenciar juros simples e compostos"
+   ],
+   "sections": [
+    {
+     "heading": "Porcentagem",
+     "body": "x% significa x partes de 100. Para aumentar 20%, multiplique por 1,20; para reduzir 20%, por 0,80. Variações sucessivas se multiplicam, não se somam."
+    },
+    {
+     "heading": "Juros",
+     "body": "- Simples: J = C × i × t. Os juros incidem só sobre o capital inicial.\n- Compostos: M = C × (1 + i)^t. Os juros incidem sobre o montante acumulado.\nA taxa e o tempo precisam estar na mesma unidade."
+    },
+    {
+     "heading": "Valor original",
+     "body": "Se o preço com aumento de 25% é 500, o original é 500 ÷ 1,25 = 400. Não se deve tirar 25% de 500."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Capital de R$ 1.000 a 10% ao mês por 2 meses. Simples: juros de 200, montante 1.200. Compostos: 1.000 × 1,1 × 1,1 = 1.210."
+   },
+   "pitfalls": [
+    "Somar percentuais sucessivos.",
+    "Aplicar o percentual sobre o valor final para achar o inicial."
+   ],
+   "summary": [
+    "Aumento: multiplique por 1+i.",
+    "Compostos crescem sobre o acumulado."
+   ],
+   "sourceIds": [
+    "rlm-kit"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l3",
+   "topicCode": "2.1.3",
+   "title": "Média, mediana, moda e dispersão",
+   "objectives": [
+    "Calcular medidas de posição central",
+    "Entender variância e desvio padrão"
+   ],
+   "sections": [
+    {
+     "heading": "Centro",
+     "body": "- Média: soma dividida pela quantidade; é sensível a valores extremos.\n- Mediana: valor do meio dos dados ordenados; com quantidade par, média dos dois centrais.\n- Moda: valor mais frequente."
+    },
+    {
+     "heading": "Dispersão",
+     "body": "Amplitude é a diferença entre maior e menor. Variância é a média dos quadrados dos desvios em relação à média (na amostral, divide-se por n − 1). Desvio padrão é a raiz da variância, na mesma unidade dos dados."
+    },
+    {
+     "heading": "Transformações",
+     "body": "Somar uma constante a todos os dados soma à média e não altera o desvio padrão. Multiplicar por k multiplica a média e o desvio padrão por |k| e a variância por k²."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Dados 2, 3, 3, 4, 18. Média = 30/5 = 6. Mediana = 3. Moda = 3. O valor 18 puxa a média para cima; a mediana representa melhor o caso típico."
+   },
+   "pitfalls": [
+    "Ordene antes de achar a mediana.",
+    "Somar constante não muda a dispersão."
+   ],
+   "summary": [
+    "Média sente extremos; mediana resiste.",
+    "Desvio padrão = raiz da variância."
+   ],
+   "sourceIds": [
+    "rlm-kit"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "rlm-c1",
+   "lessonId": "rlm-l1",
+   "front": "Negação de p→q?",
+   "back": "p e não q."
+  },
+  {
+   "id": "rlm-c2",
+   "lessonId": "rlm-l1",
+   "front": "Contrapositiva de p→q?",
+   "back": "não q → não p."
+  },
+  {
+   "id": "rlm-c3",
+   "lessonId": "rlm-l1",
+   "front": "Negação de 'todo A é B'?",
+   "back": "Existe algum A que não é B."
+  },
+  {
+   "id": "rlm-c4",
+   "lessonId": "rlm-l2",
+   "front": "Fórmula dos juros simples?",
+   "back": "J = C·i·t."
+  },
+  {
+   "id": "rlm-c5",
+   "lessonId": "rlm-l2",
+   "front": "Montante composto?",
+   "back": "M = C(1+i)^t."
+  },
+  {
+   "id": "rlm-c6",
+   "lessonId": "rlm-l2",
+   "front": "+10% e depois −10% resulta?",
+   "back": "0,99 do original: queda de 1%."
+  },
+  {
+   "id": "rlm-c7",
+   "lessonId": "rlm-l3",
+   "front": "Medida resistente a extremos?",
+   "back": "Mediana."
+  },
+  {
+   "id": "rlm-c8",
+   "lessonId": "rlm-l3",
+   "front": "Somar 5 a todos os dados muda o desvio?",
+   "back": "Não."
+  },
+  {
+   "id": "rlm-c9",
+   "lessonId": "rlm-l3",
+   "front": "Multiplicar por 3 muda a variância em?",
+   "back": "9 vezes."
+  }
+ ],
+ "questions": [
+  {
+   "id": "rlm-q1",
+   "lessonId": "rlm-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Assinale a sentença que é uma proposição.",
+   "options": [
+    "Registre a declaração.",
+    "Quando a declaração foi registrada?",
+    "Que demora!",
+    "A declaração foi registrada ontem.",
+    "x + 2 = 5."
+   ],
+   "answer": 3,
+   "explanation": "Proposição tem valor lógico definido.",
+   "optionNotes": [
+    "Ordem.",
+    "Pergunta.",
+    "Exclamação.",
+    "Correta: admite V ou F.",
+    "Sentença aberta: depende de x."
+   ],
+   "trap": "Sentença aberta não é proposição."
+  },
+  {
+   "id": "rlm-q2",
+   "lessonId": "rlm-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A negação de 'Se o fiscal chega, então o depósito abre' é",
+   "options": [
+    "Se o fiscal não chega, o depósito não abre.",
+    "O fiscal chega e o depósito não abre.",
+    "Se o depósito não abre, o fiscal não chega.",
+    "O fiscal não chega e o depósito abre.",
+    "O fiscal não chega ou o depósito abre."
+   ],
+   "answer": 1,
+   "explanation": "Só V→F falsifica o condicional.",
+   "optionNotes": [
+    "É a inversa, não a negação.",
+    "Correta: p e não q.",
+    "É equivalente ao original.",
+    "Negou a parte errada.",
+    "É equivalente ao original."
+   ],
+   "trap": "Escolher outro 'se... então'."
+  },
+  {
+   "id": "rlm-q3",
+   "lessonId": "rlm-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'Se há fraude, há multa' é logicamente equivalente a",
+   "options": [
+    "Se há multa, há fraude.",
+    "Se não há fraude, não há multa.",
+    "Há fraude e não há multa.",
+    "Há fraude ou há multa.",
+    "Se não há multa, não há fraude."
+   ],
+   "answer": 4,
+   "explanation": "Inverte e nega.",
+   "optionNotes": [
+    "Recíproca.",
+    "Inversa.",
+    "É a negação.",
+    "Não preserva os valores.",
+    "Correta: contrapositiva."
+   ],
+   "trap": "Recíproca parece certa, mas não é."
+  },
+  {
+   "id": "rlm-q4",
+   "lessonId": "rlm-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A negação de 'Todos os contêineres foram vistoriados e algum foi retido' é",
+   "options": [
+    "Nenhum contêiner foi vistoriado e todos foram retidos.",
+    "Algum contêiner não foi vistoriado e nenhum foi retido.",
+    "Algum contêiner não foi vistoriado ou nenhum foi retido.",
+    "Nenhum contêiner foi vistoriado ou algum não foi retido.",
+    "Todos não foram vistoriados ou algum não foi retido."
+   ],
+   "answer": 2,
+   "explanation": "Negue cada parte e troque o conectivo.",
+   "optionNotes": [
+    "Negações erradas.",
+    "O 'e' deve virar 'ou'.",
+    "Correta: De Morgan com quantificadores.",
+    "Quantificadores mal negados.",
+    "Negação incorreta de 'algum'."
+   ],
+   "trap": "Esquecer de trocar 'e' por 'ou'."
+  },
+  {
+   "id": "rlm-q5",
+   "lessonId": "rlm-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma taxa de R$ 800 sofre aumento de 15%. O novo valor é",
+   "options": [
+    "R$ 920.",
+    "R$ 815.",
+    "R$ 880.",
+    "R$ 960.",
+    "R$ 680."
+   ],
+   "answer": 0,
+   "explanation": "800 × 1,15 = 920.",
+   "optionNotes": [
+    "Correta: 800 × 1,15.",
+    "Somou 15 reais.",
+    "Aumentou 10%.",
+    "Aumentou 20%.",
+    "Reduziu 15%."
+   ],
+   "trap": "Percentual não é valor absoluto."
+  },
+  {
+   "id": "rlm-q6",
+   "lessonId": "rlm-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um valor sobe 20% e depois cai 20%. Em relação ao inicial, houve",
+   "options": [
+    "retorno ao valor inicial.",
+    "aumento de 4%.",
+    "redução de 2%.",
+    "redução de 4%.",
+    "redução de 40%."
+   ],
+   "answer": 3,
+   "explanation": "Multiplique os fatores.",
+   "optionNotes": [
+    "Bases diferentes.",
+    "Sinal trocado.",
+    "Cálculo incorreto.",
+    "Correta: 1,2 × 0,8 = 0,96.",
+    "Somou percentuais."
+   ],
+   "trap": "Achar que 20% sobe e 20% desce se anulam."
+  },
+  {
+   "id": "rlm-q7",
+   "lessonId": "rlm-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "R$ 5.000 a juros simples de 2% ao mês por 1 ano rendem",
+   "options": [
+    "R$ 100.",
+    "R$ 1.200.",
+    "R$ 1.000.",
+    "R$ 1.341.",
+    "R$ 6.200."
+   ],
+   "answer": 1,
+   "explanation": "Tempo em meses: 12.",
+   "optionNotes": [
+    "Considerou 1 mês.",
+    "Correta: 5000 × 0,02 × 12.",
+    "Considerou 10 meses.",
+    "Aproxima o regime composto.",
+    "É o montante, não os juros."
+   ],
+   "trap": "Unidade do tempo e diferença entre juros e montante."
+  },
+  {
+   "id": "rlm-q8",
+   "lessonId": "rlm-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Após desconto de 25%, um bem custa R$ 600. O preço original era",
+   "options": [
+    "R$ 750.",
+    "R$ 700.",
+    "R$ 825.",
+    "R$ 450.",
+    "R$ 800."
+   ],
+   "answer": 4,
+   "explanation": "0,75 × x = 600.",
+   "optionNotes": [
+    "Somou 25% sobre 600.",
+    "Somou 100.",
+    "Cálculo incorreto.",
+    "Aplicou novo desconto.",
+    "Correta: 600 ÷ 0,75."
+   ],
+   "trap": "Aplicar o percentual ao valor final."
+  },
+  {
+   "id": "rlm-q9",
+   "lessonId": "rlm-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A mediana de 9, 2, 7, 4, 5 é",
+   "options": [
+    "7.",
+    "4.",
+    "5.",
+    "5,4.",
+    "9."
+   ],
+   "answer": 2,
+   "explanation": "Ordene primeiro.",
+   "optionNotes": [
+    "Pegou o do meio sem ordenar.",
+    "Posição errada.",
+    "Correta: ordenados 2,4,5,7,9.",
+    "É a média.",
+    "É o máximo."
+   ],
+   "trap": "Não ordenar."
+  },
+  {
+   "id": "rlm-q10",
+   "lessonId": "rlm-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A média de quatro declarações é R$ 30 mil. Incluída uma quinta, de R$ 80 mil, a nova média é",
+   "options": [
+    "R$ 40 mil.",
+    "R$ 55 mil.",
+    "R$ 30 mil.",
+    "R$ 50 mil.",
+    "R$ 22 mil."
+   ],
+   "answer": 0,
+   "explanation": "Some os totais: 4×30 = 120.",
+   "optionNotes": [
+    "Correta: (120+80)/5.",
+    "Média entre 30 e 80.",
+    "A média muda.",
+    "Erro de soma.",
+    "Dividiu só o acréscimo."
+   ],
+   "trap": "Média das médias sem ponderar."
+  },
+  {
+   "id": "rlm-q11",
+   "lessonId": "rlm-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Todos os salários de um grupo recebem R$ 500 de aumento. O desvio padrão",
+   "options": [
+    "aumenta R$ 500.",
+    "aumenta na mesma proporção.",
+    "diminui.",
+    "permanece igual.",
+    "passa a ser zero."
+   ],
+   "answer": 3,
+   "explanation": "Deslocar não espalha.",
+   "optionNotes": [
+    "Isso ocorre com a média.",
+    "Isso é multiplicação.",
+    "A dispersão não se altera.",
+    "Correta: os desvios não mudam.",
+    "Só se todos forem iguais."
+   ],
+   "trap": "Confundir posição com dispersão."
+  },
+  {
+   "id": "rlm-q12",
+   "lessonId": "rlm-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Os dados 4, 6, 8 têm variância populacional igual a",
+   "options": [
+    "4.",
+    "8/3.",
+    "8.",
+    "2.",
+    "0."
+   ],
+   "answer": 1,
+   "explanation": "Populacional divide por n.",
+   "optionNotes": [
+    "É a variância amostral (8/2).",
+    "Correta: média 6; quadrados 4,0,4; soma 8 dividida por 3.",
+    "Não dividiu.",
+    "É o desvio absoluto do extremo.",
+    "Somou desvios sem elevar ao quadrado."
+   ],
+   "trap": "Usar n − 1 quando se pede populacional."
+  }
+ ]
+}

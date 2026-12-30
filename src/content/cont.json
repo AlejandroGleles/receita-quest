@@ -1,0 +1,486 @@
+{
+ "subjectId": "cont",
+ "sources": [
+  {
+   "id": "cont-cpc",
+   "title": "Comitê de Pronunciamentos Contábeis — pronunciamentos (equivalentes às NBC TG)",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-l6404",
+   "title": "Lei nº 6.404/1976",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "cont-l1",
+   "topicCode": "1.1",
+   "title": "Patrimônio e equação fundamental",
+   "objectives": [
+    "Classificar ativo, passivo e patrimônio líquido",
+    "Usar a equação fundamental"
+   ],
+   "sections": [
+    {
+     "heading": "A foto do patrimônio",
+     "body": "Imagine tudo o que uma empresa controla e tudo o que ela deve. Ativo é um recurso econômico presente controlado pela entidade em razão de eventos passados. Passivo é uma obrigação presente de transferir recurso econômico. Patrimônio líquido é o que sobra."
+    },
+    {
+     "heading": "A equação",
+     "body": "Ativo = Passivo + Patrimônio Líquido. Logo, PL = Ativo − Passivo. Se o passivo supera o ativo, há passivo a descoberto (PL negativo)."
+    },
+    {
+     "heading": "Grupos do balanço",
+     "body": "Ativo circulante (realização em até um ano ou no ciclo operacional) e não circulante (realizável a longo prazo, investimentos, imobilizado, intangível). Passivo circulante e não circulante. PL: capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa com caixa 10, estoques 30, imóvel 60, fornecedores 25 e empréstimo 35. Ativo = 100; passivo = 60; PL = 40."
+   },
+   "pitfalls": [
+    "Ações em tesouraria reduzem o PL.",
+    "Controle, e não apenas propriedade, define o ativo."
+   ],
+   "summary": [
+    "A = P + PL.",
+    "PL é residual."
+   ],
+   "sourceIds": [
+    "cont-cpc",
+    "cont-l6404"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l2",
+   "topicCode": "4",
+   "title": "Partidas dobradas e lançamentos",
+   "objectives": [
+    "Saber a natureza das contas",
+    "Montar lançamentos simples"
+   ],
+   "sections": [
+    {
+     "heading": "A regra",
+     "body": "Todo lançamento tem débito e crédito de mesmo total. Débito e crédito não significam ruim e bom: são os dois lados do registro."
+    },
+    {
+     "heading": "Natureza das contas",
+     "body": "- Ativo e despesas: aumentam a débito e diminuem a crédito.\n- Passivo, PL e receitas: aumentam a crédito e diminuem a débito.\n- Contas retificadoras têm natureza oposta à do grupo (exemplo: depreciação acumulada é credora)."
+    },
+    {
+     "heading": "Fórmulas",
+     "body": "1ª: um débito e um crédito. 2ª: um débito e vários créditos. 3ª: vários débitos e um crédito. 4ª: vários de cada lado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Compra de mercadorias por 1.000, metade à vista: débito em Estoques 1.000; créditos em Caixa 500 e Fornecedores 500. É fórmula de segunda."
+   },
+   "pitfalls": [
+    "O extrato do banco usa a ótica do banco.",
+    "Balancete fechado não prova ausência de erro."
+   ],
+   "summary": [
+    "Débito aumenta ativo e despesa.",
+    "Crédito aumenta passivo, PL e receita."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l3",
+   "topicCode": "11",
+   "title": "Depreciação, valor contábil e recuperável",
+   "objectives": [
+    "Calcular depreciação linear",
+    "Aplicar a ideia de impairment"
+   ],
+   "sections": [
+    {
+     "heading": "Por que depreciar",
+     "body": "Máquinas se desgastam. A depreciação distribui o valor depreciável (custo menos valor residual) ao longo da vida útil. Começa quando o ativo está disponível para uso. Terrenos, em regra, não se depreciam."
+    },
+    {
+     "heading": "Cálculo linear",
+     "body": "Depreciação anual = (custo − valor residual) ÷ vida útil. Valor contábil = custo − depreciação acumulada − perdas por redução ao valor recuperável. Intangível se amortiza; recurso natural se exaure."
+    },
+    {
+     "heading": "Impairment",
+     "body": "O valor contábil não pode superar o valor recuperável, que é o MAIOR entre o valor justo líquido de despesas de venda e o valor em uso. Se superar, reconhece-se perda no resultado. Perda de goodwill não se reverte."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Máquina de 120 mil, residual 20 mil, vida de 5 anos: (120 − 20)/5 = 20 mil por ano. Após 2 anos, valor contábil = 80 mil."
+   },
+   "pitfalls": [
+    "Usar a taxa fiscal como se fosse a vida útil contábil.",
+    "Recuperável é o maior, não o menor."
+   ],
+   "summary": [
+    "Depreciável = custo − residual.",
+    "Recuperável = maior entre venda líquida e uso."
+   ],
+   "sourceIds": [
+    "cont-cpc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "cont-c1",
+   "lessonId": "cont-l1",
+   "front": "Equação fundamental?",
+   "back": "Ativo = Passivo + PL."
+  },
+  {
+   "id": "cont-c2",
+   "lessonId": "cont-l1",
+   "front": "Ações em tesouraria?",
+   "back": "Conta redutora do PL."
+  },
+  {
+   "id": "cont-c3",
+   "lessonId": "cont-l1",
+   "front": "Critério do ativo?",
+   "back": "Recurso econômico controlado por eventos passados."
+  },
+  {
+   "id": "cont-c4",
+   "lessonId": "cont-l2",
+   "front": "Receita aumenta a?",
+   "back": "Crédito."
+  },
+  {
+   "id": "cont-c5",
+   "lessonId": "cont-l2",
+   "front": "Depreciação acumulada tem natureza?",
+   "back": "Credora (retificadora do ativo)."
+  },
+  {
+   "id": "cont-c6",
+   "lessonId": "cont-l2",
+   "front": "Lançamento de 2ª fórmula?",
+   "back": "Um débito e vários créditos."
+  },
+  {
+   "id": "cont-c7",
+   "lessonId": "cont-l3",
+   "front": "Valor depreciável?",
+   "back": "Custo menos valor residual."
+  },
+  {
+   "id": "cont-c8",
+   "lessonId": "cont-l3",
+   "front": "Valor recuperável?",
+   "back": "Maior entre valor justo líquido e valor em uso."
+  },
+  {
+   "id": "cont-c9",
+   "lessonId": "cont-l3",
+   "front": "Perda de goodwill reverte?",
+   "back": "Não."
+  }
+ ],
+ "questions": [
+  {
+   "id": "cont-q1",
+   "lessonId": "cont-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma entidade tem ativo de R$ 500 mil e passivo de R$ 320 mil. O patrimônio líquido é",
+   "options": [
+    "R$ 820 mil.",
+    "R$ 320 mil.",
+    "R$ 500 mil.",
+    "R$ 180 mil.",
+    "zero."
+   ],
+   "answer": 3,
+   "explanation": "PL = A − P.",
+   "optionNotes": [
+    "Somou.",
+    "É o passivo.",
+    "É o ativo.",
+    "Correta: 500 − 320.",
+    "Há sobra."
+   ],
+   "trap": "Somar em vez de subtrair."
+  },
+  {
+   "id": "cont-q2",
+   "lessonId": "cont-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A compra a prazo de um veículo provoca",
+   "options": [
+    "aumento do ativo e do PL.",
+    "aumento do ativo e do passivo em igual valor.",
+    "redução do ativo.",
+    "permuta apenas dentro do ativo.",
+    "redução do PL."
+   ],
+   "answer": 1,
+   "explanation": "Fato permutativo entre ativo e passivo.",
+   "optionNotes": [
+    "Não houve riqueza nova.",
+    "Correta: entra bem e surge dívida.",
+    "Nada saiu.",
+    "Isso seria compra à vista.",
+    "Não há despesa na aquisição."
+   ],
+   "trap": "Achar que bem novo aumenta o PL."
+  },
+  {
+   "id": "cont-q3",
+   "lessonId": "cont-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É conta que reduz o patrimônio líquido",
+   "options": [
+    "reserva legal.",
+    "capital social subscrito.",
+    "reserva de capital.",
+    "fornecedores.",
+    "ações em tesouraria."
+   ],
+   "answer": 4,
+   "explanation": "A companhia recomprou capital próprio.",
+   "optionNotes": [
+    "Aumenta.",
+    "Aumenta.",
+    "Aumenta.",
+    "É passivo, fora do PL.",
+    "Correta."
+   ],
+   "trap": "Passivo não integra o PL."
+  },
+  {
+   "id": "cont-q4",
+   "lessonId": "cont-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o conceito de ativo na Estrutura Conceitual, é correto afirmar que",
+   "options": [
+    "só há ativo com propriedade jurídica.",
+    "todo gasto é ativo.",
+    "o controle do recurso é essencial, ainda que não haja propriedade legal.",
+    "ativo depende de entrada certa de caixa.",
+    "eventos futuros podem originar ativo presente."
+   ],
+   "answer": 2,
+   "explanation": "Controle + evento passado + potencial econômico.",
+   "optionNotes": [
+    "Arrendatário reconhece ativo de direito de uso.",
+    "Muitos são despesa.",
+    "Correta: primazia do controle.",
+    "Basta potencial de gerar benefícios.",
+    "Exige eventos passados."
+   ],
+   "trap": "Confundir propriedade com controle."
+  },
+  {
+   "id": "cont-q5",
+   "lessonId": "cont-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O recebimento à vista por serviço prestado é registrado com",
+   "options": [
+    "débito em Caixa e crédito em Receita.",
+    "débito em Receita e crédito em Caixa.",
+    "débito em Caixa e crédito em Capital.",
+    "débito em Despesa e crédito em Caixa.",
+    "débito em Fornecedores e crédito em Caixa."
+   ],
+   "answer": 0,
+   "explanation": "Ativo sobe a débito; receita a crédito.",
+   "optionNotes": [
+    "Correta.",
+    "Invertido.",
+    "Não é aporte.",
+    "Seria pagamento de despesa.",
+    "Seria pagamento de dívida."
+   ],
+   "trap": "Intuição do extrato bancário."
+  },
+  {
+   "id": "cont-q6",
+   "lessonId": "cont-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O pagamento de uma dívida com fornecedor, em dinheiro, implica",
+   "options": [
+    "débito em Caixa e crédito em Fornecedores.",
+    "débito em Despesa e crédito em Caixa.",
+    "débito em Fornecedores e crédito em Receita.",
+    "débito em Fornecedores e crédito em Caixa.",
+    "débito em Estoques e crédito em Caixa."
+   ],
+   "answer": 3,
+   "explanation": "Passivo diminui a débito.",
+   "optionNotes": [
+    "Aumentaria ambos.",
+    "A despesa não nasce no pagamento.",
+    "Seria perdão de dívida.",
+    "Correta: passivo e ativo diminuem.",
+    "Seria compra."
+   ],
+   "trap": "Lançar despesa ao quitar passivo."
+  },
+  {
+   "id": "cont-q7",
+   "lessonId": "cont-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um balancete de verificação com débitos iguais a créditos",
+   "options": [
+    "prova que a escrituração está correta.",
+    "não garante a inexistência de erros.",
+    "dispensa a auditoria.",
+    "indica que não há passivo omitido.",
+    "só é possível sem contas retificadoras."
+   ],
+   "answer": 1,
+   "explanation": "Só testa a igualdade aritmética.",
+   "optionNotes": [
+    "Não prova.",
+    "Correta: conta trocada ou omissão passam.",
+    "Não.",
+    "Omissão integral não desequilibra.",
+    "Elas entram normalmente."
+   ],
+   "trap": "Confundir equilíbrio com exatidão."
+  },
+  {
+   "id": "cont-q8",
+   "lessonId": "cont-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Venda por R$ 900, a prazo, de mercadoria que custou R$ 600 gera, no conjunto,",
+   "options": [
+    "receita de R$ 300 apenas.",
+    "aumento do ativo de R$ 900.",
+    "aumento do passivo de R$ 600.",
+    "nenhum efeito até o recebimento.",
+    "lucro bruto de R$ 300 e aumento líquido do ativo de R$ 300."
+   ],
+   "answer": 4,
+   "explanation": "Registram-se receita e CMV.",
+   "optionNotes": [
+    "A receita é 900 e o custo 600.",
+    "Há baixa do estoque.",
+    "Não há dívida.",
+    "Regime de competência.",
+    "Correta: recebível 900 entra, estoque 600 sai."
+   ],
+   "trap": "Regime de caixa indevido."
+  },
+  {
+   "id": "cont-q9",
+   "lessonId": "cont-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Um bem de R$ 60 mil, sem valor residual, com vida útil de 5 anos, tem depreciação linear anual de",
+   "options": [
+    "R$ 6 mil.",
+    "R$ 5 mil.",
+    "R$ 12 mil.",
+    "R$ 15 mil.",
+    "R$ 60 mil."
+   ],
+   "answer": 2,
+   "explanation": "60/5.",
+   "optionNotes": [
+    "Usou 10 anos.",
+    "É mensal ×5.",
+    "Correta.",
+    "Usou 4 anos.",
+    "Não lançou tudo de uma vez."
+   ],
+   "trap": "Trocar a vida útil."
+  },
+  {
+   "id": "cont-q10",
+   "lessonId": "cont-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Equipamento de R$ 100 mil, residual de R$ 10 mil, vida útil de 9 anos. O valor contábil após 3 anos é",
+   "options": [
+    "R$ 70 mil.",
+    "R$ 60 mil.",
+    "R$ 66,7 mil.",
+    "R$ 30 mil.",
+    "R$ 90 mil."
+   ],
+   "answer": 0,
+   "explanation": "(100−10)/9 = 10.",
+   "optionNotes": [
+    "Correta: 10 mil por ano × 3.",
+    "Subtraiu também o residual.",
+    "Ignorou o residual.",
+    "É a depreciação acumulada.",
+    "Um ano só."
+   ],
+   "trap": "Acumulada não é valor contábil."
+  },
+  {
+   "id": "cont-q11",
+   "lessonId": "cont-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ativo com valor contábil 500, valor justo líquido de venda 420 e valor em uso 460. A perda a reconhecer é",
+   "options": [
+    "80.",
+    "0.",
+    "60.",
+    "40.",
+    "460."
+   ],
+   "answer": 3,
+   "explanation": "500 − 460.",
+   "optionNotes": [
+    "Usou o menor.",
+    "Há excesso contábil.",
+    "Cálculo incorreto.",
+    "Correta: recuperável = 460.",
+    "É o valor recuperável."
+   ],
+   "trap": "Escolher o menor dos dois."
+  },
+  {
+   "id": "cont-q12",
+   "lessonId": "cont-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A depreciação de um imobilizado deve começar quando o bem",
+   "options": [
+    "é pago integralmente.",
+    "está disponível para uso na forma pretendida.",
+    "é pedido ao fornecedor.",
+    "gera a primeira receita.",
+    "completa um ano na empresa."
+   ],
+   "answer": 1,
+   "explanation": "Disponível, ainda que ocioso.",
+   "optionNotes": [
+    "Pagamento é irrelevante.",
+    "Correta: NBC TG 27.",
+    "Nem existe no patrimônio em uso.",
+    "Disponibilidade basta.",
+    "Não há carência."
+   ],
+   "trap": "Esperar o uso efetivo ou o pagamento."
+  }
+ ]
+}
