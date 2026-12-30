@@ -1,0 +1,482 @@
+{
+ "subjectId": "dcon",
+ "sources": [
+  {
+   "id": "dcon-cf",
+   "title": "Constituição Federal de 1988",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "dcon-l1",
+   "topicCode": "5.1",
+   "title": "Eficácia das normas constitucionais",
+   "objectives": [
+    "Classificar normas em plena, contida e limitada",
+    "Reconhecer normas programáticas"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia em linguagem simples",
+     "body": "Toda norma da Constituição produz algum efeito, mas nem todas produzem o efeito completo sozinhas. A pergunta que resolve quase todas as questões é: a norma já funciona sem nenhuma lei?\n\nA classificação mais cobrada é a de José Afonso da Silva, com três grupos."
+    },
+    {
+     "heading": "Os três grupos",
+     "body": "- Eficácia plena: funciona por inteiro desde a vigência, com aplicação direta, imediata e integral. Exemplo: a separação dos Poderes.\n- Eficácia contida (ou restringível): também funciona por inteiro desde logo, mas a lei PODE restringir seu alcance. Exemplo: o art. 5º, XIII, sobre a liberdade de profissão, atendidas as qualificações que a lei estabelecer.\n- Eficácia limitada: depende de regulamentação para produzir o efeito principal; tem aplicação indireta, mediata e reduzida."
+    },
+    {
+     "heading": "Limitadas e programáticas",
+     "body": "As limitadas se dividem em dois tipos. As de princípio institutivo mandam criar órgãos ou estruturas. As programáticas fixam fins e programas a alcançar, como objetivos sociais.\n\nMesmo sem regulamentação, a norma limitada não é vazia: revoga o que for incompatível e impede leis contrárias a ela. A omissão em regulamentar pode ser atacada por mandado de injunção ou ação direta de inconstitucionalidade por omissão."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um candidato lê: é livre o exercício de qualquer profissão, atendidas as qualificações que a lei estabelecer. Enquanto não houver lei, qualquer pessoa pode exercer a profissão. Se a lei vier, poderá exigir qualificação. Logo, a norma nasce completa e pode ser restringida: é de eficácia contida."
+   },
+   "pitfalls": [
+    "Contida funciona sem lei; limitada precisa de lei.",
+    "Norma limitada tem algum efeito desde a promulgação."
+   ],
+   "summary": [
+    "Plena: completa e irrestringível por lei comum.",
+    "Contida: completa, mas restringível.",
+    "Limitada: depende de complemento."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l2",
+   "topicCode": "8",
+   "title": "Controle de constitucionalidade",
+   "objectives": [
+    "Distinguir controle difuso e concentrado",
+    "Identificar efeitos e legitimados"
+   ],
+   "sections": [
+    {
+     "heading": "Por que existe",
+     "body": "A Constituição está no topo das normas. Controlar a constitucionalidade é verificar se uma lei ou um ato respeita esse topo. A inconstitucionalidade pode ser formal (erro no processo de criação ou na competência) ou material (conteúdo incompatível). Também pode ser por ação (o Estado fez algo contrário) ou por omissão (deixou de fazer o que devia)."
+    },
+    {
+     "heading": "Difuso e concentrado",
+     "body": "No controle difuso, qualquer juiz ou tribunal pode afastar a lei para resolver um caso concreto; a questão é incidental e o efeito, em regra, vale entre as partes. Nos tribunais, a declaração exige maioria absoluta do pleno ou do órgão especial: é a cláusula de reserva de plenário (art. 97).\n\nNo controle concentrado federal, o STF julga a própria norma em tese, por ADI, ADC, ADO ou ADPF. A decisão tem eficácia contra todos e efeito vinculante."
+    },
+    {
+     "heading": "Legitimados e efeitos no tempo",
+     "body": "Os legitimados da ADI estão no art. 103: entre eles o Presidente da República, as Mesas do Senado e da Câmara, o Procurador-Geral da República, o Conselho Federal da OAB, partido político com representação no Congresso, governadores e entidades de classe de âmbito nacional.\n\nEm regra, a lei inconstitucional é nula desde a origem (efeito retroativo). O STF pode modular os efeitos por maioria de dois terços, por razões de segurança jurídica ou excepcional interesse social."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um contribuinte pede em ação comum que não seja cobrado um tributo, alegando que a lei fere a Constituição. O juiz pode acolher o argumento e afastar a lei só naquele processo: é controle difuso, incidental, com efeito entre as partes."
+   },
+   "pitfalls": [
+    "O efeito vinculante do controle concentrado não alcança o Legislativo em sua função de legislar.",
+    "Modulação exige dois terços dos ministros."
+   ],
+   "summary": [
+    "Difuso: qualquer juiz, caso concreto.",
+    "Concentrado: STF, norma em tese.",
+    "Regra geral: efeitos retroativos, com modulação possível."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l3",
+   "topicCode": "12",
+   "title": "Direitos fundamentais e remédios constitucionais",
+   "objectives": [
+    "Entender a função dos direitos fundamentais",
+    "Escolher o remédio adequado"
+   ],
+   "sections": [
+    {
+     "heading": "O que são",
+     "body": "Direitos fundamentais protegem a pessoa contra abusos e exigem prestações do Estado. O Título II da Constituição os agrupa em direitos individuais e coletivos (art. 5º), sociais, de nacionalidade, políticos e dos partidos.\n\nEles não são absolutos: podem colidir entre si e ser ponderados. As normas definidoras de direitos têm aplicação imediata, e o rol não é fechado."
+    },
+    {
+     "heading": "Garantias que o fiscal precisa conhecer",
+     "body": "- Legalidade: ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei.\n- Devido processo legal, contraditório e ampla defesa, inclusive no processo administrativo.\n- Inviolabilidade do domicílio: entrada sem consentimento só em flagrante, desastre, socorro ou, durante o dia, por ordem judicial. O conceito de casa alcança o escritório profissional.\n- Vedação de provas ilícitas."
+    },
+    {
+     "heading": "Os remédios",
+     "body": "- Habeas corpus: liberdade de locomoção.\n- Habeas data: conhecer ou retificar informações sobre a própria pessoa.\n- Mandado de segurança: direito líquido e certo não amparado pelos dois anteriores, contra autoridade.\n- Mandado de injunção: falta de norma regulamentadora.\n- Ação popular: proposta por cidadão para anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente ou ao patrimônio histórico e cultural."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma empresa tem uma certidão negada de forma ilegal, e todos os fatos se provam por documentos. Não há questão de locomoção nem de dado pessoal: cabe mandado de segurança, que exige prova pré-constituída."
+   },
+   "pitfalls": [
+    "Ação popular é do cidadão (eleitor), não de pessoa jurídica.",
+    "Fiscalização não autoriza ingresso forçado em escritório sem ordem judicial."
+   ],
+   "summary": [
+    "Direitos fundamentais não são absolutos.",
+    "Cada remédio tem objeto próprio.",
+    "Devido processo vale na esfera administrativa."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "dcon-c1",
+   "lessonId": "dcon-l1",
+   "front": "Norma de eficácia contida: funciona antes da lei?",
+   "back": "Sim. A lei posterior pode apenas restringir seu alcance."
+  },
+  {
+   "id": "dcon-c2",
+   "lessonId": "dcon-l1",
+   "front": "Norma programática: o que é?",
+   "back": "Norma limitada que fixa fins e programas para o Estado."
+  },
+  {
+   "id": "dcon-c3",
+   "lessonId": "dcon-l1",
+   "front": "Remédios para omissão regulamentadora?",
+   "back": "Mandado de injunção e ADI por omissão."
+  },
+  {
+   "id": "dcon-c4",
+   "lessonId": "dcon-l2",
+   "front": "Quórum para modular efeitos?",
+   "back": "Dois terços dos ministros do STF."
+  },
+  {
+   "id": "dcon-c5",
+   "lessonId": "dcon-l2",
+   "front": "O que é reserva de plenário?",
+   "back": "Tribunal só declara inconstitucionalidade por maioria absoluta do pleno ou órgão especial."
+  },
+  {
+   "id": "dcon-c6",
+   "lessonId": "dcon-l2",
+   "front": "Ações do controle concentrado federal?",
+   "back": "ADI, ADC, ADO e ADPF (a ADI interventiva tem fim próprio)."
+  },
+  {
+   "id": "dcon-c7",
+   "lessonId": "dcon-l3",
+   "front": "Quem pode propor ação popular?",
+   "back": "Qualquer cidadão."
+  },
+  {
+   "id": "dcon-c8",
+   "lessonId": "dcon-l3",
+   "front": "Mandado de segurança exige o quê?",
+   "back": "Direito líquido e certo, com prova pré-constituída."
+  },
+  {
+   "id": "dcon-c9",
+   "lessonId": "dcon-l3",
+   "front": "Prazo do mandado de segurança?",
+   "back": "120 dias da ciência do ato (Lei 12.016/2009)."
+  }
+ ],
+ "questions": [
+  {
+   "id": "dcon-q1",
+   "lessonId": "dcon-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A Constituição assegura o livre exercício de qualquer trabalho ou profissão, atendidas as qualificações que a lei estabelecer. Quanto à eficácia, essa norma é",
+   "options": [
+    "de eficácia limitada programática.",
+    "de eficácia plena e insuscetível de restrição.",
+    "sem eficácia até a edição da lei.",
+    "de eficácia contida.",
+    "de eficácia limitada institutiva."
+   ],
+   "answer": 3,
+   "explanation": "A liberdade existe desde logo; a lei pode condicioná-la.",
+   "optionNotes": [
+    "Não fixa programa; o direito já pode ser exercido.",
+    "O próprio texto admite restrição por lei.",
+    "Não existe norma constitucional sem eficácia.",
+    "Correta: produz efeitos plenos e admite restrição por lei.",
+    "Não manda criar órgão ou instituição."
+   ],
+   "trap": "A menção a 'lei' não torna a norma limitada."
+  },
+  {
+   "id": "dcon-q2",
+   "lessonId": "dcon-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma norma constitucional determina que certo direito será exercido nos termos de lei específica, sem a qual não pode ser fruído. Essa lei nunca foi editada. É correto afirmar que a norma",
+   "options": [
+    "é de eficácia contida, pois aguarda lei.",
+    "tem eficácia limitada, mas já impede leis que a contrariem.",
+    "não produz efeito jurídico algum.",
+    "tem aplicação direta, imediata e integral.",
+    "foi revogada pelo decurso do tempo."
+   ],
+   "answer": 1,
+   "explanation": "A limitada depende de complemento, mas já vincula o legislador e afasta normas contrárias.",
+   "optionNotes": [
+    "A contida não precisa de lei para operar.",
+    "Correta: há eficácia jurídica mínima.",
+    "Toda norma constitucional tem algum efeito.",
+    "Essa é a característica da eficácia plena.",
+    "Omissão legislativa não revoga a Constituição."
+   ],
+   "trap": "Confundir ausência de fruição com ausência de eficácia."
+  },
+  {
+   "id": "dcon-q3",
+   "lessonId": "dcon-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um dispositivo estabelece objetivos de redução das desigualdades a serem perseguidos pelo Estado por meio de políticas públicas. Ele é classificado como norma",
+   "options": [
+    "de eficácia plena.",
+    "de eficácia contida.",
+    "de eficácia exaurida.",
+    "meramente recomendatória, sem força jurídica.",
+    "programática."
+   ],
+   "answer": 4,
+   "explanation": "Normas programáticas traçam metas e têm força vinculante.",
+   "optionNotes": [
+    "Depende de ações futuras.",
+    "Não há direito pleno sujeito a restrição.",
+    "Exaurida é a que já cumpriu sua função.",
+    "Normas programáticas vinculam o Estado.",
+    "Correta: fixa fim a ser perseguido."
+   ],
+   "trap": "Programática não é conselho sem valor."
+  },
+  {
+   "id": "dcon-q4",
+   "lessonId": "dcon-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um cidadão não consegue exercer um direito constitucional por falta de norma regulamentadora. O instrumento voltado à sua situação concreta é o",
+   "options": [
+    "habeas data.",
+    "habeas corpus.",
+    "mandado de injunção.",
+    "ação popular.",
+    "mandado de segurança."
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, LXXI, prevê o mandado de injunção.",
+   "optionNotes": [
+    "Serve a informações pessoais e sua retificação.",
+    "Protege a liberdade de locomoção.",
+    "Correta: tutela o exercício inviabilizado pela omissão.",
+    "Anula ato lesivo ao patrimônio público e outros bens.",
+    "Protege direito líquido e certo contra ato ilegal; há remédio próprio para a omissão regulamentadora."
+   ],
+   "trap": "Mandado de injunção é caso concreto; ADI por omissão é controle abstrato."
+  },
+  {
+   "id": "dcon-q5",
+   "lessonId": "dcon-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Ao julgar uma ação entre um contribuinte e a Fazenda, um juiz de primeiro grau deixa de aplicar uma lei por considerá-la inconstitucional. Trata-se de controle",
+   "options": [
+    "difuso e incidental.",
+    "concentrado e abstrato.",
+    "preventivo pelo Legislativo.",
+    "concentrado com efeito contra todos.",
+    "político, pois afasta lei aprovada."
+   ],
+   "answer": 0,
+   "explanation": "A inconstitucionalidade é questão prejudicial para decidir o pedido.",
+   "optionNotes": [
+    "Correta: qualquer juiz pode fazê-lo no caso concreto.",
+    "Este é exercido pelo tribunal competente em ação própria.",
+    "Preventivo ocorre antes de a lei existir.",
+    "A decisão do juiz vale para as partes.",
+    "É controle judicial."
+   ],
+   "trap": "Juiz singular também controla constitucionalidade."
+  },
+  {
+   "id": "dcon-q6",
+   "lessonId": "dcon-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma câmara de tribunal pretende afastar a aplicação de uma lei por inconstitucionalidade, sem pronunciamento anterior do plenário ou do STF. Ela deve",
+   "options": [
+    "declarar a inconstitucionalidade por maioria simples.",
+    "afastar a lei sem declará-la inconstitucional.",
+    "remeter o caso ao Senado Federal.",
+    "submeter a questão ao pleno ou ao órgão especial.",
+    "aplicar a lei obrigatoriamente."
+   ],
+   "answer": 3,
+   "explanation": "A reserva de plenário protege a presunção de constitucionalidade.",
+   "optionNotes": [
+    "Viola a reserva de plenário.",
+    "Afastar a incidência também viola a reserva (Súmula Vinculante 10).",
+    "O Senado não julga o processo.",
+    "Correta: art. 97 da Constituição.",
+    "Pode haver o incidente perante o órgão competente."
+   ],
+   "trap": "'Só afastar' a norma não contorna a regra."
+  },
+  {
+   "id": "dcon-q7",
+   "lessonId": "dcon-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não figura entre os legitimados para propor ADI perante o STF",
+   "options": [
+    "o Presidente da República.",
+    "o prefeito municipal.",
+    "o Procurador-Geral da República.",
+    "o Conselho Federal da OAB.",
+    "o partido político com representação no Congresso."
+   ],
+   "answer": 1,
+   "explanation": "Prefeitos não têm legitimidade para a ADI no STF.",
+   "optionNotes": [
+    "Art. 103, I.",
+    "Correta: não está no rol do art. 103.",
+    "Art. 103, VI.",
+    "Art. 103, VII.",
+    "Art. 103, VIII."
+   ],
+   "trap": "Governador é legitimado; prefeito não."
+  },
+  {
+   "id": "dcon-q8",
+   "lessonId": "dcon-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O STF declara a inconstitucionalidade de uma lei tributária em ADI e quer que a decisão valha apenas dali em diante. Para isso é necessário",
+   "options": [
+    "apenas maioria simples.",
+    "resolução do Senado Federal.",
+    "lei complementar posterior.",
+    "concordância do Presidente da República.",
+    "o voto de dois terços dos ministros, por segurança jurídica ou interesse social."
+   ],
+   "answer": 4,
+   "explanation": "A regra é a retroatividade; a exceção exige quórum qualificado.",
+   "optionNotes": [
+    "O quórum é qualificado.",
+    "Não se aplica à modulação.",
+    "A modulação é judicial.",
+    "Não há participação do Executivo.",
+    "Correta: modulação prevista no art. 27 da Lei 9.868/1999."
+   ],
+   "trap": "Confundir maioria absoluta (declarar) com dois terços (modular)."
+  },
+  {
+   "id": "dcon-q9",
+   "lessonId": "dcon-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para obter informações sobre sua própria pessoa constantes de banco de dados de entidade governamental, negadas na via administrativa, cabe",
+   "options": [
+    "habeas corpus.",
+    "ação popular.",
+    "habeas data.",
+    "mandado de injunção.",
+    "ação civil pública."
+   ],
+   "answer": 2,
+   "explanation": "Habeas data garante acesso e retificação de dados do impetrante.",
+   "optionNotes": [
+    "Trata de locomoção.",
+    "Protege bens coletivos.",
+    "Correta: art. 5º, LXXII.",
+    "Trata de omissão normativa.",
+    "Não é o remédio para dado pessoal próprio."
+   ],
+   "trap": "Se a informação é de interesse de terceiros ou geral, o remédio pode ser outro."
+  },
+  {
+   "id": "dcon-q10",
+   "lessonId": "dcon-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Auditores pretendem ingressar, contra a vontade do responsável, em sala reservada de escritório contábil para apreender documentos, sem ordem judicial e sem flagrante. A medida é",
+   "options": [
+    "inadmissível, pois o local está protegido pela inviolabilidade domiciliar.",
+    "admissível, pois o poder de fiscalização é irrestrito.",
+    "admissível durante o dia, por autoexecutoriedade.",
+    "admissível se houver auto de infração anterior.",
+    "inadmissível apenas à noite."
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, XI, alcança compartimentos privados de atividade profissional.",
+   "optionNotes": [
+    "Correta: o conceito de casa inclui o local reservado de trabalho.",
+    "A fiscalização se submete às garantias.",
+    "Mesmo de dia é preciso ordem judicial.",
+    "O auto não substitui a ordem.",
+    "Também é vedada de dia sem ordem."
+   ],
+   "trap": "Autoexecutoriedade não supera direito fundamental."
+  },
+  {
+   "id": "dcon-q11",
+   "lessonId": "dcon-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um eleitor quer anular contrato lesivo ao patrimônio público. O meio constitucional é",
+   "options": [
+    "o mandado de segurança.",
+    "o habeas data.",
+    "a ADI.",
+    "a ação popular.",
+    "o mandado de injunção."
+   ],
+   "answer": 3,
+   "explanation": "Art. 5º, LXXIII.",
+   "optionNotes": [
+    "Não substitui ação popular.",
+    "Sem relação.",
+    "Controla normas e tem legitimados restritos.",
+    "Correta: legitimidade do cidadão.",
+    "Trata de omissão."
+   ],
+   "trap": "Cidadão é o nacional em gozo dos direitos políticos."
+  },
+  {
+   "id": "dcon-q12",
+   "lessonId": "dcon-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre os direitos fundamentais, é correto afirmar que",
+   "options": [
+    "o rol do art. 5º é taxativo.",
+    "podem sofrer limitação proporcional diante de outros bens constitucionais.",
+    "dependem sempre de lei para serem aplicados.",
+    "protegem apenas brasileiros natos.",
+    "não alcançam o processo administrativo."
+   ],
+   "answer": 1,
+   "explanation": "A colisão de direitos se resolve por ponderação.",
+   "optionNotes": [
+    "O § 2º admite outros decorrentes do regime e de tratados.",
+    "Correta: não há direito absoluto, e a restrição deve ser proporcional.",
+    "O § 1º prevê aplicação imediata.",
+    "Alcançam também estrangeiros e, no que couber, pessoas jurídicas.",
+    "O art. 5º, LV, alcança expressamente."
+   ],
+   "trap": "Aplicação imediata não significa caráter absoluto."
+  }
+ ]
+}

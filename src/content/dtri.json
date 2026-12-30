@@ -1,0 +1,489 @@
+{
+ "subjectId": "dtri",
+ "sources": [
+  {
+   "id": "dtri-cf",
+   "title": "Constituição Federal de 1988",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dtri-ctn",
+   "title": "Lei nº 5.172/1966 (Código Tributário Nacional)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "dtri-l1",
+   "topicCode": "3",
+   "title": "O que é tributo e suas espécies",
+   "objectives": [
+    "Aplicar o conceito do art. 3º do CTN",
+    "Distinguir as cinco espécies"
+   ],
+   "sections": [
+    {
+     "heading": "O conceito",
+     "body": "Tributo é prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada (art. 3º do CTN). Em palavras simples: é dinheiro obrigatório, criado por lei, que não é multa."
+    },
+    {
+     "heading": "As cinco espécies",
+     "body": "O STF adota cinco espécies:\n- Impostos: o fato gerador independe de atividade estatal específica em favor do contribuinte.\n- Taxas: exercício do poder de polícia ou serviço público específico e divisível, utilizado ou posto à disposição.\n- Contribuições de melhoria: valorização imobiliária decorrente de obra pública.\n- Empréstimos compulsórios: instituídos pela União por lei complementar, com devolução.\n- Contribuições especiais: sociais, de intervenção no domínio econômico e de categorias profissionais, entre outras."
+    },
+    {
+     "heading": "Detalhe que cai muito",
+     "body": "A natureza do tributo é definida pelo fato gerador; o nome e a destinação não bastam para classificar impostos, taxas e contribuições de melhoria (art. 4º). Taxa não pode ter base de cálculo própria de imposto (art. 145, § 2º, da Constituição)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um município cobra para emitir alvará após fiscalizar as condições do estabelecimento. Há exercício do poder de polícia: é taxa. Já o IPVA é cobrado pela propriedade do veículo, sem contraprestação específica: é imposto."
+   },
+   "pitfalls": [
+    "Multa não é tributo.",
+    "Serviço geral e indivisível, como segurança pública, não pode ser custeado por taxa."
+   ],
+   "summary": [
+    "Tributo: compulsório, pecuniário, legal, não sancionatório.",
+    "Cinco espécies.",
+    "Fato gerador define a natureza."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l2",
+   "topicCode": "2.2",
+   "title": "Princípios constitucionais tributários",
+   "objectives": [
+    "Aplicar legalidade, anterioridade e irretroatividade",
+    "Conhecer isonomia e não confisco"
+   ],
+   "sections": [
+    {
+     "heading": "A proteção do contribuinte",
+     "body": "O poder de tributar tem limites no art. 150 da Constituição. Os três mais cobrados lidam com quem cria o tributo e quando ele pode ser cobrado."
+    },
+    {
+     "heading": "Legalidade, irretroatividade, anterioridade",
+     "body": "- Legalidade: só lei institui ou aumenta tributo. Há exceções para alterar alíquotas por ato do Executivo, dentro de limites, como II, IE, IPI e IOF.\n- Irretroatividade: a lei não alcança fatos geradores anteriores à sua vigência.\n- Anterioridade anual: não se cobra no mesmo exercício em que publicada a lei.\n- Anterioridade nonagesimal: é preciso esperar ainda 90 dias.\n\nEm regra, as duas anterioridades se somam. II, IE e IOF não se sujeitam a nenhuma delas. O IPI segue só a de 90 dias. O IR segue só a anual. Contribuições para a seguridade social seguem só a de 90 dias."
+    },
+    {
+     "heading": "Outros limites",
+     "body": "Isonomia (tratar igualmente os equivalentes), capacidade contributiva, vedação ao confisco e à limitação do tráfego de pessoas ou bens por tributos interestaduais, ressalvado o pedágio."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma lei publicada em 15 de dezembro aumenta o IPTU em geral. Pela anterioridade anual, só valeria no ano seguinte; pela nonagesimal, só após 90 dias. Somando, a cobrança majorada exige fato gerador após meados de março. Atenção: a fixação da base de cálculo do IPTU é exceção à nonagesimal."
+   },
+   "pitfalls": [
+    "Atualização monetária da base não é aumento.",
+    "Cada exceção vale para uma anterioridade específica."
+   ],
+   "summary": [
+    "Legalidade: lei.",
+    "Anterioridade: exercício seguinte e 90 dias.",
+    "II, IE, IOF: imediatos."
+   ],
+   "sourceIds": [
+    "dtri-cf",
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l3",
+   "topicCode": "13",
+   "title": "Obrigação, lançamento e crédito tributário",
+   "objectives": [
+    "Encadear fato gerador, obrigação e crédito",
+    "Conhecer modalidades de lançamento e causas de suspensão, extinção e exclusão"
+   ],
+   "sections": [
+    {
+     "heading": "A linha do tempo",
+     "body": "Primeiro ocorre o fato gerador; dele nasce a obrigação tributária. Depois o lançamento constitui o crédito tributário, que torna o valor exigível. A obrigação principal tem por objeto pagar tributo ou multa; a acessória, fazer ou não fazer algo no interesse da fiscalização."
+    },
+    {
+     "heading": "Modalidades de lançamento",
+     "body": "- De ofício: a autoridade apura tudo (exemplo: IPTU).\n- Por declaração: o sujeito passivo informa e a autoridade calcula.\n- Por homologação: o sujeito passivo apura e paga antes; o Fisco confere depois."
+    },
+    {
+     "heading": "Destinos do crédito",
+     "body": "- Suspendem (art. 151): moratória, depósito do montante integral, reclamações e recursos, liminar em mandado de segurança, liminar ou tutela em outras ações, parcelamento.\n- Extinguem (art. 156): pagamento, compensação, transação, remissão, prescrição, decadência, entre outros.\n- Excluem (art. 175): isenção e anistia.\n\nDecadência é a perda do direito de lançar; prescrição é a perda do direito de cobrar, ambas, em regra, de cinco anos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "O Fisco lança, o contribuinte impugna no prazo. Enquanto a impugnação tramita, a exigibilidade está suspensa e não há prescrição correndo para cobrar."
+   },
+   "pitfalls": [
+    "Isenção e anistia não dispensam obrigações acessórias.",
+    "Remissão perdoa o crédito; anistia perdoa a infração."
+   ],
+   "summary": [
+    "Fato gerador → obrigação → lançamento → crédito.",
+    "Decadência antes do lançamento; prescrição depois."
+   ],
+   "sourceIds": [
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "dtri-c1",
+   "lessonId": "dtri-l1",
+   "front": "Multa é tributo?",
+   "back": "Não: é sanção por ato ilícito."
+  },
+  {
+   "id": "dtri-c2",
+   "lessonId": "dtri-l1",
+   "front": "Taxa decorre de quê?",
+   "back": "Poder de polícia ou serviço específico e divisível."
+  },
+  {
+   "id": "dtri-c3",
+   "lessonId": "dtri-l1",
+   "front": "Quem institui empréstimo compulsório?",
+   "back": "Só a União, por lei complementar."
+  },
+  {
+   "id": "dtri-c4",
+   "lessonId": "dtri-l2",
+   "front": "IPI respeita qual anterioridade?",
+   "back": "Apenas a nonagesimal."
+  },
+  {
+   "id": "dtri-c5",
+   "lessonId": "dtri-l2",
+   "front": "IR respeita qual?",
+   "back": "Apenas a anual."
+  },
+  {
+   "id": "dtri-c6",
+   "lessonId": "dtri-l2",
+   "front": "II precisa esperar?",
+   "back": "Não: exceção às duas."
+  },
+  {
+   "id": "dtri-c7",
+   "lessonId": "dtri-l3",
+   "front": "Lançamento por homologação?",
+   "back": "Contribuinte paga antecipadamente e o Fisco homologa."
+  },
+  {
+   "id": "dtri-c8",
+   "lessonId": "dtri-l3",
+   "front": "Anistia x remissão?",
+   "back": "Anistia exclui penalidade; remissão extingue crédito."
+  },
+  {
+   "id": "dtri-c9",
+   "lessonId": "dtri-l3",
+   "front": "Decadência x prescrição?",
+   "back": "Perder o direito de lançar x perder o direito de cobrar."
+  }
+ ],
+ "questions": [
+  {
+   "id": "dtri-q1",
+   "lessonId": "dtri-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma autuação exige do contribuinte valor a título de multa por deixar de emitir documento fiscal. Essa multa",
+   "options": [
+    "é tributo da espécie taxa.",
+    "é imposto, por não ter contraprestação.",
+    "é contribuição especial.",
+    "não é tributo, por decorrer de ato ilícito.",
+    "é tributo porque é cobrada pelo Fisco."
+   ],
+   "answer": 3,
+   "explanation": "Tributo não constitui sanção de ato ilícito.",
+   "optionNotes": [
+    "Não remunera serviço nem polícia.",
+    "É sanção.",
+    "Não tem essa natureza.",
+    "Correta: exclusão expressa do art. 3º.",
+    "Quem cobra não define a natureza."
+   ],
+   "trap": "A multa integra a obrigação principal, mas não vira tributo."
+  },
+  {
+   "id": "dtri-q2",
+   "lessonId": "dtri-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um ente pretende custear a iluminação de ruas cobrando taxa de cada morador. Segundo o STF, a taxa é",
+   "options": [
+    "válida, pois há serviço público.",
+    "inconstitucional, pois o serviço não é específico e divisível.",
+    "válida se instituída por lei complementar.",
+    "válida como poder de polícia.",
+    "inconstitucional apenas por falta de anterioridade."
+   ],
+   "answer": 1,
+   "explanation": "Há previsão própria de contribuição para iluminação pública (art. 149-A).",
+   "optionNotes": [
+    "Falta divisibilidade.",
+    "Correta: Súmula Vinculante 41.",
+    "O problema não é o veículo.",
+    "Não há fiscalização de particular.",
+    "O vício é material."
+   ],
+   "trap": "Existe a contribuição, não a taxa."
+  },
+  {
+   "id": "dtri-q3",
+   "lessonId": "dtri-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Após asfaltar uma via, o município quer cobrar dos proprietários cujos imóveis se valorizaram. O tributo cabível é",
+   "options": [
+    "a taxa de pavimentação.",
+    "o empréstimo compulsório.",
+    "a contribuição social.",
+    "o imposto sobre serviços.",
+    "a contribuição de melhoria."
+   ],
+   "answer": 4,
+   "explanation": "Art. 81 do CTN, com limites global e individual.",
+   "optionNotes": [
+    "Obra não é serviço nem polícia.",
+    "Privativo da União.",
+    "Finalidade diversa.",
+    "Não há prestação de serviço tributável pelo morador.",
+    "Correta: valorização decorrente de obra."
+   ],
+   "trap": "Obra sem valorização não autoriza cobrança."
+  },
+  {
+   "id": "dtri-q4",
+   "lessonId": "dtri-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a classificação dos tributos no CTN, é correto afirmar que",
+   "options": [
+    "a destinação da receita basta para definir se é imposto ou taxa.",
+    "toda cobrança por lei é imposto.",
+    "o nome dado pela lei não determina a natureza jurídica do tributo.",
+    "a taxa pode ter base de cálculo própria de imposto.",
+    "o empréstimo compulsório não admite restituição."
+   ],
+   "answer": 2,
+   "explanation": "Analisa-se o fato gerador (e a base de cálculo).",
+   "optionNotes": [
+    "O CTN a considera irrelevante para esse fim.",
+    "Há várias espécies.",
+    "Correta: art. 4º.",
+    "A Constituição veda.",
+    "A devolução é da sua essência."
+   ],
+   "trap": "Para contribuições especiais e empréstimos, a destinação tem relevância constitucional."
+  },
+  {
+   "id": "dtri-q5",
+   "lessonId": "dtri-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O Poder Executivo aumenta, por decreto e dentro dos limites legais, a alíquota do Imposto de Importação. O aumento",
+   "options": [
+    "pode valer imediatamente.",
+    "só vale no exercício seguinte.",
+    "exige 90 dias.",
+    "é inválido, pois exige lei.",
+    "depende de resolução do Senado."
+   ],
+   "answer": 0,
+   "explanation": "Tributo extrafiscal precisa de resposta rápida.",
+   "optionNotes": [
+    "Correta: II é exceção às anterioridades.",
+    "II não segue a anterioridade anual.",
+    "Também é exceção.",
+    "A Constituição permite alterar alíquotas.",
+    "Não há essa exigência."
+   ],
+   "trap": "Alterar alíquota é permitido; criar o imposto por decreto não."
+  },
+  {
+   "id": "dtri-q6",
+   "lessonId": "dtri-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei publicada em 1º de dezembro majora alíquota do imposto de renda. Para fatos geradores a partir de 1º de janeiro seguinte, a majoração",
+   "options": [
+    "deve aguardar 90 dias.",
+    "só vale no segundo exercício seguinte.",
+    "vale desde a publicação.",
+    "pode ser aplicada, pois o IR não se submete à espera de 90 dias.",
+    "retroage a todo o ano em curso."
+   ],
+   "answer": 3,
+   "explanation": "Art. 150, § 1º.",
+   "optionNotes": [
+    "IR é exceção à nonagesimal.",
+    "Não há essa regra.",
+    "Precisa do exercício seguinte.",
+    "Correta: IR só observa a anterioridade anual.",
+    "Viola a anterioridade e a irretroatividade."
+   ],
+   "trap": "Misturar as exceções."
+  },
+  {
+   "id": "dtri-q7",
+   "lessonId": "dtri-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei majora contribuição para a seguridade social. Sua exigência é possível",
+   "options": [
+    "apenas no exercício seguinte.",
+    "após 90 dias da publicação, mesmo no mesmo exercício.",
+    "imediatamente.",
+    "após 90 dias e só no ano seguinte.",
+    "somente por lei complementar."
+   ],
+   "answer": 1,
+   "explanation": "Regra própria das contribuições de seguridade.",
+   "optionNotes": [
+    "Não segue a anual.",
+    "Correta: art. 195, § 6º.",
+    "Há a espera de 90 dias.",
+    "Não se somam neste caso.",
+    "O tema é o prazo."
+   ],
+   "trap": "Aplicar anterioridade anual onde não cabe."
+  },
+  {
+   "id": "dtri-q8",
+   "lessonId": "dtri-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um decreto municipal atualiza a base de cálculo do IPTU em percentual superior ao índice oficial de correção monetária. Essa medida é",
+   "options": [
+    "válida, pois atualização sempre cabe por decreto.",
+    "válida se publicada no ano anterior.",
+    "indevida apenas se ultrapassar 90%.",
+    "válida por se tratar de imposto municipal.",
+    "indevida, pois o excedente é majoração que exige lei."
+   ],
+   "answer": 4,
+   "explanation": "Acima da inflação há aumento real.",
+   "optionNotes": [
+    "Só até o índice oficial.",
+    "O vício é de legalidade.",
+    "Não há esse limite.",
+    "A legalidade vale para todos.",
+    "Correta: Súmula 160 do STJ."
+   ],
+   "trap": "'Atualização' pode esconder majoração."
+  },
+  {
+   "id": "dtri-q9",
+   "lessonId": "dtri-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O parcelamento de um débito tributário é causa de",
+   "options": [
+    "extinção do crédito.",
+    "exclusão do crédito.",
+    "suspensão da exigibilidade.",
+    "decadência.",
+    "imunidade."
+   ],
+   "answer": 2,
+   "explanation": "O crédito continua, mas não pode ser cobrado enquanto cumprido o parcelamento.",
+   "optionNotes": [
+    "Extingue só com o pagamento.",
+    "Exclusão é isenção e anistia.",
+    "Correta: art. 151, VI.",
+    "Instituto diverso.",
+    "É limitação constitucional."
+   ],
+   "trap": "Parcelar não é pagar."
+  },
+  {
+   "id": "dtri-q10",
+   "lessonId": "dtri-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei perdoa multas por infrações praticadas antes de sua vigência. Trata-se de",
+   "options": [
+    "anistia, que exclui o crédito relativo à penalidade.",
+    "remissão de tributo.",
+    "isenção.",
+    "moratória.",
+    "imunidade."
+   ],
+   "answer": 0,
+   "explanation": "Anistia alcança infrações passadas.",
+   "optionNotes": [
+    "Correta: arts. 175 e 180.",
+    "Não se perdoa o tributo.",
+    "Alcança tributo.",
+    "Apenas prorroga prazo.",
+    "Só a Constituição concede."
+   ],
+   "trap": "Confundir com remissão."
+  },
+  {
+   "id": "dtri-q11",
+   "lessonId": "dtri-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Deixar o Fisco transcorrer o prazo sem efetuar o lançamento acarreta",
+   "options": [
+    "prescrição.",
+    "anistia.",
+    "suspensão.",
+    "decadência.",
+    "compensação."
+   ],
+   "answer": 3,
+   "explanation": "Arts. 150, § 4º, e 173.",
+   "optionNotes": [
+    "Refere-se à cobrança já constituída.",
+    "Depende de lei.",
+    "Não suspende nada.",
+    "Correta: perde o direito de constituir o crédito.",
+    "Exige créditos recíprocos."
+   ],
+   "trap": "A ordem temporal resolve."
+  },
+  {
+   "id": "dtri-q12",
+   "lessonId": "dtri-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um contribuinte deposita judicialmente apenas metade do valor discutido. Quanto à exigibilidade,",
+   "options": [
+    "fica suspensa por inteiro.",
+    "não há suspensão por depósito, que exige o montante integral em dinheiro.",
+    "fica suspensa porque há ação judicial.",
+    "o crédito se extingue pela metade.",
+    "há exclusão do crédito."
+   ],
+   "answer": 1,
+   "explanation": "Somente o depósito integral e em dinheiro suspende.",
+   "optionNotes": [
+    "O depósito deve ser integral.",
+    "Correta: Súmula 112 do STJ.",
+    "A ação sozinha não suspende.",
+    "Depósito não é pagamento.",
+    "Não é isenção nem anistia."
+   ],
+   "trap": "Propor ação não basta."
+  }
+ ]
+}

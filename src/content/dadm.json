@@ -1,0 +1,492 @@
+{
+ "subjectId": "dadm",
+ "sources": [
+  {
+   "id": "dadm-cf",
+   "title": "Constituição Federal de 1988",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l9784",
+   "title": "Lei nº 9.784/1999",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l14133",
+   "title": "Lei nº 14.133/2021",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "dadm-l1",
+   "topicCode": "1",
+   "title": "Princípios da Administração Pública",
+   "objectives": [
+    "Memorizar e aplicar o LIMPE",
+    "Entender princípios implícitos"
+   ],
+   "sections": [
+    {
+     "heading": "Ponto de partida",
+     "body": "O particular pode fazer tudo o que a lei não proíbe. O administrador público só pode fazer o que a lei autoriza ou determina. Essa inversão explica boa parte da disciplina."
+    },
+    {
+     "heading": "Os cinco expressos (art. 37)",
+     "body": "- Legalidade: atuação conforme a lei.\n- Impessoalidade: tratar sem favoritismo e não usar a máquina para promoção pessoal.\n- Moralidade: agir com honestidade e boa-fé, além da letra da lei.\n- Publicidade: divulgar os atos, ressalvado o sigilo legal.\n- Eficiência: fazer bem, com bom uso dos recursos; incluída pela EC 19/1998."
+    },
+    {
+     "heading": "Implícitos relevantes",
+     "body": "Supremacia e indisponibilidade do interesse público, razoabilidade e proporcionalidade, motivação, segurança jurídica e autotutela. Pela autotutela, a Administração anula seus atos ilegais e revoga os inconvenientes, sem precisar do Judiciário (Súmula 473 do STF)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um gestor manda colocar seu nome e foto na placa de uma obra pública. Ainda que a obra seja regular, há promoção pessoal: viola a impessoalidade (art. 37, § 1º) e a moralidade."
+   },
+   "pitfalls": [
+    "Publicidade não elimina o sigilo fiscal.",
+    "Eficiência não autoriza descumprir a lei."
+   ],
+   "summary": [
+    "LIMPE: legalidade, impessoalidade, moralidade, publicidade, eficiência.",
+    "Autotutela: anular e revogar os próprios atos."
+   ],
+   "sourceIds": [
+    "dadm-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l2",
+   "topicCode": "3",
+   "title": "Ato administrativo",
+   "objectives": [
+    "Identificar requisitos e atributos",
+    "Distinguir anulação, revogação e convalidação"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Ato administrativo é a manifestação de vontade da Administração, ou de quem lhe faça as vezes, sob regime de direito público, para produzir efeitos jurídicos. Um auto de infração é um ato administrativo."
+    },
+    {
+     "heading": "Requisitos e atributos",
+     "body": "Requisitos (o ato precisa ter): competência, finalidade, forma, motivo e objeto.\n\nAtributos (o ato ganha por ser público):\n- Presunção de legitimidade e veracidade: vale até prova em contrário.\n- Imperatividade: impõe obrigações independentemente de concordância.\n- Autoexecutoriedade: alguns atos podem ser executados sem ordem judicial, quando a lei prevê ou há urgência.\n- Tipicidade: corresponde a figuras previstas em lei."
+    },
+    {
+     "heading": "Desfazer e salvar",
+     "body": "Anulação: retira ato ilegal, com efeitos, em regra, retroativos; pode ser feita pela Administração ou pelo Judiciário. Revogação: retira ato válido por conveniência e oportunidade, com efeitos dali em diante; o Judiciário não revoga atos de outro Poder. Convalidação: corrige defeito sanável, como competência não exclusiva ou forma não essencial, sem lesão ao interesse público nem prejuízo a terceiros (art. 55 da Lei 9.784/1999).\n\nAto vinculado não deixa escolha; no discricionário há margem de mérito nos limites da lei."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um ato é praticado por servidor incompetente, mas a competência não era exclusiva, e não houve prejuízo. A autoridade competente pode ratificá-lo: é convalidação."
+   },
+   "pitfalls": [
+    "Ato vinculado não se revoga.",
+    "Multa é imperativa, mas sua cobrança forçada em regra não é autoexecutória."
+   ],
+   "summary": [
+    "Requisitos: competência, finalidade, forma, motivo, objeto.",
+    "Ilegal anula; inconveniente revoga; defeito sanável convalida."
+   ],
+   "sourceIds": [
+    "dadm-l9784",
+    "dadm-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l3",
+   "topicCode": "13",
+   "title": "Licitações: a Lei nº 14.133/2021",
+   "objectives": [
+    "Conhecer modalidades e critérios",
+    "Diferenciar dispensa de inexigibilidade"
+   ],
+   "sections": [
+    {
+     "heading": "Por que licitar",
+     "body": "A licitação busca a proposta mais vantajosa, tratamento isonômico, competição justa, evitar sobrepreço e superfaturamento e incentivar a inovação e o desenvolvimento sustentável (art. 11)."
+    },
+    {
+     "heading": "Modalidades (art. 28)",
+     "body": "- Pregão: bens e serviços comuns; julgamento por menor preço ou maior desconto.\n- Concorrência: bens e serviços especiais e obras.\n- Concurso: escolha de trabalho técnico, científico ou artístico, com prêmio.\n- Leilão: alienação de bens.\n- Diálogo competitivo: contratações inovadoras ou complexas, em que a Administração dialoga com licitantes para desenvolver a solução.\n\nTomada de preços e convite deixaram de existir."
+    },
+    {
+     "heading": "Contratação direta",
+     "body": "Inexigibilidade: a competição é inviável (art. 74), como fornecedor exclusivo, artista consagrado, ou serviço técnico especializado prestado por profissional de notória especialização. Dispensa: a competição é possível, mas a lei permite não licitar (art. 75), como valores baixos ou emergência."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um órgão precisa comprar computadores com especificação usual de mercado. São bens comuns: a modalidade é o pregão. Se quisesse vender veículos usados, usaria leilão."
+   },
+   "pitfalls": [
+    "Na inexigibilidade o rol é exemplificativo; na dispensa, taxativo.",
+    "Publicidade é serviço que não admite inexigibilidade."
+   ],
+   "summary": [
+    "Cinco modalidades: pregão, concorrência, concurso, leilão, diálogo competitivo.",
+    "Inviável competir: inexigibilidade."
+   ],
+   "sourceIds": [
+    "dadm-l14133"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "dadm-c1",
+   "lessonId": "dadm-l1",
+   "front": "LIMPE significa?",
+   "back": "Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência."
+  },
+  {
+   "id": "dadm-c2",
+   "lessonId": "dadm-l1",
+   "front": "Autotutela?",
+   "back": "Poder de rever os próprios atos (anular ou revogar)."
+  },
+  {
+   "id": "dadm-c3",
+   "lessonId": "dadm-l1",
+   "front": "Legalidade para o administrador?",
+   "back": "Só age quando a lei permite ou manda."
+  },
+  {
+   "id": "dadm-c4",
+   "lessonId": "dadm-l2",
+   "front": "Requisitos do ato?",
+   "back": "Competência, finalidade, forma, motivo e objeto."
+  },
+  {
+   "id": "dadm-c5",
+   "lessonId": "dadm-l2",
+   "front": "Revogação produz efeitos quando?",
+   "back": "Dali em diante (ex nunc)."
+  },
+  {
+   "id": "dadm-c6",
+   "lessonId": "dadm-l2",
+   "front": "Quando convalidar?",
+   "back": "Defeito sanável, sem lesão ao interesse público ou a terceiros."
+  },
+  {
+   "id": "dadm-c7",
+   "lessonId": "dadm-l3",
+   "front": "Modalidade para bens comuns?",
+   "back": "Pregão."
+  },
+  {
+   "id": "dadm-c8",
+   "lessonId": "dadm-l3",
+   "front": "Modalidade para alienar bens?",
+   "back": "Leilão."
+  },
+  {
+   "id": "dadm-c9",
+   "lessonId": "dadm-l3",
+   "front": "Inexigibilidade x dispensa?",
+   "back": "Inviabilidade de competição x autorização legal para não licitar."
+  }
+ ],
+ "questions": [
+  {
+   "id": "dadm-q1",
+   "lessonId": "dadm-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Um superintendente inclui seu nome em campanha publicitária de serviços do órgão, com nítido propósito de autopromoção. O princípio mais diretamente violado é o da",
+   "options": [
+    "publicidade.",
+    "eficiência.",
+    "continuidade.",
+    "impessoalidade.",
+    "autotutela."
+   ],
+   "answer": 3,
+   "explanation": "A publicidade oficial não pode promover autoridades.",
+   "optionNotes": [
+    "A divulgação é permitida; o problema é a promoção pessoal.",
+    "Não se discute desempenho.",
+    "Não há interrupção de serviço.",
+    "Correta: art. 37, § 1º.",
+    "Não se trata de rever atos."
+   ],
+   "trap": "Confundir o meio (publicidade) com o vício (pessoalidade)."
+  },
+  {
+   "id": "dadm-q2",
+   "lessonId": "dadm-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A Administração percebe que concedeu um benefício com base em interpretação ilegal. Com base na autotutela, ela",
+   "options": [
+    "só pode desfazê-lo por decisão judicial.",
+    "pode anular o ato, respeitados os limites legais e o contraditório.",
+    "deve revogá-lo, por ser ilegal.",
+    "não pode agir, pois há direito adquirido em qualquer caso.",
+    "pode anulá-lo a qualquer tempo, sem ouvir o beneficiário."
+   ],
+   "answer": 1,
+   "explanation": "Anulação por ilegalidade, com prazo e defesa.",
+   "optionNotes": [
+    "A autotutela dispensa o Judiciário.",
+    "Correta: Súmula 473 e art. 54 da Lei 9.784/1999.",
+    "Ilegalidade leva a anulação.",
+    "De ato ilegal não se originam direitos, ressalvada a decadência e a boa-fé.",
+    "Há decadência de 5 anos em favor de boa-fé e exige-se defesa."
+   ],
+   "trap": "Anular não é revogar."
+  },
+  {
+   "id": "dadm-q3",
+   "lessonId": "dadm-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A exigência de que a atuação administrativa esteja previamente autorizada em lei traduz o princípio da",
+   "options": [
+    "moralidade.",
+    "eficiência.",
+    "publicidade.",
+    "especialidade.",
+    "legalidade."
+   ],
+   "answer": 4,
+   "explanation": "É a legalidade em sentido estrito.",
+   "optionNotes": [
+    "Diz respeito a padrões éticos.",
+    "Diz respeito a resultados.",
+    "Diz respeito à transparência.",
+    "Vincula entidades à finalidade que motivou sua criação.",
+    "Correta."
+   ],
+   "trap": "Não confundir com a legalidade do particular."
+  },
+  {
+   "id": "dadm-q4",
+   "lessonId": "dadm-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um fiscal aplica sanção formalmente prevista em lei, mas muito mais severa do que o necessário para a finalidade, dentro de margem que a lei lhe deixava. O controle do excesso se funda principalmente em",
+   "options": [
+    "publicidade.",
+    "continuidade do serviço.",
+    "proporcionalidade.",
+    "indisponibilidade do patrimônio.",
+    "hierarquia."
+   ],
+   "answer": 2,
+   "explanation": "Discricionariedade é limitada por razoabilidade e proporcionalidade.",
+   "optionNotes": [
+    "Não se discute divulgação.",
+    "Sem relação.",
+    "Correta: adequação entre meios e fins.",
+    "Não resolve o excesso na sanção.",
+    "É poder administrativo, não limite material."
+   ],
+   "trap": "Estar na lei não basta se a dosagem é abusiva."
+  },
+  {
+   "id": "dadm-q5",
+   "lessonId": "dadm-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A presunção de legitimidade dos atos administrativos significa que eles",
+   "options": [
+    "são considerados válidos até prova em contrário.",
+    "nunca podem ser anulados.",
+    "dispensam motivação.",
+    "são sempre autoexecutórios.",
+    "têm presunção absoluta de verdade."
+   ],
+   "answer": 0,
+   "explanation": "O ônus de demonstrar o vício recai, em regra, sobre quem alega.",
+   "optionNotes": [
+    "Correta: presunção relativa.",
+    "Podem, se ilegais.",
+    "A motivação segue exigida.",
+    "Atributos distintos.",
+    "Admite prova em contrário."
+   ],
+   "trap": "Presunção relativa, não absoluta."
+  },
+  {
+   "id": "dadm-q6",
+   "lessonId": "dadm-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A autoridade decide extinguir uma autorização de uso regularmente concedida porque deixou de ser conveniente. O ato de extinção é",
+   "options": [
+    "anulação, com efeitos retroativos.",
+    "convalidação.",
+    "cassação.",
+    "revogação, com efeitos prospectivos.",
+    "caducidade."
+   ],
+   "answer": 3,
+   "explanation": "Mérito administrativo: revogação.",
+   "optionNotes": [
+    "Não houve ilegalidade.",
+    "Serve para sanar defeito.",
+    "Decorre de descumprimento pelo beneficiário.",
+    "Correta.",
+    "Decorre de norma nova que torna a situação incompatível."
+   ],
+   "trap": "Conveniência nunca é fundamento de anulação."
+  },
+  {
+   "id": "dadm-q7",
+   "lessonId": "dadm-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um servidor aplica penalidade por fato que jamais ocorreu. O vício atinge principalmente o requisito",
+   "options": [
+    "forma.",
+    "motivo.",
+    "competência.",
+    "atributo de imperatividade.",
+    "publicidade."
+   ],
+   "answer": 1,
+   "explanation": "Pela teoria dos motivos determinantes, motivo falso invalida o ato.",
+   "optionNotes": [
+    "A exteriorização pode estar regular.",
+    "Correta: o fato que fundamenta o ato é inexistente.",
+    "Nada se disse sobre a autoridade.",
+    "Não é requisito.",
+    "Não se discute divulgação."
+   ],
+   "trap": "Motivo é o fato e o fundamento; motivação é a sua exposição."
+  },
+  {
+   "id": "dadm-q8",
+   "lessonId": "dadm-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "É passível de convalidação, desde que não haja lesão ao interesse público nem prejuízo a terceiros, o ato com",
+   "options": [
+    "objeto ilícito.",
+    "motivo inexistente.",
+    "desvio de finalidade.",
+    "competência exclusiva usurpada.",
+    "vício de competência não exclusiva."
+   ],
+   "answer": 4,
+   "explanation": "Art. 55 da Lei 9.784/1999.",
+   "optionNotes": [
+    "Vício insanável.",
+    "Não se corrige um fato que não houve.",
+    "Insanável.",
+    "Não admite ratificação.",
+    "Correta: defeito sanável."
+   ],
+   "trap": "Competência exclusiva é exceção."
+  },
+  {
+   "id": "dadm-q9",
+   "lessonId": "dadm-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para adquirir material de escritório de padrão usual, a modalidade adequada é",
+   "options": [
+    "o concurso.",
+    "o leilão.",
+    "o pregão.",
+    "o diálogo competitivo.",
+    "a tomada de preços."
+   ],
+   "answer": 2,
+   "explanation": "Pregão é obrigatório para bens e serviços comuns.",
+   "optionNotes": [
+    "Seleciona trabalhos.",
+    "É para alienar.",
+    "Correta: bens comuns.",
+    "Para soluções complexas.",
+    "Não existe na lei atual."
+   ],
+   "trap": "Modalidades da lei antiga."
+  },
+  {
+   "id": "dadm-q10",
+   "lessonId": "dadm-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Há um único fornecedor capaz de entregar determinado equipamento, comprovada a exclusividade. A contratação deve ocorrer por",
+   "options": [
+    "inexigibilidade.",
+    "dispensa.",
+    "concorrência.",
+    "leilão.",
+    "concurso."
+   ],
+   "answer": 0,
+   "explanation": "Art. 74, I.",
+   "optionNotes": [
+    "Correta: competição inviável.",
+    "Pressupõe competição possível.",
+    "Não há o que disputar.",
+    "É venda.",
+    "Não se busca trabalho premiado."
+   ],
+   "trap": "Exclusividade se comprova; preferência de marca não basta."
+  },
+  {
+   "id": "dadm-q11",
+   "lessonId": "dadm-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A Administração precisa de solução tecnológica inédita e não sabe definir sozinha a especificação. A modalidade indicada é",
+   "options": [
+    "o pregão.",
+    "o leilão.",
+    "o convite.",
+    "o diálogo competitivo.",
+    "a dispensa por valor."
+   ],
+   "answer": 3,
+   "explanation": "Art. 32.",
+   "optionNotes": [
+    "Exige objeto padronizado.",
+    "Para alienação.",
+    "Extinto.",
+    "Correta: constrói a solução com os licitantes.",
+    "Não é modalidade."
+   ],
+   "trap": "Dispensa não é modalidade de licitação."
+  },
+  {
+   "id": "dadm-q12",
+   "lessonId": "dadm-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "É hipótese em que a Lei nº 14.133/2021 veda a inexigibilidade, mesmo com notória especialização,",
+   "options": [
+    "a contratação de parecer jurídico especializado.",
+    "a contratação de serviços de publicidade e divulgação.",
+    "a contratação de artista consagrado pela crítica.",
+    "a compra de fornecedor exclusivo.",
+    "o treinamento de pessoal por notório especialista."
+   ],
+   "answer": 1,
+   "explanation": "A lei exclui publicidade do rol de serviços técnicos inexigíveis.",
+   "optionNotes": [
+    "Serviço técnico que pode ser inexigível.",
+    "Correta: vedação expressa no art. 74, III.",
+    "Hipótese de inexigibilidade.",
+    "Hipótese de inexigibilidade.",
+    "Serviço técnico admitido."
+   ],
+   "trap": "Notória especialização não abre toda porta."
+  }
+ ]
+}
