@@ -30,6 +30,36 @@
    "title": "Lei Complementar nº 123/2006",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
    "type": "norma"
+  },
+  {
+   "id": "leg-l15270",
+   "title": "Lei nº 15.270/2025 (IRPF: redução e tributação mínima)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l7689",
+   "title": "Lei nº 7.689/1988 (CSLL)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7689.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l10833",
+   "title": "Lei nº 10.833/2003 (Cofins não cumulativa)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-ripi",
+   "title": "Decreto nº 7.212/2010 (Regulamento do IPI)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7212.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l9393",
+   "title": "Lei nº 9.393/1996 (ITR)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9393.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -146,6 +176,342 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "leg-l4",
+   "topicCode": "1.3",
+   "covers": [
+    "1.3"
+   ],
+   "title": "IRPF: incidência, deduções e as novas regras de 2026",
+   "objectives": [
+    "Entender mensal x anual",
+    "Conhecer a redução e a tributação mínima da Lei 15.270/2025"
+   ],
+   "sections": [
+    {
+     "heading": "Como funciona",
+     "body": "O IRPF incide sobre rendimentos das pessoas físicas. Há rendimentos tributáveis (salário, aluguel, pró-labore), isentos (por exemplo, poupança) e de tributação exclusiva ou definitiva (13º salário, ganho de capital, muitas aplicações financeiras). O imposto é antecipado no mês (retenção na fonte ou carnê-leão) e ajustado na declaração anual. A tabela é progressiva, com faixas de 7,5% a 27,5%. No ajuste anual, há dependentes, educação (com limite), saúde (sem limite), previdência oficial, PGBL (até 12% da renda tributável) e pensão judicial, ou o desconto simplificado."
+    },
+    {
+     "heading": "Redução a partir de 2026",
+     "body": "A Lei 15.270/2025 não corrigiu a tabela: criou uma redução do imposto. Na base mensal, quem tem rendimentos tributáveis de até R$ 5.000 fica com imposto zero; entre R$ 5.000,01 e R$ 7.350 a redução diminui linearmente; acima disso, não há redução. Há regra anual equivalente."
+    },
+    {
+     "heading": "Tributação mínima das altas rendas",
+     "body": "Pessoa física com rendimentos anuais acima de R$ 600 mil sujeita-se a um imposto mínimo, com alíquota que cresce até o máximo de 10%, descontado o que já foi pago. Lucros e dividendos pagos por uma mesma empresa a uma mesma pessoa física acima de R$ 50 mil no mês sofrem retenção de 10% na fonte. Dividendos remetidos ao exterior também passaram a ser tributados em 10%, com exceções. Há regra de transição para lucros apurados até 2025: leia os requisitos na lei."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Salário mensal de R$ 4.800 em 2026: a tabela progressiva calcularia algum imposto, mas a redução o zera. Com R$ 9.000, calcula-se pela tabela, sem redução."
+   },
+   "pitfalls": [
+    "Não é correto dizer que a faixa isenta da tabela passou a R$ 5.000: o mecanismo é de redução.",
+    "Dividendos deixaram de ser sempre isentos."
+   ],
+   "summary": [
+    "Até 5.000: imposto zero; até 7.350: redução parcial.",
+    "Acima de 600 mil/ano: mínimo até 10%."
+   ],
+   "sourceIds": [
+    "leg-l15270"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "conferida"
+  },
+  {
+   "id": "leg-l5",
+   "topicCode": "2",
+   "covers": [
+    "2",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ],
+   "title": "Contribuição Social sobre o Lucro Líquido (CSLL)",
+   "objectives": [
+    "Identificar contribuinte, base e apuração"
+   ],
+   "sections": [
+    {
+     "heading": "Natureza",
+     "body": "Contribuição social para a seguridade, prevista no art. 195, I, c, da Constituição e instituída pela Lei 7.689/1988. Sujeita-se à anterioridade nonagesimal (art. 195, § 6º), não à anual."
+    },
+    {
+     "heading": "Fato gerador e sujeito passivo",
+     "body": "O fato é auferir lucro. Contribuintes: pessoas jurídicas domiciliadas no País e equiparadas."
+    },
+    {
+     "heading": "Base e apuração",
+     "body": "No lucro real: resultado contábil antes da CSLL e do IRPJ, ajustado por adições, exclusões e compensação de base negativa (limitada a 30% da base ajustada). No presumido: percentuais sobre a receita (em regra 12% para comércio e indústria e 32% para serviços) mais as demais receitas. A apuração acompanha o regime escolhido para o IRPJ: trimestral ou anual com estimativas."
+    },
+    {
+     "heading": "Alíquotas",
+     "body": "A regra geral é 9%. Instituições financeiras e seguradoras têm alíquotas maiores, alteradas várias vezes; confira a vigente."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Base ajustada de R$ 500 mil e base negativa acumulada de R$ 400 mil: compensa no máximo R$ 150 mil (30%). CSLL de 9% sobre R$ 350 mil = R$ 31.500."
+   },
+   "pitfalls": [
+    "CSLL segue a noventena, não a anterioridade do exercício.",
+    "Prejuízo fiscal (IRPJ) e base negativa (CSLL) são controlados separadamente."
+   ],
+   "summary": [
+    "Base: lucro ajustado.",
+    "9% geral; trava de 30%."
+   ],
+   "sourceIds": [
+    "leg-l7689"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l6",
+   "topicCode": "3.2",
+   "covers": [
+    "3",
+    "3.1",
+    "3.2"
+   ],
+   "title": "PIS/Pasep e Cofins: cumulatividade e não cumulatividade",
+   "objectives": [
+    "Distinguir os regimes e saber o que muda com a CBS"
+   ],
+   "sections": [
+    {
+     "heading": "O que são",
+     "body": "Contribuições sobre receita ou faturamento (seguridade), mais as versões sobre importação. O PIS também financia o seguro-desemprego e o abono."
+    },
+    {
+     "heading": "Dois regimes",
+     "body": "Cumulativo (Lei 9.718/1998): em regra para quem está no lucro presumido; PIS 0,65% e Cofins 3%, sem créditos. Não cumulativo (Leis 10.637/2002 e 10.833/2003): em regra no lucro real; PIS 1,65% e Cofins 7,6%, com créditos sobre insumos, energia, aluguéis de pessoa jurídica e outros previstos. Há setores com regimes próprios e monofásicos."
+    },
+    {
+     "heading": "Insumo",
+     "body": "O STJ decidiu que insumo se define pela essencialidade ou relevância para a atividade."
+    },
+    {
+     "heading": "Exportação e fim",
+     "body": "Receitas de exportação são imunes a contribuições sociais sobre receita. Com a reforma, PIS e Cofins são extintos em 2027 e a CBS os substitui. A prova pode cobrar os dois: o regime atual e o novo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Indústria do lucro real vende 1.000 e compra insumos de 400: Cofins = 7,6% × 1.000 − 7,6% × 400 = 45,60. No cumulativo, seria 3% × 1.000 = 30, sem crédito."
+   },
+   "pitfalls": [
+    "Não cumulativo tem alíquota maior, não necessariamente carga maior.",
+    "Folha de salários não gera crédito."
+   ],
+   "summary": [
+    "Cumulativo: 0,65 + 3.",
+    "Não cumulativo: 1,65 + 7,6.",
+    "Extintos em 2027."
+   ],
+   "sourceIds": [
+    "leg-l10833",
+    "leg-lc214"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l7",
+   "topicCode": "4",
+   "covers": [
+    "4",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ],
+   "title": "Imposto sobre Produtos Industrializados (IPI)",
+   "objectives": [
+    "Reconhecer industrialização, fato gerador e princípios"
+   ],
+   "sections": [
+    {
+     "heading": "Princípios",
+     "body": "Federal, seletivo em função da essencialidade (obrigatório), não cumulativo, não incide sobre exportações. Pode ter alíquota alterada por decreto dentro da lei (exceção à legalidade) e não respeita a anterioridade anual, apenas a noventena."
+    },
+    {
+     "heading": "Industrialização",
+     "body": "Operação que modifica natureza, funcionamento, acabamento, apresentação ou finalidade, ou aperfeiçoa para consumo: transformação, beneficiamento, montagem, acondicionamento ou reacondicionamento e renovação (recondicionamento)."
+    },
+    {
+     "heading": "Fato gerador e contribuintes",
+     "body": "Saída do estabelecimento industrial ou equiparado; desembaraço aduaneiro na importação; arrematação de produto apreendido ou abandonado levado a leilão. Contribuintes: industrial, importador, equiparados, arrematante."
+    },
+    {
+     "heading": "Base, apuração e reforma",
+     "body": "Base: valor da operação na saída; na importação, valor aduaneiro mais o II e encargos. Apuração por créditos e débitos, com a alíquota da TIPI. A partir de 2027, as alíquotas são reduzidas a zero, exceto para produtos que competem com os incentivados da Zona Franca de Manaus."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Importação: valor aduaneiro 1.000, II de 200, IPI de 10%. Base = 1.200; IPI = 120."
+   },
+   "pitfalls": [
+    "IPI é noventena sim, anterioridade anual não.",
+    "Desconto incondicional e a base: a lei o incluía, mas o STF afastou a inclusão."
+   ],
+   "summary": [
+    "Seletivo e não cumulativo.",
+    "Saída, desembaraço, arrematação."
+   ],
+   "sourceIds": [
+    "leg-ripi"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l8",
+   "topicCode": "5",
+   "covers": [
+    "5",
+    "5.1",
+    "5.2",
+    "6",
+    "6.1",
+    "6.2",
+    "6.4"
+   ],
+   "title": "IOF e ITR",
+   "objectives": [
+    "Reconhecer os fatos geradores do IOF",
+    "Entender progressividade e imunidade do ITR"
+   ],
+   "sections": [
+    {
+     "heading": "IOF: o que alcança",
+     "body": "Operações de crédito, câmbio, seguro e títulos ou valores mobiliários. Função extrafiscal: o Executivo altera alíquotas por decreto e o imposto não se sujeita nem à anterioridade anual nem à noventena."
+    },
+    {
+     "heading": "IOF: detalhes",
+     "body": "Ouro definido como ativo financeiro ou instrumento cambial sujeita-se exclusivamente ao IOF na operação de origem (alíquota mínima de 1%). Com a reforma, a incidência sobre seguros é extinta a partir de 2027."
+    },
+    {
+     "heading": "ITR: regras",
+     "body": "Federal, sobre propriedade, domínio útil ou posse de imóvel por natureza fora da zona urbana, em 1º de janeiro. Progressivo, para desestimular a propriedade improdutiva. Imune a pequena gleba rural, quando explorada pelo proprietário que não tenha outro imóvel. Municípios podem fiscalizar e cobrar por convênio e, então, ficam com 100% da arrecadação (sem convênio, 50%)."
+    },
+    {
+     "heading": "ITR: cálculo",
+     "body": "Base: valor da terra nua tributável (VTNt), declarado pelo contribuinte (lançamento por homologação). A alíquota cresce com a área e diminui com o grau de utilização."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Duas fazendas de mesma área: a que usa 85% da área aproveitável paga alíquota muito menor que a que usa 20%."
+   },
+   "pitfalls": [
+    "IOF é exceção às duas anterioridades.",
+    "Construções e benfeitorias não entram no valor da terra nua."
+   ],
+   "summary": [
+    "IOF: extrafiscal, sem anterioridade.",
+    "ITR: VTNt, área e grau de utilização."
+   ],
+   "sourceIds": [
+    "leg-l9393"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l9",
+   "topicCode": "9",
+   "covers": [
+    "9",
+    "9.1",
+    "9.2"
+   ],
+   "title": "Imposto Seletivo",
+   "objectives": [
+    "Saber sobre o que incide e suas vedações"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve",
+     "body": "Tributo federal criado pela EC 132/2023 e regulado pela LC 214/2025, sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente. Começa em 2027."
+    },
+    {
+     "heading": "Alcance",
+     "body": "Veículos; embarcações e aeronaves; produtos fumígenos; bebidas alcoólicas; bebidas açucaradas; bens minerais; concursos de prognósticos e fantasy sport."
+    },
+    {
+     "heading": "Regras",
+     "body": "Incide uma única vez (monofásico), sem aproveitamento de créditos. Não incide sobre exportações nem sobre operações com energia elétrica e telecomunicações; na extração mineral pode incidir independentemente do destino, com alíquota máxima de 1%. Integra a base do ICMS, do ISS, do IBS e da CBS. As alíquotas são definidas em lei ordinária."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um fabricante de cigarros recolhe o IS na primeira comercialização; o atacadista e o varejista não o recolhem de novo nem tomam crédito."
+   },
+   "pitfalls": [
+    "IS é extrafiscal: não confundir com a seletividade do IPI ou do ICMS.",
+    "Não gera crédito."
+   ],
+   "summary": [
+    "Saúde e meio ambiente.",
+    "Monofásico, sem crédito."
+   ],
+   "sourceIds": [
+    "leg-lc214"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l10",
+   "topicCode": "10",
+   "covers": [
+    "10",
+    "10.1",
+    "10.3"
+   ],
+   "title": "Simples Nacional",
+   "objectives": [
+    "Classificar ME e EPP e entender o recolhimento unificado"
+   ],
+   "sections": [
+    {
+     "heading": "Quem é",
+     "body": "Microempresa: receita bruta anual de até R$ 360 mil. Empresa de pequeno porte: acima disso até R$ 4,8 milhões. Ser ME/EPP não basta: há vedações (por exemplo, sócio pessoa jurídica, débitos sem exigibilidade suspensa e certas atividades)."
+    },
+    {
+     "heading": "O que recolhe",
+     "body": "Guia única (DAS) com IRPJ, CSLL, PIS, Cofins, IPI, contribuição patronal previdenciária, ICMS e ISS, conforme o anexo. Há sublimite para ICMS e ISS. Com a reforma, IBS e CBS passam a integrar o regime, com possibilidade de recolhê-los por fora no regime regular."
+    },
+    {
+     "heading": "Cálculo",
+     "body": "A opção é anual e irretratável para o ano. A alíquota efetiva usa a receita dos 12 meses anteriores (RBT12): (RBT12 × alíquota nominal − parcela a deduzir) / RBT12, aplicada à receita do mês. Administração pelo Comitê Gestor do Simples Nacional."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "RBT12 de 500 mil, alíquota nominal 9,5% e parcela a deduzir 13.860: efetiva = (47.500 − 13.860)/500.000 = 6,73%."
+   },
+   "pitfalls": [
+    "A alíquota nominal não é a paga.",
+    "Nem tudo entra no DAS: IOF, II, IE e ITR, por exemplo, ficam fora."
+   ],
+   "summary": [
+    "ME até 360 mil; EPP até 4,8 milhões.",
+    "Alíquota efetiva pela RBT12."
+   ],
+   "sourceIds": [
+    "leg-lc123"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -202,6 +568,132 @@
    "lessonId": "leg-l3",
    "front": "Exportação na CBS?",
    "back": "Imune, com créditos mantidos."
+  },
+  {
+   "id": "leg-c10",
+   "lessonId": "leg-l4",
+   "front": "Redução zera o imposto até?",
+   "back": "R$ 5.000 mensais."
+  },
+  {
+   "id": "leg-c11",
+   "lessonId": "leg-l4",
+   "front": "Redução acaba em?",
+   "back": "R$ 7.350 mensais."
+  },
+  {
+   "id": "leg-c12",
+   "lessonId": "leg-l4",
+   "front": "Retenção sobre dividendos?",
+   "back": "10% acima de R$ 50 mil/mês pagos pela mesma empresa."
+  },
+  {
+   "id": "leg-c13",
+   "lessonId": "leg-l5",
+   "front": "Alíquota geral da CSLL?",
+   "back": "9%."
+  },
+  {
+   "id": "leg-c14",
+   "lessonId": "leg-l5",
+   "front": "Trava da base negativa?",
+   "back": "30%."
+  },
+  {
+   "id": "leg-c15",
+   "lessonId": "leg-l5",
+   "front": "Anterioridade aplicável?",
+   "back": "Nonagesimal."
+  },
+  {
+   "id": "leg-c16",
+   "lessonId": "leg-l6",
+   "front": "Alíquotas cumulativas?",
+   "back": "PIS 0,65%; Cofins 3%."
+  },
+  {
+   "id": "leg-c17",
+   "lessonId": "leg-l6",
+   "front": "Não cumulativas?",
+   "back": "PIS 1,65%; Cofins 7,6%."
+  },
+  {
+   "id": "leg-c18",
+   "lessonId": "leg-l6",
+   "front": "Quem substitui?",
+   "back": "A CBS."
+  },
+  {
+   "id": "leg-c19",
+   "lessonId": "leg-l7",
+   "front": "Cinco modalidades de industrialização?",
+   "back": "Transformação, beneficiamento, montagem, acondicionamento e renovação."
+  },
+  {
+   "id": "leg-c20",
+   "lessonId": "leg-l7",
+   "front": "Base na importação?",
+   "back": "Valor aduaneiro + II + encargos."
+  },
+  {
+   "id": "leg-c21",
+   "lessonId": "leg-l7",
+   "front": "Exportação paga IPI?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c22",
+   "lessonId": "leg-l8",
+   "front": "Data do fato gerador do ITR?",
+   "back": "1º de janeiro."
+  },
+  {
+   "id": "leg-c23",
+   "lessonId": "leg-l8",
+   "front": "Município com convênio fica com?",
+   "back": "100% do ITR."
+  },
+  {
+   "id": "leg-c24",
+   "lessonId": "leg-l8",
+   "front": "IOF respeita noventena?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c25",
+   "lessonId": "leg-l9",
+   "front": "IS é cumulativo com créditos?",
+   "back": "Não há créditos; incidência única."
+  },
+  {
+   "id": "leg-c26",
+   "lessonId": "leg-l9",
+   "front": "Incide sobre energia elétrica?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c27",
+   "lessonId": "leg-l9",
+   "front": "Início?",
+   "back": "2027."
+  },
+  {
+   "id": "leg-c28",
+   "lessonId": "leg-l10",
+   "front": "Limite da ME?",
+   "back": "R$ 360 mil."
+  },
+  {
+   "id": "leg-c29",
+   "lessonId": "leg-l10",
+   "front": "Limite da EPP?",
+   "back": "R$ 4,8 milhões."
+  },
+  {
+   "id": "leg-c30",
+   "lessonId": "leg-l10",
+   "front": "Guia única?",
+   "back": "DAS."
   }
  ],
  "questions": [
@@ -492,6 +984,654 @@
     "Não incide sobre exportações."
    ],
    "trap": "Tratá-lo como substituto geral do IPI."
+  },
+  {
+   "id": "leg-q13",
+   "lessonId": "leg-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O 13º salário está sujeito a",
+   "options": [
+    "ajuste na declaração anual junto ao salário.",
+    "isenção.",
+    "carnê-leão.",
+    "tributação mínima apenas.",
+    "tributação exclusiva na fonte."
+   ],
+   "answer": 4,
+   "explanation": "Não entra na base do ajuste.",
+   "optionNotes": [
+    "É tributado em separado.",
+    "É tributado.",
+    "Carnê-leão é para recebimentos de pessoa física ou exterior.",
+    "Não.",
+    "Correta."
+   ],
+   "trap": "Somar ao salário anual."
+  },
+  {
+   "id": "leg-q14",
+   "lessonId": "leg-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A tabela progressiva mensal do IRPF tem alíquota máxima de",
+   "options": [
+    "25%.",
+    "35%.",
+    "27,5%.",
+    "10%.",
+    "22,5%."
+   ],
+   "answer": 2,
+   "explanation": "Faixas de 7,5% a 27,5%.",
+   "optionNotes": [
+    "Não.",
+    "Não vigora.",
+    "Correta.",
+    "É o teto do imposto mínimo.",
+    "É a penúltima."
+   ],
+   "trap": "Confundir com o mínimo."
+  },
+  {
+   "id": "leg-q15",
+   "lessonId": "leg-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 2026, uma pessoa com rendimentos tributáveis mensais de R$ 6.000",
+   "options": [
+    "tem redução parcial do imposto.",
+    "é totalmente isenta.",
+    "paga sem qualquer redução.",
+    "paga o imposto mínimo de 10%.",
+    "tem tributação exclusiva."
+   ],
+   "answer": 0,
+   "explanation": "Está na faixa de transição.",
+   "optionNotes": [
+    "Correta.",
+    "Só até R$ 5.000.",
+    "A redução vai até R$ 7.350.",
+    "Só altas rendas.",
+    "Não."
+   ],
+   "trap": "Arredondar para isenção."
+  },
+  {
+   "id": "leg-q16",
+   "lessonId": "leg-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A retenção de 10% sobre dividendos pagos a pessoa física residente alcança pagamentos",
+   "options": [
+    "de qualquer valor.",
+    "acima de R$ 5 mil no mês.",
+    "somados de todas as empresas.",
+    "acima de R$ 50 mil no mês por uma mesma empresa.",
+    "acima de R$ 600 mil no mês."
+   ],
+   "answer": 3,
+   "explanation": "Por fonte e por mês.",
+   "optionNotes": [
+    "Há piso.",
+    "É o limite da redução.",
+    "A retenção é por fonte pagadora.",
+    "Correta.",
+    "600 mil é anual, do mínimo."
+   ],
+   "trap": "Trocar os três limites."
+  },
+  {
+   "id": "leg-q17",
+   "lessonId": "leg-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a tributação mínima instituída em 2025, é correto afirmar que",
+   "options": [
+    "substitui a tabela progressiva para todos.",
+    "atinge rendimentos anuais acima de R$ 600 mil e considera o imposto já pago.",
+    "incide sobre patrimônio.",
+    "tem alíquota de 27,5%.",
+    "é um empréstimo compulsório."
+   ],
+   "answer": 1,
+   "explanation": "Funciona como piso.",
+   "optionNotes": [
+    "É complementar.",
+    "Correta.",
+    "Incide sobre renda.",
+    "Vai até 10%.",
+    "É imposto sobre a renda."
+   ],
+   "trap": "Achar que é soma integral de 10%."
+  },
+  {
+   "id": "leg-q18",
+   "lessonId": "leg-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A CSLL tem como fato gerador",
+   "options": [
+    "faturar mercadorias.",
+    "industrializar produtos.",
+    "pagar salários.",
+    "possuir imóvel rural.",
+    "auferir lucro."
+   ],
+   "answer": 4,
+   "explanation": "Incide sobre o lucro.",
+   "optionNotes": [
+    "Isso é PIS/Cofins.",
+    "IPI.",
+    "Contribuição previdenciária.",
+    "ITR.",
+    "Correta."
+   ],
+   "trap": "Confundir base de contribuições."
+  },
+  {
+   "id": "leg-q19",
+   "lessonId": "leg-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei que majora a CSLL pode produzir efeitos",
+   "options": [
+    "somente no exercício seguinte, após noventa dias.",
+    "imediatamente.",
+    "noventa dias após a publicação.",
+    "apenas após cinco anos.",
+    "retroativamente ao ano."
+   ],
+   "answer": 2,
+   "explanation": "Só noventena.",
+   "optionNotes": [
+    "A anual não se aplica.",
+    "Há noventena.",
+    "Correta: art. 195, § 6º.",
+    "Não.",
+    "Vedado."
+   ],
+   "trap": "Aplicar as duas anterioridades."
+  },
+  {
+   "id": "leg-q20",
+   "lessonId": "leg-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa do lucro real tem base ajustada de 200 mil e base negativa anterior de 100 mil. A base tributável é",
+   "options": [
+    "R$ 140 mil.",
+    "R$ 100 mil.",
+    "R$ 200 mil.",
+    "R$ 170 mil.",
+    "R$ 130 mil."
+   ],
+   "answer": 0,
+   "explanation": "Limite de 60 mil.",
+   "optionNotes": [
+    "Correta: compensa 30% de 200.",
+    "Ignora a trava.",
+    "Há compensação.",
+    "30% deve ser da base ajustada.",
+    "Conta errada."
+   ],
+   "trap": "Aplicar 30% sobre o saldo negativo."
+  },
+  {
+   "id": "leg-q21",
+   "lessonId": "leg-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na apuração da CSLL pelo lucro presumido, o percentual aplicado em regra à receita de prestação de serviços em geral é",
+   "options": [
+    "8%.",
+    "12%.",
+    "9%.",
+    "32%.",
+    "1,6%."
+   ],
+   "answer": 3,
+   "explanation": "Percentual de presunção, não alíquota.",
+   "optionNotes": [
+    "É percentual do IRPJ no comércio.",
+    "CSLL no comércio e indústria.",
+    "É a alíquota.",
+    "Correta.",
+    "IRPJ sobre revenda de combustíveis."
+   ],
+   "trap": "Confundir presunção com alíquota."
+  },
+  {
+   "id": "leg-q22",
+   "lessonId": "leg-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No regime não cumulativo, a alíquota geral da Cofins é",
+   "options": [
+    "3%.",
+    "7,6%.",
+    "1,65%.",
+    "0,65%.",
+    "9%."
+   ],
+   "answer": 1,
+   "explanation": "Lei 10.833.",
+   "optionNotes": [
+    "Cumulativo.",
+    "Correta.",
+    "PIS não cumulativo.",
+    "PIS cumulativo.",
+    "CSLL."
+   ],
+   "trap": "Trocar os pares."
+  },
+  {
+   "id": "leg-q23",
+   "lessonId": "leg-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Empresa tributada pelo lucro presumido apura, em regra, PIS e Cofins pelo regime",
+   "options": [
+    "não cumulativo.",
+    "monofásico obrigatório.",
+    "do Simples.",
+    "de isenção.",
+    "cumulativo."
+   ],
+   "answer": 4,
+   "explanation": "Lei 9.718.",
+   "optionNotes": [
+    "Típico do lucro real.",
+    "Só setores específicos.",
+    "É outro regime.",
+    "Não há.",
+    "Correta."
+   ],
+   "trap": "Ligar presumido a créditos."
+  },
+  {
+   "id": "leg-q24",
+   "lessonId": "leg-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Segundo o STJ, o conceito de insumo para créditos é aferido pela",
+   "options": [
+    "incorporação física ao produto apenas.",
+    "dedutibilidade no IRPJ.",
+    "essencialidade ou relevância para a atividade.",
+    "nota fiscal de qualquer despesa.",
+    "lista do IPI exclusivamente."
+   ],
+   "answer": 2,
+   "explanation": "REsp repetitivo de 2018.",
+   "optionNotes": [
+    "Critério restritivo rejeitado.",
+    "Critério amplo rejeitado.",
+    "Correta.",
+    "Insuficiente.",
+    "Rejeitada."
+   ],
+   "trap": "Usar o conceito do IPI."
+  },
+  {
+   "id": "leg-q25",
+   "lessonId": "leg-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Receita 2.000, compras com direito a crédito 800, regime não cumulativo. A contribuição ao PIS é",
+   "options": [
+    "R$ 19,80.",
+    "R$ 33,00.",
+    "R$ 13,20.",
+    "R$ 7,80.",
+    "R$ 91,20."
+   ],
+   "answer": 0,
+   "explanation": "Débito menos crédito.",
+   "optionNotes": [
+    "Correta: 1,65% de 1.200.",
+    "Sem crédito.",
+    "Só o crédito.",
+    "Alíquota cumulativa sobre a diferença.",
+    "É a Cofins."
+   ],
+   "trap": "Esquecer o crédito."
+  },
+  {
+   "id": "leg-q26",
+   "lessonId": "leg-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A seletividade do IPI orienta-se pela",
+   "options": [
+    "capacidade do vendedor.",
+    "origem estadual.",
+    "forma jurídica da empresa.",
+    "essencialidade do produto.",
+    "quantidade de empregados."
+   ],
+   "answer": 3,
+   "explanation": "Art. 153, § 3º, I.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Confundir com progressividade."
+  },
+  {
+   "id": "leg-q27",
+   "lessonId": "leg-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É fato gerador do IPI na importação",
+   "options": [
+    "o embarque no exterior.",
+    "o desembaraço aduaneiro.",
+    "o registro da licença.",
+    "o pagamento ao exportador.",
+    "a chegada do navio."
+   ],
+   "answer": 1,
+   "explanation": "Art. 46, I, do CTN.",
+   "optionNotes": [
+    "Não.",
+    "Correta.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Usar o momento do II."
+  },
+  {
+   "id": "leg-q28",
+   "lessonId": "leg-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Montar peças para formar um produto novo caracteriza",
+   "options": [
+    "beneficiamento.",
+    "renovação.",
+    "mero comércio.",
+    "prestação de serviço não tributável pelo IPI.",
+    "montagem, modalidade de industrialização."
+   ],
+   "answer": 4,
+   "explanation": "Reunião de partes.",
+   "optionNotes": [
+    "É melhorar produto existente.",
+    "É recondicionar usado.",
+    "Há industrialização.",
+    "Não neste caso.",
+    "Correta."
+   ],
+   "trap": "Trocar as modalidades."
+  },
+  {
+   "id": "leg-q29",
+   "lessonId": "leg-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Decreto que aumenta alíquota de IPI dentro dos limites legais",
+   "options": [
+    "vale imediatamente.",
+    "só vale no exercício seguinte.",
+    "deve aguardar noventa dias para produzir efeitos.",
+    "é inconstitucional por ofender a legalidade.",
+    "precisa de lei complementar."
+   ],
+   "answer": 2,
+   "explanation": "Exceção à legalidade e à anual, não à noventena.",
+   "optionNotes": [
+    "Há noventena.",
+    "Anterioridade anual não se aplica.",
+    "Correta.",
+    "É exceção permitida.",
+    "Não."
+   ],
+   "trap": "Tratar IPI como II."
+  },
+  {
+   "id": "leg-q30",
+   "lessonId": "leg-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A base de cálculo do ITR é o",
+   "options": [
+    "valor da terra nua tributável.",
+    "valor venal com benfeitorias.",
+    "faturamento da fazenda.",
+    "valor do aluguel.",
+    "lucro rural."
+   ],
+   "answer": 0,
+   "explanation": "Terra nua.",
+   "optionNotes": [
+    "Correta.",
+    "Excluídas.",
+    "Não.",
+    "Não.",
+    "É do IR."
+   ],
+   "trap": "Somar construções."
+  },
+  {
+   "id": "leg-q31",
+   "lessonId": "leg-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A alíquota do ITR",
+   "options": [
+    "é única.",
+    "cresce com a utilização.",
+    "depende da renda do dono.",
+    "cresce com a área e cai com o grau de utilização.",
+    "é fixada por cada Município."
+   ],
+   "answer": 3,
+   "explanation": "Extrafiscalidade.",
+   "optionNotes": [
+    "É progressiva.",
+    "Contrário do objetivo.",
+    "Não.",
+    "Correta.",
+    "É federal."
+   ],
+   "trap": "Inverter o grau de utilização."
+  },
+  {
+   "id": "leg-q32",
+   "lessonId": "leg-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O aumento de alíquota do IOF por decreto",
+   "options": [
+    "exige noventena.",
+    "pode ter efeito imediato.",
+    "só vale no ano seguinte.",
+    "exige lei complementar.",
+    "é vedado."
+   ],
+   "answer": 1,
+   "explanation": "Instrumento de política monetária e cambial.",
+   "optionNotes": [
+    "Exceção.",
+    "Correta: art. 150, § 1º.",
+    "Exceção.",
+    "Não.",
+    "Permitido nos limites legais."
+   ],
+   "trap": "Aplicar a regra do IPI."
+  },
+  {
+   "id": "leg-q33",
+   "lessonId": "leg-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Município que opta por fiscalizar e cobrar o ITR, na forma da lei,",
+   "options": [
+    "passa a ter competência para instituí-lo.",
+    "recebe 25%.",
+    "pode reduzir o imposto.",
+    "continua com 50%.",
+    "recebe a totalidade do produto arrecadado."
+   ],
+   "answer": 4,
+   "explanation": "Delegação de capacidade, não de competência.",
+   "optionNotes": [
+    "Só capacidade ativa.",
+    "Não.",
+    "Vedada renúncia ou redução.",
+    "Sem convênio.",
+    "Correta: art. 158, II."
+   ],
+   "trap": "Achar que vira imposto municipal."
+  },
+  {
+   "id": "leg-q34",
+   "lessonId": "leg-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O Imposto Seletivo recai sobre bens e serviços",
+   "options": [
+    "essenciais.",
+    "exportados.",
+    "prejudiciais à saúde ou ao meio ambiente.",
+    "de luxo, apenas.",
+    "de qualquer natureza."
+   ],
+   "answer": 2,
+   "explanation": "Art. 153, VIII.",
+   "optionNotes": [
+    "O oposto.",
+    "Imunes.",
+    "Correta.",
+    "Critério não é o luxo.",
+    "Isso é IBS/CBS."
+   ],
+   "trap": "Critério do luxo."
+  },
+  {
+   "id": "leg-q35",
+   "lessonId": "leg-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a incidência do IS, é correto afirmar que ela é",
+   "options": [
+    "monofásica e sem aproveitamento de créditos.",
+    "plurifásica com créditos.",
+    "apenas no varejo.",
+    "anual sobre o lucro.",
+    "facultativa por Estado."
+   ],
+   "answer": 0,
+   "explanation": "Uma única vez.",
+   "optionNotes": [
+    "Correta.",
+    "É o IBS/CBS.",
+    "Em geral no início da cadeia.",
+    "Não.",
+    "É federal."
+   ],
+   "trap": "Aplicar não cumulatividade."
+  },
+  {
+   "id": "leg-q36",
+   "lessonId": "leg-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O valor do IS, em relação à base do IBS e da CBS,",
+   "options": [
+    "é excluído.",
+    "é compensado como crédito.",
+    "reduz a alíquota.",
+    "a integra.",
+    "só integra na importação."
+   ],
+   "answer": 3,
+   "explanation": "Base 'por fora' dos novos tributos, mas inclui o IS.",
+   "optionNotes": [
+    "Integra.",
+    "Não há.",
+    "Não.",
+    "Correta.",
+    "Regra geral."
+   ],
+   "trap": "Imaginar exclusão."
+  },
+  {
+   "id": "leg-q37",
+   "lessonId": "leg-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O limite anual de receita bruta para empresa de pequeno porte é",
+   "options": [
+    "R$ 360 mil.",
+    "R$ 4,8 milhões.",
+    "R$ 81 mil.",
+    "R$ 78 milhões.",
+    "R$ 2,4 milhões."
+   ],
+   "answer": 1,
+   "explanation": "LC 123, art. 3º.",
+   "optionNotes": [
+    "ME.",
+    "Correta.",
+    "Referência do MEI.",
+    "Limite do lucro presumido.",
+    "Limite antigo."
+   ],
+   "trap": "Confundir com presumido."
+  },
+  {
+   "id": "leg-q38",
+   "lessonId": "leg-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não está incluído no recolhimento unificado do Simples o",
+   "options": [
+    "IRPJ.",
+    "CSLL.",
+    "ISS.",
+    "Cofins.",
+    "imposto de importação."
+   ],
+   "answer": 4,
+   "explanation": "Art. 13, § 1º.",
+   "optionNotes": [
+    "Incluído.",
+    "Incluída.",
+    "Incluído.",
+    "Incluída.",
+    "Correta."
+   ],
+   "trap": "Achar que o DAS cobre tudo."
+  },
+  {
+   "id": "leg-q39",
+   "lessonId": "leg-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A alíquota efetiva do Simples é determinada",
+   "options": [
+    "pela receita do mês vezes a alíquota nominal.",
+    "pelo lucro contábil.",
+    "pela receita bruta acumulada nos 12 meses anteriores, com parcela a deduzir.",
+    "por valor fixo mensal.",
+    "pelo número de empregados."
+   ],
+   "answer": 2,
+   "explanation": "Progressividade suave.",
+   "optionNotes": [
+    "Falta a fórmula.",
+    "Não.",
+    "Correta.",
+    "É o MEI.",
+    "Não."
+   ],
+   "trap": "Aplicar a nominal."
   }
  ]
 }
