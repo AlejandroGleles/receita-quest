@@ -1,0 +1,497 @@
+{
+ "subjectId": "leg",
+ "sources": [
+  {
+   "id": "leg-cf",
+   "title": "Constituição Federal de 1988",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-ctn",
+   "title": "Lei nº 5.172/1966 (CTN)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l9430",
+   "title": "Lei nº 9.430/1996",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-lc214",
+   "title": "Lei Complementar nº 214/2025",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-lc123",
+   "title": "Lei Complementar nº 123/2006",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "leg-l1",
+   "topicCode": "1.2",
+   "title": "Imposto de Renda: o conceito de renda",
+   "objectives": [
+    "Aplicar o art. 43 do CTN",
+    "Conhecer generalidade, universalidade e progressividade"
+   ],
+   "sections": [
+    {
+     "heading": "O que é renda",
+     "body": "O IR incide sobre a aquisição da disponibilidade econômica ou jurídica de renda (produto do capital, do trabalho ou de ambos) ou de proventos de qualquer natureza (outros acréscimos patrimoniais). Sem acréscimo patrimonial, em regra não há renda: a indenização que apenas recompõe um dano não enriquece."
+    },
+    {
+     "heading": "Disponibilidade",
+     "body": "Econômica: o efetivo acesso ao dinheiro ou bem. Jurídica: o direito adquirido a recebê-lo. A denominação da receita ou sua origem não alteram a incidência."
+    },
+    {
+     "heading": "Critérios constitucionais",
+     "body": "Generalidade (todas as pessoas), universalidade (todas as rendas) e progressividade (alíquotas maiores para bases maiores), no art. 153, § 2º, I. A competência é da União. Pessoa física tem retenções e carnê-leão ao longo do ano e ajuste anual."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um carro é destruído e a seguradora paga exatamente o valor do bem: recomposição, sem acréscimo. Se alguém recebe aluguel, há renda do capital."
+   },
+   "pitfalls": [
+    "Rendimento ilícito também é tributável.",
+    "Nome da verba não decide."
+   ],
+   "summary": [
+    "Fato gerador: disponibilidade de renda ou proventos.",
+    "Generalidade, universalidade, progressividade."
+   ],
+   "sourceIds": [
+    "leg-ctn",
+    "leg-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l2",
+   "topicCode": "1.4.5",
+   "title": "IRPJ: lucro real, presumido e arbitrado",
+   "objectives": [
+    "Comparar os regimes de apuração"
+   ],
+   "sections": [
+    {
+     "heading": "Três caminhos",
+     "body": "- Lucro real: parte do lucro contábil e faz adições, exclusões e compensações previstas em lei (registradas no Lalur). É obrigatório em casos como receita total acima de R$ 78 milhões no ano anterior e instituições financeiras.\n- Lucro presumido: aplica percentuais de presunção sobre a receita bruta, para quem está dentro do limite e não é obrigado ao real. Regra geral de 8% para comércio e indústria e 32% para serviços em geral.\n- Lucro arbitrado: usado quando a escrituração não existe, é imprestável ou não é apresentada."
+    },
+    {
+     "heading": "Alíquotas e ajustes",
+     "body": "O IRPJ tem alíquota de 15%, com adicional de 10% sobre o que exceder R$ 20 mil por mês do período. No lucro real, adição aumenta a base (despesa indedutível, como multa punitiva) e exclusão reduz (receita não tributável). Prejuízos fiscais podem ser compensados, em regra, até 30% do lucro líquido ajustado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lucro contábil 100, multa punitiva indedutível 10, dividendos recebidos não tributáveis 20: lucro real = 100 + 10 − 20 = 90."
+   },
+   "pitfalls": [
+    "Presunção é sobre a receita, não sobre o lucro.",
+    "Percentuais têm exceções por atividade e mudanças recentes: confira a lei vigente."
+   ],
+   "summary": [
+    "Real: contábil ajustado.",
+    "Presumido: percentual sobre receita.",
+    "Arbitrado: falha da escrituração."
+   ],
+   "sourceIds": [
+    "leg-l9430"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l3",
+   "topicCode": "8",
+   "title": "CBS e a reforma tributária do consumo",
+   "objectives": [
+    "Situar CBS, IBS e Imposto Seletivo",
+    "Entender a não cumulatividade"
+   ],
+   "sections": [
+    {
+     "heading": "O novo desenho",
+     "body": "A EC 132/2023 reorganizou os tributos sobre consumo. A CBS é federal e substituirá PIS e Cofins; o IBS é partilhado entre estados e municípios e substituirá ICMS e ISS; o Imposto Seletivo recai sobre bens e serviços prejudiciais à saúde ou ao meio ambiente. A LC 214/2025 regulamenta. Há transição gradual, iniciada em 2026."
+    },
+    {
+     "heading": "Como funciona a CBS",
+     "body": "Incide sobre operações com bens e serviços, em regra onerosas, com base ampla, cobrada no destino. É não cumulativa: o contribuinte credita-se do tributo cobrado nas aquisições, com exceções, como bens de uso ou consumo pessoal. A alíquota não integra a própria base (cálculo por fora). Exportações são imunes, com manutenção dos créditos, e importações são tributadas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma indústria compra insumos com 100 de CBS destacada e vende com 250 de CBS. Recolhe, em essência, 150: o tributo recai sobre o valor agregado."
+   },
+   "pitfalls": [
+    "Há calendário de transição: confira o ano.",
+    "Imposto Seletivo tem função extrafiscal."
+   ],
+   "summary": [
+    "CBS federal; IBS subnacional; IS seletivo.",
+    "Não cumulatividade ampla; destino."
+   ],
+   "sourceIds": [
+    "leg-lc214",
+    "leg-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "leg-c1",
+   "lessonId": "leg-l1",
+   "front": "Artigo do CTN sobre o fato gerador do IR?",
+   "back": "Art. 43."
+  },
+  {
+   "id": "leg-c2",
+   "lessonId": "leg-l1",
+   "front": "Critérios do art. 153, § 2º, I?",
+   "back": "Generalidade, universalidade, progressividade."
+  },
+  {
+   "id": "leg-c3",
+   "lessonId": "leg-l1",
+   "front": "Indenização por dano emergente?",
+   "back": "Em regra não é renda."
+  },
+  {
+   "id": "leg-c4",
+   "lessonId": "leg-l2",
+   "front": "Adição no lucro real?",
+   "back": "Aumenta a base, como despesa indedutível."
+  },
+  {
+   "id": "leg-c5",
+   "lessonId": "leg-l2",
+   "front": "Alíquota do IRPJ?",
+   "back": "15% + adicional de 10% sobre o excedente."
+  },
+  {
+   "id": "leg-c6",
+   "lessonId": "leg-l2",
+   "front": "Quando arbitrar?",
+   "back": "Escrituração ausente ou imprestável."
+  },
+  {
+   "id": "leg-c7",
+   "lessonId": "leg-l3",
+   "front": "CBS substitui?",
+   "back": "PIS e Cofins."
+  },
+  {
+   "id": "leg-c8",
+   "lessonId": "leg-l3",
+   "front": "IBS substitui?",
+   "back": "ICMS e ISS."
+  },
+  {
+   "id": "leg-c9",
+   "lessonId": "leg-l3",
+   "front": "Exportação na CBS?",
+   "back": "Imune, com créditos mantidos."
+  }
+ ],
+ "questions": [
+  {
+   "id": "leg-q1",
+   "lessonId": "leg-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O fato gerador do imposto de renda é a",
+   "options": [
+    "posse de patrimônio elevado.",
+    "movimentação bancária em si.",
+    "emissão de nota fiscal.",
+    "aquisição de disponibilidade econômica ou jurídica de renda ou proventos.",
+    "circulação de mercadoria."
+   ],
+   "answer": 3,
+   "explanation": "É preciso acréscimo disponível.",
+   "optionNotes": [
+    "Patrimônio não é renda.",
+    "Não é o fato gerador.",
+    "É obrigação acessória.",
+    "Correta: art. 43.",
+    "Típico de outros tributos."
+   ],
+   "trap": "Confundir patrimônio com renda."
+  },
+  {
+   "id": "leg-q2",
+   "lessonId": "leg-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A regra de que todas as rendas, de qualquer espécie, sejam alcançadas corresponde ao critério da",
+   "options": [
+    "generalidade.",
+    "universalidade.",
+    "progressividade.",
+    "seletividade.",
+    "anterioridade."
+   ],
+   "answer": 1,
+   "explanation": "Universalidade: rendas; generalidade: pessoas.",
+   "optionNotes": [
+    "Refere-se às pessoas.",
+    "Correta.",
+    "Alíquotas crescentes.",
+    "IPI e ICMS.",
+    "Vigência."
+   ],
+   "trap": "Trocar os dois."
+  },
+  {
+   "id": "leg-q3",
+   "lessonId": "leg-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Indenização que apenas repõe o valor de um bem destruído, em regra,",
+   "options": [
+    "é tributada por ser entrada de dinheiro.",
+    "é tributada como rendimento do trabalho.",
+    "é sempre isenta apenas por lei municipal.",
+    "é tributada pelo dobro.",
+    "não sofre IR por falta de acréscimo patrimonial."
+   ],
+   "answer": 4,
+   "explanation": "Recompõe, não enriquece.",
+   "optionNotes": [
+    "Entrada não é renda.",
+    "Não há trabalho.",
+    "IR é federal.",
+    "Sem base.",
+    "Correta."
+   ],
+   "trap": "Todo recebimento não é renda."
+  },
+  {
+   "id": "leg-q4",
+   "lessonId": "leg-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre rendimentos obtidos de atividade ilícita, é correto que",
+   "options": [
+    "não podem, pois o Estado não tributa o ilícito.",
+    "só após condenação penal definitiva.",
+    "podem ser tributados, pois o fato gerador independe da licitude.",
+    "são tributados como multa.",
+    "são imunes."
+   ],
+   "answer": 2,
+   "explanation": "Non olet.",
+   "optionNotes": [
+    "A origem é irrelevante.",
+    "Não se exige.",
+    "Correta: art. 118 do CTN.",
+    "Tributo não é sanção.",
+    "Não há imunidade."
+   ],
+   "trap": "Misturar tributo com punição."
+  },
+  {
+   "id": "leg-q5",
+   "lessonId": "leg-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma despesa registrada na contabilidade, mas indedutível, no lucro real é",
+   "options": [
+    "adicionada ao lucro líquido.",
+    "excluída do lucro líquido.",
+    "ignorada.",
+    "lançada no passivo.",
+    "tratada como receita isenta."
+   ],
+   "answer": 0,
+   "explanation": "Desfaz o efeito redutor.",
+   "optionNotes": [
+    "Correta.",
+    "Reduziria a base.",
+    "Precisa ser ajustada.",
+    "Não é o ajuste.",
+    "Sem relação."
+   ],
+   "trap": "Trocar adição com exclusão."
+  },
+  {
+   "id": "leg-q6",
+   "lessonId": "leg-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lucro líquido de 500, adições de 80 e exclusões de 130, sem prejuízos anteriores. O lucro real é",
+   "options": [
+    "550.",
+    "710.",
+    "290.",
+    "450.",
+    "500."
+   ],
+   "answer": 3,
+   "explanation": "LL + adições − exclusões.",
+   "optionNotes": [
+    "Inverteu os sinais.",
+    "Somou tudo.",
+    "Subtraiu tudo.",
+    "Correta: 500+80−130.",
+    "Ignorou ajustes."
+   ],
+   "trap": "Sinais."
+  },
+  {
+   "id": "leg-q7",
+   "lessonId": "leg-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa não mantém escrituração que permita apurar o lucro. O regime cabível de ofício é o",
+   "options": [
+    "presumido por escolha do fiscal.",
+    "arbitrado.",
+    "real estimado sem base.",
+    "Simples Nacional.",
+    "de isenção."
+   ],
+   "answer": 1,
+   "explanation": "Falha da escrituração autoriza arbitrar.",
+   "optionNotes": [
+    "Presumido é opção do contribuinte.",
+    "Correta.",
+    "Exige escrituração.",
+    "Não é consequência.",
+    "Sem cabimento."
+   ],
+   "trap": "Confundir com presumido."
+  },
+  {
+   "id": "leg-q8",
+   "lessonId": "leg-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No lucro presumido, a base do IRPJ de uma empresa de comércio é obtida, em regra, aplicando-se",
+   "options": [
+    "a alíquota de 15% diretamente sobre o ativo.",
+    "o percentual sobre o lucro contábil.",
+    "adições e exclusões ao lucro líquido.",
+    "o valor das despesas.",
+    "percentual de presunção sobre a receita bruta, com acréscimos legais."
+   ],
+   "answer": 4,
+   "explanation": "Receita × percentual + outros ganhos.",
+   "optionNotes": [
+    "Ativo não é base.",
+    "Parte da receita.",
+    "Isso é lucro real.",
+    "Sem base.",
+    "Correta."
+   ],
+   "trap": "Misturar regimes."
+  },
+  {
+   "id": "leg-q9",
+   "lessonId": "leg-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A CBS substituirá principalmente",
+   "options": [
+    "ICMS e ISS.",
+    "IRPJ e CSLL.",
+    "PIS e Cofins.",
+    "II e IE.",
+    "ITR e IPTU."
+   ],
+   "answer": 2,
+   "explanation": "Tributo federal sobre consumo.",
+   "optionNotes": [
+    "Esses cedem ao IBS.",
+    "Tributos sobre renda.",
+    "Correta.",
+    "Comércio exterior continua.",
+    "Patrimônio."
+   ],
+   "trap": "Trocar CBS com IBS."
+  },
+  {
+   "id": "leg-q10",
+   "lessonId": "leg-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa paga 40 de CBS nas aquisições creditáveis e apura 100 nas vendas. O valor a recolher, desconsiderados outros ajustes, é",
+   "options": [
+    "60.",
+    "100.",
+    "140.",
+    "40.",
+    "zero."
+   ],
+   "answer": 0,
+   "explanation": "Não cumulatividade.",
+   "optionNotes": [
+    "Correta: débito menos crédito.",
+    "Ignorou créditos.",
+    "Somou.",
+    "É o crédito.",
+    "Há saldo devedor."
+   ],
+   "trap": "Tratar como cumulativo."
+  },
+  {
+   "id": "leg-q11",
+   "lessonId": "leg-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre exportações na CBS, é correto que",
+   "options": [
+    "são tributadas em dobro.",
+    "são imunes, com anulação dos créditos.",
+    "pagam só Imposto de Importação.",
+    "são imunes, assegurada a manutenção dos créditos.",
+    "são tributadas na origem."
+   ],
+   "answer": 3,
+   "explanation": "Não se exporta tributo.",
+   "optionNotes": [
+    "Sem base.",
+    "Os créditos são mantidos.",
+    "É exportação.",
+    "Correta.",
+    "Princípio do destino desonera."
+   ],
+   "trap": "Confundir imunidade com perda de crédito."
+  },
+  {
+   "id": "leg-q12",
+   "lessonId": "leg-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O Imposto Seletivo caracteriza-se por",
+   "options": [
+    "substituir o imposto de renda.",
+    "incidir sobre bens e serviços prejudiciais à saúde ou ao meio ambiente.",
+    "ser municipal.",
+    "incidir sobre todas as operações com alíquota única.",
+    "alcançar as exportações como regra."
+   ],
+   "answer": 1,
+   "explanation": "Função extrafiscal.",
+   "optionNotes": [
+    "Sem relação.",
+    "Correta: art. 153, VIII.",
+    "É federal.",
+    "É seletivo.",
+    "Não incide sobre exportações."
+   ],
+   "trap": "Tratá-lo como substituto geral do IPI."
+  }
+ ]
+}

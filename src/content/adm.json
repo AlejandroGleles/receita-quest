@@ -1,0 +1,471 @@
+{
+ "subjectId": "adm",
+ "sources": [
+  {
+   "id": "adm-gov",
+   "title": "Decreto nº 9.203/2017 (política de governança)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "adm-l1",
+   "topicCode": "1.1.1",
+   "title": "Teorias da administração",
+   "objectives": [
+    "Associar cada abordagem à sua ideia central"
+   ],
+   "sections": [
+    {
+     "heading": "A linha do tempo",
+     "body": "- Clássica: Taylor (tarefas, método, eficiência no chão de fábrica) e Fayol (estrutura e funções do administrador).\n- Burocrática (Weber): regras formais, hierarquia, impessoalidade, mérito técnico.\n- Relações humanas (Mayo, Hawthorne): grupos informais e fatores sociais afetam a produtividade.\n- Sistêmica: a organização é um sistema aberto que troca com o ambiente (entradas, processamento, saídas, feedback).\n- Contingencial: não há um único melhor modo; depende do ambiente e da tecnologia."
+    },
+    {
+     "heading": "Disfunções da burocracia",
+     "body": "Quando o meio vira fim: apego excessivo a regras, resistência à mudança, formalismo e lentidão."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um órgão descobre que o melhor desenho de equipe varia conforme a complexidade da fiscalização. Essa conclusão 'depende da situação' é contingencial."
+   },
+   "pitfalls": [
+    "Burocracia em Weber não é sinônimo de lentidão.",
+    "Taylor foca a tarefa; Fayol, a estrutura."
+   ],
+   "summary": [
+    "Clássica: eficiência.",
+    "Humanas: pessoas.",
+    "Contingência: depende."
+   ],
+   "sourceIds": [
+    "adm-gov"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l2",
+   "topicCode": "1.1.2",
+   "title": "Funções administrativas e planejamento",
+   "objectives": [
+    "Usar o ciclo planejar, organizar, dirigir, controlar",
+    "Distinguir os níveis de planejamento"
+   ],
+   "sections": [
+    {
+     "heading": "O ciclo",
+     "body": "Planejar define objetivos e caminhos. Organizar distribui tarefas, recursos e autoridade. Dirigir conduz pessoas, com liderança e comunicação. Controlar compara o realizado com o esperado e corrige."
+    },
+    {
+     "heading": "Níveis",
+     "body": "Estratégico: longo prazo, organização inteira, alta direção. Tático: médio prazo, áreas. Operacional: curto prazo, atividades e rotinas."
+    },
+    {
+     "heading": "Indicadores",
+     "body": "Eficiência é fazer com bom uso de recursos. Eficácia é atingir a meta. Efetividade é gerar o impacto pretendido na sociedade. Uma meta boa é específica, mensurável, atingível, relevante e com prazo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um plano reduz o tempo médio de despacho. Emitir pareceres mais rápido com a mesma equipe é eficiência; atingir a meta é eficácia; o comércio ficar mais competitivo é efetividade."
+   },
+   "pitfalls": [
+    "Trocar eficiência por eficácia.",
+    "Controle não é só punir: é realimentar o plano."
+   ],
+   "summary": [
+    "PODC.",
+    "Estratégico, tático, operacional."
+   ],
+   "sourceIds": [
+    "adm-gov"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l3",
+   "topicCode": "2.1.1",
+   "title": "Modelos de administração pública e governança",
+   "objectives": [
+    "Comparar patrimonial, burocrático e gerencial",
+    "Explicar governança"
+   ],
+   "sections": [
+    {
+     "heading": "Três modelos",
+     "body": "Patrimonialista: o patrimônio público se confunde com o do governante; há nepotismo. Burocrático: reage a isso com regras, mérito e controle de processos. Gerencial: a partir da reforma dos anos 1990 (PDRAE, 1995), enfatiza resultados, qualidade e o cidadão como foco, sem abandonar mérito e legalidade. Os modelos convivem."
+    },
+    {
+     "heading": "Governança x gestão",
+     "body": "Governança avalia, direciona e monitora a gestão, por mecanismos de liderança, estratégia e controle. A gestão planeja, executa e controla as atividades. Accountability é o dever de prestar contas e responder pelos atos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "O conselho define prioridades e acompanha indicadores: governança. A coordenação executa o projeto e administra a equipe: gestão."
+   },
+   "pitfalls": [
+    "O gerencial não elimina controles.",
+    "Burocracia surgiu contra o patrimonialismo."
+   ],
+   "summary": [
+    "Patrimonial → burocrático → gerencial.",
+    "Governança: avaliar, direcionar, monitorar."
+   ],
+   "sourceIds": [
+    "adm-gov"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "adm-c1",
+   "lessonId": "adm-l1",
+   "front": "Autor da burocracia?",
+   "back": "Max Weber."
+  },
+  {
+   "id": "adm-c2",
+   "lessonId": "adm-l1",
+   "front": "Experiência de Hawthorne pertence a?",
+   "back": "Relações humanas."
+  },
+  {
+   "id": "adm-c3",
+   "lessonId": "adm-l1",
+   "front": "Ideia contingencial?",
+   "back": "Não há um único melhor modo."
+  },
+  {
+   "id": "adm-c4",
+   "lessonId": "adm-l2",
+   "front": "PODC?",
+   "back": "Planejar, organizar, dirigir, controlar."
+  },
+  {
+   "id": "adm-c5",
+   "lessonId": "adm-l2",
+   "front": "Efetividade?",
+   "back": "Impacto na realidade."
+  },
+  {
+   "id": "adm-c6",
+   "lessonId": "adm-l2",
+   "front": "Nível da escala semanal?",
+   "back": "Operacional."
+  },
+  {
+   "id": "adm-c7",
+   "lessonId": "adm-l3",
+   "front": "Funções da governança?",
+   "back": "Avaliar, direcionar, monitorar."
+  },
+  {
+   "id": "adm-c8",
+   "lessonId": "adm-l3",
+   "front": "Mecanismos?",
+   "back": "Liderança, estratégia, controle."
+  },
+  {
+   "id": "adm-c9",
+   "lessonId": "adm-l3",
+   "front": "Accountability?",
+   "back": "Prestar contas e responder."
+  }
+ ],
+ "questions": [
+  {
+   "id": "adm-q1",
+   "lessonId": "adm-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A valorização de regras formais, hierarquia e impessoalidade caracteriza a abordagem",
+   "options": [
+    "das relações humanas.",
+    "contingencial.",
+    "sistêmica.",
+    "burocrática.",
+    "da administração científica."
+   ],
+   "answer": 3,
+   "explanation": "Modelo de Weber.",
+   "optionNotes": [
+    "Foca grupos e motivação.",
+    "Depende do contexto.",
+    "Foca interação com ambiente.",
+    "Correta.",
+    "Foca a tarefa."
+   ],
+   "trap": "Confundir com clássica."
+  },
+  {
+   "id": "adm-q2",
+   "lessonId": "adm-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um gestor percebe que grupos informais influenciam mais o ritmo de trabalho que o manual. Essa constatação é central na abordagem",
+   "options": [
+    "burocrática.",
+    "das relações humanas.",
+    "clássica de Fayol.",
+    "patrimonialista.",
+    "da administração científica."
+   ],
+   "answer": 1,
+   "explanation": "Experiência de Hawthorne.",
+   "optionNotes": [
+    "Ignora o informal.",
+    "Correta.",
+    "Estrutura formal.",
+    "Não é teoria desse tipo.",
+    "Método e tempo."
+   ],
+   "trap": "Atribuir a Taylor."
+  },
+  {
+   "id": "adm-q3",
+   "lessonId": "adm-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ver a organização como conjunto de partes interdependentes que recebe insumos do ambiente e devolve resultados, com retroalimentação, é próprio da abordagem",
+   "options": [
+    "burocrática.",
+    "científica.",
+    "das relações humanas.",
+    "patrimonial.",
+    "sistêmica."
+   ],
+   "answer": 4,
+   "explanation": "Sistema aberto.",
+   "optionNotes": [
+    "Foco interno e formal.",
+    "Tarefa.",
+    "Pessoas e grupos.",
+    "Modelo de Estado.",
+    "Correta."
+   ],
+   "trap": "Trocar com contingencial."
+  },
+  {
+   "id": "adm-q4",
+   "lessonId": "adm-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Quando servidores passam a cumprir o procedimento mesmo que ele impeça o resultado que deveria garantir, há",
+   "options": [
+    "gerencialismo.",
+    "enriquecimento de cargo.",
+    "disfunção burocrática de troca de fins por meios.",
+    "sinergia sistêmica.",
+    "liderança transformacional."
+   ],
+   "answer": 2,
+   "explanation": "A regra virou o objetivo.",
+   "optionNotes": [
+    "Foca resultados.",
+    "Amplia responsabilidade.",
+    "Correta.",
+    "É ganho de integração.",
+    "Sem relação."
+   ],
+   "trap": "Culpar a existência de regras em si."
+  },
+  {
+   "id": "adm-q5",
+   "lessonId": "adm-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Comparar resultados alcançados com metas e corrigir desvios é a função de",
+   "options": [
+    "controle.",
+    "planejamento.",
+    "organização.",
+    "direção.",
+    "coordenação de compras."
+   ],
+   "answer": 0,
+   "explanation": "Controle fecha o ciclo.",
+   "optionNotes": [
+    "Correta.",
+    "Define metas.",
+    "Distribui recursos.",
+    "Conduz pessoas.",
+    "Não é função do ciclo."
+   ],
+   "trap": "Confundir com direção."
+  },
+  {
+   "id": "adm-q6",
+   "lessonId": "adm-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A definição da escala de plantão da próxima semana é planejamento",
+   "options": [
+    "estratégico.",
+    "tático.",
+    "institucional.",
+    "operacional.",
+    "contingencial de longo prazo."
+   ],
+   "answer": 3,
+   "explanation": "Curto prazo e rotina.",
+   "optionNotes": [
+    "Longo prazo.",
+    "Área, médio prazo.",
+    "Equivale ao estratégico.",
+    "Correta.",
+    "Não é o caso."
+   ],
+   "trap": "Todo plano não é estratégico."
+  },
+  {
+   "id": "adm-q7",
+   "lessonId": "adm-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um programa cumpriu a meta de atendimentos gastando o dobro do previsto. Foi",
+   "options": [
+    "eficiente, mas ineficaz.",
+    "eficaz, mas pouco eficiente.",
+    "eficiente e eficaz.",
+    "ineficaz e ineficiente.",
+    "necessariamente efetivo."
+   ],
+   "answer": 1,
+   "explanation": "Meta sim; recursos não.",
+   "optionNotes": [
+    "Invertido.",
+    "Correta.",
+    "Houve desperdício.",
+    "A meta foi cumprida.",
+    "Nada se sabe do impacto."
+   ],
+   "trap": "Trocar os conceitos."
+  },
+  {
+   "id": "adm-q8",
+   "lessonId": "adm-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Mede efetividade o indicador que apura",
+   "options": [
+    "o custo por auditoria.",
+    "o número de auditorias concluídas ante a meta.",
+    "as horas trabalhadas.",
+    "a quantidade de sistemas adquiridos.",
+    "a queda da sonegação decorrente de uma ação fiscal."
+   ],
+   "answer": 4,
+   "explanation": "Efetividade olha o efeito na sociedade.",
+   "optionNotes": [
+    "Eficiência.",
+    "Eficácia.",
+    "Insumo.",
+    "Insumo.",
+    "Correta: impacto."
+   ],
+   "trap": "Contar atividades não mede impacto."
+  },
+  {
+   "id": "adm-q9",
+   "lessonId": "adm-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A confusão entre o público e o privado, com cargos distribuídos a parentes, é típica do modelo",
+   "options": [
+    "burocrático.",
+    "gerencial.",
+    "patrimonialista.",
+    "sistêmico.",
+    "matricial."
+   ],
+   "answer": 2,
+   "explanation": "Patrimônio do governante.",
+   "optionNotes": [
+    "Combate isso.",
+    "Foca resultados.",
+    "Correta.",
+    "Não é modelo de Estado.",
+    "É estrutura organizacional."
+   ],
+   "trap": "Chamar de burocracia."
+  },
+  {
+   "id": "adm-q10",
+   "lessonId": "adm-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O modelo gerencial caracteriza-se por",
+   "options": [
+    "foco em resultados e no cidadão.",
+    "abandono da legalidade.",
+    "controle exclusivo de procedimentos.",
+    "fim do concurso público.",
+    "personalismo na escolha de servidores."
+   ],
+   "answer": 0,
+   "explanation": "Flexibiliza meios e cobra resultados.",
+   "optionNotes": [
+    "Correta.",
+    "Permanece.",
+    "Traço burocrático.",
+    "Mérito segue.",
+    "Patrimonialismo."
+   ],
+   "trap": "Achar que gerencial é privatizar tudo."
+  },
+  {
+   "id": "adm-q11",
+   "lessonId": "adm-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Constitui função de governança, e não de gestão,",
+   "options": [
+    "executar o plano de trabalho.",
+    "lançar despesas no sistema.",
+    "atender contribuintes.",
+    "direcionar e monitorar a atuação dos gestores.",
+    "montar a escala da equipe."
+   ],
+   "answer": 3,
+   "explanation": "Governança avalia, direciona e monitora.",
+   "optionNotes": [
+    "Gestão.",
+    "Operação.",
+    "Operação.",
+    "Correta.",
+    "Gestão."
+   ],
+   "trap": "Usar os termos como sinônimos."
+  },
+  {
+   "id": "adm-q12",
+   "lessonId": "adm-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a evolução dos modelos de administração pública, é correto afirmar que",
+   "options": [
+    "cada modelo extinguiu totalmente o anterior.",
+    "traços patrimonialistas, burocráticos e gerenciais podem coexistir.",
+    "o burocrático surgiu depois do gerencial.",
+    "o gerencial dispensa prestação de contas.",
+    "o patrimonialismo se baseia no mérito."
+   ],
+   "answer": 1,
+   "explanation": "A história é cumulativa.",
+   "optionNotes": [
+    "Não há ruptura total.",
+    "Correta.",
+    "Ordem inversa.",
+    "Ao contrário.",
+    "Baseia-se no favor."
+   ],
+   "trap": "Visão de etapas estanques."
+  }
+ ]
+}

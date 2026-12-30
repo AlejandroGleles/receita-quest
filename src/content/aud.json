@@ -1,0 +1,479 @@
+{
+ "subjectId": "aud",
+ "sources": [
+  {
+   "id": "aud-cfc",
+   "title": "CFC — Normas Brasileiras de Contabilidade (NBC TA)",
+   "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/",
+   "type": "norma"
+  },
+  {
+   "id": "aud-lc105",
+   "title": "Lei Complementar nº 105/2001",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "aud-l1",
+   "topicCode": "1.4",
+   "title": "Testes, asseguração e risco",
+   "objectives": [
+    "Entender o objetivo da auditoria",
+    "Distinguir testes de controle e substantivos"
+   ],
+   "sections": [
+    {
+     "heading": "Objetivo",
+     "body": "A auditoria independente aumenta a confiança nas demonstrações. O auditor obtém segurança razoável, não absoluta, de que estão livres de distorção relevante, por erro ou fraude. A responsabilidade por elaborá-las é da administração."
+    },
+    {
+     "heading": "Risco",
+     "body": "Risco de auditoria é opinar de forma inadequada quando há distorção relevante. Combina o risco de distorção relevante (inerente e de controle), que é da entidade, com o risco de detecção, que o auditor controla com seus procedimentos. Quanto maior o risco de distorção, menor o risco de detecção aceitável e mais evidência."
+    },
+    {
+     "heading": "Dois tipos de teste",
+     "body": "Testes de controle (observância): os controles internos funcionaram? Testes substantivos: os saldos e transações estão corretos? Incluem testes de detalhes e procedimentos analíticos. Para superavaliação, parte-se do registro para o documento; para subavaliação ou omissão, do documento para o registro."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Para saber se há vendas não registradas, o auditor parte das guias de saída e procura o lançamento. Partir do razão jamais revelaria o que não está nele."
+   },
+   "pitfalls": [
+    "Segurança razoável não é garantia.",
+    "A direção do teste depende da afirmação."
+   ],
+   "summary": [
+    "Observância testa controles; substantivos testam valores.",
+    "Registro→documento: existência. Documento→registro: integridade."
+   ],
+   "sourceIds": [
+    "aud-cfc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l2",
+   "topicCode": "1.6",
+   "title": "Evidências, procedimentos e relatório",
+   "objectives": [
+    "Reconhecer procedimentos",
+    "Escolher o tipo de opinião"
+   ],
+   "sections": [
+    {
+     "heading": "Evidência",
+     "body": "Precisa ser suficiente (quantidade) e apropriada (qualidade: relevante e confiável). Em regra, é mais confiável a obtida de fonte externa independente, diretamente pelo auditor, e documental."
+    },
+    {
+     "heading": "Procedimentos",
+     "body": "Inspeção, observação, confirmação externa (circularização), recálculo, reexecução, procedimentos analíticos e indagação. A indagação sozinha não basta. A amostragem permite concluir sobre a população a partir de parte dela."
+    },
+    {
+     "heading": "Opinião",
+     "body": "- Sem modificação: demonstrações adequadas nos aspectos relevantes.\n- Com ressalva: distorção relevante (ou limitação) não generalizada.\n- Adversa: distorção relevante e generalizada.\n- Abstenção: impossível obter evidência, com possíveis efeitos relevantes e generalizados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "O auditor pede ao banco que confirme o saldo diretamente a ele. É confirmação externa, mais confiável que um extrato entregue pelo auditado."
+   },
+   "pitfalls": [
+    "Ênfase não modifica a opinião.",
+    "Adversa exige evidência de distorção; abstenção, falta de evidência."
+   ],
+   "summary": [
+    "Suficiente e apropriada.",
+    "Generalizado: adversa ou abstenção."
+   ],
+   "sourceIds": [
+    "aud-cfc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l3",
+   "topicCode": "2.4",
+   "title": "Auditoria fiscal: passivo, caixa e receitas",
+   "objectives": [
+    "Reconhecer indícios de omissão de receita"
+   ],
+   "sections": [
+    {
+     "heading": "Três sinais clássicos",
+     "body": "- Saldo credor de caixa: o caixa não pode pagar o que não tem; saldo negativo indica recursos não registrados.\n- Passivo fictício: dívida mantida no balanço já paga ou inexistente, sugerindo pagamento com recursos fora da contabilidade.\n- Suprimento de caixa sem comprovação: aporte de sócio sem prova da origem e da efetiva entrega."
+    },
+    {
+     "heading": "Como testar",
+     "body": "Recompõe-se o fluxo de caixa dia a dia; circularizam-se fornecedores; confrontam-se pagamentos posteriores e documentos; exige-se prova bancária dos aportes. A presunção legal de omissão admite prova em contrário."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Balanço mostra duplicata de 50 mil em aberto, mas o fornecedor confirma que foi paga meses antes. Se o pagamento não saiu do caixa registrado, houve provável uso de recursos não contabilizados."
+   },
+   "pitfalls": [
+    "Passivo fictício superavalia o passivo; passivo omitido subavalia.",
+    "Presunção não é certeza absoluta."
+   ],
+   "summary": [
+    "Caixa negativo, passivo fictício e suprimento sem origem: indícios de omissão de receita."
+   ],
+   "sourceIds": [
+    "aud-cfc"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "aud-c1",
+   "lessonId": "aud-l1",
+   "front": "Segurança da auditoria?",
+   "back": "Razoável, não absoluta."
+  },
+  {
+   "id": "aud-c2",
+   "lessonId": "aud-l1",
+   "front": "Teste de integridade parte de?",
+   "back": "Documento para o registro."
+  },
+  {
+   "id": "aud-c3",
+   "lessonId": "aud-l1",
+   "front": "Qual risco o auditor controla?",
+   "back": "O de detecção."
+  },
+  {
+   "id": "aud-c4",
+   "lessonId": "aud-l2",
+   "front": "Circularização?",
+   "back": "Confirmação externa por terceiro."
+  },
+  {
+   "id": "aud-c5",
+   "lessonId": "aud-l2",
+   "front": "Distorção relevante e generalizada?",
+   "back": "Opinião adversa."
+  },
+  {
+   "id": "aud-c6",
+   "lessonId": "aud-l2",
+   "front": "Sem evidência e efeito generalizado?",
+   "back": "Abstenção de opinião."
+  },
+  {
+   "id": "aud-c7",
+   "lessonId": "aud-l3",
+   "front": "Passivo fictício?",
+   "back": "Obrigação paga ou inexistente mantida no balanço."
+  },
+  {
+   "id": "aud-c8",
+   "lessonId": "aud-l3",
+   "front": "Saldo credor de caixa indica?",
+   "back": "Possível receita não registrada."
+  },
+  {
+   "id": "aud-c9",
+   "lessonId": "aud-l3",
+   "front": "Aporte de sócio se comprova com?",
+   "back": "Origem e efetiva entrega dos recursos."
+  }
+ ],
+ "questions": [
+  {
+   "id": "aud-q1",
+   "lessonId": "aud-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Testes destinados a verificar se os controles internos funcionam são chamados de testes",
+   "options": [
+    "substantivos.",
+    "de recuperabilidade.",
+    "de continuidade operacional.",
+    "de observância (controle).",
+    "de materialidade."
+   ],
+   "answer": 3,
+   "explanation": "Avaliam o controle.",
+   "optionNotes": [
+    "Verificam valores.",
+    "É avaliação de ativo.",
+    "Outro objetivo.",
+    "Correta.",
+    "Não é teste."
+   ],
+   "trap": "Trocar com substantivo."
+  },
+  {
+   "id": "aud-q2",
+   "lessonId": "aud-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para detectar receitas omitidas, o auditor deve",
+   "options": [
+    "partir do razão de receitas até o documento.",
+    "partir dos documentos de saída e verificar o registro contábil.",
+    "conferir apenas as somas do razão.",
+    "perguntar à administração e encerrar.",
+    "examinar só o balancete."
+   ],
+   "answer": 1,
+   "explanation": "Sentido documento → registro.",
+   "optionNotes": [
+    "Testa existência, não omissão.",
+    "Correta.",
+    "Não revela o ausente.",
+    "Indagação sozinha é insuficiente.",
+    "Omissão não aparece."
+   ],
+   "trap": "Inverter a direção."
+  },
+  {
+   "id": "aud-q3",
+   "lessonId": "aud-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Diante de risco de distorção relevante avaliado como alto, o auditor deve",
+   "options": [
+    "aumentar o risco de detecção aceitável.",
+    "diminuir a evidência obtida.",
+    "transferir a opinião à administração.",
+    "garantir segurança absoluta.",
+    "reduzir o risco de detecção, ampliando os procedimentos."
+   ],
+   "answer": 4,
+   "explanation": "Relação inversa.",
+   "optionNotes": [
+    "Invertido.",
+    "Precisa de mais.",
+    "Inadmissível.",
+    "Impossível.",
+    "Correta."
+   ],
+   "trap": "Inverter a relação."
+  },
+  {
+   "id": "aud-q4",
+   "lessonId": "aud-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A responsabilidade primária pela prevenção e detecção de fraudes na entidade é",
+   "options": [
+    "do auditor independente.",
+    "do fisco.",
+    "da administração e dos responsáveis pela governança.",
+    "do sistema contábil.",
+    "dos fornecedores."
+   ],
+   "answer": 2,
+   "explanation": "O auditor não substitui a gestão.",
+   "optionNotes": [
+    "Ele busca segurança razoável.",
+    "Não é da auditoria.",
+    "Correta: NBC TA 240.",
+    "Sistema não responde.",
+    "Sem cabimento."
+   ],
+   "trap": "Atribuir tudo ao auditor."
+  },
+  {
+   "id": "aud-q5",
+   "lessonId": "aud-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Pedir a um cliente da entidade que informe diretamente ao auditor o saldo devido é",
+   "options": [
+    "confirmação externa.",
+    "recálculo.",
+    "observação.",
+    "indagação à administração.",
+    "reexecução."
+   ],
+   "answer": 0,
+   "explanation": "Circularização.",
+   "optionNotes": [
+    "Correta.",
+    "Refaz contas.",
+    "Acompanha um processo.",
+    "A fonte é externa.",
+    "Refaz um controle."
+   ],
+   "trap": "Chamar de indagação."
+  },
+  {
+   "id": "aud-q6",
+   "lessonId": "aud-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Entre as evidências abaixo, tende a ser a mais confiável",
+   "options": [
+    "explicação verbal do gerente.",
+    "planilha feita pela empresa.",
+    "cópia de extrato entregue pelo auditado.",
+    "resposta bancária enviada diretamente ao auditor.",
+    "memória de reunião sem assinatura."
+   ],
+   "answer": 3,
+   "explanation": "Externa, direta e escrita.",
+   "optionNotes": [
+    "Oral e interna.",
+    "Interna.",
+    "Passou pela entidade.",
+    "Correta.",
+    "Fraca."
+   ],
+   "trap": "Confundir documento com independência."
+  },
+  {
+   "id": "aud-q7",
+   "lessonId": "aud-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Constatada distorção relevante e generalizada, o auditor emite",
+   "options": [
+    "opinião com ressalva.",
+    "opinião adversa.",
+    "abstenção.",
+    "opinião sem modificação com ênfase.",
+    "opinião sem modificação."
+   ],
+   "answer": 1,
+   "explanation": "Generalizada: adversa.",
+   "optionNotes": [
+    "Para efeito não generalizado.",
+    "Correta.",
+    "Para falta de evidência.",
+    "Há distorção.",
+    "Há distorção."
+   ],
+   "trap": "Ressalva quando o efeito é amplo."
+  },
+  {
+   "id": "aud-q8",
+   "lessonId": "aud-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O auditor não consegue obter evidência sobre a maior parte das contas, com possíveis efeitos generalizados. Cabe",
+   "options": [
+    "opinião adversa.",
+    "ressalva.",
+    "opinião sem modificação.",
+    "parágrafo de ênfase apenas.",
+    "abstenção de opinião."
+   ],
+   "answer": 4,
+   "explanation": "Sem base para opinar.",
+   "optionNotes": [
+    "Exige concluir que há distorção.",
+    "Efeito não generalizado.",
+    "Falta base.",
+    "Não resolve.",
+    "Correta."
+   ],
+   "trap": "Trocar com adversa."
+  },
+  {
+   "id": "aud-q9",
+   "lessonId": "aud-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Saldo credor na conta Caixa é indício de",
+   "options": [
+    "excesso de dinheiro em caixa.",
+    "depreciação a maior.",
+    "recursos não registrados.",
+    "estoque superavaliado.",
+    "capital integralizado corretamente."
+   ],
+   "answer": 2,
+   "explanation": "Fisicamente não há caixa negativo.",
+   "optionNotes": [
+    "Seria saldo devedor alto.",
+    "Sem relação.",
+    "Correta.",
+    "Outro problema.",
+    "Não gera caixa negativo."
+   ],
+   "trap": "Confundir credor com sobra."
+  },
+  {
+   "id": "aud-q10",
+   "lessonId": "aud-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Manter no passivo obrigação já quitada caracteriza",
+   "options": [
+    "passivo fictício.",
+    "passivo omitido.",
+    "provisão.",
+    "contingência ativa.",
+    "receita antecipada."
+   ],
+   "answer": 0,
+   "explanation": "O pagamento pode ter saído de caixa paralelo.",
+   "optionNotes": [
+    "Correta.",
+    "Seria dívida não registrada.",
+    "Obrigação incerta.",
+    "Sem relação.",
+    "Recebimento antes da entrega."
+   ],
+   "trap": "Trocar com omitido."
+  },
+  {
+   "id": "aud-q11",
+   "lessonId": "aud-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sócio entrega recursos ao caixa sem documentos que mostrem origem e entrega. O auditor deve tratar o fato como",
+   "options": [
+    "receita já tributada.",
+    "fato irrelevante por vir do sócio.",
+    "redução de capital.",
+    "indício de suprimento fictício, a ser comprovado.",
+    "prova definitiva de crime."
+   ],
+   "answer": 3,
+   "explanation": "Exige prova de origem e entrega.",
+   "optionNotes": [
+    "Nada o demonstra.",
+    "É justamente o ponto de atenção.",
+    "É entrada.",
+    "Correta.",
+    "É indício, com contraditório."
+   ],
+   "trap": "Saltar de indício a condenação."
+  },
+  {
+   "id": "aud-q12",
+   "lessonId": "aud-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O procedimento mais eficaz para revelar passivo não registrado no encerramento é",
+   "options": [
+    "somar o razão de fornecedores.",
+    "examinar pagamentos e notas posteriores à data do balanço.",
+    "circularizar apenas os maiores saldos registrados.",
+    "recalcular a depreciação.",
+    "observar a contagem de estoque apenas."
+   ],
+   "answer": 1,
+   "explanation": "A dívida aparece quando é paga.",
+   "optionNotes": [
+    "Só vê o registrado.",
+    "Correta.",
+    "Omissões têm saldo zero.",
+    "Outro objeto.",
+    "Não mostra dívidas."
+   ],
+   "trap": "Testar só o que já está no balanço."
+  }
+ ]
+}

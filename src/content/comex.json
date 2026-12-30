@@ -1,0 +1,476 @@
+{
+ "subjectId": "comex",
+ "sources": [
+  {
+   "id": "comex-wto",
+   "title": "OMC — textos dos acordos",
+   "url": "https://www.wto.org/english/docs_e/legal_e/legal_e.htm",
+   "type": "tratado"
+  },
+  {
+   "id": "comex-ms",
+   "title": "Mercosul — documentos",
+   "url": "https://www.mercosur.int/",
+   "type": "tratado"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "comex-l1",
+   "topicCode": "1.1",
+   "title": "Teorias do comércio e protecionismo",
+   "objectives": [
+    "Explicar vantagem comparativa",
+    "Reconhecer barreiras"
+   ],
+   "sections": [
+    {
+     "heading": "Por que comerciar",
+     "body": "Adam Smith: cada país produz o que faz com vantagem absoluta. David Ricardo: mesmo quem é pior em tudo ganha ao se especializar onde seu custo de oportunidade é menor (vantagem comparativa). Heckscher-Ohlin: países exportam bens intensivos no fator que têm em abundância."
+    },
+    {
+     "heading": "Barreiras",
+     "body": "Tarifárias: imposto de importação, que pode ser ad valorem (percentual), específico (valor por unidade) ou misto. Não tarifárias: cotas, licenças, normas técnicas e sanitárias abusivas, subsídios. Argumentos protecionistas incluem indústria nascente e segurança nacional; o custo recai sobre consumidores e eficiência."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "País A gasta 1 hora por tecido e 2 por vinho; país B gasta 6 e 3. A é melhor nos dois, mas o custo do vinho em A é 2 tecidos e em B é 0,5 tecido. B tem vantagem comparativa em vinho; A, em tecido."
+   },
+   "pitfalls": [
+    "Vantagem comparativa é sobre custo de oportunidade.",
+    "Tarifa específica não depende do preço."
+   ],
+   "summary": [
+    "Ricardo: custo relativo.",
+    "Barreiras tarifárias e não tarifárias."
+   ],
+   "sourceIds": [
+    "comex-wto"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l2",
+   "topicCode": "2.2.1",
+   "title": "Integração econômica e Mercosul",
+   "objectives": [
+    "Ordenar as fases de integração",
+    "Situar os protocolos do Mercosul"
+   ],
+   "sections": [
+    {
+     "heading": "Degraus",
+     "body": "- Zona de preferência tarifária: tarifas reduzidas entre membros.\n- Área de livre comércio: eliminação de barreiras entre eles, cada um mantendo sua tarifa externa.\n- União aduaneira: livre comércio mais tarifa externa comum.\n- Mercado comum: união aduaneira mais livre circulação de fatores.\n- União econômica e monetária: coordenação de políticas e moeda comum."
+    },
+    {
+     "heading": "Mercosul",
+     "body": "O Tratado de Assunção (1991) propõe um mercado comum. O Protocolo de Ouro Preto (1994) define a estrutura institucional e a personalidade jurídica; são órgãos o Conselho do Mercado Comum (decisório superior), o Grupo Mercado Comum (executivo) e a Comissão de Comércio. O Protocolo de Olivos (2002) trata da solução de controvérsias. Na prática, o bloco é uma união aduaneira imperfeita, com TEC e exceções. O regime de origem evita que produto de fora se beneficie da preferência."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Se dois países zeram tarifas entre si, mas um cobra 5% e outro 20% de terceiros, há área de livre comércio: a falta de tarifa comum impede chamá-la de união aduaneira."
+   },
+   "pitfalls": [
+    "O Mercosul ainda não é mercado comum pleno.",
+    "Olivos: controvérsias; Ouro Preto: instituições."
+   ],
+   "summary": [
+    "TEC marca a união aduaneira."
+   ],
+   "sourceIds": [
+    "comex-ms"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l3",
+   "topicCode": "2.3",
+   "title": "OMC: princípios, defesa comercial e Incoterms",
+   "objectives": [
+    "Aplicar nação mais favorecida e tratamento nacional",
+    "Distinguir antidumping, subsídios e salvaguardas"
+   ],
+   "sections": [
+    {
+     "heading": "Princípios",
+     "body": "Nação mais favorecida: a vantagem dada a um membro estende-se aos demais, com exceções como blocos regionais. Tratamento nacional: produto importado, após entrar, não pode ser tratado pior que o nacional."
+    },
+    {
+     "heading": "Defesa comercial",
+     "body": "- Antidumping: contra exportação a preço inferior ao valor normal, com dano e nexo causal.\n- Medidas compensatórias: contra subsídios específicos que causem dano.\n- Salvaguardas: contra surto de importações que cause ou ameace prejuízo grave, mesmo sem prática desleal; são temporárias."
+    },
+    {
+     "heading": "Incoterms",
+     "body": "Termos da Câmara de Comércio Internacional que repartem custos, riscos e tarefas. Em FOB, o risco passa quando a mercadoria está a bordo no porto de embarque. Em CIF, o vendedor contrata e paga frete e seguro até o destino, mas o risco também passa no embarque. EXW é a menor obrigação do vendedor; DDP, a maior."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Venda CIF Santos saindo de Roterdã: a carga afunda no caminho. O vendedor pagou o seguro, mas o risco já era do comprador desde o embarque."
+   },
+   "pitfalls": [
+    "Em CIF, pagar o frete não significa manter o risco.",
+    "Salvaguarda não exige deslealdade."
+   ],
+   "summary": [
+    "NMF e tratamento nacional.",
+    "Três instrumentos, três causas."
+   ],
+   "sourceIds": [
+    "comex-wto"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "comex-c1",
+   "lessonId": "comex-l1",
+   "front": "Base da vantagem comparativa?",
+   "back": "Custo de oportunidade."
+  },
+  {
+   "id": "comex-c2",
+   "lessonId": "comex-l1",
+   "front": "Tarifa ad valorem?",
+   "back": "Percentual sobre o valor."
+  },
+  {
+   "id": "comex-c3",
+   "lessonId": "comex-l1",
+   "front": "Heckscher-Ohlin?",
+   "back": "Exporta o intensivo no fator abundante."
+  },
+  {
+   "id": "comex-c4",
+   "lessonId": "comex-l2",
+   "front": "O que distingue união aduaneira?",
+   "back": "Tarifa externa comum."
+  },
+  {
+   "id": "comex-c5",
+   "lessonId": "comex-l2",
+   "front": "Protocolo de Olivos?",
+   "back": "Solução de controvérsias."
+  },
+  {
+   "id": "comex-c6",
+   "lessonId": "comex-l2",
+   "front": "Órgão superior do Mercosul?",
+   "back": "Conselho do Mercado Comum."
+  },
+  {
+   "id": "comex-c7",
+   "lessonId": "comex-l3",
+   "front": "Antidumping combate?",
+   "back": "Preço de exportação abaixo do valor normal."
+  },
+  {
+   "id": "comex-c8",
+   "lessonId": "comex-l3",
+   "front": "Salvaguarda exige prática desleal?",
+   "back": "Não."
+  },
+  {
+   "id": "comex-c9",
+   "lessonId": "comex-l3",
+   "front": "Incoterm de menor obrigação do vendedor?",
+   "back": "EXW."
+  }
+ ],
+ "questions": [
+  {
+   "id": "comex-q1",
+   "lessonId": "comex-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A teoria segundo a qual o país deve se especializar no bem de menor custo de oportunidade é a da",
+   "options": [
+    "vantagem absoluta.",
+    "balança favorável mercantilista.",
+    "indústria nascente.",
+    "vantagem comparativa.",
+    "paridade do poder de compra."
+   ],
+   "answer": 3,
+   "explanation": "Ricardo.",
+   "optionNotes": [
+    "Compara custos diretos.",
+    "Busca superávit.",
+    "Justifica proteção.",
+    "Correta.",
+    "Câmbio."
+   ],
+   "trap": "Confundir com absoluta."
+  },
+  {
+   "id": "comex-q2",
+   "lessonId": "comex-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "País A produz 1 máquina ao custo de 4 sacas; país B, ao custo de 2 sacas. Há vantagem comparativa em máquinas para",
+   "options": [
+    "o país A.",
+    "o país B.",
+    "ambos.",
+    "nenhum.",
+    "A, se tiver maior população."
+   ],
+   "answer": 1,
+   "explanation": "Menor custo de oportunidade.",
+   "optionNotes": [
+    "Custo maior.",
+    "Correta: sacrifica menos sacas.",
+    "Os custos diferem.",
+    "Há diferença.",
+    "Irrelevante."
+   ],
+   "trap": "Escolher o maior número."
+  },
+  {
+   "id": "comex-q3",
+   "lessonId": "comex-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Cobrança de valor fixo por quilograma importado é tarifa",
+   "options": [
+    "ad valorem.",
+    "mista.",
+    "cota.",
+    "antidumping ad valorem.",
+    "específica."
+   ],
+   "answer": 4,
+   "explanation": "Base física.",
+   "optionNotes": [
+    "Percentual do valor.",
+    "Combina as duas.",
+    "Limite quantitativo.",
+    "Não descrito.",
+    "Correta."
+   ],
+   "trap": "Trocar os tipos."
+  },
+  {
+   "id": "comex-q4",
+   "lessonId": "comex-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Constitui barreira não tarifária",
+   "options": [
+    "o aumento da alíquota do imposto.",
+    "a tarifa específica.",
+    "a limitação da quantidade importável por cota.",
+    "a redução da tarifa externa.",
+    "o acordo de livre comércio."
+   ],
+   "answer": 2,
+   "explanation": "Restrição quantitativa.",
+   "optionNotes": [
+    "Tarifária.",
+    "Tarifária.",
+    "Correta.",
+    "Não é barreira.",
+    "Liberaliza."
+   ],
+   "trap": "Toda barreira não é imposto."
+  },
+  {
+   "id": "comex-q5",
+   "lessonId": "comex-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A etapa que acrescenta tarifa externa comum ao livre comércio é a",
+   "options": [
+    "união aduaneira.",
+    "zona de preferência.",
+    "área de livre comércio.",
+    "união monetária.",
+    "acordo bilateral de investimento."
+   ],
+   "answer": 0,
+   "explanation": "TEC.",
+   "optionNotes": [
+    "Correta.",
+    "Só reduz tarifas.",
+    "Sem tarifa comum.",
+    "Moeda.",
+    "Outro tema."
+   ],
+   "trap": "Parar na área de livre comércio."
+  },
+  {
+   "id": "comex-q6",
+   "lessonId": "comex-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A estrutura institucional e a personalidade jurídica do Mercosul foram definidas pelo",
+   "options": [
+    "Tratado de Roma.",
+    "Protocolo de Olivos.",
+    "Acordo de Marraqueche.",
+    "Protocolo de Ouro Preto.",
+    "Protocolo de Ushuaia."
+   ],
+   "answer": 3,
+   "explanation": "1994.",
+   "optionNotes": [
+    "Europeu.",
+    "Controvérsias.",
+    "OMC.",
+    "Correta.",
+    "Compromisso democrático."
+   ],
+   "trap": "Trocar os protocolos."
+  },
+  {
+   "id": "comex-q7",
+   "lessonId": "comex-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O regime de origem em um bloco serve para",
+   "options": [
+    "fixar a taxa de câmbio.",
+    "definir quais produtos têm direito à preferência tarifária.",
+    "calcular o imposto de renda.",
+    "extinguir a aduana.",
+    "classificar contribuintes."
+   ],
+   "answer": 1,
+   "explanation": "Evita triangulação.",
+   "optionNotes": [
+    "Sem relação.",
+    "Correta.",
+    "Sem relação.",
+    "Não extingue.",
+    "Sem relação."
+   ],
+   "trap": "Confundir origem com procedência."
+  },
+  {
+   "id": "comex-q8",
+   "lessonId": "comex-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para chegar a um mercado comum, a união aduaneira precisa acrescentar",
+   "options": [
+    "moeda única.",
+    "tarifa externa comum.",
+    "cotas internas.",
+    "banco central único.",
+    "livre circulação de capital e trabalho."
+   ],
+   "answer": 4,
+   "explanation": "Fatores de produção.",
+   "optionNotes": [
+    "Etapa posterior.",
+    "Já existe na união aduaneira.",
+    "Retrocesso.",
+    "União monetária.",
+    "Correta."
+   ],
+   "trap": "Exigir moeda cedo demais."
+  },
+  {
+   "id": "comex-q9",
+   "lessonId": "comex-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Estender a todos os membros da OMC a vantagem tarifária concedida a um deles decorre do princípio",
+   "options": [
+    "do tratamento nacional.",
+    "da reciprocidade estrita.",
+    "da nação mais favorecida.",
+    "do antidumping.",
+    "da origem."
+   ],
+   "answer": 2,
+   "explanation": "Art. I do GATT.",
+   "optionNotes": [
+    "Interno x importado.",
+    "Não é o enunciado.",
+    "Correta.",
+    "Defesa.",
+    "Critério."
+   ],
+   "trap": "Trocar com tratamento nacional."
+  },
+  {
+   "id": "comex-q10",
+   "lessonId": "comex-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Exportador vende ao Brasil abaixo do preço praticado em seu mercado interno, causando dano à indústria. A medida cabível é",
+   "options": [
+    "direito antidumping.",
+    "salvaguarda.",
+    "medida compensatória.",
+    "cota de exportação.",
+    "isenção tarifária."
+   ],
+   "answer": 0,
+   "explanation": "Dumping + dano + nexo.",
+   "optionNotes": [
+    "Correta.",
+    "Não trata de preço desleal.",
+    "Trata de subsídio.",
+    "Sem relação.",
+    "Agravaria."
+   ],
+   "trap": "Confundir com subsídio governamental."
+  },
+  {
+   "id": "comex-q11",
+   "lessonId": "comex-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um surto de importações, sem deslealdade, causa prejuízo grave ao setor. Cabe",
+   "options": [
+    "antidumping.",
+    "medida compensatória.",
+    "perdimento.",
+    "salvaguarda.",
+    "drawback."
+   ],
+   "answer": 3,
+   "explanation": "Proteção temporária.",
+   "optionNotes": [
+    "Exige dumping.",
+    "Exige subsídio.",
+    "Sanção aduaneira.",
+    "Correta.",
+    "Incentivo à exportação."
+   ],
+   "trap": "Exigir ilicitude."
+  },
+  {
+   "id": "comex-q12",
+   "lessonId": "comex-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Numa venda CIF, a mercadoria é avariada durante o transporte marítimo principal. O risco é",
+   "options": [
+    "do vendedor, pois pagou o frete.",
+    "do comprador, pois passou no embarque.",
+    "do vendedor até a entrega no armazém.",
+    "do transportador, sempre e exclusivamente.",
+    "dividido ao meio."
+   ],
+   "answer": 1,
+   "explanation": "CIF é termo de embarque.",
+   "optionNotes": [
+    "Custo e risco se separam.",
+    "Correta.",
+    "Isso seria termo D.",
+    "Incoterm reparte entre vendedor e comprador.",
+    "Não há essa regra."
+   ],
+   "trap": "Associar pagamento do frete ao risco."
+  }
+ ]
+}

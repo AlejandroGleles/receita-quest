@@ -1,0 +1,479 @@
+{
+ "subjectId": "adua",
+ "sources": [
+  {
+   "id": "adua-ra",
+   "title": "Decreto nº 6.759/2009 (Regulamento Aduaneiro)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-dl37",
+   "title": "Decreto-Lei nº 37/1966",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "adua-l1",
+   "topicCode": "1.1",
+   "title": "Jurisdição e território aduaneiro",
+   "objectives": [
+    "Delimitar território, zonas e recintos"
+   ],
+   "sections": [
+    {
+     "heading": "Onde a aduana atua",
+     "body": "O território aduaneiro compreende todo o território nacional. A jurisdição dos serviços aduaneiros divide-se em zona primária e zona secundária."
+    },
+    {
+     "heading": "Zonas",
+     "body": "Zona primária: áreas demarcadas em portos, aeroportos e pontos de fronteira alfandegados, por onde entram e saem mercadorias, veículos e pessoas. Zona secundária: o restante do território, incluídas águas territoriais e espaço aéreo."
+    },
+    {
+     "heading": "Recintos",
+     "body": "Recinto alfandegado é o local declarado pela autoridade competente, em zona primária ou secundária, onde podem ocorrer movimentação, armazenagem e despacho sob controle aduaneiro. Portos secos são recintos de uso público em zona secundária."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um contêiner desembarca no porto (zona primária) e segue em trânsito aduaneiro até um porto seco no interior (recinto em zona secundária), onde é despachado."
+   },
+   "pitfalls": [
+    "Porto seco fica em zona secundária.",
+    "A zona secundária também está sob jurisdição aduaneira."
+   ],
+   "summary": [
+    "Primária: entrada e saída.",
+    "Secundária: o restante."
+   ],
+   "sourceIds": [
+    "adua-ra"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l2",
+   "topicCode": "3.1.1",
+   "title": "Despacho de importação",
+   "objectives": [
+    "Seguir as etapas e canais"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve",
+     "body": "O despacho verifica a exatidão dos dados declarados em relação à mercadoria, aos documentos e à legislação, para o desembaraço. Em regra, toda mercadoria importada passa por despacho."
+    },
+    {
+     "heading": "Etapas e canais",
+     "body": "Registro da declaração (DI ou Duimp no Portal Único), parametrização, conferência quando houver e desembaraço.\n- Verde: desembaraço automático.\n- Amarelo: exame documental.\n- Vermelho: exame documental e verificação física.\n- Cinza: exames e procedimento especial para indícios de fraude, inclusive no preço."
+    },
+    {
+     "heading": "Depois",
+     "body": "O desembaraço encerra a conferência e autoriza a entrega, sem impedir revisão aduaneira posterior dentro do prazo decadencial."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma declaração cai no canal vermelho: o auditor examina os documentos e verifica fisicamente a carga. Se a quantidade difere da declarada, formula exigências antes do desembaraço."
+   },
+   "pitfalls": [
+    "Desembaraço não é quitação definitiva.",
+    "Canal verde não impede fiscalização posterior."
+   ],
+   "summary": [
+    "Verde, amarelo, vermelho, cinza."
+   ],
+   "sourceIds": [
+    "adua-ra"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l3",
+   "topicCode": "5.1",
+   "title": "Imposto de Importação e regimes especiais",
+   "objectives": [
+    "Identificar fato gerador e cálculo do II",
+    "Reconhecer suspensão em regimes especiais"
+   ],
+   "sections": [
+    {
+     "heading": "Imposto de Importação",
+     "body": "Incide sobre mercadoria estrangeira que entra no território aduaneiro. Para consumo, o fato gerador considera-se ocorrido na data do registro da declaração. A base, na alíquota ad valorem, é o valor aduaneiro, apurado segundo o acordo de valoração: em primeiro lugar, o valor de transação. No Brasil, o valor aduaneiro inclui frete e seguro internacionais até o local de entrada. É federal e extrafiscal."
+    },
+    {
+     "heading": "Regimes especiais",
+     "body": "Suspendem os tributos sob condições: trânsito aduaneiro (transporte de um ponto a outro sob controle), admissão temporária (bem que entra e volta), entreposto aduaneiro (armazenagem com suspensão), drawback (insumos usados em produto exportado), Recof (industrialização sob controle informatizado). Descumprida a condição, os tributos são exigidos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Valor da mercadoria 1.000, frete 80 e seguro 20 até o porto: valor aduaneiro 1.100. Com alíquota de 10%, o II é 110."
+   },
+   "pitfalls": [
+    "Regime suspensivo não é isenção definitiva.",
+    "O fato gerador para consumo não é a chegada do navio."
+   ],
+   "summary": [
+    "Fato gerador: registro da DI para consumo.",
+    "Base: valor aduaneiro com frete e seguro."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "adua-c1",
+   "lessonId": "adua-l1",
+   "front": "Porto seco fica em qual zona?",
+   "back": "Secundária."
+  },
+  {
+   "id": "adua-c2",
+   "lessonId": "adua-l1",
+   "front": "Exemplo de zona primária?",
+   "back": "Porto ou aeroporto alfandegado."
+  },
+  {
+   "id": "adua-c3",
+   "lessonId": "adua-l1",
+   "front": "Território aduaneiro?",
+   "back": "Todo o território nacional."
+  },
+  {
+   "id": "adua-c4",
+   "lessonId": "adua-l2",
+   "front": "Canal amarelo?",
+   "back": "Exame documental."
+  },
+  {
+   "id": "adua-c5",
+   "lessonId": "adua-l2",
+   "front": "Canal cinza?",
+   "back": "Apuração de indícios de fraude."
+  },
+  {
+   "id": "adua-c6",
+   "lessonId": "adua-l2",
+   "front": "Desembaraço impede revisão?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c7",
+   "lessonId": "adua-l3",
+   "front": "Fato gerador do II para consumo?",
+   "back": "Registro da declaração."
+  },
+  {
+   "id": "adua-c8",
+   "lessonId": "adua-l3",
+   "front": "Base ad valorem?",
+   "back": "Valor aduaneiro."
+  },
+  {
+   "id": "adua-c9",
+   "lessonId": "adua-l3",
+   "front": "Drawback suspensão?",
+   "back": "Suspende tributos de insumos destinados a produto exportado."
+  }
+ ],
+ "questions": [
+  {
+   "id": "adua-q1",
+   "lessonId": "adua-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A área alfandegada de um aeroporto internacional integra a",
+   "options": [
+    "zona secundária.",
+    "zona franca.",
+    "área de livre comércio.",
+    "zona primária.",
+    "zona de processamento de exportação."
+   ],
+   "answer": 3,
+   "explanation": "Ponto de entrada e saída.",
+   "optionNotes": [
+    "É o restante.",
+    "Área especial.",
+    "Área especial.",
+    "Correta.",
+    "Área especial."
+   ],
+   "trap": "Confundir área especial com zona de fiscalização."
+  },
+  {
+   "id": "adua-q2",
+   "lessonId": "adua-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Os portos secos são",
+   "options": [
+    "portos marítimos desativados.",
+    "recintos alfandegados de uso público em zona secundária.",
+    "recintos de zona primária.",
+    "áreas fora do controle aduaneiro.",
+    "depósitos privados sem alfandegamento."
+   ],
+   "answer": 1,
+   "explanation": "Interiorizam o despacho.",
+   "optionNotes": [
+    "Não.",
+    "Correta.",
+    "Ficam no interior.",
+    "Há controle.",
+    "São alfandegados."
+   ],
+   "trap": "Pensar que precisam de mar."
+  },
+  {
+   "id": "adua-q3",
+   "lessonId": "adua-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O território aduaneiro brasileiro abrange",
+   "options": [
+    "apenas portos e aeroportos.",
+    "apenas a faixa de fronteira.",
+    "o território exceto a Zona Franca.",
+    "apenas o mar territorial.",
+    "todo o território nacional."
+   ],
+   "answer": 4,
+   "explanation": "Art. 2º do Regulamento.",
+   "optionNotes": [
+    "É a zona primária.",
+    "É mais amplo.",
+    "A ZFM integra, com regime próprio.",
+    "É mais amplo.",
+    "Correta."
+   ],
+   "trap": "Zona franca não é exterior."
+  },
+  {
+   "id": "adua-q4",
+   "lessonId": "adua-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a zona secundária, é correto que",
+   "options": [
+    "está fora da jurisdição aduaneira.",
+    "restringe-se a portos secos.",
+    "compreende o restante do território, também sujeito à fiscalização.",
+    "coincide com a zona primária.",
+    "não admite recintos alfandegados."
+   ],
+   "answer": 2,
+   "explanation": "Fiscalização em todo o território.",
+   "optionNotes": [
+    "Está dentro.",
+    "É todo o restante.",
+    "Correta.",
+    "São complementares.",
+    "Admite."
+   ],
+   "trap": "Achar que a aduana só atua na fronteira."
+  },
+  {
+   "id": "adua-q5",
+   "lessonId": "adua-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No canal verde, a mercadoria",
+   "options": [
+    "é desembaraçada automaticamente.",
+    "sofre verificação física.",
+    "sofre exame documental obrigatório.",
+    "é retida para procedimento especial.",
+    "é declarada abandonada."
+   ],
+   "answer": 0,
+   "explanation": "Menor risco.",
+   "optionNotes": [
+    "Correta.",
+    "Canal vermelho.",
+    "Canal amarelo.",
+    "Canal cinza.",
+    "Sem relação."
+   ],
+   "trap": "Achar que há conferência."
+  },
+  {
+   "id": "adua-q6",
+   "lessonId": "adua-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Exame documental e verificação física correspondem ao canal",
+   "options": [
+    "verde.",
+    "amarelo.",
+    "azul de entrega.",
+    "vermelho.",
+    "branco."
+   ],
+   "answer": 3,
+   "explanation": "Documentos e carga.",
+   "optionNotes": [
+    "Automático.",
+    "Só documental.",
+    "Não integra a parametrização.",
+    "Correta.",
+    "Não existe."
+   ],
+   "trap": "Trocar com amarelo."
+  },
+  {
+   "id": "adua-q7",
+   "lessonId": "adua-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Após o desembaraço, a Receita identifica classificação incorreta dentro do prazo decadencial. Ela",
+   "options": [
+    "não pode agir, pois houve desembaraço.",
+    "pode fazer a revisão aduaneira e exigir as diferenças.",
+    "só pode agir se o canal foi verde.",
+    "precisa anular o desembaraço judicialmente.",
+    "só pode aplicar advertência."
+   ],
+   "answer": 1,
+   "explanation": "Desembaraço não homologa definitivamente.",
+   "optionNotes": [
+    "Há revisão.",
+    "Correta.",
+    "Vale para qualquer canal.",
+    "Não é necessário.",
+    "Pode exigir tributos e penalidades."
+   ],
+   "trap": "Desembaraço como blindagem."
+  },
+  {
+   "id": "adua-q8",
+   "lessonId": "adua-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Indícios de ocultação do real comprador e de preço fraudado levam tipicamente a",
+   "options": [
+    "desembaraço automático.",
+    "conferência apenas documental sem apuração.",
+    "isenção do imposto.",
+    "extinção do despacho sem exame.",
+    "procedimento especial, como no canal cinza."
+   ],
+   "answer": 4,
+   "explanation": "Apuração aprofundada.",
+   "optionNotes": [
+    "Contrário ao risco.",
+    "Insuficiente.",
+    "Sem relação.",
+    "Não.",
+    "Correta."
+   ],
+   "trap": "Subestimar o indício."
+  },
+  {
+   "id": "adua-q9",
+   "lessonId": "adua-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na importação para consumo, o fato gerador do II considera-se ocorrido na data",
+   "options": [
+    "da assinatura do contrato.",
+    "do pagamento ao exportador.",
+    "do registro da declaração de importação.",
+    "do embarque no exterior.",
+    "da venda no mercado interno."
+   ],
+   "answer": 2,
+   "explanation": "Art. 73, I, do Regulamento.",
+   "optionNotes": [
+    "Irrelevante.",
+    "Irrelevante.",
+    "Correta.",
+    "Não é o marco.",
+    "Posterior."
+   ],
+   "trap": "Data da chegada."
+  },
+  {
+   "id": "adua-q10",
+   "lessonId": "adua-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mercadoria de valor 2.000, frete internacional 150 e seguro 50 até o porto, alíquota de 12%. O II é",
+   "options": [
+    "264.",
+    "240.",
+    "258.",
+    "246.",
+    "2.464."
+   ],
+   "answer": 0,
+   "explanation": "Valor aduaneiro 2.200.",
+   "optionNotes": [
+    "Correta: 2.200 × 12%.",
+    "Ignorou frete e seguro.",
+    "Ignorou o seguro.",
+    "Ignorou o frete.",
+    "É valor com imposto."
+   ],
+   "trap": "Usar só o valor da mercadoria."
+  },
+  {
+   "id": "adua-q11",
+   "lessonId": "adua-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um equipamento entra para uma feira e deve retornar ao exterior. O regime adequado é",
+   "options": [
+    "o drawback.",
+    "o trânsito aduaneiro apenas.",
+    "o despacho para consumo definitivo.",
+    "a admissão temporária.",
+    "o perdimento."
+   ],
+   "answer": 3,
+   "explanation": "Permanência temporária.",
+   "optionNotes": [
+    "Insumos para exportar.",
+    "É transporte.",
+    "Ficaria no país.",
+    "Correta.",
+    "Sanção."
+   ],
+   "trap": "Nacionalizar o que volta."
+  },
+  {
+   "id": "adua-q12",
+   "lessonId": "adua-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Beneficiário de drawback suspensão não exporta o produto no prazo nem toma outra providência regular. A consequência é",
+   "options": [
+    "a conversão automática em isenção.",
+    "a exigência dos tributos suspensos, com acréscimos cabíveis.",
+    "o perdão dos tributos.",
+    "a imunidade dos insumos.",
+    "a restituição de tributos não pagos."
+   ],
+   "answer": 1,
+   "explanation": "Suspensão é condicional.",
+   "optionNotes": [
+    "Não.",
+    "Correta.",
+    "Não.",
+    "Não.",
+    "Sem sentido."
+   ],
+   "trap": "Tratar suspensão como dispensa."
+  }
+ ]
+}

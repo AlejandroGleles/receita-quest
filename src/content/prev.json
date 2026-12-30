@@ -1,0 +1,482 @@
+{
+ "subjectId": "prev",
+ "sources": [
+  {
+   "id": "prev-cf",
+   "title": "Constituição Federal de 1988",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  },
+  {
+   "id": "prev-l8212",
+   "title": "Lei nº 8.212/1991",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+   "type": "norma"
+  },
+  {
+   "id": "prev-l8213",
+   "title": "Lei nº 8.213/1991",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "type": "norma"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "prev-l1",
+   "topicCode": "2.2",
+   "title": "Seguridade social: saúde, previdência e assistência",
+   "objectives": [
+    "Distinguir os três pilares",
+    "Citar os objetivos constitucionais"
+   ],
+   "sections": [
+    {
+     "heading": "Um guarda-chuva",
+     "body": "A seguridade social reúne ações de saúde, previdência e assistência (art. 194).\n- Saúde: direito de todos, independentemente de contribuição.\n- Previdência: contributiva e de filiação obrigatória.\n- Assistência: a quem dela necessitar, independentemente de contribuição, como o benefício de prestação continuada."
+    },
+    {
+     "heading": "Objetivos (art. 194, parágrafo único)",
+     "body": "Universalidade da cobertura e do atendimento; uniformidade e equivalência entre urbanos e rurais; seletividade e distributividade; irredutibilidade do valor; equidade no custeio; diversidade da base de financiamento; caráter democrático e descentralizado da administração. Além disso, nenhum benefício pode ser criado ou majorado sem a fonte de custeio total (art. 195, § 5º)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um idoso sem condições de se sustentar e que nunca contribuiu não tem aposentadoria, mas pode ter direito ao benefício assistencial de um salário mínimo, atendidos os requisitos."
+   },
+   "pitfalls": [
+    "BPC não é aposentadoria.",
+    "Saúde não exige contribuição."
+   ],
+   "summary": [
+    "Previdência contribui; saúde e assistência não exigem."
+   ],
+   "sourceIds": [
+    "prev-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l2",
+   "topicCode": "5.5",
+   "title": "Segurados do RGPS",
+   "objectives": [
+    "Classificar segurados obrigatórios e facultativos"
+   ],
+   "sections": [
+    {
+     "heading": "Obrigatórios",
+     "body": "- Empregado: trabalha com subordinação, habitualidade e remuneração.\n- Empregado doméstico: serve à pessoa ou família, sem fim lucrativo, por mais de dois dias por semana.\n- Contribuinte individual: autônomo, empresário com remuneração, MEI.\n- Trabalhador avulso: presta serviço a várias empresas com intermediação de sindicato ou órgão gestor de mão de obra.\n- Segurado especial: pequeno produtor rural e pescador artesanal em regime de economia familiar, nos termos da lei."
+    },
+    {
+     "heading": "Facultativo e filiação",
+     "body": "Facultativo é quem não exerce atividade que o torne obrigatório e decide contribuir, a partir dos 16 anos, como a dona de casa ou o estudante. Para o obrigatório, a filiação decorre automaticamente do exercício da atividade; para o facultativo, depende de inscrição e pagamento. Servidor efetivo com regime próprio está fora do RGPS por esse cargo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um estivador requisitado por órgão gestor de mão de obra, sem vínculo com cada operador, é trabalhador avulso."
+   },
+   "pitfalls": [
+    "Avulso não é contribuinte individual.",
+    "Filiado a regime próprio não pode ser facultativo do RGPS."
+   ],
+   "summary": [
+    "Cinco categorias obrigatórias e o facultativo."
+   ],
+   "sourceIds": [
+    "prev-l8212",
+    "prev-l8213"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l3",
+   "topicCode": "8.5",
+   "title": "Salário de contribuição e custeio",
+   "objectives": [
+    "Entender a base de cálculo do segurado",
+    "Separar parcelas integrantes"
+   ],
+   "sections": [
+    {
+     "heading": "De onde vem o dinheiro",
+     "body": "A seguridade é financiada por toda a sociedade, por recursos dos orçamentos e por contribuições: do empregador sobre a folha, receita ou faturamento e lucro; do trabalhador; sobre concursos de prognósticos; do importador; e outras previstas (art. 195)."
+    },
+    {
+     "heading": "Salário de contribuição",
+     "body": "É a base sobre a qual se calcula a contribuição do segurado, com limites mínimo e máximo. Para o empregado, abrange em regra a remuneração destinada a retribuir o trabalho. O décimo terceiro integra. A lei exclui parcelas como diárias, ajuda de custo em parcela única por mudança e vale-transporte nos termos da lei (art. 28, § 9º, da Lei 8.212)."
+    },
+    {
+     "heading": "Recolhimento",
+     "body": "A empresa desconta a contribuição do empregado e a recolhe com a sua parte. Presume-se feito o desconto. Deixar de repassar o descontado pode configurar apropriação indébita previdenciária."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um empregado recebe salário, horas extras e vale-transporte na forma legal. Salário e horas extras integram a base; o vale-transporte, não."
+   },
+   "pitfalls": [
+    "O teto limita a contribuição do segurado, não a cota patronal sobre a folha em geral.",
+    "Descontar e não repassar é grave."
+   ],
+   "summary": [
+    "Base com piso e teto.",
+    "Parcelas indenizatórias, em regra, ficam fora."
+   ],
+   "sourceIds": [
+    "prev-cf",
+    "prev-l8212"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "prev-c1",
+   "lessonId": "prev-l1",
+   "front": "Três pilares?",
+   "back": "Saúde, previdência, assistência."
+  },
+  {
+   "id": "prev-c2",
+   "lessonId": "prev-l1",
+   "front": "Qual é contributivo?",
+   "back": "Previdência."
+  },
+  {
+   "id": "prev-c3",
+   "lessonId": "prev-l1",
+   "front": "Regra da contrapartida?",
+   "back": "Benefício exige fonte de custeio total."
+  },
+  {
+   "id": "prev-c4",
+   "lessonId": "prev-l2",
+   "front": "Intermediação por OGMO?",
+   "back": "Trabalhador avulso."
+  },
+  {
+   "id": "prev-c5",
+   "lessonId": "prev-l2",
+   "front": "MEI é?",
+   "back": "Contribuinte individual."
+  },
+  {
+   "id": "prev-c6",
+   "lessonId": "prev-l2",
+   "front": "Filiação do obrigatório?",
+   "back": "Automática pelo exercício da atividade."
+  },
+  {
+   "id": "prev-c7",
+   "lessonId": "prev-l3",
+   "front": "Salário de contribuição tem teto?",
+   "back": "Sim, para o segurado."
+  },
+  {
+   "id": "prev-c8",
+   "lessonId": "prev-l3",
+   "front": "13º integra?",
+   "back": "Sim."
+  },
+  {
+   "id": "prev-c9",
+   "lessonId": "prev-l3",
+   "front": "Descontar e não recolher?",
+   "back": "Pode ser apropriação indébita previdenciária."
+  }
+ ],
+ "questions": [
+  {
+   "id": "prev-q1",
+   "lessonId": "prev-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Integra a seguridade social e exige contribuição do beneficiário",
+   "options": [
+    "a saúde.",
+    "a assistência social.",
+    "a educação.",
+    "a previdência social.",
+    "a segurança pública."
+   ],
+   "answer": 3,
+   "explanation": "Caráter contributivo.",
+   "optionNotes": [
+    "Direito de todos.",
+    "A quem necessitar.",
+    "Fora da seguridade.",
+    "Correta.",
+    "Fora da seguridade."
+   ],
+   "trap": "Incluir educação."
+  },
+  {
+   "id": "prev-q2",
+   "lessonId": "prev-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um hospital público recusa atender pessoa por não contribuir ao INSS. A recusa é",
+   "options": [
+    "devida, pois a seguridade é contributiva.",
+    "indevida, pois a saúde independe de contribuição.",
+    "devida para estrangeiros e desempregados.",
+    "indevida apenas em urgência.",
+    "devida se houver plano privado."
+   ],
+   "answer": 1,
+   "explanation": "Universalidade.",
+   "optionNotes": [
+    "Só a previdência.",
+    "Correta: art. 196.",
+    "Atendimento é universal.",
+    "A universalidade é geral.",
+    "Não afasta o direito."
+   ],
+   "trap": "Estender a contributividade."
+  },
+  {
+   "id": "prev-q3",
+   "lessonId": "prev-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A criação de novo benefício da seguridade exige",
+   "options": [
+    "apenas decreto do Executivo.",
+    "emenda constitucional sempre.",
+    "aprovação dos beneficiários.",
+    "custeio posterior em até dez anos.",
+    "a correspondente fonte de custeio total."
+   ],
+   "answer": 4,
+   "explanation": "Princípio da contrapartida.",
+   "optionNotes": [
+    "Exige lei e fonte.",
+    "Não necessariamente.",
+    "Sem previsão.",
+    "A fonte é prévia.",
+    "Correta: art. 195, § 5º."
+   ],
+   "trap": "Criar primeiro e custear depois."
+  },
+  {
+   "id": "prev-q4",
+   "lessonId": "prev-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A escolha, pelo legislador, dos riscos a cobrir e de quem mais precisa decorre do princípio da",
+   "options": [
+    "irredutibilidade.",
+    "uniformidade urbano-rural.",
+    "seletividade e distributividade.",
+    "gestão descentralizada.",
+    "diversidade da base."
+   ],
+   "answer": 2,
+   "explanation": "Seleciona prestações e distribui.",
+   "optionNotes": [
+    "Protege o valor.",
+    "Trata de equivalência.",
+    "Correta.",
+    "Administração.",
+    "Financiamento."
+   ],
+   "trap": "Confundir com universalidade."
+  },
+  {
+   "id": "prev-q5",
+   "lessonId": "prev-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Um consultor autônomo que presta serviços por conta própria é segurado",
+   "options": [
+    "contribuinte individual.",
+    "empregado.",
+    "avulso.",
+    "especial.",
+    "facultativo."
+   ],
+   "answer": 0,
+   "explanation": "Autônomo é individual.",
+   "optionNotes": [
+    "Correta.",
+    "Falta subordinação.",
+    "Falta intermediação.",
+    "É rural/pesca familiar.",
+    "Exerce atividade remunerada."
+   ],
+   "trap": "Facultativo não trabalha."
+  },
+  {
+   "id": "prev-q6",
+   "lessonId": "prev-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Estudante de 18 anos, sem atividade remunerada, que decide contribuir é segurado",
+   "options": [
+    "obrigatório especial.",
+    "contribuinte individual.",
+    "empregado.",
+    "facultativo.",
+    "dependente apenas, sem poder contribuir."
+   ],
+   "answer": 3,
+   "explanation": "Adesão voluntária a partir dos 16.",
+   "optionNotes": [
+    "Não é rural em economia familiar.",
+    "Não há atividade.",
+    "Não há vínculo.",
+    "Correta.",
+    "Pode contribuir."
+   ],
+   "trap": "Achar que só trabalhador contribui."
+  },
+  {
+   "id": "prev-q7",
+   "lessonId": "prev-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Trabalhador que presta serviço portuário a várias empresas com intermediação de órgão gestor é",
+   "options": [
+    "empregado doméstico.",
+    "trabalhador avulso.",
+    "contribuinte individual.",
+    "facultativo.",
+    "segurado especial."
+   ],
+   "answer": 1,
+   "explanation": "Marca do avulso: intermediação.",
+   "optionNotes": [
+    "Sem relação.",
+    "Correta.",
+    "Há intermediação obrigatória.",
+    "É obrigatório.",
+    "Sem relação."
+   ],
+   "trap": "Tratar como autônomo."
+  },
+  {
+   "id": "prev-q8",
+   "lessonId": "prev-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A filiação do segurado obrigatório ao RGPS decorre",
+   "options": [
+    "apenas da inscrição no INSS.",
+    "da primeira contribuição paga em atraso.",
+    "de opção do trabalhador.",
+    "de sentença declaratória.",
+    "automaticamente do exercício da atividade remunerada."
+   ],
+   "answer": 4,
+   "explanation": "Filiação é vínculo jurídico; inscrição é cadastro.",
+   "optionNotes": [
+    "Inscrição é ato formal posterior.",
+    "Não é a causa.",
+    "É compulsória.",
+    "Desnecessária.",
+    "Correta."
+   ],
+   "trap": "Confundir filiação com inscrição."
+  },
+  {
+   "id": "prev-q9",
+   "lessonId": "prev-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Integra o salário de contribuição do empregado",
+   "options": [
+    "o vale-transporte na forma da lei.",
+    "as diárias para viagem.",
+    "o pagamento de horas extras.",
+    "a ajuda de custo de mudança em parcela única.",
+    "a indenização por férias não gozadas na rescisão."
+   ],
+   "answer": 2,
+   "explanation": "Remuneração pelo trabalho integra.",
+   "optionNotes": [
+    "Excluído.",
+    "Excluídas pela lei vigente.",
+    "Correta: retribui o trabalho.",
+    "Excluída.",
+    "Indenizatória."
+   ],
+   "trap": "Incluir verbas indenizatórias."
+  },
+  {
+   "id": "prev-q10",
+   "lessonId": "prev-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A contribuição descontada do empregado deve ser recolhida pela",
+   "options": [
+    "empresa, que responde por ela.",
+    "própria pessoa do empregado.",
+    "entidade sindical.",
+    "Caixa Econômica de ofício.",
+    "previdência privada."
+   ],
+   "answer": 0,
+   "explanation": "Responsabilidade do arrecadador.",
+   "optionNotes": [
+    "Correta.",
+    "A retenção é da empresa.",
+    "Sem previsão.",
+    "Não há.",
+    "Outro regime."
+   ],
+   "trap": "Transferir o ônus ao empregado após desconto."
+  },
+  {
+   "id": "prev-q11",
+   "lessonId": "prev-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa desconta a contribuição dos empregados e não a repassa no prazo legal. A conduta pode configurar",
+   "options": [
+    "mero atraso sem qualquer consequência.",
+    "sonegação fiscal de ICMS.",
+    "estelionato previdenciário pelo empregado.",
+    "apropriação indébita previdenciária.",
+    "contrabando."
+   ],
+   "answer": 3,
+   "explanation": "Reter e não entregar.",
+   "optionNotes": [
+    "Há consequências.",
+    "Tributo diverso.",
+    "Outro tipo.",
+    "Correta: art. 168-A do Código Penal.",
+    "Sem relação."
+   ],
+   "trap": "Confundir com sonegação por omissão de folha."
+  },
+  {
+   "id": "prev-q12",
+   "lessonId": "prev-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "É fonte de financiamento da seguridade prevista no art. 195 a contribuição",
+   "options": [
+    "sobre a propriedade de veículos.",
+    "do importador de bens ou serviços do exterior.",
+    "sobre a transmissão causa mortis.",
+    "sobre a propriedade territorial urbana.",
+    "de melhoria."
+   ],
+   "answer": 1,
+   "explanation": "Importador também financia.",
+   "optionNotes": [
+    "IPVA é imposto estadual.",
+    "Correta: inciso IV.",
+    "ITCMD.",
+    "IPTU.",
+    "Vinculada a obra."
+   ],
+   "trap": "Misturar impostos patrimoniais."
+  }
+ ]
+}
