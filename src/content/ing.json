@@ -1,0 +1,713 @@
+{
+ "subjectId": "ing",
+ "sources": [
+  {
+   "id": "edital",
+   "title": "Edital RFB nº 1/2026 — Anexo I (conteúdo programático)",
+   "url": "",
+   "type": "edital"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ing-l1",
+   "topicCode": "1.1",
+   "title": "Vocabulário e estruturas que constroem o sentido",
+   "objectives": [
+    "Reconhecer vocabulário fiscal e aduaneiro básico",
+    "Identificar falsos cognatos",
+    "Interpretar conectores, verbos modais e voz passiva"
+   ],
+   "sections": [
+    {
+     "heading": "Ler não é traduzir palavra por palavra",
+     "body": "Na prova, o objetivo é compreender o texto. Comece pelo esqueleto de cada frase: quem faz (subject), o que faz (verb) e sobre o que (object). Em \"The customs authority inspected the cargo\", temos quem (the customs authority), a ação (inspected) e o alvo (the cargo).\n\nGrupos nominais em inglês costumam ser lidos de trás para a frente. Em \"tax compliance risk management\", o núcleo é \"management\": gestão do risco de conformidade tributária."
+    },
+    {
+     "heading": "Vocabulário útil",
+     "body": "- tax return: declaração de imposto\n- taxpayer: contribuinte\n- duty / tariff: direito aduaneiro, tarifa\n- revenue: receita, arrecadação\n- levy: cobrar (um tributo) ou o próprio tributo\n- tax evasion: evasão, sonegação (ilegal)\n- tax avoidance: elisão ou planejamento para reduzir tributo; o alcance depende do contexto\n- compliance: conformidade\n- enforcement: fiscalização e aplicação da lei\n- audit: auditoria, fiscalização"
+    },
+    {
+     "heading": "Falsos cognatos",
+     "body": "- actually: na verdade (não \"atualmente\", que é currently ou nowadays)\n- eventually: por fim, com o tempo (não \"eventualmente\")\n- pretend: fingir (não \"pretender\", que é intend)\n- assume: presumir, supor; também assumir um encargo\n- sensible: sensato (sensível é sensitive)\n- policy: política, diretriz, ou apólice"
+    },
+    {
+     "heading": "Conectores, modais e voz passiva",
+     "body": "Conectores mostram a lógica. \"However\", \"nevertheless\" e \"yet\" indicam oposição; \"although\" e \"even though\", concessão; \"therefore\" e \"thus\", conclusão; \"since\" e \"because\", causa; \"unless\" significa \"a menos que\"; \"whereas\" contrasta; \"moreover\" acrescenta.\n\nModais indicam grau. \"May\" e \"might\" expressam possibilidade; \"can\", capacidade ou possibilidade; \"must\", obrigação ou forte dedução; \"should\", recomendação. \"Must not\" é proibição, enquanto \"do not have to\" é ausência de obrigação. Essa diferença aparece muito em alternativas erradas.\n\nA voz passiva (be + particípio) destaca quem sofre a ação: \"The goods were seized\" significa que as mercadorias foram apreendidas. O agente pode ou não aparecer, introduzido por \"by\"."
+    }
+   ],
+   "example": {
+    "title": "Desmontando um período",
+    "body": "\"Although most returns are filed electronically, some of them must still be checked by an officer.\"\n\nTradução do sentido: embora a maioria das declarações seja entregue eletronicamente, algumas ainda precisam ser conferidas por um servidor. \"Although\" abre a concessão; \"are filed\" e \"be checked\" são passivas; \"must\" indica obrigação; \"some of them\" não autoriza dizer que todas são conferidas."
+   },
+   "pitfalls": [
+    "Traduzir 'actually' como 'atualmente'",
+    "Confundir 'must not' (proibido) com 'do not have to' (não precisa)",
+    "Ignorar 'unless', que inverte a condição"
+   ],
+   "summary": [
+    "Encontre sujeito, verbo e complemento",
+    "Conectores e modais definem a lógica e a força da afirmação",
+    "Cuidado com falsos cognatos"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "ing-l2",
+   "topicCode": "1.2",
+   "title": "Ideias principais e secundárias",
+   "objectives": [
+    "Localizar o tópico frasal",
+    "Diferenciar ideia central de detalhe",
+    "Escolher títulos e resumos fiéis"
+   ],
+   "sections": [
+    {
+     "heading": "O que é a ideia principal",
+     "body": "A ideia principal (main idea) é a afirmação que organiza o texto ou o parágrafo. As ideias secundárias (supporting ideas) a explicam, comprovam, exemplificam ou limitam. Se você retirar um detalhe, o texto continua de pé; se retirar a ideia principal, os detalhes perdem a razão de estar ali.\n\nPerguntas sobre isso costumam vir como \"What is the main idea?\", \"The text is mainly about...\", \"The best title would be...\" ou \"What is the author's main purpose?\"."
+    },
+    {
+     "heading": "Onde procurar",
+     "body": "Em textos informativos, o tópico frasal (topic sentence) costuma abrir o parágrafo. Às vezes aparece depois de um contraste: o autor apresenta uma crença comum e a corrige com \"However\" ou \"In fact\". Nesse caso, a ideia central está na correção. Também pode vir no fim, introduzida por \"Therefore\", \"In short\" ou \"Ultimately\"."
+    },
+    {
+     "heading": "Marcas de ideia secundária",
+     "body": "- exemplos: for example, for instance, such as\n- acréscimos: moreover, in addition, also\n- reformulação: that is, in other words\n- dados: números, datas e percentuais, geralmente usados como apoio"
+    },
+    {
+     "heading": "Estratégia de leitura",
+     "body": "Primeiro faça uma leitura rápida (skimming): título, primeira e última frases, palavras repetidas. Depois leia a pergunta e volte ao trecho necessário (scanning). Resuma o parágrafo em uma frase sua antes de olhar as alternativas.\n\nUma boa resposta não é ampla demais (abarca assuntos que o texto não trata) nem estreita demais (fica presa a um exemplo). Uma alternativa pode ser verdadeira segundo o texto e, mesmo assim, não ser a ideia principal.\n\nSobre o propósito, observe os verbos: \"to inform\" relata; \"to argue\" defende posição; \"to warn\" alerta; \"to compare\" contrasta; \"to propose\" sugere ação. Palavras como \"should\", \"must\" e \"it is essential\" revelam que o autor está defendendo algo, e não apenas descrevendo.\n\nRepetições e retomadas também ajudam. Termos como \"this problem\", \"such measures\" ou \"the latter\" apontam para algo dito antes. Seguir essas referências mostra qual assunto permanece em foco ao longo do parágrafo e qual aparece só de passagem."
+    }
+   ],
+   "example": {
+    "title": "Separando tese e apoio",
+    "body": "\"Pre-filled tax returns are changing the relationship between taxpayers and revenue agencies. For example, data sent by employers can appear automatically in the form. Taxpayers, however, remain responsible for checking the information.\"\n\nIdeia principal: as declarações pré-preenchidas estão mudando a relação entre contribuinte e fisco. Apoio: o exemplo dos dados de empregadores. Ressalva: o contribuinte continua responsável pela conferência. Um título adequado mencionaria a mudança trazida pelo pré-preenchimento, e não apenas os empregadores."
+   },
+   "pitfalls": [
+    "Eleger o exemplo como ideia principal",
+    "Escolher alternativa verdadeira, porém secundária",
+    "Aceitar título amplo demais"
+   ],
+   "summary": [
+    "A ideia principal organiza os detalhes",
+    "Contraste frequentemente anuncia a tese",
+    "Resuma com suas palavras antes de ler as opções"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "ing-l3",
+   "topicCode": "1.3",
+   "title": "Informações explícitas, implícitas e inferências",
+   "objectives": [
+    "Reconhecer paráfrases",
+    "Fazer inferências apoiadas no texto",
+    "Perceber pressupostos e o grau de certeza"
+   ],
+   "sections": [
+    {
+     "heading": "Explícito: está escrito, mas com outras palavras",
+     "body": "A resposta correta raramente copia o texto. Ela parafraseia. \"The deadline was extended\" pode reaparecer como \"os contribuintes ganharam mais tempo\". Treine reconhecer sinônimos: increase e rise; reduce, cut e lower; require e demand; allow, permit e enable.\n\nAlternativas que repetem exatamente palavras do texto podem ser armadilhas, pois trocam a relação entre elas."
+    },
+    {
+     "heading": "Implícito: decorre do que foi dito",
+     "body": "Inferir (to infer) é concluir a partir de pistas. Expressões de pergunta: \"It can be inferred that...\", \"The text suggests that...\", \"The author implies that...\".\n\nSe o texto diz \"Even experienced brokers struggle with the new form\", pode-se inferir que o formulário é difícil. A palavra \"even\" sugere que se esperaria que corretores experientes não tivessem dificuldade."
+    },
+    {
+     "heading": "Palavras que escondem pressupostos",
+     "body": "- again, still, no longer, yet: indicam algo anterior ou uma expectativa\n- stop / start: mudança de situação\n- only, even, also: restringem, surpreendem ou acrescentam\n\nEm \"Refunds are no longer paid by cheque\", pressupõe-se que antes eram pagos por cheque."
+    },
+    {
+     "heading": "Força da afirmação",
+     "body": "Compare: \"may reduce\" (pode reduzir), \"tends to reduce\" (tende a reduzir), \"will reduce\" (reduzirá) e \"has reduced\" (reduziu). Uma inferência correta respeita essa graduação. Verbos como \"claim\", \"allege\" e \"argue\" atribuem a afirmação a alguém e não a transformam em fato. \"Suspected\" e \"allegedly\" indicam que ainda não houve comprovação."
+    },
+    {
+     "heading": "Método",
+     "body": "Para cada alternativa, pergunte: o texto obriga, permite com segurança, ou apenas não proíbe essa conclusão? Só as duas primeiras situações servem. Aquilo que o texto simplesmente não menciona não é inferência, é palpite. Elimine também o que depende de conhecimento externo.\n\nCuidado com a inversão lógica. De \"All refunds above the limit are reviewed\" não se conclui que reembolsos abaixo do limite nunca sejam examinados. A frase informa o que acontece acima do limite e silencia sobre o restante. Do mesmo modo, \"some\" não informa quantos, e \"not all\" indica que há pelo menos um caso fora do conjunto."
+    }
+   ],
+   "example": {
+    "title": "Inferindo com cautela",
+    "body": "\"The agency has stopped accepting paper forms, so some rural taxpayers now travel to town to file.\"\n\nExplícito: formulários em papel não são mais aceitos. Pressuposto: antes eram aceitos. Inferência razoável: a mudança criou uma dificuldade para parte dos contribuintes rurais. Não se pode inferir que nenhum contribuinte rural tenha internet, pois o texto fala apenas em \"some\"."
+   },
+   "pitfalls": [
+    "Usar conhecimento de mundo no lugar do texto",
+    "Tratar 'allegedly' como fato comprovado",
+    "Inverter a condição: acima do limite não informa o que ocorre abaixo"
+   ],
+   "summary": [
+    "A resposta costuma ser uma paráfrase",
+    "Inferência precisa de pista textual",
+    "Respeite o grau de certeza do original"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "ing-l4",
+   "topicCode": "1.4",
+   "title": "Relações entre informações e entre textos",
+   "objectives": [
+    "Identificar causa, contraste, condição e exemplificação",
+    "Rastrear pronomes e referentes",
+    "Comparar posições de dois textos"
+   ],
+   "sections": [
+    {
+     "heading": "Como as ideias se conectam",
+     "body": "Um texto é uma rede de relações. As mais comuns são:\n- cause and effect: because, due to, as a result, lead to\n- contrast: however, whereas, in contrast, on the other hand\n- concession: although, despite, in spite of\n- condition: if, unless, provided that, as long as\n- problem and solution: challenge, address, tackle\n- sequence: first, then, subsequently\n\n\"Due to\" e \"despite\" vêm seguidos de substantivo ou gerúndio; \"because\" e \"although\", de oração."
+    },
+    {
+     "heading": "Referência pronominal",
+     "body": "Para saber a que \"it\", \"they\", \"this\", \"which\" ou \"those\" se referem, volte ao texto e teste a substituição. Concordância ajuda: \"they\" retoma um plural. \"This\" pode retomar uma ideia inteira, não apenas uma palavra. \"The former\" indica o primeiro de dois elementos citados; \"the latter\", o segundo."
+    },
+    {
+     "heading": "Dois textos sobre o mesmo tema",
+     "body": "Em comparações, faça uma pequena tabela mental: qual é a posição do Text 1? E a do Text 2? Onde concordam e onde divergem? Os textos podem:\n- reforçar um ao outro\n- contradizer-se\n- complementar-se (tratam de aspectos diferentes)\n- relacionar-se como problema e solução, ou regra e exceção\n\nDuas posições diferentes não são necessariamente opostas. Se um texto destaca benefícios e o outro aponta condições para obtê-los, há complementaridade, não contradição."
+    },
+    {
+     "heading": "Armadilhas",
+     "body": "Alternativas erradas atribuem ao Text 1 o que só está no Text 2, ou afirmam concordância total quando há ressalva. Outra armadilha é confundir correlação temporal com causa: \"after\" informa ordem, não que o primeiro fato provocou o segundo.\n\nAo responder, confira cada metade da alternativa separadamente. Se a primeira parte descreve bem o Text 1, mas a segunda distorce o Text 2, ela está errada por inteiro. Procure também verificar se os dois autores falam do mesmo objeto: um pode tratar de arrecadação e o outro, de custo de cumprimento, e então não há disputa direta entre eles."
+    }
+   ],
+   "example": {
+    "title": "Comparando duas opiniões",
+    "body": "Text 1: \"Real-time reporting reduces errors because problems are spotted early.\"\nText 2: \"Real-time reporting can help, provided that small firms get affordable tools.\"\n\nAmbos veem utilidade no reporte em tempo real. O Text 1 enfatiza a causa do benefício (detecção antecipada). O Text 2 impõe uma condição (ferramentas acessíveis às pequenas empresas). Portanto, o segundo não nega o primeiro: ele qualifica a aprovação."
+   },
+   "pitfalls": [
+    "Ver contradição onde há apenas ressalva",
+    "Retomar o pronome com o substantivo mais próximo sem testar o sentido",
+    "Ler 'after' como relação de causa"
+   ],
+   "summary": [
+    "Conectores revelam o tipo de relação",
+    "Teste o referente substituindo-o na frase",
+    "Compare tese, apoio e ressalvas de cada texto"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "ing-c1",
+   "lessonId": "ing-l1",
+   "front": "O que significa 'actually'?",
+   "back": "Na verdade, de fato."
+  },
+  {
+   "id": "ing-c2",
+   "lessonId": "ing-l1",
+   "front": "Diferença entre 'must not' e 'don't have to'",
+   "back": "Proibição x ausência de obrigação."
+  },
+  {
+   "id": "ing-c3",
+   "lessonId": "ing-l1",
+   "front": "Traduza 'unless'.",
+   "back": "A menos que, a não ser que."
+  },
+  {
+   "id": "ing-c4",
+   "lessonId": "ing-l1",
+   "front": "'Tax evasion' é legal?",
+   "back": "Não: é a evasão (sonegação), ilegal."
+  },
+  {
+   "id": "ing-c5",
+   "lessonId": "ing-l1",
+   "front": "Qual o núcleo de 'tax compliance risk management'?",
+   "back": "'management' (gestão)."
+  },
+  {
+   "id": "ing-c6",
+   "lessonId": "ing-l2",
+   "front": "O que é 'topic sentence'?",
+   "back": "A frase que apresenta a ideia central do parágrafo."
+  },
+  {
+   "id": "ing-c7",
+   "lessonId": "ing-l2",
+   "front": "Skimming x scanning",
+   "back": "Visão geral rápida x busca de informação específica."
+  },
+  {
+   "id": "ing-c8",
+   "lessonId": "ing-l2",
+   "front": "Três marcadores de exemplo",
+   "back": "For example, for instance, such as."
+  },
+  {
+   "id": "ing-c9",
+   "lessonId": "ing-l2",
+   "front": "'To warn' indica que propósito?",
+   "back": "Alertar."
+  },
+  {
+   "id": "ing-c10",
+   "lessonId": "ing-l2",
+   "front": "Uma afirmação verdadeira é sempre a ideia principal?",
+   "back": "Não; pode ser apenas um detalhe."
+  },
+  {
+   "id": "ing-c11",
+   "lessonId": "ing-l3",
+   "front": "Como traduzir 'no longer'?",
+   "back": "Não mais (antes, sim)."
+  },
+  {
+   "id": "ing-c12",
+   "lessonId": "ing-l3",
+   "front": "O que 'even' costuma indicar?",
+   "back": "Que o fato é surpreendente ou contraria a expectativa."
+  },
+  {
+   "id": "ing-c13",
+   "lessonId": "ing-l3",
+   "front": "'Allegedly' significa",
+   "back": "Supostamente, segundo se alega."
+  },
+  {
+   "id": "ing-c14",
+   "lessonId": "ing-l3",
+   "front": "'It can be inferred' pede o quê?",
+   "back": "Uma conclusão não literal, mas apoiada no texto."
+  },
+  {
+   "id": "ing-c15",
+   "lessonId": "ing-l3",
+   "front": "'Not all' equivale a 'none'?",
+   "back": "Não: significa que pelo menos um não se enquadra."
+  },
+  {
+   "id": "ing-c16",
+   "lessonId": "ing-l4",
+   "front": "'The former' e 'the latter'",
+   "back": "O primeiro e o segundo de dois itens citados."
+  },
+  {
+   "id": "ing-c17",
+   "lessonId": "ing-l4",
+   "front": "'Despite' é seguido de quê?",
+   "back": "Substantivo ou verbo em -ing."
+  },
+  {
+   "id": "ing-c18",
+   "lessonId": "ing-l4",
+   "front": "'Provided that' significa",
+   "back": "Desde que, contanto que."
+  },
+  {
+   "id": "ing-c19",
+   "lessonId": "ing-l4",
+   "front": "Três relações possíveis entre dois textos",
+   "back": "Reforço, contradição, complementaridade."
+  },
+  {
+   "id": "ing-c20",
+   "lessonId": "ing-l4",
+   "front": "'After' indica causa?",
+   "back": "Não necessariamente; indica ordem temporal."
+  }
+ ],
+ "questions": [
+  {
+   "id": "ing-q1",
+   "lessonId": "ing-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Read the notice: \"Travellers do not have to fill in this form unless they are carrying goods above the allowance.\" According to the notice,",
+   "options": [
+    "os viajantes estão proibidos de preencher o formulário.",
+    "todos os viajantes devem preencher o formulário.",
+    "o formulário só é exigido de quem transporta bens acima da cota.",
+    "quem excede a cota fica dispensado do formulário.",
+    "é proibido transportar bens acima da cota."
+   ],
+   "answer": 2,
+   "explanation": "'Do not have to... unless' = não precisa, a menos que.",
+   "optionNotes": [
+    "Confunde 'do not have to' com 'must not'.",
+    "Ignora 'do not have to'.",
+    "Correta: 'unless' introduz a exceção em que há obrigação.",
+    "Inverte a condição.",
+    "O aviso não proíbe o transporte."
+   ],
+   "trap": "Ler a dispensa como proibição."
+  },
+  {
+   "id": "ing-q2",
+   "lessonId": "ing-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"The new system was expected to shorten clearance times. Actually, delays increased during the first month.\" The word \"Actually\" signals that",
+   "options": [
+    "o que de fato ocorreu contrariou a expectativa mencionada.",
+    "os atrasos são um problema dos dias atuais.",
+    "os atrasos eram esperados.",
+    "o sistema acabou reduzindo os prazos.",
+    "o aumento dos atrasos é apenas uma hipótese."
+   ],
+   "answer": 0,
+   "explanation": "A segunda frase corrige a expectativa apresentada na primeira.",
+   "optionNotes": [
+    "Correta: 'actually' = na verdade.",
+    "Falso cognato: não é 'atualmente'.",
+    "Contradiz a primeira frase.",
+    "Contradiz o aumento dos atrasos.",
+    "É relatado como fato."
+   ],
+   "trap": "Traduzir 'actually' como 'atualmente'."
+  },
+  {
+   "id": "ing-q3",
+   "lessonId": "ing-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"Importers must keep the supporting documents for the required period, even if the goods have already been released.\" The sentence states that",
+   "options": [
+    "a liberação das mercadorias encerra o dever de guarda.",
+    "os documentos só devem ser guardados se a mercadoria for retida.",
+    "os importadores podem, se quiserem, guardar os documentos.",
+    "a mercadoria só é liberada depois de encerrado o período de guarda.",
+    "o dever de guardar documentos permanece mesmo após a liberação das mercadorias."
+   ],
+   "answer": 4,
+   "explanation": "'Must' impõe o dever; 'even if' afasta a liberação como causa de dispensa.",
+   "optionNotes": [
+    "Contradiz 'even if'.",
+    "Cria condição inexistente.",
+    "'Must' indica obrigação.",
+    "Relação temporal não afirmada.",
+    "Correta: 'even if' = mesmo que."
+   ],
+   "trap": "Ler 'even if' como condição para o dever."
+  },
+  {
+   "id": "ing-q4",
+   "lessonId": "ing-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Read: \"Whereas evasion involves breaking the law, some forms of avoidance, though lawful, may defeat the purpose the legislator had in mind; this is why they attract scrutiny.\" According to the text, some forms of avoidance are examined closely because they",
+   "options": [
+    "violam a lei da mesma forma que a evasão.",
+    "podem, embora lícitas, frustrar a finalidade pretendida pelo legislador.",
+    "são sempre ilegais.",
+    "sempre reduzem a arrecadação a zero.",
+    "foram criadas intencionalmente pelo legislador."
+   ],
+   "answer": 1,
+   "explanation": "'Though lawful' é concessiva e 'may defeat the purpose' dá o motivo do exame.",
+   "optionNotes": [
+    "'Whereas' e 'though lawful' afastam isso.",
+    "Correta: 'this is why' retoma essa razão.",
+    "O texto as chama de lícitas.",
+    "Extrapolação.",
+    "O texto diz que podem contrariar sua intenção."
+   ],
+   "trap": "Equiparar 'avoidance' a 'evasion'."
+  },
+  {
+   "id": "ing-q5",
+   "lessonId": "ing-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Read: \"Good record keeping helps small businesses in many ways. It makes tax returns easier to prepare, reduces errors and provides evidence if questions arise.\" What is the main idea?",
+   "options": [
+    "Declarações são fáceis de preparar.",
+    "Pequenas empresas cometem muitos erros.",
+    "Questionamentos do fisco são frequentes.",
+    "Manter bons registros beneficia pequenas empresas de várias formas.",
+    "Todos devem guardar documentos para sempre."
+   ],
+   "answer": 3,
+   "explanation": "A primeira frase anuncia os benefícios que as demais detalham.",
+   "optionNotes": [
+    "Detalhe e generalização.",
+    "Não afirmado.",
+    "'If questions arise' é hipótese.",
+    "Correta: é o tópico frasal.",
+    "Extrapolação."
+   ],
+   "trap": "Escolher um dos benefícios como tema central."
+  },
+  {
+   "id": "ing-q6",
+   "lessonId": "ing-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"Many believe that customs work is mainly about collecting duties. In fact, border agencies also protect public health, safety and the environment. Stopping unsafe toys at a port is one example.\" The main purpose of the passage is to",
+   "options": [
+    "explicar como se calculam os direitos aduaneiros.",
+    "mostrar que o trabalho aduaneiro vai além da arrecadação.",
+    "denunciar a fabricação de brinquedos inseguros.",
+    "afirmar que a aduana não arrecada tributos.",
+    "comparar portos e aeroportos."
+   ],
+   "answer": 1,
+   "explanation": "O autor corrige uma visão limitada e usa um exemplo como apoio.",
+   "optionNotes": [
+    "Não há cálculo.",
+    "Correta: a tese vem após 'In fact'.",
+    "É só um exemplo.",
+    "'Also' mantém a arrecadação.",
+    "Aeroportos não são mencionados."
+   ],
+   "trap": "Tomar a crença inicial como a opinião do autor."
+  },
+  {
+   "id": "ing-q7",
+   "lessonId": "ing-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"Digital invoicing gives tax authorities faster access to transaction data. Yet technology alone does not guarantee compliance: agencies still need trained staff to interpret the data and clear rules to act on it.\" The best title is",
+   "options": [
+    "How to issue a digital invoice",
+    "Why tax authorities should reject technology",
+    "Staff training in the public sector",
+    "Digital invoicing: useful, but not enough on its own",
+    "The end of tax evasion"
+   ],
+   "answer": 3,
+   "explanation": "'Yet' acrescenta a limitação que compõe a ideia central.",
+   "optionNotes": [
+    "O texto não ensina a emitir.",
+    "Contradiz o texto.",
+    "Amplo e deslocado do foco.",
+    "Correta: reúne o benefício e a ressalva.",
+    "Extrapolação."
+   ],
+   "trap": "Ignorar a parte introduzida por 'Yet'."
+  },
+  {
+   "id": "ing-q8",
+   "lessonId": "ing-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Read: \"A voluntary disclosure programme invites taxpayers to correct past mistakes. Some receive reduced penalties, which may encourage participation. If such programmes are repeated too often, however, people may postpone compliance while waiting for the next one. Their design therefore matters as much as their existence.\" Which statement best expresses the central idea?",
+   "options": [
+    "Os efeitos de programas de regularização voluntária dependem de como são desenhados.",
+    "Programas de regularização devem ser extintos.",
+    "Penalidades reduzidas estimulam a participação.",
+    "Os contribuintes sempre adiam o cumprimento das obrigações.",
+    "Quanto mais programas, maior a conformidade."
+   ],
+   "answer": 0,
+   "explanation": "A última frase sintetiza o benefício e o risco apresentados antes.",
+   "optionNotes": [
+    "Correta: conclusão introduzida por 'therefore'.",
+    "O texto não propõe extinção.",
+    "É um ponto secundário.",
+    "Generaliza 'may postpone'.",
+    "Contradiz o alerta sobre repetição."
+   ],
+   "trap": "Escolher uma frase verdadeira do meio do texto em vez da síntese."
+  },
+  {
+   "id": "ing-q9",
+   "lessonId": "ing-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Read: \"The service desk is no longer open on Saturdays.\" It can be inferred that",
+   "options": [
+    "o balcão fechou definitivamente.",
+    "o balcão nunca abriu aos sábados.",
+    "o balcão passará a abrir aos domingos.",
+    "houve corte de pessoal.",
+    "o balcão já funcionou aos sábados."
+   ],
+   "answer": 4,
+   "explanation": "'No longer' indica que algo que ocorria deixou de ocorrer.",
+   "optionNotes": [
+    "Fala apenas dos sábados.",
+    "Contradiz o pressuposto.",
+    "Sem pista.",
+    "Causa não informada.",
+    "Correta: 'no longer' pressupõe situação anterior."
+   ],
+   "trap": "Acrescentar uma causa provável."
+  },
+  {
+   "id": "ing-q10",
+   "lessonId": "ing-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"Even seasoned customs brokers have needed help with the revised declaration.\" The sentence suggests that",
+   "options": [
+    "corretores experientes costumam precisar de ajuda com qualquer declaração.",
+    "apenas os corretores experientes tiveram dificuldade.",
+    "o novo modelo de declaração não é simples.",
+    "a declaração revisada foi cancelada.",
+    "os novatos não precisaram de ajuda."
+   ],
+   "answer": 2,
+   "explanation": "Se até quem domina o assunto precisou de ajuda, há complexidade.",
+   "optionNotes": [
+    "Generaliza para além do novo modelo.",
+    "'Even' inclui, não restringe.",
+    "Correta: 'even' indica que até os experientes tiveram dificuldade.",
+    "Sem apoio.",
+    "A frase sugere o contrário ou nada afirma."
+   ],
+   "trap": "Ler 'even' como 'only'."
+  },
+  {
+   "id": "ing-q11",
+   "lessonId": "ing-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"The company allegedly understated the value of its imports. Officers are reviewing the contracts before reaching a conclusion.\" According to the text,",
+   "options": [
+    "a empresa foi multada por subavaliar importações.",
+    "os contratos comprovam a irregularidade.",
+    "a empresa superfaturou suas importações.",
+    "os servidores já encerraram a apuração.",
+    "a subavaliação ainda não foi confirmada."
+   ],
+   "answer": 4,
+   "explanation": "A alegação está pendente de verificação.",
+   "optionNotes": [
+    "Não há multa mencionada.",
+    "Ainda estão em análise.",
+    "'Understate' é declarar a menor.",
+    "Contradiz 'are reviewing'.",
+    "Correta: 'allegedly' e a revisão em curso."
+   ],
+   "trap": "Tratar suspeita como fato."
+  },
+  {
+   "id": "ing-q12",
+   "lessonId": "ing-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Read: \"Since the risk engine was introduced, fewer low-risk shipments have been opened, freeing officers to examine consignments that previously slipped through with little scrutiny.\" It can be inferred that",
+   "options": [
+    "o número total de servidores aumentou.",
+    "remessas de baixo risco não são mais abertas em nenhuma hipótese.",
+    "parte das remessas que mereciam mais atenção recebia pouco exame antes do sistema.",
+    "o sistema eliminou o contrabando.",
+    "antes do sistema nenhuma remessa era examinada."
+   ],
+   "answer": 2,
+   "explanation": "A realocação de servidores mostra que algumas remessas passavam com pouca verificação.",
+   "optionNotes": [
+    "O texto fala em liberar tempo, não em contratar.",
+    "'Fewer' não é 'none'.",
+    "Correta: 'previously slipped through with little scrutiny'.",
+    "Extrapolação.",
+    "'Little scrutiny' e 'fewer... opened' mostram que havia exame."
+   ],
+   "trap": "Converter 'fewer' em 'none'."
+  },
+  {
+   "id": "ing-q13",
+   "lessonId": "ing-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Read: \"The office offers online chat and telephone support. The former is available all day, while the latter closes at 5 p.m.\" The service that closes at 5 p.m. is",
+   "options": [
+    "o chat on-line.",
+    "ambos.",
+    "o atendimento presencial.",
+    "o atendimento telefônico.",
+    "o envio de e-mails."
+   ],
+   "answer": 3,
+   "explanation": "'The latter' retoma 'telephone support'.",
+   "optionNotes": [
+    "É 'the former', disponível o dia todo.",
+    "'While' contrasta os dois.",
+    "Não é mencionado.",
+    "Correta: 'the latter' é o segundo citado.",
+    "Não é mencionado."
+   ],
+   "trap": "Inverter 'former' e 'latter'."
+  },
+  {
+   "id": "ing-q14",
+   "lessonId": "ing-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: \"Despite a rise in the number of returns filed, processing time fell.\" The sentence indicates that",
+   "options": [
+    "o tempo de processamento caiu apesar de haver mais declarações.",
+    "o tempo caiu porque houve mais declarações.",
+    "o aumento das declarações elevou o tempo de processamento.",
+    "o número de declarações caiu.",
+    "o tempo cairá se houver mais declarações."
+   ],
+   "answer": 0,
+   "explanation": "'Despite' apresenta um fator que não impediu o resultado.",
+   "optionNotes": [
+    "Correta: concessão com 'despite'.",
+    "'Despite' não indica causa.",
+    "Contradiz 'fell'.",
+    "Houve 'rise'.",
+    "Não é condição nem previsão."
+   ],
+   "trap": "Transformar concessão em causa."
+  },
+  {
+   "id": "ing-q15",
+   "lessonId": "ing-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Text 1: \"Publishing the names of large tax debtors encourages payment.\" Text 2: \"Publicity may encourage some debtors to pay, but it can harm firms that are still disputing the debt.\" Text 2 in relation to Text 1",
+   "options": [
+    "nega qualquer efeito da publicidade sobre o pagamento.",
+    "admite um possível efeito positivo e acrescenta um risco.",
+    "concorda integralmente, sem ressalvas.",
+    "trata de assunto totalmente diferente.",
+    "afirma que todas as dívidas divulgadas são indevidas."
+   ],
+   "answer": 1,
+   "explanation": "O segundo texto concorda parcialmente e qualifica.",
+   "optionNotes": [
+    "Admite que alguns podem pagar.",
+    "Correta: 'may encourage... but'.",
+    "Há ressalva após 'but'.",
+    "Ambos tratam da divulgação de devedores.",
+    "Extrapolação."
+   ],
+   "trap": "Ler qualquer 'but' como negação total."
+  },
+  {
+   "id": "ing-q16",
+   "lessonId": "ing-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Text 1: \"Simpler rules lower compliance costs, which lets firms spend less time on paperwork.\" Text 2: \"Simplification is welcome. Yet a shorter law is not necessarily a simpler one: vague wording can generate disputes.\" Which statement correctly relates the two texts?",
+   "options": [
+    "O segundo sustenta que regras simples aumentam os custos.",
+    "O primeiro defende leis curtas e vagas.",
+    "O segundo rejeita a simplificação.",
+    "Ambos valorizam a simplificação, mas o segundo adverte que concisão não garante simplicidade.",
+    "Ambos afirmam que disputas decorrem de leis longas."
+   ],
+   "answer": 3,
+   "explanation": "'Yet' introduz a distinção entre texto curto e regra simples.",
+   "optionNotes": [
+    "O alvo é a redação vaga, não a regra simples.",
+    "O texto fala em regras simples.",
+    "Diz 'Simplification is welcome'.",
+    "Correta: preserva a concordância e a ressalva.",
+    "Nenhum diz isso."
+   ],
+   "trap": "Igualar 'shorter' a 'simpler'."
+  }
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "subjectId": "eco",
+ "sources": [
+  {
+   "id": "manual",
+   "title": "Referência didática: manuais introdutórios de Economia (micro e macroeconomia)",
+   "url": "https://www.ibge.gov.br/explica/pib.php",
+   "type": "doutrina"
+  },
+  {
+   "id": "meta",
+   "title": "Ministério da Fazenda – Nova sistemática de meta para a inflação (2024)",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2024/junho/nova-sistematica-de-meta-para-a-inflacao-1",
+   "type": "oficial"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "eco-l1",
+   "topicCode": "1.2",
+   "title": "Demanda, oferta e equilíbrio de mercado",
+   "objectives": [
+    "Entender as leis da demanda e da oferta",
+    "Distinguir movimento ao longo da curva de deslocamento da curva",
+    "Calcular o preço e a quantidade de equilíbrio"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia em linguagem simples",
+     "body": "Mercado é o encontro entre quem quer comprar e quem quer vender. A demanda mostra quanto os consumidores desejam e podem comprar a cada preço, em certo período. A oferta mostra quanto os produtores desejam vender a cada preço.\n\nPela lei da demanda, mantidas as demais condições (a expressão latina é ceteris paribus), preço maior reduz a quantidade demandada. Por isso a curva de demanda costuma ser negativamente inclinada. Pela lei da oferta, preço maior estimula a venda, e a curva de oferta costuma ser positivamente inclinada."
+    },
+    {
+     "heading": "Movimento na curva ou deslocamento da curva",
+     "body": "Essa é a distinção mais cobrada. Se muda apenas o preço do próprio bem, há um movimento ao longo da curva: muda a quantidade demandada ou ofertada. Se muda outro fator, a curva inteira se desloca: muda a demanda ou a oferta.\n\nFatores que deslocam a demanda:\n- Renda: em um bem normal, mais renda aumenta a demanda; em um bem inferior, reduz.\n- Preço de bens substitutos: se o café encarece, a demanda por chá tende a aumentar.\n- Preço de bens complementares: se o combustível encarece, a demanda por carros grandes tende a cair.\n- Preferências, expectativas e número de consumidores.\n\nFatores que deslocam a oferta:\n- Preço dos insumos: insumo mais caro reduz a oferta.\n- Tecnologia: melhora aumenta a oferta.\n- Tributos sobre a produção ou venda reduzem a oferta; subsídios a aumentam.\n- Número de vendedores, expectativas e clima."
+    },
+    {
+     "heading": "O equilíbrio",
+     "body": "O equilíbrio é o preço em que a quantidade demandada iguala a ofertada. Acima dele sobra produto (excesso de oferta) e o preço tende a cair. Abaixo dele falta produto (excesso de demanda) e o preço tende a subir.\n\nPara descobrir o efeito de um choque, siga três passos: identifique qual curva se move, para que lado, e compare o novo equilíbrio com o antigo. Demanda maior eleva preço e quantidade. Oferta menor eleva o preço e reduz a quantidade. Quando as duas curvas se deslocam ao mesmo tempo, um dos resultados (preço ou quantidade) pode ficar indeterminado se não soubermos a intensidade de cada deslocamento.\n\nPreços controlados também aparecem em prova. Um preço máximo abaixo do equilíbrio gera escassez. Um preço mínimo acima do equilíbrio gera excedente. Um teto acima do equilíbrio, ou um piso abaixo dele, não produz efeito."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido: um tributo sobre importados",
+    "body": "Suponha que, no mercado de um eletrônico importado, a demanda seja Qd = 100 - 2P e a oferta seja Qs = 3P - 25.\n\nNo equilíbrio, 100 - 2P = 3P - 25. Logo, 125 = 5P e P = 25. A quantidade é 100 - 50 = 50.\n\nAgora imagine um tributo de R$ 5 por unidade cobrado do vendedor. Ele passa a receber P - 5, e a oferta vira Qs = 3(P - 5) - 25 = 3P - 40. O novo equilíbrio é 100 - 2P = 3P - 40, ou seja, P = 28 e Q = 44.\n\nO consumidor paga R$ 3 a mais e o vendedor recebe líquidos R$ 23, ou R$ 2 a menos. Mesmo cobrado do vendedor, o ônus é dividido entre os dois lados."
+   },
+   "pitfalls": [
+    "Confundir aumento da quantidade demandada com aumento da demanda",
+    "Achar que um tributo cobrado do vendedor é sempre pago só por ele",
+    "Esquecer que um preço máximo só tem efeito se estiver abaixo do equilíbrio"
+   ],
+   "summary": [
+    "Preço do próprio bem gera movimento ao longo da curva",
+    "Outros fatores deslocam a curva",
+    "No equilíbrio, Qd = Qs",
+    "Teto abaixo do equilíbrio gera escassez; piso acima gera excedente"
+   ],
+   "sourceIds": [
+    "manual"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l2",
+   "topicCode": "1.3",
+   "title": "Elasticidades",
+   "objectives": [
+    "Calcular a elasticidade-preço da demanda",
+    "Relacionar elasticidade e receita total",
+    "Interpretar elasticidade-renda e cruzada"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia em linguagem simples",
+     "body": "Saber que a quantidade cai quando o preço sobe não basta. Importa saber quanto cai. Elasticidade mede a sensibilidade de uma variável a outra, em variações percentuais, e por isso não depende da unidade de medida.\n\nA elasticidade-preço da demanda é a variação percentual da quantidade demandada dividida pela variação percentual do preço. Como preço e quantidade andam em sentidos opostos, o sinal é negativo, e é comum analisar o valor em módulo."
+    },
+    {
+     "heading": "Classificação",
+     "body": "- Módulo maior que 1: demanda elástica. A quantidade reage mais que proporcionalmente.\n- Módulo menor que 1: demanda inelástica. A quantidade reage menos que proporcionalmente.\n- Módulo igual a 1: elasticidade unitária.\n\nA demanda tende a ser mais elástica quando há muitos substitutos, quando o bem pesa muito no orçamento, quando é supérfluo e quando o prazo de ajuste é longo. Tende a ser inelástica em bens essenciais, sem substitutos, ou de vício.\n\nCurva vertical é perfeitamente inelástica. Curva horizontal é perfeitamente elástica. Atenção: em uma demanda linear inclinada, a inclinação é constante, mas a elasticidade muda em cada ponto. No trecho de preços altos ela é elástica; no de preços baixos, inelástica."
+    },
+    {
+     "heading": "Receita total",
+     "body": "A receita total é preço vezes quantidade. Se a demanda é elástica, subir o preço reduz a receita, porque a perda de vendas pesa mais. Se é inelástica, subir o preço aumenta a receita. Se é unitária, pequenas variações de preço não alteram a receita."
+    },
+    {
+     "heading": "Outras elasticidades",
+     "body": "Elasticidade-renda: variação percentual da quantidade sobre a variação percentual da renda. Positiva indica bem normal (acima de 1, costuma ser chamado de superior ou de luxo). Negativa indica bem inferior.\n\nElasticidade-preço cruzada: variação percentual da quantidade de um bem sobre a variação do preço de outro. Positiva indica substitutos; negativa, complementares.\n\nElasticidade da oferta: sensibilidade da quantidade ofertada ao preço. Costuma crescer com o prazo, pois as empresas conseguem ampliar a capacidade.\n\nNa tributação, o ônus econômico recai mais sobre o lado menos elástico do mercado, que tem menos alternativas para fugir do tributo, independentemente de quem o recolhe."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido: tributo e arrecadação",
+    "body": "Um produto vende 1.000 unidades a R$ 10. Um novo tributo leva o preço a R$ 11 (alta de 10%) e as vendas caem para 950 (queda de 5%).\n\nA elasticidade, pela variação sobre os valores iniciais, é -5% / 10% = -0,5. A demanda é inelástica. O gasto dos consumidores passa de R$ 10.000 para R$ 10.450.\n\nBens de demanda inelástica costumam gerar arrecadação mais estável, e o consumidor tende a suportar a maior parte do ônus."
+   },
+   "pitfalls": [
+    "Confundir inclinação da reta com elasticidade",
+    "Esquecer o sinal na elasticidade cruzada e na renda, onde ele classifica o bem",
+    "Atribuir o ônus do tributo a quem a lei manda recolher"
+   ],
+   "summary": [
+    "Elasticidade = variação % sobre variação %",
+    "Demanda elástica: preço e receita andam em sentidos opostos",
+    "Cruzada positiva: substitutos; negativa: complementares",
+    "O lado menos elástico suporta mais o tributo"
+   ],
+   "sourceIds": [
+    "manual"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l3",
+   "topicCode": "2.1",
+   "title": "Contas nacionais: PIB e suas óticas",
+   "objectives": [
+    "Definir PIB e evitar dupla contagem",
+    "Aplicar as óticas da produção, da despesa e da renda",
+    "Diferenciar interno, nacional, bruto, líquido, mercado e básico"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia em linguagem simples",
+     "body": "O Produto Interno Bruto (PIB) é o valor, a preços de mercado, dos bens e serviços finais produzidos dentro do território econômico em um período. É uma variável de fluxo. Riqueza acumulada, como o total de máquinas instaladas, é estoque.\n\nSó entram bens e serviços finais. Se somássemos o trigo, a farinha e o pão, contaríamos o trigo várias vezes. A alternativa é somar o valor adicionado em cada etapa: valor da produção menos consumo intermediário."
+    },
+    {
+     "heading": "As três óticas",
+     "body": "Todo gasto em produto final vira renda de alguém. Por isso, produto, despesa e renda são iguais.\n\n- Produção: soma dos valores adicionados, mais os impostos sobre produtos, líquidos de subsídios.\n- Despesa: PIB = C + I + G + X - M, em que C é o consumo das famílias, I é o investimento, G é o consumo do governo, X são exportações e M são importações.\n- Renda: salários, excedente operacional bruto, rendimento misto e impostos líquidos de subsídios sobre a produção e a importação.\n\nInvestimento inclui a formação bruta de capital fixo (máquinas, construções) e a variação de estoques. Comprar ações ou um imóvel usado não é investimento nas contas nacionais, pois não há produção nova. Transferências do governo, como aposentadorias, não entram em G."
+    },
+    {
+     "heading": "Conversões entre agregados",
+     "body": "- Líquido = bruto - depreciação.\n- Nacional = interno - renda líquida enviada ao exterior (RLEE). A RLEE é a renda enviada menos a recebida. O produto nacional mede a renda dos residentes.\n- Preços de mercado = custo de fatores + impostos indiretos - subsídios.\n\nNo Brasil, como se costuma enviar mais renda do que receber, o PIB tende a superar o PNB."
+    },
+    {
+     "heading": "Real, nominal e poupança",
+     "body": "PIB nominal usa preços correntes. PIB real retira o efeito da variação de preços. O deflator do PIB é o PIB nominal dividido pelo real (vezes 100).\n\nNuma economia aberta, investimento é financiado pela poupança privada, pela poupança do governo e pela poupança externa. A poupança externa corresponde ao déficit em transações correntes."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido: a cadeia de um produto importado e beneficiado",
+    "body": "Uma indústria importa insumo por R$ 40 e vende o produto processado a um varejista por R$ 100. O varejista vende ao consumidor por R$ 130. Ignore impostos.\n\nO valor adicionado da indústria é 100 - 40 = 60. O do varejo é 130 - 100 = 30. O PIB é 90.\n\nPela despesa: consumo de 130 menos importações de 40, igual a 90. A importação é subtraída porque foi produzida fora do país."
+   },
+   "pitfalls": [
+    "Somar vendas intermediárias",
+    "Incluir aposentadorias no consumo do governo",
+    "Somar a RLEE ao PIB para achar o PNB, quando se deve subtrair"
+   ],
+   "summary": [
+    "PIB mede produção de bens e serviços finais no território",
+    "PIB = C + I + G + X - M",
+    "Nacional = interno - RLEE",
+    "Líquido = bruto - depreciação"
+   ],
+   "sourceIds": [
+    "manual"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l4",
+   "topicCode": "2.5",
+   "title": "Política monetária e metas de inflação",
+   "objectives": [
+    "Compreender o papel do Banco Central",
+    "Identificar os instrumentos de política monetária",
+    "Seguir o mecanismo de transmissão dos juros"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia em linguagem simples",
+     "body": "Política monetária é a atuação do Banco Central sobre juros, moeda e crédito, principalmente para controlar a inflação. No Brasil, o Comitê de Política Monetária (Copom) define a meta da taxa Selic, a taxa básica de juros.\n\nPolítica expansionista reduz juros e aumenta a liquidez para estimular a economia. Política contracionista eleva juros e reduz a liquidez para conter a demanda e a inflação."
+    },
+    {
+     "heading": "Regime de metas",
+     "body": "No regime de metas, uma meta numérica de inflação é anunciada e o Banco Central ajusta os instrumentos para cumpri-la. A meta é fixada pelo Conselho Monetário Nacional.\n\nDesde 2025 vale a meta contínua: 3,0% de inflação acumulada em doze meses, com tolerância de 1,5 ponto percentual para cima ou para baixo, ou seja, de 1,5% a 4,5%. A meta é considerada descumprida quando a inflação fica fora do intervalo por seis meses consecutivos. O índice de referência é o IPCA."
+    },
+    {
+     "heading": "Instrumentos",
+     "body": "- Operações de mercado aberto: o Banco Central compra ou vende títulos públicos. Vender títulos retira dinheiro da economia e tende a elevar juros. Comprar títulos injeta dinheiro.\n- Recolhimento compulsório: parcela dos depósitos que os bancos devem manter no Banco Central. Aumentá-lo reduz a capacidade de emprestar.\n- Redesconto: empréstimo do Banco Central aos bancos. Encarecê-lo desestimula o crédito; barateá-lo estimula.\n\nO multiplicador monetário resume como os bancos criam moeda ao emprestar. Em modelo simples, sem moeda retida pelo público, o multiplicador é 1 dividido pela taxa de reservas. Compulsório maior reduz o multiplicador."
+    },
+    {
+     "heading": "Mecanismos de transmissão",
+     "body": "Juros maiores encarecem o crédito e reduzem consumo e investimento. Também reduzem o valor de ativos, o que afeta o gasto das famílias. Atraem capital externo, o que tende a apreciar a moeda nacional e baratear importações. E influenciam as expectativas de inflação.\n\nOs efeitos não são imediatos: há defasagens. Além disso, choques de oferta, como quebra de safra, podem elevar preços mesmo sem demanda aquecida, o que torna a decisão mais difícil, porque subir juros contém preços à custa de mais desaceleração."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido: inflação acima do intervalo",
+    "body": "Suponha inflação em doze meses de 6%, puxada por demanda aquecida. Como o teto é 4,5%, o Copom tende a elevar a Selic.\n\nCom o crédito mais caro, famílias adiam compras financiadas e empresas revisam investimentos. Capital externo pode entrar, apreciando o real. Uma importadora passa a pagar menos reais pelo mesmo produto em dólar, o que ajuda a segurar preços, mas também altera a base em reais sobre a qual incidem os tributos na importação."
+   },
+   "pitfalls": [
+    "Inverter o efeito da venda de títulos pelo Banco Central",
+    "Confundir meta da Selic (Copom) com meta de inflação (CMN)",
+    "Achar que aumentar o compulsório expande o crédito"
+   ],
+   "summary": [
+    "Juros sobem para conter a inflação",
+    "Venda de títulos, mais compulsório e redesconto caro contraem",
+    "Meta contínua de 3% com tolerância de 1,5 p.p.",
+    "Efeitos têm defasagem"
+   ],
+   "sourceIds": [
+    "manual",
+    "meta"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "eco-c1",
+   "lessonId": "eco-l1",
+   "front": "O que diz a lei da demanda?",
+   "back": "Mantido o resto constante, preço maior reduz a quantidade demandada."
+  },
+  {
+   "id": "eco-c2",
+   "lessonId": "eco-l1",
+   "front": "O que desloca a curva de demanda?",
+   "back": "Renda, preços de substitutos e complementares, preferências, expectativas e número de consumidores."
+  },
+  {
+   "id": "eco-c3",
+   "lessonId": "eco-l1",
+   "front": "Preço do insumo sobe: o que ocorre com a oferta?",
+   "back": "A oferta diminui (curva se desloca para a esquerda)."
+  },
+  {
+   "id": "eco-c4",
+   "lessonId": "eco-l1",
+   "front": "Efeito de um preço máximo abaixo do equilíbrio",
+   "back": "Excesso de demanda, isto é, escassez."
+  },
+  {
+   "id": "eco-c5",
+   "lessonId": "eco-l1",
+   "front": "Bem inferior",
+   "back": "Bem cuja demanda cai quando a renda aumenta."
+  },
+  {
+   "id": "eco-c6",
+   "lessonId": "eco-l2",
+   "front": "Fórmula da elasticidade-preço da demanda",
+   "back": "Variação % da quantidade demandada / variação % do preço."
+  },
+  {
+   "id": "eco-c7",
+   "lessonId": "eco-l2",
+   "front": "Demanda inelástica e aumento de preço: o que ocorre com a receita?",
+   "back": "A receita total aumenta."
+  },
+  {
+   "id": "eco-c8",
+   "lessonId": "eco-l2",
+   "front": "Sinal da elasticidade cruzada entre complementares",
+   "back": "Negativo."
+  },
+  {
+   "id": "eco-c9",
+   "lessonId": "eco-l2",
+   "front": "Elasticidade-renda negativa indica",
+   "back": "Bem inferior."
+  },
+  {
+   "id": "eco-c10",
+   "lessonId": "eco-l2",
+   "front": "Quem arca com a maior parte de um tributo?",
+   "back": "O lado do mercado menos elástico."
+  },
+  {
+   "id": "eco-c11",
+   "lessonId": "eco-l3",
+   "front": "O que é valor adicionado?",
+   "back": "Valor da produção menos o consumo intermediário."
+  },
+  {
+   "id": "eco-c12",
+   "lessonId": "eco-l3",
+   "front": "Fórmula do PIB pela ótica da despesa",
+   "back": "C + I + G + X - M."
+  },
+  {
+   "id": "eco-c13",
+   "lessonId": "eco-l3",
+   "front": "Como passar do PIB ao PNB?",
+   "back": "Subtrair a renda líquida enviada ao exterior."
+  },
+  {
+   "id": "eco-c14",
+   "lessonId": "eco-l3",
+   "front": "Como passar do produto bruto ao líquido?",
+   "back": "Subtrair a depreciação."
+  },
+  {
+   "id": "eco-c15",
+   "lessonId": "eco-l3",
+   "front": "O que é o deflator do PIB?",
+   "back": "PIB nominal dividido pelo PIB real, vezes 100."
+  },
+  {
+   "id": "eco-c16",
+   "lessonId": "eco-l4",
+   "front": "Qual órgão define a meta da Selic?",
+   "back": "O Copom, do Banco Central."
+  },
+  {
+   "id": "eco-c17",
+   "lessonId": "eco-l4",
+   "front": "Meta de inflação contínua e intervalo",
+   "back": "3% em 12 meses, com tolerância de 1,5 p.p. (1,5% a 4,5%)."
+  },
+  {
+   "id": "eco-c18",
+   "lessonId": "eco-l4",
+   "front": "Venda de títulos pelo Banco Central",
+   "back": "Retira liquidez; política contracionista."
+  },
+  {
+   "id": "eco-c19",
+   "lessonId": "eco-l4",
+   "front": "Efeito do aumento do compulsório",
+   "back": "Reduz o multiplicador e o crédito."
+  },
+  {
+   "id": "eco-c20",
+   "lessonId": "eco-l4",
+   "front": "Canal do câmbio quando os juros sobem",
+   "back": "Entrada de capital tende a apreciar a moeda e baratear importados."
+  }
+ ],
+ "questions": [
+  {
+   "id": "eco-q1",
+   "lessonId": "eco-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma forte geada destrói parte das lavouras de café de um país. Mantidas as demais condições, no mercado desse produto espera-se:",
+   "options": [
+    "deslocamento da demanda para a esquerda, com queda do preço e da quantidade.",
+    "deslocamento da oferta para a direita, com queda do preço e aumento da quantidade.",
+    "deslocamento da oferta para a esquerda, com aumento do preço e redução da quantidade de equilíbrio.",
+    "deslocamento da demanda para a direita, com aumento do preço e da quantidade.",
+    "apenas movimento ao longo da curva de oferta, sem deslocamento de curvas."
+   ],
+   "answer": 2,
+   "explanation": "A geada reduz a oferta. Sobre a mesma demanda, o preço sobe e a quantidade transacionada cai.",
+   "optionNotes": [
+    "A geada afeta quem produz, não o desejo de consumir.",
+    "Isso ocorreria com uma safra melhor.",
+    "Menos produção em cada preço eleva o preço e reduz a quantidade.",
+    "Não houve mudança nas preferências ou na renda.",
+    "Clima é fator que desloca a curva de oferta."
+   ],
+   "trap": "Atribuir à demanda um choque de produção."
+  },
+  {
+   "id": "eco-q2",
+   "lessonId": "eco-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em certo município, a renda média das famílias cresceu e, ao mesmo tempo, caiu a venda de um alimento ao mesmo preço de antes. Ao mesmo tempo, não houve mudança em preferências, outros preços ou expectativas. O comportamento indica que o alimento é:",
+   "options": [
+    "um bem normal, pois a quantidade demandada caiu ao longo da curva.",
+    "um bem complementar da renda, pois a oferta se deslocou.",
+    "um bem substituto, pois seu preço permaneceu constante.",
+    "um bem normal, pois a demanda se deslocou para a direita.",
+    "um bem inferior, pois a demanda se deslocou para a esquerda com o aumento da renda."
+   ],
+   "answer": 4,
+   "explanation": "Com preço constante, a queda das compras após o aumento da renda indica deslocamento da demanda para a esquerda: bem inferior.",
+   "optionNotes": [
+    "Em bem normal, renda maior aumenta a demanda; e o preço não mudou.",
+    "Complementaridade é relação entre bens, e não houve alteração de oferta.",
+    "Substituição se define pela relação com o preço de outro bem.",
+    "A venda caiu, o que indica deslocamento para a esquerda.",
+    "Renda maior e demanda menor definem o bem inferior."
+   ],
+   "trap": "Associar bem inferior à má qualidade em vez da reação à renda."
+  },
+  {
+   "id": "eco-q3",
+   "lessonId": "eco-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em um mercado competitivo, a demanda é Qd = 120 - 3P e a oferta é Qs = 2P - 10. O governo fixa preço máximo de R$ 20. O resultado será:",
+   "options": [
+    "excesso de oferta de 30 unidades.",
+    "excesso de demanda de 30 unidades.",
+    "nenhum efeito, pois o teto está acima do equilíbrio.",
+    "excesso de demanda de 60 unidades.",
+    "excesso de demanda de 12 unidades."
+   ],
+   "answer": 1,
+   "explanation": "O equilíbrio é 120 - 3P = 2P - 10, P = 26. O teto de 20 é efetivo: Qd = 60, Qs = 30, escassez de 30.",
+   "optionNotes": [
+    "A quantidade demandada supera a ofertada, e não o contrário.",
+    "Em P = 20, Qd = 60 e Qs = 30.",
+    "O equilíbrio é P = 26, acima do teto.",
+    "60 é a quantidade demandada, não a diferença.",
+    "Não corresponde à diferença entre Qd e Qs em P = 20."
+   ],
+   "trap": "Não verificar se o teto está abaixo do equilíbrio."
+  },
+  {
+   "id": "eco-q4",
+   "lessonId": "eco-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No mercado de um equipamento, ocorrem simultaneamente uma inovação que reduz o custo de produção e um aumento do número de compradores. Sem conhecer a intensidade dos deslocamentos, pode-se afirmar que:",
+   "options": [
+    "o preço de equilíbrio aumenta, e a variação da quantidade é indeterminada.",
+    "o preço e a quantidade de equilíbrio aumentam.",
+    "o preço cai e a quantidade aumenta, necessariamente.",
+    "a quantidade de equilíbrio aumenta, e a variação do preço é indeterminada.",
+    "o preço e a quantidade permanecem constantes, pois os efeitos se anulam."
+   ],
+   "answer": 3,
+   "explanation": "Demanda à direita eleva P e Q; oferta à direita reduz P e eleva Q. Só o efeito sobre Q é certo.",
+   "optionNotes": [
+    "Seria o caso de demanda maior com oferta menor.",
+    "A oferta maior pressiona o preço para baixo.",
+    "A demanda maior pode compensar ou superar a queda do preço.",
+    "Os dois choques elevam a quantidade e puxam o preço em sentidos opostos.",
+    "Ambos os efeitos sobre a quantidade são positivos."
+   ],
+   "trap": "Concluir sobre o preço sem saber qual choque é mais forte."
+  },
+  {
+   "id": "eco-q5",
+   "lessonId": "eco-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma empresa elevou o preço de um serviço em 8% e a quantidade demandada caiu 16%. Considerando apenas esses dados, a demanda é:",
+   "options": [
+    "inelástica, com elasticidade em módulo igual a 0,5.",
+    "elástica, com elasticidade-preço em módulo igual a 2.",
+    "unitária, pois preço e quantidade variaram.",
+    "inelástica, com elasticidade em módulo igual a 2.",
+    "perfeitamente elástica, com elasticidade igual a 8."
+   ],
+   "answer": 1,
+   "explanation": "A elasticidade é -16% / 8% = -2; em módulo 2, demanda elástica.",
+   "optionNotes": [
+    "A razão foi invertida.",
+    "16% / 8% = 2, maior que 1.",
+    "Unitária exigiria variações percentuais iguais.",
+    "Módulo acima de 1 é demanda elástica.",
+    "Perfeitamente elástica tende ao infinito."
+   ],
+   "trap": "Inverter numerador e denominador."
+  },
+  {
+   "id": "eco-q6",
+   "lessonId": "eco-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A prefeitura estuda reajustar a tarifa de um estacionamento público. Estudos indicam elasticidade-preço da demanda de -0,4. Um aumento moderado da tarifa tende a:",
+   "options": [
+    "reduzir a receita, porque a demanda é elástica.",
+    "manter a receita, porque a elasticidade é negativa.",
+    "aumentar a quantidade de usuários e a receita.",
+    "aumentar a receita, porque a quantidade cai proporcionalmente menos que o preço sobe.",
+    "reduzir a quantidade em 40%, qualquer que seja o reajuste."
+   ],
+   "answer": 3,
+   "explanation": "Com módulo 0,4, um aumento de 10% reduz a quantidade em cerca de 4%, e a receita cresce.",
+   "optionNotes": [
+    "0,4 em módulo é menor que 1.",
+    "O sinal negativo é o esperado e não implica receita constante.",
+    "A elasticidade negativa indica queda da quantidade.",
+    "Demanda inelástica: receita acompanha o preço.",
+    "A queda é 0,4% para cada 1% de aumento."
+   ],
+   "trap": "Ler -0,4 como queda de 40%."
+  },
+  {
+   "id": "eco-q7",
+   "lessonId": "eco-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Após um aumento de 10% no preço do bem X, a quantidade demandada do bem Y cresceu 6%, mantidas as demais condições. Conclui-se que X e Y são:",
+   "options": [
+    "substitutos, com elasticidade cruzada de 0,6.",
+    "complementares, com elasticidade cruzada de 0,6.",
+    "substitutos, com elasticidade cruzada de 1,67.",
+    "inferiores, com elasticidade-renda de 0,6.",
+    "complementares, com elasticidade cruzada de -0,6."
+   ],
+   "answer": 0,
+   "explanation": "Elasticidade cruzada = 6/10 = +0,6; o consumidor trocou X por Y.",
+   "optionNotes": [
+    "Cruzada positiva: 6% / 10%.",
+    "Complementares têm cruzada negativa.",
+    "A conta foi invertida.",
+    "Não houve variação de renda.",
+    "A quantidade de Y aumentou, não caiu."
+   ],
+   "trap": "Confundir o sinal."
+  },
+  {
+   "id": "eco-q8",
+   "lessonId": "eco-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No mercado de um bem, a demanda é fortemente inelástica e a oferta é bastante elástica. É criado um tributo específico recolhido pelo vendedor. A análise econômica indica que:",
+   "options": [
+    "o ônus recairá integralmente sobre os vendedores, responsáveis pelo recolhimento.",
+    "a maior parte do ônus recairá sobre os vendedores, por terem oferta elástica.",
+    "a maior parte do ônus recairá sobre os consumidores, ainda que o vendedor recolha o tributo.",
+    "o ônus será dividido exatamente em partes iguais.",
+    "o preço ao consumidor não mudará, pois a demanda é inelástica."
+   ],
+   "answer": 2,
+   "explanation": "O ônus recai proporcionalmente mais sobre o lado menos elástico, aqui os consumidores.",
+   "optionNotes": [
+    "A incidência legal não define a incidência econômica.",
+    "Oferta elástica permite fugir do ônus.",
+    "O lado inelástico tem menos alternativas e suporta mais.",
+    "A divisão depende das elasticidades relativas.",
+    "Demanda inelástica facilita o repasse ao preço."
+   ],
+   "trap": "Confundir contribuinte legal com quem suporta economicamente."
+  },
+  {
+   "id": "eco-q9",
+   "lessonId": "eco-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Ao calcular o PIB de um período, um analista deve incluir:",
+   "options": [
+    "a revenda de um imóvel construído há dez anos, pelo valor total.",
+    "a compra de ações em bolsa por uma família.",
+    "o pagamento de aposentadorias pelo governo.",
+    "o aço vendido a uma montadora e incorporado aos carros do período, além do valor dos carros.",
+    "a construção de um novo armazém alfandegado por uma empresa privada."
+   ],
+   "answer": 4,
+   "explanation": "Somente a produção corrente de bens e serviços finais integra o PIB.",
+   "optionNotes": [
+    "Não há produção nova no período (apenas a corretagem entraria).",
+    "É transação financeira.",
+    "Transferência não remunera produção corrente.",
+    "Haveria dupla contagem de bem intermediário.",
+    "Produção nova, parte da formação de capital fixo."
+   ],
+   "trap": "Tomar qualquer transação monetária como produto."
+  },
+  {
+   "id": "eco-q10",
+   "lessonId": "eco-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em um país, registraram-se: consumo das famílias 600, investimento 200, consumo do governo 180, exportações 120 e importações 100 (em bilhões). O PIB pela ótica da despesa é:",
+   "options": [
+    "1.200 bilhões.",
+    "980 bilhões.",
+    "1.000 bilhões.",
+    "880 bilhões.",
+    "1.100 bilhões."
+   ],
+   "answer": 2,
+   "explanation": "PIB = C + I + G + X - M = 1.000.",
+   "optionNotes": [
+    "Somou as importações.",
+    "Excluiu o que não deveria: a soma correta das parcelas é 1.000.",
+    "600 + 200 + 180 + 120 - 100 = 1.000.",
+    "Ignorou as exportações e ainda subtraiu as importações.",
+    "Deixou de subtrair as importações."
+   ],
+   "trap": "Somar importações."
+  },
+  {
+   "id": "eco-q11",
+   "lessonId": "eco-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma economia teve PIB de 500, depreciação de 40, renda enviada ao exterior de 35 e renda recebida do exterior de 15. O Produto Nacional Líquido, na mesma base de preços, é:",
+   "options": [
+    "480.",
+    "460.",
+    "520.",
+    "425.",
+    "440."
+   ],
+   "answer": 4,
+   "explanation": "RLEE = 35 - 15 = 20. PNL = PIB - RLEE - depreciação = 440.",
+   "optionNotes": [
+    "É o PNB, antes da depreciação.",
+    "É o produto interno líquido.",
+    "Somou a RLEE ao PIB, sem depreciação.",
+    "Subtraiu toda a renda enviada sem considerar a recebida.",
+    "PNB = 500 - 20 = 480; PNL = 480 - 40 = 440."
+   ],
+   "trap": "Usar a renda enviada bruta."
+  },
+  {
+   "id": "eco-q12",
+   "lessonId": "eco-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Uma cadeia produtiva tem três etapas, sem impostos: o produtor vende algodão por 50 (sem insumos); a tecelagem compra esse algodão e importa corantes por 10, vendendo o tecido por 120; a confecção compra o tecido e vende roupas ao consumidor por 200. A contribuição da cadeia ao PIB é:",
+   "options": [
+    "200.",
+    "190.",
+    "370.",
+    "180.",
+    "210."
+   ],
+   "answer": 1,
+   "explanation": "O PIB é o valor final menos o conteúdo importado: 200 - 10 = 190.",
+   "optionNotes": [
+    "Não descontou o corante importado.",
+    "Valor adicionado: 50 + (120 - 60) + (200 - 120) = 190; ou 200 - 10.",
+    "Somou os valores brutos de venda.",
+    "Descontou indevidamente mais que o insumo importado.",
+    "Somou a importação em vez de subtraí-la."
+   ],
+   "trap": "Esquecer que insumo importado não é produção interna."
+  },
+  {
+   "id": "eco-q13",
+   "lessonId": "eco-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Com o objetivo de reduzir pressões inflacionárias de demanda, o Banco Central pode:",
+   "options": [
+    "comprar títulos públicos no mercado aberto.",
+    "reduzir a alíquota do recolhimento compulsório.",
+    "reduzir a taxa cobrada no redesconto.",
+    "vender títulos públicos no mercado aberto.",
+    "reduzir a meta da taxa básica de juros."
+   ],
+   "answer": 3,
+   "explanation": "A venda de títulos contrai a base monetária e pressiona os juros para cima.",
+   "optionNotes": [
+    "Injeta liquidez.",
+    "Amplia o crédito.",
+    "Estimula a liquidez bancária.",
+    "Retira dinheiro de circulação.",
+    "É medida expansionista."
+   ],
+   "trap": "Inverter o sentido da operação."
+  },
+  {
+   "id": "eco-q14",
+   "lessonId": "eco-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No regime de meta contínua brasileiro, com centro de 3% e tolerância de 1,5 ponto percentual, a meta será considerada descumprida quando a inflação acumulada em doze meses:",
+   "options": [
+    "ficar fora do intervalo de 1,5% a 4,5% por seis meses consecutivos.",
+    "ficar acima de 3% em qualquer mês.",
+    "superar 4,5% apenas em dezembro.",
+    "ficar fora do intervalo por um único mês.",
+    "ficar abaixo de 4,5%, mas acima do centro, por seis meses."
+   ],
+   "answer": 0,
+   "explanation": "A meta contínua é descumprida após seis meses consecutivos fora do intervalo, para cima ou para baixo.",
+   "optionNotes": [
+    "É a regra divulgada para a meta contínua.",
+    "Há intervalo de tolerância.",
+    "A apuração deixou de se limitar ao ano-calendário.",
+    "Exige persistência.",
+    "Continua dentro do intervalo."
+   ],
+   "trap": "Aplicar a antiga lógica de ano-calendário."
+  },
+  {
+   "id": "eco-q15",
+   "lessonId": "eco-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em um modelo simplificado, em que o público não retém moeda e os bancos mantêm como reserva apenas o compulsório, a elevação da exigência de 20% para 25% altera o multiplicador monetário de:",
+   "options": [
+    "4 para 5.",
+    "20 para 25.",
+    "1,25 para 1,33.",
+    "5 para 4.",
+    "0,8 para 0,75."
+   ],
+   "answer": 3,
+   "explanation": "O multiplicador simples é 1/r.",
+   "optionNotes": [
+    "Reserva maior reduz o multiplicador.",
+    "O multiplicador é o inverso da taxa.",
+    "Usou 1/(1 - r).",
+    "1/0,20 = 5 e 1/0,25 = 4.",
+    "Usou 1 - r."
+   ],
+   "trap": "Confundir a fórmula do multiplicador."
+  },
+  {
+   "id": "eco-q16",
+   "lessonId": "eco-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Uma quebra de safra eleva fortemente os preços de alimentos enquanto a atividade econômica está fraca. Se o Banco Central elevar os juros para conter os efeitos inflacionários, o resultado esperado é:",
+   "options": [
+    "menor pressão sobre os preços, ao custo de possível desaceleração adicional da atividade.",
+    "recomposição imediata da safra e queda dos preços sem efeito sobre o produto.",
+    "expansão da demanda agregada e redução do desemprego.",
+    "depreciação necessária da moeda, com importados mais baratos.",
+    "aumento do crédito e queda das expectativas de inflação."
+   ],
+   "answer": 0,
+   "explanation": "Diante de choque de oferta há um dilema: conter preços reduz ainda mais a demanda e a atividade.",
+   "optionNotes": [
+    "Juros atuam na demanda e não recompõem a oferta.",
+    "A política monetária não produz alimentos e tem defasagens.",
+    "Juros altos contraem a demanda.",
+    "Depreciação encarece importados; juros maiores tendem a apreciar.",
+    "Juros altos reduzem o crédito."
+   ],
+   "trap": "Achar que a política monetária resolve sem custo um choque de oferta."
+  }
+ ]
+}

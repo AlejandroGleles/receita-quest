@@ -1,0 +1,716 @@
+{
+ "subjectId": "port",
+ "sources": [
+  {
+   "id": "volp",
+   "title": "Vocabulário Ortográfico da Língua Portuguesa (ABL)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
+   "type": "referencia"
+  },
+  {
+   "id": "edital",
+   "title": "Edital RFB nº 1/2026 — Anexo I (conteúdo programático)",
+   "url": "",
+   "type": "edital"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "port-l1",
+   "topicCode": "1",
+   "title": "Interpretação de textos: o que o texto diz e o que ele permite concluir",
+   "objectives": [
+    "Separar tema, tese e argumentos",
+    "Distinguir informação explícita, pressuposto e inferência",
+    "Reconhecer extrapolação, redução e contradição nas alternativas"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia em linguagem simples",
+     "body": "Interpretar não é dar opinião sobre o assunto: é reconstruir o que o autor disse e o que se pode concluir, com segurança, a partir das palavras dele. Antes de olhar as alternativas, faça três perguntas. Sobre o que o texto fala (tema)? O que o autor defende sobre isso (tese)? Com que razões sustenta essa posição (argumentos)?\n\nO tema costuma caber em poucas palavras, como \"comércio eletrônico internacional\". A tese é uma afirmação completa, como \"a fiscalização das remessas precisa combinar tecnologia e análise humana\". Confundir os dois é um erro comum: uma alternativa que só repete o tema raramente responde a uma pergunta sobre a ideia central."
+    },
+    {
+     "heading": "Explícito, pressuposto e inferência",
+     "body": "Informação explícita está escrita no texto, ainda que com outras palavras. Pressuposto é uma informação que a própria construção da frase obriga a aceitar. Em \"o órgão voltou a publicar o relatório\", o verbo \"voltar a\" pressupõe que o relatório já havia sido publicado e que houve uma interrupção. Palavras como \"ainda\", \"já\", \"também\", \"deixar de\" e \"continuar\" costumam carregar pressupostos.\n\nInferência é uma conclusão que não está dita, mas decorre dos dados do texto. Se o autor afirma que todas as cargas do lote passaram pelo escâner e que o contêiner 12 fazia parte do lote, pode-se inferir que o contêiner 12 passou pelo escâner. Já não se pode concluir que havia irregularidade nele."
+    },
+    {
+     "heading": "Como as alternativas erradas são construídas",
+     "body": "- Extrapolação: vai além do texto, mesmo dizendo algo plausível ou verdadeiro no mundo real.\n- Redução: toma uma parte como se fosse o todo.\n- Contradição: afirma o oposto do que o texto sustenta.\n- Generalização: troca \"alguns\", \"pode\" ou \"em geral\" por \"todos\", \"deve\" ou \"sempre\".\n- Troca de relação: apresenta como causa o que era consequência, condição ou simples coincidência no tempo.\n\nUm método prático é voltar ao trecho e sublinhar a frase que autoriza a alternativa escolhida. Se você não consegue apontar onde o texto sustenta a resposta, desconfie dela.\n\nPreste atenção aos modalizadores, palavras que medem o grau de certeza do autor: \"talvez\", \"provavelmente\", \"é possível\", \"certamente\". Eles mudam o sentido de uma afirmação. Também observe os conectores de oposição: depois de \"mas\", \"porém\" ou \"contudo\" costuma vir a informação que o autor deseja destacar. Se o texto faz uma concessão (\"embora útil, a automação não basta\"), a posição defendida está na parte principal, e não na ressalva."
+    }
+   ],
+   "example": {
+    "title": "Lendo um parágrafo sobre fiscalização",
+    "body": "Texto: \"Sistemas de seleção de risco já indicam quais declarações de importação merecem conferência. Isso não torna o auditor dispensável: alguém precisa avaliar o que o alerta significa.\"\n\nTema: seleção de risco na importação. Tese: a automação não dispensa o trabalho do auditor. Argumento: o alerta precisa de avaliação humana. É correto inferir que um alerta, sozinho, não encerra a análise. Seria extrapolação dizer que os sistemas erram com frequência, pois o texto nada afirma sobre a taxa de acerto. Seria generalização dizer que todas as declarações passam por conferência, porque o texto fala das que o sistema indica."
+   },
+   "pitfalls": [
+    "Escolher a alternativa verdadeira no mundo real, mas sem apoio no texto",
+    "Não perceber a troca de 'pode' por 'deve' ou de 'alguns' por 'todos'",
+    "Tomar o exemplo citado pelo autor como se fosse a tese"
+   ],
+   "summary": [
+    "Tema é o assunto; tese é o que se afirma sobre ele",
+    "Pressupostos são marcados por palavras da própria frase",
+    "Inferência válida decorre do texto, não da sua opinião"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l2",
+   "topicCode": "3.1.2",
+   "title": "Conectores: as relações de sentido que ligam as ideias",
+   "objectives": [
+    "Reconhecer causa, consequência, oposição, concessão, condição e finalidade",
+    "Substituir conectores sem alterar o sentido",
+    "Perceber que um mesmo conector pode mudar de valor conforme o contexto"
+   ],
+   "sections": [
+    {
+     "heading": "Por que os conectores importam",
+     "body": "Conectores são conjunções, locuções e advérbios que ligam palavras, orações e parágrafos. Eles mostram ao leitor como uma informação se relaciona com a outra. Compare: \"O sistema falhou, e o despacho atrasou\" e \"O sistema falhou porque o despacho atrasou\". As mesmas ações aparecem, mas a relação de causa se inverteu.\n\nEm prova, o pedido frequente é reescrever um trecho trocando o conector. Para acertar, não basta que a frase nova seja bem escrita: ela precisa manter a relação lógica original e a correção gramatical, o que às vezes exige mudar o modo do verbo."
+    },
+    {
+     "heading": "As relações principais",
+     "body": "- Adição: e, além disso, não só... mas também.\n- Oposição (adversativas): mas, porém, contudo, todavia, no entanto, entretanto.\n- Concessão: embora, ainda que, mesmo que, conquanto, apesar de.\n- Causa: porque, já que, visto que, uma vez que, como (no início da frase).\n- Explicação: pois (antes do verbo), porque.\n- Consequência: tanto que, de modo que, tão... que.\n- Conclusão: portanto, logo, por conseguinte, pois (depois do verbo).\n- Condição: se, caso, desde que (com subjuntivo), contanto que.\n- Finalidade: para que, a fim de que, a fim de.\n- Conformidade: conforme, segundo, consoante.\n- Proporção: à medida que, à proporção que."
+    },
+    {
+     "heading": "Adversativa não é o mesmo que concessiva",
+     "body": "As duas expressam contraste, mas organizam o foco de modo diferente. Em \"A carga chegou, mas não foi liberada\", o peso recai sobre a segunda informação. Em \"Embora a carga tenha chegado, não foi liberada\", a chegada é uma ressalva que não impede o fato principal. Note a mudança verbal: \"embora\" pede subjuntivo (\"tenha chegado\"), enquanto \"apesar de\" pede infinitivo (\"apesar de a carga ter chegado\")."
+    },
+    {
+     "heading": "Conectores de vários valores",
+     "body": "\"Desde que\" indica condição com o verbo no subjuntivo (\"desde que apresente o documento\") e tempo com o indicativo (\"desde que assumiu o cargo\"). \"Como\" pode indicar causa, comparação ou conformidade. \"À medida que\" indica proporção, ao passo que \"na medida em que\" costuma indicar causa. Por isso, teste a substituição por um conector de sentido conhecido antes de classificar.\n\nQuando não houver conector, a relação continua existindo. Em \"Não compareceu: estava de férias\", os dois-pontos introduzem a explicação. Para descobrir a relação, tente inserir \"porque\", \"portanto\" ou \"mas\" e veja qual preserva a lógica do trecho."
+    }
+   ],
+   "example": {
+    "title": "Reescrevendo sem mudar o sentido",
+    "body": "Original: \"Embora o importador tenha recolhido o tributo, a mercadoria permaneceu retida.\"\n\nManutenção do sentido: \"Apesar de o importador ter recolhido o tributo, a mercadoria permaneceu retida.\" Outra possibilidade: \"O importador recolheu o tributo, mas a mercadoria permaneceu retida.\"\n\nAlteração indevida: \"Porque o importador recolheu o tributo, a mercadoria permaneceu retida.\" Aqui o pagamento passou a ser causa da retenção. Também muda o sentido: \"Caso o importador tenha recolhido o tributo, a mercadoria permanecerá retida\", pois um fato virou hipótese."
+   },
+   "pitfalls": [
+    "Trocar concessiva por causal porque ambas 'soam formais'",
+    "Esquecer de ajustar o modo verbal ao trocar o conector",
+    "Classificar 'pois' sem observar sua posição em relação ao verbo"
+   ],
+   "summary": [
+    "O conector expressa a relação lógica entre as ideias",
+    "Embora pede subjuntivo; apesar de pede infinitivo",
+    "O valor do conector depende do contexto"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l3",
+   "topicCode": "6.4",
+   "title": "Concordância verbal e nominal",
+   "objectives": [
+    "Localizar o núcleo do sujeito",
+    "Aplicar as regras de 'haver', 'fazer' e da partícula 'se'",
+    "Concordar adjetivos e expressões como 'anexo' e 'é proibido'"
+   ],
+   "sections": [
+    {
+     "heading": "A regra básica",
+     "body": "Na concordância verbal, o verbo acompanha o sujeito em número e pessoa. Na concordância nominal, artigos, adjetivos, pronomes e numerais acompanham o substantivo em gênero e número.\n\nO primeiro passo é achar o núcleo do sujeito. Em \"A análise dos documentos fiscais exige atenção\", o núcleo é \"análise\"; \"dos documentos fiscais\" apenas o especifica. Portanto, o verbo fica no singular. Quando o sujeito vem depois do verbo, o risco de erro aumenta: \"Faltam três comprovantes\" (os comprovantes faltam)."
+    },
+    {
+     "heading": "Verbos impessoais",
+     "body": "Verbo impessoal não tem sujeito e fica na 3ª pessoa do singular.\n- \"Haver\" no sentido de existir ou ocorrer: \"Houve falhas\". \"Deve haver falhas\" (o auxiliar também fica no singular).\n- \"Fazer\" indicando tempo decorrido: \"Faz cinco anos\". \"Vai fazer cinco anos\".\n\nAtenção: \"existir\" não é impessoal. Diz-se \"Existem falhas\" e \"Devem existir falhas\"."
+    },
+    {
+     "heading": "A palavra 'se'",
+     "body": "Com verbo transitivo direto, o \"se\" costuma formar voz passiva sintética, e o verbo concorda com o sujeito: \"Analisam-se os processos\" equivale a \"Os processos são analisados\". Com verbo que pede preposição, o \"se\" indetermina o sujeito, e o verbo fica no singular: \"Precisa-se de auditores\"; \"Trata-se de casos complexos\"."
+    },
+    {
+     "heading": "Sujeito composto e expressões partitivas",
+     "body": "Sujeito composto antes do verbo pede, em regra, plural: \"O auditor e o analista assinaram\". Posposto, admite concordância com o núcleo mais próximo: \"Chegou o auditor e o analista\" ou \"Chegaram\". Com \"a maioria de\", \"parte de\" e similares seguidos de plural, aceitam-se singular e plural: \"A maioria dos fiscais concordou\" ou \"concordaram\". Com porcentagem, a concordância pode seguir o número ou o termo especificador."
+    },
+    {
+     "heading": "Casos nominais frequentes",
+     "body": "- \"Anexo\" concorda com o substantivo: \"Seguem anexas as planilhas\". A locução \"em anexo\" é invariável.\n- \"É proibido\", \"é necessário\": invariáveis quando o sujeito não tem determinante (\"É proibido entrada\"); variam quando há determinante (\"É proibida a entrada\").\n- \"Meio\", como advérbio, é invariável: \"Ela está meio cansada\". Como numeral, varia: \"meia hora\".\n- \"Obrigado\" concorda com quem agradece.\n- \"Mesmo\" e \"próprio\" concordam com o referente: \"elas mesmas\"."
+    }
+   ],
+   "example": {
+    "title": "Revisando um relatório",
+    "body": "Frase: \"Fazem dois meses que houveram divergências e se identificou os responsáveis. Segue anexo as notas.\"\n\nCorreções: \"Faz dois meses\" (tempo decorrido); \"houve divergências\" (\"haver\" existencial); \"se identificaram os responsáveis\" (voz passiva: os responsáveis foram identificados); \"Seguem anexas as notas\" (verbo e adjetivo concordam com \"notas\")."
+   },
+   "pitfalls": [
+    "Concordar o verbo com o termo mais próximo, e não com o núcleo",
+    "Pluralizar 'haver' existencial ou seu auxiliar",
+    "Tratar 'precisa-se de' como voz passiva"
+   ],
+   "summary": [
+    "Ache o núcleo do sujeito antes de tudo",
+    "Haver (existir) e fazer (tempo) são impessoais",
+    "Com 'se' + verbo transitivo direto, concorde com o sujeito paciente"
+   ],
+   "sourceIds": [
+    "volp",
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l4",
+   "topicCode": "8",
+   "title": "Crase: quando usar o acento grave",
+   "objectives": [
+    "Entender a crase como fusão de duas vogais",
+    "Aplicar testes práticos de substituição",
+    "Reconhecer casos proibidos, obrigatórios e facultativos"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia central",
+     "body": "Crase é a fusão de dois \"a\". O caso mais comum é a preposição \"a\" com o artigo feminino \"a(s)\". O acento grave apenas registra essa fusão. Logo, pergunte sempre duas coisas: o termo anterior exige a preposição \"a\"? A palavra seguinte aceita o artigo \"a\"? Só há crase se as duas respostas forem sim.\n\nEm \"O auditor compareceu à reunião\", quem comparece, comparece a algum lugar, e \"reunião\" aceita artigo (a reunião). Há também fusão com os demonstrativos \"aquele\", \"aquela\" e \"aquilo\": \"Refiro-me àquele processo\"."
+    },
+    {
+     "heading": "Testes práticos",
+     "body": "Troque a palavra feminina por uma masculina equivalente. Se surgir \"ao\", há crase: \"Fui à repartição\" corresponde a \"Fui ao órgão\".\n\nPara nomes de lugar, use \"vou a, volto de/da\". \"Volto da Bahia\" indica artigo: \"Vou à Bahia\". \"Volto de Brasília\" indica ausência de artigo: \"Vou a Brasília\". Se o nome vier especificado, o artigo aparece: \"Vou à Brasília dos anos 1960\"."
+    },
+    {
+     "heading": "Quando não há crase",
+     "body": "- Antes de palavra masculina: \"a prazo\", \"a pedido\".\n- Antes de verbo: \"começou a fiscalizar\".\n- Antes de pronomes pessoais, de tratamento como \"Vossa Senhoria\" e da maioria dos indefinidos: \"a ela\", \"a Vossa Senhoria\", \"a qualquer pessoa\".\n- Antes de artigo indefinido: \"a uma empresa\".\n- Entre palavras repetidas: \"frente a frente\", \"dia a dia\".\n- Quando há \"a\" no singular antes de palavra no plural: \"referiu-se a normas antigas\" (só preposição)."
+    },
+    {
+     "heading": "Obrigatórios e facultativos",
+     "body": "Usa-se crase em locuções femininas adverbiais, prepositivas e conjuntivas: \"à noite\", \"às vezes\", \"à vista\", \"à medida que\", \"em direção à saída\", \"à custa de\". Também na indicação de horas determinadas: \"às 14 horas\". Depois de \"para\", \"desde\" ou \"após\", não: \"desde as 8 horas\".\n\nÉ facultativa em três situações clássicas: antes de nome próprio feminino (\"Entreguei a/à Marina\"), antes de pronome possessivo feminino no singular (\"a/à sua equipe\") e depois de \"até\" (\"até a/à porta\").\n\nA expressão \"à moda de\" pode ficar implícita, justificando a crase até antes de nome masculino: \"bife à milanesa\", \"estilo à Machado de Assis\".\n\nAtenção ainda ao paralelismo em intervalos: escreve-se \"de segunda a sexta\", sem artigo em nenhuma ponta, ou \"das 8h às 17h\", com artigo nas duas."
+    }
+   ],
+   "example": {
+    "title": "Analisando um aviso",
+    "body": "\"A partir de segunda-feira, o atendimento será feito das 8h às 17h. Os pedidos serão enviados à chefia e, depois, a setores específicos, a fim de dar resposta a todos.\"\n\n\"A partir\" não tem crase (antes de verbo). \"Às 17h\" tem (hora determinada). \"À chefia\" tem (enviar a + a chefia). \"A setores\" não tem (masculino plural). \"A fim de\" não tem (masculino). \"A todos\" não tem (pronome indefinido masculino)."
+   },
+   "pitfalls": [
+    "Colocar crase antes de verbo ou de palavra masculina",
+    "Usar 'a' singular com crase antes de plural",
+    "Esquecer a crase em locuções femininas como 'às vezes' e 'à medida que'"
+   ],
+   "summary": [
+    "Crase = preposição a + artigo a (ou a(s) inicial de aquele)",
+    "Teste com o masculino: se virar 'ao', há crase",
+    "Facultativa: nome próprio feminino, possessivo feminino singular e após 'até'"
+   ],
+   "sourceIds": [
+    "edital"
+   ],
+   "reviewedAt": "2026-12-29",
+   "verification": "memoria"
+  }
+ ],
+ "cards": [
+  {
+   "id": "port-c1",
+   "lessonId": "port-l1",
+   "front": "Qual a diferença entre tema e tese?",
+   "back": "Tema é o assunto; tese é a posição defendida sobre o assunto."
+  },
+  {
+   "id": "port-c2",
+   "lessonId": "port-l1",
+   "front": "O que pressupõe 'o contribuinte deixou de atrasar os pagamentos'?",
+   "back": "Que antes ele atrasava os pagamentos."
+  },
+  {
+   "id": "port-c3",
+   "lessonId": "port-l1",
+   "front": "O que é extrapolar um texto?",
+   "back": "Concluir mais do que o texto autoriza, mesmo que a conclusão pareça plausível."
+  },
+  {
+   "id": "port-c4",
+   "lessonId": "port-l1",
+   "front": "O que costuma vir depois de 'mas' ou 'contudo'?",
+   "back": "A informação que o autor quer destacar em oposição à anterior."
+  },
+  {
+   "id": "port-c5",
+   "lessonId": "port-l1",
+   "front": "Que cuidado tomar com 'pode' e 'alguns'?",
+   "back": "Não aceitar alternativas que os transformem em 'deve' e 'todos'."
+  },
+  {
+   "id": "port-c6",
+   "lessonId": "port-l2",
+   "front": "Cite três conectores concessivos.",
+   "back": "Embora, ainda que, mesmo que (também conquanto, apesar de)."
+  },
+  {
+   "id": "port-c7",
+   "lessonId": "port-l2",
+   "front": "'Pois' depois do verbo indica o quê?",
+   "back": "Em geral, conclusão (equivale a 'portanto')."
+  },
+  {
+   "id": "port-c8",
+   "lessonId": "port-l2",
+   "front": "'À medida que' x 'na medida em que'",
+   "back": "A primeira indica proporção; a segunda, em geral, causa."
+  },
+  {
+   "id": "port-c9",
+   "lessonId": "port-l2",
+   "front": "Que forma verbal acompanha 'embora'?",
+   "back": "O subjuntivo: embora seja, embora tenha feito."
+  },
+  {
+   "id": "port-c10",
+   "lessonId": "port-l2",
+   "front": "'Desde que' + subjuntivo indica o quê?",
+   "back": "Condição."
+  },
+  {
+   "id": "port-c11",
+   "lessonId": "port-l3",
+   "front": "Complete: '___ (haver) muitas inconsistências.'",
+   "back": "Há (ou houve): 'haver' existencial fica no singular."
+  },
+  {
+   "id": "port-c12",
+   "lessonId": "port-l3",
+   "front": "'Vende-se' ou 'vendem-se' imóveis?",
+   "back": "Vendem-se imóveis (voz passiva sintética)."
+  },
+  {
+   "id": "port-c13",
+   "lessonId": "port-l3",
+   "front": "'Precisa-se' ou 'precisam-se' de fiscais?",
+   "back": "Precisa-se de fiscais (sujeito indeterminado)."
+  },
+  {
+   "id": "port-c14",
+   "lessonId": "port-l3",
+   "front": "'Devem existir' ou 'deve existir' falhas?",
+   "back": "Devem existir falhas: 'existir' é pessoal."
+  },
+  {
+   "id": "port-c15",
+   "lessonId": "port-l3",
+   "front": "'É proibido' ou 'é proibida' a entrada?",
+   "back": "É proibida a entrada (há determinante)."
+  },
+  {
+   "id": "port-c16",
+   "lessonId": "port-l4",
+   "front": "Qual o teste do masculino?",
+   "back": "Trocar o termo feminino por masculino; se aparecer 'ao', há crase no feminino."
+  },
+  {
+   "id": "port-c17",
+   "lessonId": "port-l4",
+   "front": "Há crase antes de verbo?",
+   "back": "Não."
+  },
+  {
+   "id": "port-c18",
+   "lessonId": "port-l4",
+   "front": "Cite os três casos facultativos clássicos.",
+   "back": "Nome próprio feminino, possessivo feminino singular e depois de 'até'."
+  },
+  {
+   "id": "port-c19",
+   "lessonId": "port-l4",
+   "front": "'Vou a/à Brasília'?",
+   "back": "Vou a Brasília (volto de Brasília)."
+  },
+  {
+   "id": "port-c20",
+   "lessonId": "port-l4",
+   "front": "'Refiro-me a medidas' leva crase?",
+   "back": "Não: 'a' é só preposição, pois está no singular antes de plural."
+  }
+ ],
+ "questions": [
+  {
+   "id": "port-q1",
+   "lessonId": "port-l1",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Leia: \"A unidade aduaneira voltou a realizar plantões noturnos para atender voos de carga.\" A partir da frase, é necessariamente correto concluir que",
+   "options": [
+    "o número de voos de carga aumentou.",
+    "os plantões anteriores foram suspensos por falta de servidores.",
+    "a unidade já havia realizado plantões noturnos anteriormente.",
+    "a unidade passará a funcionar apenas à noite.",
+    "os voos de carga só chegam no período noturno."
+   ],
+   "answer": 2,
+   "explanation": "A locução 'voltar a' pressupõe que a ação já ocorreu e foi interrompida.",
+   "optionNotes": [
+    "A frase não informa variação no número de voos.",
+    "O motivo da interrupção não aparece.",
+    "Correta: 'voltou a' pressupõe uma ocorrência anterior.",
+    "Nada indica exclusividade do horário noturno.",
+    "Atender voos à noite não significa que só haja voos à noite."
+   ],
+   "trap": "Aceitar explicações plausíveis (causa, aumento de demanda) que o texto não traz."
+  },
+  {
+   "id": "port-q2",
+   "lessonId": "port-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Leia: \"Cruzar dados permite localizar incoerências que passariam despercebidas. A incoerência, porém, é o começo da apuração, e não a sua conclusão.\" A tese do trecho é a de que",
+   "options": [
+    "o achado do cruzamento de dados ainda precisa ser apurado antes de qualquer conclusão.",
+    "o cruzamento de dados é um recurso pouco confiável.",
+    "toda incoerência revela uma infração já comprovada.",
+    "a apuração pode dispensar o uso de dados.",
+    "as incoerências quase sempre decorrem de erro de digitação."
+   ],
+   "answer": 0,
+   "explanation": "A segunda frase, introduzida por oposição, limita o alcance do que o cruzamento revela: ele inicia, mas não encerra, a apuração.",
+   "optionNotes": [
+    "Correta: retoma a oposição introduzida por 'porém'.",
+    "O texto reconhece a utilidade do cruzamento.",
+    "Contradiz o texto: a incoerência não é a conclusão.",
+    "O texto não propõe abandonar os dados.",
+    "Extrapolação: nenhuma causa é apontada."
+   ],
+   "trap": "Ler só a primeira frase e concluir que o cruzamento basta."
+  },
+  {
+   "id": "port-q3",
+   "lessonId": "port-l1",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Leia: \"Alguns contribuintes regularizam suas pendências assim que recebem um aviso preventivo. Para esse grupo, orientar pode ser mais eficiente do que autuar de imediato.\" Assinale a afirmação autorizada pelo texto.",
+   "options": [
+    "Todos os contribuintes regularizam pendências quando avisados.",
+    "A autuação deve ser abolida.",
+    "Avisos preventivos são sempre mais baratos que autuações.",
+    "Quem não recebe aviso deixa de regularizar suas pendências.",
+    "Há casos em que a orientação prévia pode produzir melhor resultado que a autuação imediata."
+   ],
+   "answer": 4,
+   "explanation": "A conclusão correta mantém os mesmos limites do original: um grupo específico e uma possibilidade.",
+   "optionNotes": [
+    "Generaliza 'alguns' para 'todos'.",
+    "O texto não propõe extinguir a autuação.",
+    "Transforma possibilidade em certeza e fala em custo, não mencionado assim.",
+    "Inverte a relação: o texto nada diz sobre quem não foi avisado.",
+    "Correta: preserva o alcance de 'alguns' e de 'pode'."
+   ],
+   "trap": "Trocar modalizadores ('pode', 'alguns') por termos absolutos."
+  },
+  {
+   "id": "port-q4",
+   "lessonId": "port-l1",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Leia: \"Embora a automação tenha reduzido o tempo de despacho das cargas de baixo risco, seria ingênuo medir o êxito da aduana apenas pela rapidez: liberar depressa o que deveria ser retido não é eficiência.\" Depreende-se do texto que o autor",
+   "options": [
+    "condena a automação por ter enfraquecido o controle aduaneiro.",
+    "admite o ganho de agilidade, mas sustenta que a avaliação do êxito precisa considerar também a qualidade do controle.",
+    "defende que todas as cargas sejam retidas para conferência.",
+    "considera a rapidez irrelevante para a eficiência.",
+    "afirma que cargas de baixo risco vêm sendo liberadas indevidamente."
+   ],
+   "answer": 1,
+   "explanation": "A oração concessiva reconhece um benefício; a oração principal limita o critério de avaliação.",
+   "optionNotes": [
+    "O autor não afirma que houve enfraquecimento.",
+    "Correta: concessão seguida da tese.",
+    "Extrapolação sem apoio.",
+    "Ele diz que ela não pode ser o único critério, não que seja irrelevante.",
+    "A liberação indevida é hipótese de argumentação, não fato relatado."
+   ],
+   "trap": "Ler o alerta hipotético como denúncia de um fato ocorrido."
+  },
+  {
+   "id": "port-q5",
+   "lessonId": "port-l2",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em um comunicado, lê-se: \"O prazo será prorrogado, desde que o interessado apresente a justificativa.\" A expressão \"desde que\" estabelece relação de",
+   "options": [
+    "tempo.",
+    "causa.",
+    "concessão.",
+    "condição.",
+    "finalidade."
+   ],
+   "answer": 3,
+   "explanation": "Com o verbo no subjuntivo, 'desde que' equivale a 'contanto que'.",
+   "optionNotes": [
+    "Valor temporal costuma vir com indicativo, indicando o ponto inicial.",
+    "A justificativa ainda não ocorreu; é exigência.",
+    "Não há obstáculo que deixe de impedir o fato.",
+    "Correta: a prorrogação depende da justificativa.",
+    "Não se indica o objetivo da prorrogação."
+   ],
+   "trap": "Associar 'desde que' apenas a tempo."
+  },
+  {
+   "id": "port-q6",
+   "lessonId": "port-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Assinale a reescrita que mantém o sentido e a correção de: \"Embora a documentação estivesse completa, a análise demorou.\"",
+   "options": [
+    "Como a documentação estivesse completa, a análise demorou.",
+    "Apesar de a documentação estar completa, a análise demorou.",
+    "A documentação estava completa, portanto a análise demorou.",
+    "Apesar que a documentação estava completa, a análise demorou.",
+    "Caso a documentação estivesse completa, a análise demoraria."
+   ],
+   "answer": 1,
+   "explanation": "'Embora' e 'apesar de' são concessivos; a troca exige o infinitivo.",
+   "optionNotes": [
+    "Introduz causa e mistura o modo verbal.",
+    "Correta: preserva a concessão e usa o infinitivo.",
+    "Transforma contraste em conclusão.",
+    "'Apesar que' é construção a evitar na norma-padrão.",
+    "Transforma fato em hipótese."
+   ],
+   "trap": "Aceitar 'apesar que' por ser comum na fala."
+  },
+  {
+   "id": "port-q7",
+   "lessonId": "port-l2",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Leia: \"As declarações foram selecionadas para conferência; havia, pois, indícios que justificavam nova análise.\" O vocábulo \"pois\" tem valor",
+   "options": [
+    "explicativo, equivalendo a \"porque\".",
+    "adversativo, equivalendo a \"porém\".",
+    "condicional, equivalendo a \"caso\".",
+    "conclusivo, equivalendo a \"portanto\".",
+    "concessivo, equivalendo a \"embora\"."
+   ],
+   "answer": 3,
+   "explanation": "Posposto ao verbo e isolado por vírgulas, 'pois' indica conclusão.",
+   "optionNotes": [
+    "O 'pois' explicativo aparece antes do verbo da oração que introduz.",
+    "Não há oposição.",
+    "Não há hipótese.",
+    "Correta: vem depois do verbo, entre vírgulas.",
+    "Não há ressalva."
+   ],
+   "trap": "Ler 'pois' automaticamente como 'porque'."
+  },
+  {
+   "id": "port-q8",
+   "lessonId": "port-l2",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Considere: \"A fiscalização tornou-se mais precisa na medida em que passou a integrar bases de dados.\" Sem alterar a relação lógica predominante, o trecho destacado pelo conector \"na medida em que\" pode ser substituído por",
+   "options": [
+    "uma vez que.",
+    "ainda que.",
+    "para que.",
+    "contanto que.",
+    "de modo que."
+   ],
+   "answer": 0,
+   "explanation": "A integração das bases é apresentada como a razão do ganho de precisão.",
+   "optionNotes": [
+    "Correta: 'na medida em que' expressa causa.",
+    "Indicaria concessão.",
+    "Indicaria finalidade.",
+    "Indicaria condição.",
+    "Indicaria consequência, invertendo a relação."
+   ],
+   "trap": "Confundir com 'à medida que' (proporção) ou inverter causa e consequência."
+  },
+  {
+   "id": "port-q9",
+   "lessonId": "port-l3",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em um memorando, qual frase está de acordo com a norma-padrão?",
+   "options": [
+    "Houveram várias retificações no período.",
+    "Fazem três semanas que o pedido foi protocolado.",
+    "Existe várias retificações no período.",
+    "Faltou dois documentos no processo.",
+    "Houve várias retificações no período."
+   ],
+   "answer": 4,
+   "explanation": "'Houve' não tem sujeito; 'várias retificações' é objeto direto.",
+   "optionNotes": [
+    "'Haver' com sentido de ocorrer é impessoal.",
+    "'Fazer' temporal fica no singular.",
+    "'Existir' concorda com o sujeito: existem.",
+    "O sujeito 'dois documentos' pede 'faltaram'.",
+    "Correta: 'haver' existencial no singular."
+   ],
+   "trap": "Tratar o termo que segue 'haver' como sujeito."
+  },
+  {
+   "id": "port-q10",
+   "lessonId": "port-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A equipe precisa revisar a frase \"___ os processos e ___ de novas diligências quando necessário.\" As formas que completam corretamente as lacunas são",
+   "options": [
+    "Analisa-se; trata-se",
+    "Analisam-se; tratam-se",
+    "Analisam-se; trata-se",
+    "Analisa-se; tratam-se",
+    "Analisam; trata-se-lhes"
+   ],
+   "answer": 2,
+   "explanation": "'Analisar' é transitivo direto (processos são analisados); 'tratar-se de' tem sujeito indeterminado.",
+   "optionNotes": [
+    "'Os processos' é sujeito plural da passiva.",
+    "'Tratar-se de' não varia.",
+    "Correta: passiva com sujeito plural e sujeito indeterminado com preposição.",
+    "Inverte as duas regras.",
+    "Forma sem sentido na frase e sem a passiva pretendida."
+   ],
+   "trap": "Pluralizar 'trata-se' por causa de 'novas diligências'."
+  },
+  {
+   "id": "port-q11",
+   "lessonId": "port-l3",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Assinale a frase correta quanto à concordância nominal.",
+   "options": [
+    "Segue anexo ao ofício as declarações retificadas.",
+    "Seguem em anexas ao ofício as declarações retificadas.",
+    "A servidora ficou meia preocupada com o prazo.",
+    "É proibido a entrada de pessoas sem crachá.",
+    "Seguem anexas ao ofício as declarações retificadas."
+   ],
+   "answer": 4,
+   "explanation": "O adjetivo 'anexo' concorda com o substantivo a que se refere.",
+   "optionNotes": [
+    "Verbo e adjetivo deveriam ir ao feminino plural/plural.",
+    "'Em anexo' é invariável.",
+    "'Meio' advérbio não varia.",
+    "Com o artigo 'a', exige-se 'proibida'.",
+    "Correta: 'anexas' e o verbo concordam com 'declarações'."
+   ],
+   "trap": "Confundir 'anexo' (variável) com 'em anexo' (invariável)."
+  },
+  {
+   "id": "port-q12",
+   "lessonId": "port-l3",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um auditor redigiu quatro constatações e uma frase de encerramento. Assinale a única em que a concordância verbal está correta.",
+   "options": [
+    "Devem haver outras operações na mesma situação.",
+    "A relação dos bens apreendidos foram juntada ao processo.",
+    "Deve haver outras operações que se enquadram na mesma situação.",
+    "Não se obedeceram aos prazos estabelecidos.",
+    "Deve existir outras operações na mesma situação."
+   ],
+   "answer": 2,
+   "explanation": "Há duas concordâncias: 'deve haver' (impessoal) e 'operações que se enquadram'.",
+   "optionNotes": [
+    "O auxiliar de 'haver' impessoal não vai ao plural.",
+    "O núcleo é 'relação': foi juntada.",
+    "Correta: auxiliar de 'haver' no singular; 'que' retoma 'operações'.",
+    "'Obedecer a' pede preposição: não se obedeceu.",
+    "'Existir' é pessoal: devem existir."
+   ],
+   "trap": "Estender a impessoalidade de 'haver' a 'existir', ou pluralizar por atração."
+  },
+  {
+   "id": "port-q13",
+   "lessonId": "port-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Assinale a frase em que o sinal de crase está corretamente empregado.",
+   "options": [
+    "O sistema começou à processar os dados.",
+    "A compra foi feita à prazo.",
+    "Enviamos o aviso à uma empresa.",
+    "O contribuinte dirigiu-se à unidade de atendimento.",
+    "Encaminhei o pedido à ele."
+   ],
+   "answer": 3,
+   "explanation": "'Ao posto' no masculino confirma a fusão em 'à unidade'.",
+   "optionNotes": [
+    "Não há crase antes de verbo.",
+    "'Prazo' é masculino.",
+    "Não há crase antes de 'uma' indefinido.",
+    "Correta: dirigir-se a + a unidade.",
+    "Pronome pessoal não admite artigo."
+   ],
+   "trap": "Marcar crase sempre que houver um 'a' antes de um complemento."
+  },
+  {
+   "id": "port-q14",
+   "lessonId": "port-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em \"O parecer faz referência ___ normas anteriores e ___ instrução publicada ontem, ___ qual todos devem obedecer\", as lacunas se completam com",
+   "options": [
+    "a; à; à",
+    "às; a; a",
+    "à; à; a",
+    "a; a; à",
+    "as; à; a"
+   ],
+   "answer": 0,
+   "explanation": "'Referência' e 'obedecer' pedem 'a'; há fusão onde também existe artigo ou o relativo 'a qual'.",
+   "optionNotes": [
+    "Correta: 'a normas' (só preposição); 'à instrução'; 'à qual' (obedecer a + a qual).",
+    "'A instrução' e 'a qual' exigem a fusão.",
+    "Singular 'à' não antecede plural.",
+    "Falta a crase antes de 'instrução'.",
+    "'As' sem acento seria artigo sem a preposição exigida por 'referência'."
+   ],
+   "trap": "Acentuar o 'a' que vem antes de plural."
+  },
+  {
+   "id": "port-q15",
+   "lessonId": "port-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Assinale a alternativa em que o emprego do acento grave é facultativo.",
+   "options": [
+    "A equipe saiu às 18 horas.",
+    "Entreguei o relatório à minha supervisora.",
+    "Às vezes, a conferência é demorada.",
+    "Fizemos alusão àquela decisão.",
+    "O fiscal voltou à alfândega."
+   ],
+   "answer": 1,
+   "explanation": "Como se pode dizer 'minha supervisora' com ou sem artigo, a crase é opcional.",
+   "optionNotes": [
+    "Hora determinada exige crase.",
+    "Correta: antes de possessivo feminino singular o artigo é opcional.",
+    "Locução adverbial feminina: obrigatória.",
+    "Fusão obrigatória com 'aquela'.",
+    "Obrigatória: voltar a + a alfândega."
+   ],
+   "trap": "Confundir facultatividade com o possessivo no plural, em que a presença de 'às' depende do artigo."
+  },
+  {
+   "id": "port-q16",
+   "lessonId": "port-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Considere o aviso: \"O atendimento presencial ocorrerá de segunda ___ sexta, das 9h ___ 16h, e os casos urgentes serão submetidos ___ autoridade competente, ___ partir da triagem.\" Completa-se corretamente com",
+   "options": [
+    "à; às; à; a",
+    "a; as; à; a",
+    "a; às; a; à",
+    "a; às; à; a",
+    "à; as; a; à"
+   ],
+   "answer": 3,
+   "explanation": "Observam-se o paralelismo dos intervalos, a regência de 'submeter' e a proibição antes de verbo.",
+   "optionNotes": [
+    "Se 'de segunda' não tem artigo, 'a sexta' também não.",
+    "'Das 9h' exige 'às 16h'.",
+    "Falta crase em 'à autoridade' e sobra antes de verbo.",
+    "Correta: paralelismo sem artigo em 'de... a'; com artigo em 'das... às'; submeter a + a autoridade; 'a partir' sem crase.",
+    "Todas as posições estão trocadas."
+   ],
+   "trap": "Acentuar 'sexta' por ser palavra feminina."
+  }
+ ]
+}
