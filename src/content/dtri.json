@@ -18,6 +18,30 @@
    "title": "Lei Complementar nº 225/2026 (Código de Defesa do Contribuinte)",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp225.htm",
    "type": "norma"
+  },
+  {
+   "id": "dtri-lc236",
+   "title": "Lei Complementar nº 236, de 4/9/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dtri-d70235",
+   "title": "Decreto nº 70.235/1972 — Processo Administrativo Fiscal (redação da LC 227/2026)",
+   "url": "https://www2.camara.leg.br/legin/fed/decret/1970-1979/decreto-70235-6-marco-1972-418562-normaatualizada-pe.docx",
+   "type": "norma"
+  },
+  {
+   "id": "dtri-rfbprazos",
+   "title": "Receita Federal — Perguntas e respostas sobre prazos processuais (LC 227/2026)",
+   "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/piloto-da-reforma-tributaria/perguntas-e-respostas-prazos-processuais-v2-final.pdf/@@download/file",
+   "type": "referencia"
+  },
+  {
+   "id": "dtri-l11101",
+   "title": "Lei nº 11.101/2005 — Recuperação judicial e falência",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -125,6 +149,10 @@
     {
      "heading": "Destinos do crédito",
      "body": "- Suspendem (art. 151): moratória, depósito do montante integral, reclamações e recursos, liminar em mandado de segurança, liminar ou tutela em outras ações, parcelamento.\n- Extinguem (art. 156): pagamento, compensação, transação, remissão, prescrição, decadência, entre outros.\n- Excluem (art. 175): isenção e anistia.\n\nDecadência é a perda do direito de lançar; prescrição é a perda do direito de cobrar, ambas, em regra, de cinco anos."
+    },
+    {
+     "heading": "Atualização: LC 236/2026",
+     "body": "Os destinos do crédito ganharam novas hipóteses em 2026: suspendem também a arbitragem especial, a transação aceita, o acordo de mediação e a garantia (seguro ou fiança) aceita em execução fiscal; extinguem também a sentença arbitral favorável transitada em julgado e o cumprimento do acordo de mediação. Detalhes nas aulas de suspensão e de lançamento."
     }
    ],
    "example": {
@@ -140,10 +168,12 @@
     "Decadência antes do lançamento; prescrição depois."
    ],
    "sourceIds": [
-    "dtri-ctn"
+    "dtri-ctn",
+    "dtri-lc236"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Trechos sobre a LC 236/2026 conferidos em 30/12/2026 por resumo do texto oficial (Planalto e Câmara). O restante da aula ainda não foi conferido."
   },
   {
    "id": "dtri-l4",
@@ -373,6 +403,10 @@
     {
      "heading": "Substituição",
      "body": "A lei pode atribuir a terceiro vinculado ao fato o dever de pagar (art. 128). Na substituição 'para frente', recolhe-se antes do fato presumido, com direito à restituição se ele não ocorrer (art. 150, § 7º, CF)."
+    },
+    {
+     "heading": "Atualização: denúncia espontânea e multa de mora (LC 236/2026)",
+     "body": "O art. 138 passou a dizer expressamente que a denúncia espontânea exclui a responsabilidade inclusive quanto à MULTA DE MORA. Continuam necessários o pagamento do tributo e dos juros de mora (ou o depósito do valor arbitrado, quando o montante depender de apuração) e a iniciativa antes de qualquer procedimento de fiscalização relacionado à infração.\nAtenção à jurisprudência anterior do STJ (Súmula 360): o benefício não se aplica a tributo sujeito a homologação regularmente declarado e pago com atraso."
     }
    ],
    "example": {
@@ -390,10 +424,12 @@
    ],
    "sourceIds": [
     "dtri-ctn",
-    "dtri-cf"
+    "dtri-cf",
+    "dtri-lc236"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Trechos sobre a LC 236/2026 conferidos em 30/12/2026 por resumo do texto oficial (Planalto e Câmara). O restante da aula ainda não foi conferido."
   },
   {
    "id": "dtri-l9",
@@ -427,6 +463,10 @@
     {
      "heading": "Prazos",
      "body": "Decadência: 5 anos para lançar, em regra do 1º dia do exercício seguinte (art. 173, I); no lançamento por homologação com pagamento antecipado, do fato gerador (art. 150, § 4º). Prescrição: 5 anos para cobrar, da constituição definitiva (art. 174); interrompe-se pelo despacho que ordena a citação, protesto judicial ou extrajudicial, ato que constitua em mora ou reconhecimento do débito."
+    },
+    {
+     "heading": "Atualização: LC 236/2026 (vale sobre a lista tradicional)",
+     "body": "A LC 236, de 4/9/2026, ampliou o CTN.\nSuspendem (art. 151): moratória; depósito do montante integral; impugnações, recursos e manifestação de inconformidade; liminar em mandado de segurança; liminar ou tutela provisória em outras ações; parcelamento; arbitragem especial tributária e aduaneira; proposta de transação aceita pela administração; acordo de mediação; e aceitação de seguro garantia ou fiança bancária em execução fiscal. É vedado exigir caução ou depósito para impugnar ou recorrer.\nExtinguem (art. 156): além dos incisos I a XI, a sentença arbitral favorável ao sujeito passivo transitada em julgado (XII) e o cumprimento do acordo de mediação (XIII).\nPrescrição (art. 174): há novas causas de interrupção ligadas a mediação, arbitragem, não localização do devedor ou de bens, falência ou liquidação e execução extrajudicial; interrompido, o prazo recomeça do ato interruptivo ou do último ato do processo."
     }
    ],
    "example": {
@@ -434,18 +474,21 @@
     "body": "Contribuinte deposita o valor integral e discute a cobrança: exigibilidade suspensa. Perdendo, o depósito é convertido em renda: crédito extinto. Lei que perdoa multas passadas é anistia; que perdoa o tributo já lançado é remissão."
    },
    "pitfalls": [
-    "Depósito parcial ou fiança não suspendem a exigibilidade.",
-    "Remissão extingue crédito; anistia exclui penalidade."
+    "Depósito parcial não suspende a exigibilidade.",
+    "Remissão extingue crédito; anistia exclui penalidade.",
+    "Desde a LC 236/2026, seguro garantia ou fiança ACEITOS em execução fiscal suspendem a exigibilidade; o depósito parcial continua sem suspender."
    ],
    "summary": [
-    "Suspende: MODERECOPA (moratória, depósito, reclamações, liminares, parcelamento).",
+    "Suspende: moratória, depósito integral, impugnações e recursos, liminares, parcelamento e, desde 2026, arbitragem, transação aceita, mediação e garantia aceita em execução.",
     "Exclui: isenção e anistia."
    ],
    "sourceIds": [
-    "dtri-ctn"
+    "dtri-ctn",
+    "dtri-lc236"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Trechos sobre a LC 236/2026 conferidos em 30/12/2026 por resumo do texto oficial (Planalto e Câmara). O restante da aula ainda não foi conferido."
   },
   {
    "id": "dtri-l10",
@@ -494,6 +537,454 @@
    "reviewedAt": "2026-12-30",
    "verification": "parcial",
    "checked": "definição e critérios do devedor contumaz, prazo de defesa, consequências, regra penal, programas e vigência, em resumo obtido da página oficial do Planalto; o texto literal da lei não foi transcrito nem revisado artigo por artigo"
+  },
+  {
+   "id": "dtri-l11",
+   "topicCode": "13.3",
+   "covers": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.3.1",
+    "13.3.2"
+   ],
+   "title": "Lançamento: conceito, modalidades, revisão e penalidades",
+   "objectives": [
+    "Definir lançamento e sua função",
+    "Distinguir as três modalidades",
+    "Saber quando o lançamento pode ser alterado"
+   ],
+   "sections": [
+    {
+     "heading": "Conceito",
+     "body": "O crédito tributário decorre da obrigação principal e tem a mesma natureza dela (art. 139), mas só se torna exigível depois de constituído. Lançamento (art. 142) é o procedimento administrativo que: verifica o fato gerador; determina a matéria tributável; calcula o tributo devido; identifica o sujeito passivo; e, sendo o caso, propõe a penalidade. Compete privativamente à autoridade administrativa, em atividade vinculada e obrigatória, sob pena de responsabilidade funcional."
+    },
+    {
+     "heading": "Natureza e lei aplicável",
+     "body": "Prevalece que o lançamento DECLARA a obrigação e CONSTITUI o crédito. Por isso, aplica-se a lei vigente na data do fato gerador, ainda que depois revogada (art. 144). Exceções (art. 144, § 1º): aplica-se a lei nova que criou critérios de apuração ou fiscalização, ampliou poderes de investigação ou deu ao crédito mais garantias ou privilégios; neste último caso, não para atribuir responsabilidade a terceiros. Alíquota e base de cálculo continuam as da data do fato. Quanto às multas, vale a retroatividade benigna do art. 106. Valor em moeda estrangeira: câmbio do dia do fato gerador, salvo lei em contrário."
+    },
+    {
+     "heading": "Três modalidades",
+     "body": "1) De ofício (art. 149): a autoridade faz tudo com dados que tem ou apura. Ex.: IPTU e auto de infração.\n2) Por declaração ou misto (art. 147): o sujeito passivo ou terceiro informa os fatos e a autoridade calcula. A retificação pelo declarante para REDUZIR ou excluir tributo exige prova do erro e só é admitida antes da notificação.\n3) Por homologação (art. 150): o sujeito passivo apura e antecipa o pagamento sem exame prévio; a autoridade homologa de forma expressa ou tácita (5 anos do fato gerador). O pagamento extingue o crédito sob condição resolutória.\nA declaração entregue pelo contribuinte confessando o débito (ex.: DCTF) já constitui o crédito, dispensando outra providência do Fisco (Súmula 436 do STJ)."
+    },
+    {
+     "heading": "Arbitramento",
+     "body": "Quando o cálculo parte de valor de bens, direitos ou serviços e as declarações ou documentos são omissos ou não merecem fé, a autoridade ARBITRA esse valor, em processo regular e assegurada avaliação contraditória (art. 148). Arbitramento não é modalidade autônoma nem punição: é técnica para achar a base."
+    },
+    {
+     "heading": "Quando o lançamento notificado muda",
+     "body": "Regra: o lançamento regularmente notificado só se altera por (art. 145):\n- impugnação do sujeito passivo;\n- recurso de ofício;\n- iniciativa de ofício nas hipóteses do art. 149.\nEntre elas: determinação legal; declaração não prestada; esclarecimento não atendido; falsidade, erro ou omissão; dolo, fraude ou simulação; fato não conhecido ou não provado antes; fraude ou falta funcional da autoridade. A revisão só cabe enquanto não houver decadência.\nMudança de CRITÉRIO JURÍDICO (nova interpretação) só vale para fatos geradores futuros do mesmo sujeito passivo (art. 146). Erro de direito não autoriza revisão; erro de fato autoriza."
+    },
+    {
+     "heading": "Decadência no lançamento",
+     "body": "Regra geral (art. 173, I): 5 anos contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido feito. Homologação com pagamento antecipado, ainda que parcial: do fato gerador (art. 150, §§ 4º e 6º). Sem pagamento, ou com dolo, fraude ou simulação: art. 173, I (§ 5º). Anulação por vício FORMAL: novo prazo de 5 anos da decisão definitiva que anulou (art. 173, II)."
+    },
+    {
+     "heading": "Penalidades após a LC 236/2026",
+     "body": "Novo art. 113-A: multas proporcionais, com teto de 75% do tributo ou crédito; 100% em fraude, sonegação ou conluio dolosos; 150% na reincidência (multas isoladas não vinculadas a tributo ficam fora do teto).\nArt. 142: não há multa de ofício ou de mora no lançamento para prevenir decadência quando a exigibilidade já estava suspensa antes do procedimento fiscal; reduções da multa de ofício de 50% (pagamento no prazo de impugnação), 40% (parcelamento no mesmo prazo), 30% e 20% (momentos posteriores), ampliáveis por atenuantes ou programa de conformidade; o devedor contumaz não tem redução. Estados e Municípios têm prazo de adaptação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "ICMS (homologação): fato gerador em março de 2026. Se a empresa declara e paga 80% do devido, o Fisco tem até março de 2031 para lançar a diferença (art. 150, § 4º).\nSe nada paga e nada declara, o prazo começa em 1º/1/2027 e termina em 31/12/2031 (art. 173, I).\nSe declara o valor total e não paga, o crédito já está constituído: corre a prescrição, não a decadência."
+   },
+   "pitfalls": [
+    "Lançamento é privativo da autoridade: o contribuinte não lança.",
+    "Retificação que reduz tributo: só antes da notificação.",
+    "Critério jurídico novo não retroage para o mesmo sujeito.",
+    "Alíquota vale a do fato gerador, mesmo revogada; multa menor retroage."
+   ],
+   "summary": [
+    "Art. 142: verifica, determina, calcula, identifica e propõe penalidade.",
+    "Modalidades: ofício, declaração, homologação.",
+    "Alteração: impugnação, recurso de ofício ou art. 149.",
+    "Decadência: art. 173, I ou art. 150, § 4º."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-lc236"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidas em 30/12/2026, por resumos do texto oficial, apenas as mudanças da LC 236/2026. Os demais artigos do CTN e a súmula citada não foram conferidos no texto integral."
+  },
+  {
+   "id": "dtri-l12",
+   "topicCode": "14",
+   "covers": [
+    "14"
+   ],
+   "title": "Pagamento indevido, repetição do indébito e compensação",
+   "objectives": [
+    "Reconhecer as hipóteses de restituição",
+    "Contar os prazos",
+    "Aplicar as regras da compensação"
+   ],
+   "sections": [
+    {
+     "heading": "Direito à restituição (art. 165)",
+     "body": "Quem pagou tributo indevido tem direito à restituição, independentemente de prévio protesto, seja qual for a forma de pagamento, nos casos de:\nI - pagamento indevido ou maior que o devido pela lei aplicável ou pelas circunstâncias do fato;\nII - erro na identificação do sujeito passivo, na alíquota, no cálculo ou em documento;\nIII - reforma, anulação, revogação ou rescisão de decisão condenatória."
+    },
+    {
+     "heading": "Tributos indiretos (art. 166)",
+     "body": "Se o tributo, por sua natureza, transfere o encargo financeiro (ICMS, IPI), só restitui a quem provar ter assumido o encargo, ou estar expressamente autorizado por quem o assumiu (Súmula 546 do STF vai no mesmo sentido)."
+    },
+    {
+     "heading": "Juros, multas e atualização",
+     "body": "A restituição do tributo leva junto, na mesma proporção, juros de mora e multas, salvo as de caráter formal não prejudicadas pela causa (art. 167). Os juros não capitalizáveis do CTN correm do trânsito em julgado. Desde a LC 236/2026 (art. 165-A), o indébito é atualizado pelos mesmos índices usados nos créditos da própria Fazenda; na União, a Selic."
+    },
+    {
+     "heading": "Prazo para pedir (art. 168)",
+     "body": "5 anos contados:\n- nos incisos I e II: da extinção do crédito (no lançamento por homologação, do pagamento antecipado, pela LC 118/2005);\n- no inciso III: da data em que se tornar definitiva a decisão administrativa ou transitar em julgado a judicial.\nA LC 236 estendeu o prazo de 5 anos também à habilitação do indébito reconhecido judicialmente, contado da certificação do trânsito em julgado.\nNegado o pedido na via administrativa, a ação anulatória dessa decisão prescreve em 2 anos (art. 169); o prazo se interrompe com a ação e recomeça pela metade."
+    },
+    {
+     "heading": "Compensação (art. 170 e 170-A)",
+     "body": "A compensação depende de LEI que a autorize, nas condições e garantias fixadas; abrange créditos líquidos e certos, vencidos ou vincendos, do sujeito passivo contra a Fazenda. É vedado compensar tributo contestado judicialmente antes do trânsito em julgado (art. 170-A).\nNa União (Lei 9.430/1996, art. 74), o contribuinte entrega a declaração de compensação (PER/DCOMP): o débito fica extinto sob condição resolutória de homologação; há homologação tácita em 5 anos; se não homologada, cabe manifestação de inconformidade, que suspende a exigibilidade."
+    },
+    {
+     "heading": "Restituição ou compensação?",
+     "body": "O contribuinte com sentença declaratória transitada em julgado pode escolher receber por precatório ou compensar (Súmula 461 do STJ). Mandado de segurança pode declarar o direito à compensação (Súmula 213 do STJ), mas não serve para cobrar valores pretéritos como ação de cobrança."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa paga em 10/3/2022 R$ 50.000 de um tributo por homologação quando só devia R$ 40.000. Pode pedir os R$ 10.000 até 10/3/2027, com atualização. Se o pedido for negado administrativamente em 1/6/2027, a ação anulatória deve ser proposta em 2 anos.\nSe o tributo fosse ICMS embutido no preço, precisaria provar que suportou o encargo ou ter autorização do comprador."
+   },
+   "pitfalls": [
+    "Não é preciso ter protestado ao pagar.",
+    "Prazo de 5 anos para pedir; 2 anos para anular a negativa.",
+    "Compensação exige lei: não é automática.",
+    "Liminar não autoriza compensar antes do trânsito (art. 170-A)."
+   ],
+   "summary": [
+    "Art. 165: três hipóteses.",
+    "Art. 166: indiretos exigem prova do encargo.",
+    "Art. 168: 5 anos; art. 169: 2 anos.",
+    "Compensação: lei autorizadora e trânsito em julgado."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-lc236"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidos em 30/12/2026, por resumo do texto da Câmara, os arts. 168, 169 e 170-A e o art. 165-A. Art. 166, Lei 9.430 e súmulas não foram conferidos no texto integral."
+  },
+  {
+   "id": "dtri-l13",
+   "topicCode": "15",
+   "covers": [
+    "15"
+   ],
+   "title": "Garantias e privilégios do crédito tributário",
+   "objectives": [
+    "Entender o alcance das garantias",
+    "Aplicar a presunção de fraude e a indisponibilidade",
+    "Ordenar as preferências"
+   ],
+   "sections": [
+    {
+     "heading": "Ideia geral",
+     "body": "Garantias são meios que aumentam a chance de receber; privilégios e preferências dizem quem recebe primeiro. O rol do CTN NÃO é taxativo: a lei pode criar outras (art. 183). A garantia não altera a natureza do crédito nem da obrigação."
+    },
+    {
+     "heading": "Quais bens respondem (art. 184)",
+     "body": "Todos os bens e rendas do sujeito passivo, do espólio ou da massa falida, inclusive os gravados por ônus real ou por cláusula de inalienabilidade ou impenhorabilidade, seja qual for a data da cláusula. Ficam fora apenas os bens que a LEI declara absolutamente impenhoráveis (ex.: bem de família nos casos da Lei 8.009, ressalvadas as próprias exceções dela)."
+    },
+    {
+     "heading": "Fraude na alienação (art. 185)",
+     "body": "Presume-se fraudulenta a alienação ou oneração de bens por quem tem débito tributário INSCRITO em dívida ativa, salvo se reservar bens ou rendas suficientes para pagar. O STJ trata a presunção como absoluta e não aplica a Súmula 375 (boa-fé do comprador) à execução fiscal."
+    },
+    {
+     "heading": "Indisponibilidade (art. 185-A)",
+     "body": "Se o devedor citado não paga nem apresenta bens à penhora e não são encontrados bens penhoráveis, o juiz decreta a indisponibilidade de bens e direitos, limitada ao valor exigível. O STJ exige o esgotamento das diligências (Súmula 560)."
+    },
+    {
+     "heading": "Preferência (art. 186)",
+     "body": "O crédito tributário prefere a qualquer outro, seja qual for a natureza ou o tempo de constituição, ressalvados os créditos trabalhistas e de acidente do trabalho. Na falência essa posição muda (ver aula própria)."
+    },
+    {
+     "heading": "Sem concurso de credores (art. 187)",
+     "body": "A cobrança judicial não se sujeita a concurso de credores nem a habilitação em falência, recuperação judicial, inventário ou arrolamento. A ordem de preferência que o parágrafo único criava entre União, Estados e Municípios foi considerada incompatível com a Constituição pelo STF em 2021 (ADPF 357)."
+    },
+    {
+     "heading": "Exigência de prova de quitação (arts. 191 a 193)",
+     "body": "A lei exige quitação para: extinguir obrigações do falido; conceder recuperação judicial (art. 191-A); julgar partilha ou adjudicação; e contratar com o poder público da pessoa tributante. Cuidado: meios coercitivos como interditar estabelecimento ou apreender mercadoria para forçar pagamento são vedados (Súmulas 70, 323 e 547 do STF)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "João tem um débito inscrito em dívida ativa de R$ 200.000. Depois da inscrição, doa ao filho seu único imóvel. A doação presume-se fraudulenta, ainda que o filho não soubesse da dívida. Se João tivesse mantido outros bens suficientes para quitar os R$ 200.000, não haveria a presunção."
+   },
+   "pitfalls": [
+    "A presunção de fraude começa na INSCRIÇÃO, não na citação.",
+    "Cláusula de inalienabilidade não protege contra o Fisco.",
+    "Trabalhista vem antes do tributário.",
+    "Garantias do CTN são exemplificativas."
+   ],
+   "summary": [
+    "Art. 184: todo o patrimônio, salvo bens absolutamente impenhoráveis.",
+    "Art. 185: fraude após a inscrição.",
+    "Art. 185-A: indisponibilidade.",
+    "Art. 186: atrás só do trabalho (fora da falência)."
+   ],
+   "sourceIds": [
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l14",
+   "topicCode": "22",
+   "covers": [
+    "22"
+   ],
+   "title": "Tributação e crédito tributário na falência",
+   "objectives": [
+    "Separar créditos concursais e extraconcursais",
+    "Ordenar o crédito tributário e as multas",
+    "Conhecer a restituição de tributos retidos"
+   ],
+   "sections": [
+    {
+     "heading": "Por que muda",
+     "body": "Na falência o patrimônio não basta para todos. O CTN (art. 186, parágrafo único) e a Lei 11.101/2005 criam uma ordem própria, alterada pela Lei 14.112/2020."
+    },
+    {
+     "heading": "Crédito concursal x extraconcursal",
+     "body": "Tributos com fato gerador ANTERIOR à quebra são concursais. Tributos com fato gerador ocorrido no curso da falência são EXTRACONCURSAIS (art. 188 do CTN) e pagos antes dos concursais, na ordem do art. 84 da Lei 11.101."
+    },
+    {
+     "heading": "Ordem dos concursais (art. 83 da Lei 11.101)",
+     "body": "1) trabalhistas até 150 salários mínimos por credor e acidentes do trabalho;\n2) créditos com garantia real, até o valor do bem;\n3) créditos tributários, exceto extraconcursais e multas;\n4) quirografários;\n5) multas contratuais e penas pecuniárias, inclusive as tributárias;\n6) subordinados;\n7) juros vencidos após a decretação.\nPortanto, na falência o crédito tributário não prefere às garantias reais nem às importâncias restituíveis, e a MULTA tributária fica abaixo dos quirografários."
+    },
+    {
+     "heading": "Restituições",
+     "body": "Valores que o falido reteve ou descontou de terceiros e não recolheu (IRRF, contribuição descontada do empregado) não pertencem à massa: são objeto de restituição, pagos antes dos credores."
+    },
+    {
+     "heading": "Juros",
+     "body": "Contra a massa não correm juros posteriores à quebra, a não ser que o ativo baste para pagar os credores subordinados (art. 124)."
+    },
+    {
+     "heading": "Procedimento",
+     "body": "A execução fiscal não é suspensa pela falência e o crédito não depende de habilitação (CTN, art. 187). A Lei 14.112 criou o incidente de classificação de crédito público (art. 7º-A), pelo qual o juiz intima as Fazendas para apresentar seus créditos; enquanto isso as execuções fiscais ficam suspensas quanto aos atos de cobrança no juízo de origem."
+    },
+    {
+     "heading": "Obrigações do falido e recuperação",
+     "body": "A extinção das obrigações do falido exige prova de quitação dos tributos (art. 191). Na recuperação judicial, as execuções fiscais não se suspendem por si e a concessão exige certidão de regularidade (art. 191-A)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Falência com R$ 1.000 de ativo. Créditos: trabalhista R$ 300; hipoteca R$ 400 (bem vale 400); tributo anterior R$ 200; multa tributária R$ 80; quirografário R$ 300; IRRF retido e não recolhido R$ 50; tributo gerado após a quebra R$ 30.\nPagamento: restituição 50; extraconcursal 30; trabalhista 300; garantia real 400; tributo 200; restam 20 para os quirografários; a multa nada recebe."
+   },
+   "pitfalls": [
+    "Multa tributária vem depois do quirografário.",
+    "Tributo pós-quebra é extraconcursal.",
+    "Imposto retido não integra a massa.",
+    "Garantia real passa à frente do tributo na falência, não fora dela."
+   ],
+   "summary": [
+    "Extraconcursais primeiro.",
+    "Trabalhista, garantia real, tributário, quirografário, multas.",
+    "Retidos: restituição.",
+    "Execução fiscal não depende de habilitação."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-l11101"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l15",
+   "topicCode": "16",
+   "covers": [
+    "16",
+    "16.1",
+    "16.2",
+    "16.3"
+   ],
+   "title": "Administração tributária: fiscalização, dívida ativa e certidões",
+   "objectives": [
+    "Conhecer os poderes e limites da fiscalização",
+    "Entender a inscrição em dívida ativa",
+    "Distinguir as certidões"
+   ],
+   "sections": [
+    {
+     "heading": "Fiscalização (arts. 194 a 197)",
+     "body": "A legislação regula competência e poderes das autoridades e vale para todos, contribuintes ou não, inclusive imunes e isentos. Não se aplicam regras que limitem o direito de examinar mercadorias, livros, arquivos e documentos, nem a obrigação de exibi-los (art. 195). Livros e comprovantes são guardados até a prescrição dos créditos das operações. A Súmula 439 do STF limita o exame aos pontos objeto da investigação."
+    },
+    {
+     "heading": "Início e forma",
+     "body": "A autoridade que inicia a fiscalização lavra termos que documentam o começo e fixa prazo máximo (art. 196). A LC 236/2026 exige documento prévio informando autoridades, contribuinte, estabelecimentos, escopo, período e documentos pedidos; o apoio policial só com receio justificado de resistência. Também manda priorizar a autorregularização e criar programas de conformidade."
+    },
+    {
+     "heading": "Dever de informar e força pública",
+     "body": "Mediante intimação escrita, devem informar: tabeliães e escrivães; bancos; administradoras de bens; corretores, leiloeiros e despachantes; inventariantes; síndicos e liquidatários; entre outros. Não alcança fatos sob sigilo profissional legal (art. 197). Em embaraço ou desacato, a autoridade pode requisitar força pública (art. 200). União, Estados, DF e Municípios prestam assistência mútua; com Estados estrangeiros, por tratado (art. 199)."
+    },
+    {
+     "heading": "Dívida ativa (arts. 201 a 204)",
+     "body": "É o crédito tributário inscrito na repartição competente, depois de esgotado o prazo de pagamento. A fluência de juros não tira a liquidez. O termo de inscrição indica: nome do devedor e corresponsáveis e domicílio; quantia e modo de calcular juros; origem, natureza e fundamento legal; data; número do processo. A certidão (CDA) repete esses dados e o livro e folha.\nOmissão ou erro nos requisitos causa nulidade, sanável até a decisão de primeira instância pela substituição da certidão, reaberto o prazo de defesa sobre a parte modificada (art. 203). A substituição não pode trocar o sujeito passivo (Súmula 392 do STJ).\nA dívida regularmente inscrita goza de presunção RELATIVA de certeza e liquidez, com efeito de prova pré-constituída (art. 204). Na União, inscreve a PGFN. A LC 236 declarou o controle de legalidade da inscrição dever da Fazenda, a qualquer tempo, e fixou prazo de encaminhamento em regra de 90 dias úteis."
+    },
+    {
+     "heading": "Certidões (arts. 205 a 208)",
+     "body": "Certidão negativa: prova de quitação, expedida nos termos do pedido em 10 dias da entrada do requerimento.\nCertidão positiva com efeito de negativa (art. 206): quando há créditos não vencidos, em execução com penhora efetivada, ou com exigibilidade suspensa.\nÉ dispensada a prova de quitação para ato indispensável a evitar caducidade de direito, respondendo os participantes (art. 207). Certidão expedida com dolo ou fraude, contendo erro contra a Fazenda, responsabiliza pessoalmente o funcionário (art. 208)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa com três débitos: um parcelado, outro em execução com penhora suficiente e outro com vencimento daqui a 15 dias. Tem direito à certidão positiva com efeitos de negativa. Se houver um quarto débito vencido, sem causa suspensiva nem penhora, a certidão será positiva."
+   },
+   "pitfalls": [
+    "Imunes e isentos também se submetem à fiscalização.",
+    "Presunção da CDA é relativa, não absoluta.",
+    "Mera oferta de bem não equivale a penhora efetivada.",
+    "O prazo da certidão negativa é de 10 dias."
+   ],
+   "summary": [
+    "Fiscalização: alcança todos; livros até a prescrição.",
+    "Dívida ativa: inscrição após o prazo de pagamento; presunção relativa.",
+    "CPEN: não vencidos, penhora ou exigibilidade suspensa."
+   ],
+   "sourceIds": [
+    "dtri-ctn",
+    "dtri-lc236"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidas em 30/12/2026, por resumo do texto oficial, apenas as mudanças da LC 236/2026 nos arts. 194, 196 e 201. Os demais artigos não foram conferidos no texto integral."
+  },
+  {
+   "id": "dtri-l16",
+   "topicCode": "17",
+   "covers": [
+    "17"
+   ],
+   "title": "Sigilo fiscal",
+   "objectives": [
+    "Saber o que é protegido",
+    "Memorizar exceções e divulgações permitidas",
+    "Relacionar com o sigilo bancário"
+   ],
+   "sections": [
+    {
+     "heading": "Regra (art. 198 do CTN)",
+     "body": "É vedado à Fazenda Pública e a seus servidores divulgar informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios. A violação pode gerar responsabilidade funcional, civil e penal (violação de sigilo funcional)."
+    },
+    {
+     "heading": "Exceções: a informação sai, mas continua sigilosa (§ 1º)",
+     "body": "Além da assistência entre fiscos (art. 199):\n- requisição de autoridade JUDICIÁRIA no interesse da justiça;\n- solicitação de autoridade administrativa no interesse da Administração, comprovada a instauração de processo regular para investigar o sujeito passivo por infração administrativa.\nA troca se faz por processo regularmente instaurado, com entrega pessoal mediante recibo (§ 2º)."
+    },
+    {
+     "heading": "Divulgações permitidas: não há sigilo (§ 3º)",
+     "body": "- representações fiscais para fins penais;\n- inscrições em dívida ativa;\n- parcelamento ou moratória;\n- incentivo, renúncia, benefício ou imunidade tributária cujo beneficiário seja PESSOA JURÍDICA (incluído pela LC 187/2021)."
+    },
+    {
+     "heading": "Requisição de cadastros",
+     "body": "A LC 208/2024 permitiu à administração tributária requisitar informações cadastrais e patrimoniais a órgãos e entidades públicos e privados, com dever de colaboração entre órgãos para compartilhar bases (§§ 4º e 5º)."
+    },
+    {
+     "heading": "Sigilo bancário",
+     "body": "A LC 105/2001 (art. 6º) permite ao Fisco examinar dados bancários quando há processo administrativo ou procedimento fiscal em curso e o exame é indispensável, preservado o sigilo. O STF considerou constitucional: é transferência do sigilo, do banco para o Fisco, e não quebra com divulgação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um jornalista pede à Receita a lista de dívidas de uma empresa: as inscrições em dívida ativa podem ser divulgadas. Pede a declaração de rendimentos do sócio: não pode. Um juiz requisita a declaração no interesse da justiça: a Receita entrega, e quem recebe deve manter o sigilo."
+   },
+   "pitfalls": [
+    "Ministério Público e Parlamento não estão no § 1º do CTN; o acesso depende de outras normas.",
+    "Parcelamento pode ser divulgado; a declaração de renda, não.",
+    "Benefício fiscal de pessoa física não entrou no inciso IV.",
+    "Transferência ao Fisco de dado bancário não é quebra de sigilo."
+   ],
+   "summary": [
+    "Art. 198: regra do sigilo.",
+    "§ 1º: juiz e autoridade com processo.",
+    "§ 3º: representação penal, dívida ativa, parcelamento, benefícios de PJ."
+   ],
+   "sourceIds": [
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferido em 30/12/2026, por resumo do texto da Câmara, o art. 198 e seus parágrafos. LC 105 e decisão do STF não foram conferidas."
+  },
+  {
+   "id": "dtri-l17",
+   "topicCode": "19",
+   "covers": [
+    "19"
+   ],
+   "title": "Processo Administrativo Fiscal federal (Decreto 70.235/1972) após a LC 227/2026",
+   "objectives": [
+    "Percorrer as fases do processo",
+    "Contar os novos prazos",
+    "Reconhecer nulidades e efeitos"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve",
+     "body": "É o rito de determinação e exigência dos créditos tributários da União e de consulta. A LC 227/2026 mudou prazos; a LC 236/2026 colocou no CTN normas gerais de processo para todos os entes (arts. 208-A a 208-J)."
+    },
+    {
+     "heading": "Procedimento fiscal",
+     "body": "Começa com o primeiro ato de ofício escrito e cientificado, a apreensão de mercadorias ou o início do despacho de importação. O início EXCLUI A ESPONTANEIDADE quanto aos atos anteriores e aos envolvidos (art. 7º). O ato tem validade limitada, prorrogável por escrito; a LC 227 ampliou o prazo de 60 para 90 dias."
+    },
+    {
+     "heading": "Exigência",
+     "body": "Formaliza-se por auto de infração ou notificação de lançamento (art. 9º). O auto deve trazer: qualificação do autuado; local, data e hora; descrição do fato; dispositivo infringido e penalidade; a exigência e a intimação para cumprir ou impugnar em 20 dias úteis; assinatura, cargo e matrícula do autuante (art. 10)."
+    },
+    {
+     "heading": "Prazos (LC 227/2026)",
+     "body": "- Impugnação (art. 15): 20 dias ÚTEIS (antes, 30 corridos).\n- Recurso voluntário (art. 33): 20 dias úteis, com efeito suspensivo.\n- Ato sem prazo previsto: 10 dias úteis (art. 5º-B).\n- Suspensão do curso dos prazos de 20/12 a 20/1, inclusive (art. 5º-A): os dias já contados são preservados.\n- Recurso especial à Câmara Superior: 15 dias; 10 dias úteis quando tratar de CBS.\nExclui-se o dia do começo e inclui-se o do vencimento; o prazo só começa e termina em dia de expediente normal."
+    },
+    {
+     "heading": "Fase litigiosa",
+     "body": "A impugnação tempestiva INSTAURA o litígio (art. 14) e suspende a exigibilidade. Deve trazer as razões e as provas; a prova documental preclui, salvo força maior, fato ou direito superveniente ou para contrapor fatos trazidos depois (art. 16). Matéria não impugnada expressamente considera-se não impugnada (art. 17). Perícias e diligências impertinentes podem ser indeferidas."
+    },
+    {
+     "heading": "Julgamento",
+     "body": "1ª instância: Delegacias de Julgamento da Receita (DRJ). 2ª instância: CARF, órgão paritário. Recurso especial: Câmara Superior de Recursos Fiscais, por divergência entre colegiados. A decisão que exonera o sujeito passivo acima do limite fixado pelo Ministro da Fazenda sofre recurso de ofício. No empate no CARF há voto de qualidade do presidente (representante da Fazenda); decidindo a favor do Fisco por essa via, a Lei 14.689/2023 afasta multas e a representação penal."
+    },
+    {
+     "heading": "Nulidades, limites e judiciário",
+     "body": "São nulos (art. 59): atos e termos lavrados por pessoa incompetente; despachos e decisões de autoridade incompetente ou com preterição do direito de defesa. Não se declara nulidade se o mérito puder ser decidido a favor de quem ela aproveitaria.\nO órgão julgador não afasta lei por inconstitucionalidade, salvo nas hipóteses previstas (como decisão definitiva do STF) (art. 26-A).\nPropor ação judicial com o mesmo objeto implica renúncia à via administrativa (Súmula CARF nº 1; CTN, art. 208-E).\nDesde 2026 é proibido exigir depósito ou caução para impugnar ou recorrer (CTN, art. 151, § 2º)."
+    },
+    {
+     "heading": "Normas gerais do CTN e adaptação",
+     "body": "Os arts. 208-A a 208-J preveem duplo grau (entes com mais de 100 mil habitantes), requisitos do auto, prazos de 20 dias úteis para impugnação, recurso voluntário e especial e 5 para embargos, suspensão de 20/12 a 20/1 e vinculação a precedentes. A lei dá aos entes, inclusive a União, 2 anos para adaptar a legislação; por isso o recurso especial federal segue o Decreto enquanto não houver adaptação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Intimação recebida em 3/3/2026 (terça). O prazo de 20 dias úteis começa em 4/3 e, sem feriados no período, termina em 31/3.\nSe a ciência ocorrer em 15/12/2026, contam-se os dias úteis de 16 a 18/12 (3 dias), o prazo fica suspenso de 20/12 a 20/1 e os 17 dias restantes correm a partir de 21/1/2027."
+   },
+   "pitfalls": [
+    "Impugnação agora é em dias ÚTEIS: 20, não 30.",
+    "Suspensão não é interrupção: o que já correu conta.",
+    "Ação judicial com o mesmo objeto é renúncia.",
+    "O início da fiscalização acaba com a espontaneidade."
+   ],
+   "summary": [
+    "Início: ato escrito cientificado.",
+    "Impugnação e recurso voluntário: 20 dias úteis.",
+    "Sem prazo expresso: 10 dias úteis.",
+    "DRJ, CARF, CSRF."
+   ],
+   "sourceIds": [
+    "dtri-d70235",
+    "dtri-rfbprazos",
+    "dtri-lc236"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidos em 30/12/2026, por resumos de fontes oficiais (Receita Federal e Câmara) e publicações sobre a LC 227/2026, os prazos e a suspensão de 20/12 a 20/1. Demais artigos do Decreto e súmulas não foram conferidos no texto integral."
   }
  ],
  "cards": [
@@ -682,6 +1173,258 @@
    "lessonId": "dtri-l10",
    "front": "Prazo após a notificação?",
    "back": "30 dias."
+  },
+  {
+   "id": "dtri-c32",
+   "lessonId": "dtri-l11",
+   "front": "O que o lançamento faz (art. 142)?",
+   "back": "Verifica o fato gerador, determina a matéria tributável, calcula, identifica o sujeito passivo e propõe a penalidade."
+  },
+  {
+   "id": "dtri-c33",
+   "lessonId": "dtri-l11",
+   "front": "Três modalidades de lançamento",
+   "back": "De ofício, por declaração e por homologação."
+  },
+  {
+   "id": "dtri-c34",
+   "lessonId": "dtri-l11",
+   "front": "Retificação para reduzir tributo (art. 147, § 1º)",
+   "back": "Só com prova do erro e antes da notificação."
+  },
+  {
+   "id": "dtri-c35",
+   "lessonId": "dtri-l11",
+   "front": "Que lei rege o lançamento?",
+   "back": "A da data do fato gerador; aplicam-se as novas regras de fiscalização, poderes e garantias."
+  },
+  {
+   "id": "dtri-c36",
+   "lessonId": "dtri-l11",
+   "front": "Declaração que confessa débito faz o quê?",
+   "back": "Constitui o crédito (Súmula 436 STJ)."
+  },
+  {
+   "id": "dtri-c37",
+   "lessonId": "dtri-l11",
+   "front": "Teto geral das multas (LC 236)",
+   "back": "75%; 100% em fraude, sonegação ou conluio; 150% na reincidência."
+  },
+  {
+   "id": "dtri-c38",
+   "lessonId": "dtri-l12",
+   "front": "Prazo para pedir restituição de pagamento indevido",
+   "back": "5 anos da extinção do crédito (pagamento antecipado, na homologação)."
+  },
+  {
+   "id": "dtri-c39",
+   "lessonId": "dtri-l12",
+   "front": "Prazo da ação anulatória da decisão que nega a restituição",
+   "back": "2 anos."
+  },
+  {
+   "id": "dtri-c40",
+   "lessonId": "dtri-l12",
+   "front": "Restituição de tributo indireto exige",
+   "back": "Prova de ter assumido o encargo ou autorização de quem assumiu."
+  },
+  {
+   "id": "dtri-c41",
+   "lessonId": "dtri-l12",
+   "front": "Compensação pode ocorrer sem lei?",
+   "back": "Não (art. 170)."
+  },
+  {
+   "id": "dtri-c42",
+   "lessonId": "dtri-l12",
+   "front": "Art. 170-A",
+   "back": "Veda compensar tributo discutido em juízo antes do trânsito em julgado."
+  },
+  {
+   "id": "dtri-c43",
+   "lessonId": "dtri-l12",
+   "front": "Súmula 461 STJ",
+   "back": "O contribuinte pode optar por precatório ou compensação."
+  },
+  {
+   "id": "dtri-c44",
+   "lessonId": "dtri-l13",
+   "front": "O rol de garantias do CTN é taxativo?",
+   "back": "Não."
+  },
+  {
+   "id": "dtri-c45",
+   "lessonId": "dtri-l13",
+   "front": "A partir de quando há presunção de fraude na alienação?",
+   "back": "Da inscrição do débito em dívida ativa."
+  },
+  {
+   "id": "dtri-c46",
+   "lessonId": "dtri-l13",
+   "front": "Exceção à presunção de fraude",
+   "back": "Reserva de bens ou rendas suficientes."
+  },
+  {
+   "id": "dtri-c47",
+   "lessonId": "dtri-l13",
+   "front": "Quais créditos preferem ao tributário (regra geral)?",
+   "back": "Trabalhistas e de acidente do trabalho."
+  },
+  {
+   "id": "dtri-c48",
+   "lessonId": "dtri-l13",
+   "front": "Bens gravados com inalienabilidade respondem?",
+   "back": "Sim."
+  },
+  {
+   "id": "dtri-c49",
+   "lessonId": "dtri-l13",
+   "front": "Art. 187",
+   "back": "Cobrança não se sujeita a concurso de credores ou habilitação."
+  },
+  {
+   "id": "dtri-c50",
+   "lessonId": "dtri-l14",
+   "front": "Tributo com fato gerador durante a falência é",
+   "back": "Extraconcursal."
+  },
+  {
+   "id": "dtri-c51",
+   "lessonId": "dtri-l14",
+   "front": "Posição do tributo na falência",
+   "back": "Depois dos trabalhistas (até 150 SM) e das garantias reais."
+  },
+  {
+   "id": "dtri-c52",
+   "lessonId": "dtri-l14",
+   "front": "Posição da multa tributária",
+   "back": "Abaixo dos quirografários."
+  },
+  {
+   "id": "dtri-c53",
+   "lessonId": "dtri-l14",
+   "front": "IRRF retido e não recolhido pelo falido",
+   "back": "É restituível; não integra a massa."
+  },
+  {
+   "id": "dtri-c54",
+   "lessonId": "dtri-l14",
+   "front": "Limite trabalhista preferencial",
+   "back": "150 salários mínimos por credor."
+  },
+  {
+   "id": "dtri-c55",
+   "lessonId": "dtri-l14",
+   "front": "Juros após a quebra",
+   "back": "Só se o ativo bastar."
+  },
+  {
+   "id": "dtri-c56",
+   "lessonId": "dtri-l15",
+   "front": "A fiscalização alcança entidades imunes?",
+   "back": "Sim."
+  },
+  {
+   "id": "dtri-c57",
+   "lessonId": "dtri-l15",
+   "front": "Até quando guardar livros fiscais?",
+   "back": "Até a prescrição dos créditos das operações a que se referem."
+  },
+  {
+   "id": "dtri-c58",
+   "lessonId": "dtri-l15",
+   "front": "Natureza da presunção da dívida ativa",
+   "back": "Relativa (admite prova em contrário)."
+  },
+  {
+   "id": "dtri-c59",
+   "lessonId": "dtri-l15",
+   "front": "Até quando sanar nulidade da CDA?",
+   "back": "Até a decisão de primeira instância, com substituição."
+  },
+  {
+   "id": "dtri-c60",
+   "lessonId": "dtri-l15",
+   "front": "Três casos de certidão positiva com efeito de negativa",
+   "back": "Créditos não vencidos; execução com penhora; exigibilidade suspensa."
+  },
+  {
+   "id": "dtri-c61",
+   "lessonId": "dtri-l15",
+   "front": "Prazo para expedir certidão negativa (CTN)",
+   "back": "10 dias do requerimento."
+  },
+  {
+   "id": "dtri-c62",
+   "lessonId": "dtri-l16",
+   "front": "O que o sigilo fiscal protege?",
+   "back": "Situação econômica ou financeira e natureza e estado dos negócios do sujeito passivo ou de terceiros."
+  },
+  {
+   "id": "dtri-c63",
+   "lessonId": "dtri-l16",
+   "front": "Duas exceções do § 1º",
+   "back": "Requisição judicial; solicitação administrativa com processo instaurado para investigar infração."
+  },
+  {
+   "id": "dtri-c64",
+   "lessonId": "dtri-l16",
+   "front": "Quatro itens divulgáveis (§ 3º)",
+   "back": "Representação fiscal penal; dívida ativa; parcelamento ou moratória; benefícios fiscais a pessoa jurídica."
+  },
+  {
+   "id": "dtri-c65",
+   "lessonId": "dtri-l16",
+   "front": "Como se entrega informação sigilosa?",
+   "back": "Em processo regular, pessoalmente, com recibo."
+  },
+  {
+   "id": "dtri-c66",
+   "lessonId": "dtri-l16",
+   "front": "Base do acesso fiscal a dados bancários",
+   "back": "LC 105/2001, art. 6º."
+  },
+  {
+   "id": "dtri-c67",
+   "lessonId": "dtri-l16",
+   "front": "LC 208/2024",
+   "back": "Permite requisitar dados cadastrais e patrimoniais."
+  },
+  {
+   "id": "dtri-c68",
+   "lessonId": "dtri-l17",
+   "front": "Prazo de impugnação federal",
+   "back": "20 dias úteis."
+  },
+  {
+   "id": "dtri-c69",
+   "lessonId": "dtri-l17",
+   "front": "Prazo sem previsão no Decreto",
+   "back": "10 dias úteis."
+  },
+  {
+   "id": "dtri-c70",
+   "lessonId": "dtri-l17",
+   "front": "Período de suspensão dos prazos",
+   "back": "20 de dezembro a 20 de janeiro."
+  },
+  {
+   "id": "dtri-c71",
+   "lessonId": "dtri-l17",
+   "front": "O que instaura a fase litigiosa?",
+   "back": "A impugnação tempestiva."
+  },
+  {
+   "id": "dtri-c72",
+   "lessonId": "dtri-l17",
+   "front": "Instâncias de julgamento",
+   "back": "DRJ, CARF e, em recurso especial, CSRF."
+  },
+  {
+   "id": "dtri-c73",
+   "lessonId": "dtri-l17",
+   "front": "Efeito da ação judicial com o mesmo objeto",
+   "back": "Renúncia à via administrativa."
   }
  ],
  "questions": [
@@ -1812,6 +2555,1038 @@
     "Bastam 4 consecutivos."
    ],
    "trap": "Parar no primeiro número."
+  },
+  {
+   "id": "dtri-q48",
+   "lessonId": "dtri-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Lançamento em que o contribuinte apura e paga antes de qualquer exame da autoridade é o:",
+   "options": [
+    "De ofício.",
+    "Por declaração.",
+    "Arbitrado.",
+    "Misto com pagamento posterior.",
+    "Por homologação."
+   ],
+   "answer": 4,
+   "explanation": "O traço é o pagamento antecipado.",
+   "optionNotes": [
+    "A autoridade é quem apura.",
+    "O contribuinte informa e espera o cálculo do Fisco.",
+    "Arbitramento é técnica de apuração da base.",
+    "No misto o pagamento vem depois do cálculo oficial.",
+    "Definição do art. 150."
+   ],
+   "trap": "Confundir entregar declaração com lançamento por declaração."
+  },
+  {
+   "id": "dtri-q49",
+   "lessonId": "dtri-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Fato gerador em 2024, alíquota de 10%. Em 2025 a lei reduz a alíquota para 8%. O lançamento feito em 2026 aplica:",
+   "options": [
+    "8%, por ser a lei da data do lançamento.",
+    "8%, por retroatividade benigna.",
+    "10%, a alíquota vigente na data do fato gerador.",
+    "A média, 9%.",
+    "10% só se o lançamento for por homologação."
+   ],
+   "answer": 2,
+   "explanation": "Tributo segue a lei do fato gerador.",
+   "optionNotes": [
+    "A lei material é a do fato.",
+    "Ela atinge infrações e penalidades, não a alíquota do tributo.",
+    "Art. 144.",
+    "Não existe.",
+    "A regra vale para todas as modalidades."
+   ],
+   "trap": "Estender o art. 106 à alíquota."
+  },
+  {
+   "id": "dtri-q50",
+   "lessonId": "dtri-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei posterior ao fato gerador cria novo meio de fiscalização. Ela:",
+   "options": [
+    "Aplica-se ao lançamento ainda não concluído.",
+    "Nunca alcança fatos anteriores.",
+    "Só alcança se reduzir o tributo.",
+    "Depende de concordância do contribuinte.",
+    "Permite atribuir responsabilidade a terceiro por garantia nova."
+   ],
+   "answer": 0,
+   "explanation": "Procedimento novo, fatos antigos.",
+   "optionNotes": [
+    "Art. 144, § 1º: lei procedimental tem aplicação imediata.",
+    "Essa restrição vale para a lei material.",
+    "Não há tal condição.",
+    "Não há.",
+    "A lei veda isso expressamente."
+   ],
+   "trap": "Aplicar anterioridade a regra de fiscalização."
+  },
+  {
+   "id": "dtri-q51",
+   "lessonId": "dtri-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O Fisco, anos depois de notificado o lançamento, passa a interpretar a lei de modo mais gravoso. Quanto a fatos já ocorridos do mesmo contribuinte:",
+   "options": [
+    "Aplica-se, pois o lançamento é vinculado.",
+    "Aplica-se se houver notificação.",
+    "Aplica-se com multa reduzida.",
+    "A nova interpretação não se aplica.",
+    "Aplica-se como erro de fato."
+   ],
+   "answer": 3,
+   "explanation": "Proteção da confiança.",
+   "optionNotes": [
+    "A vinculação não autoriza mudança retroativa de critério.",
+    "Notificar não afasta o art. 146.",
+    "Não se aplica de forma alguma.",
+    "Art. 146: critério jurídico vale só para o futuro.",
+    "Interpretação é erro de direito."
+   ],
+   "trap": "Tratar mudança de entendimento como erro de fato."
+  },
+  {
+   "id": "dtri-q52",
+   "lessonId": "dtri-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Tributo sujeito a homologação, fato gerador em maio de 2026, sem nenhum pagamento nem declaração. A decadência se consuma em:",
+   "options": [
+    "Maio de 2031.",
+    "31/12/2031.",
+    "31/12/2030.",
+    "Maio de 2036.",
+    "31/12/2036."
+   ],
+   "answer": 1,
+   "explanation": "Sem pagamento, regra geral.",
+   "optionNotes": [
+    "Contagem do art. 150, § 4º exige pagamento antecipado.",
+    "Art. 173, I: começa em 1º/1/2027.",
+    "Faltou um ano.",
+    "Não se somam os prazos.",
+    "A tese de cinco mais cinco não se aplica."
+   ],
+   "trap": "Contar do fato gerador sem pagamento."
+  },
+  {
+   "id": "dtri-q53",
+   "lessonId": "dtri-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre o arbitramento do art. 148:",
+   "options": [
+    "É penalidade pela infração.",
+    "É quarta modalidade de lançamento.",
+    "Dispensa processo regular.",
+    "Impede contestação.",
+    "É técnica para fixar o valor quando declarações e documentos não merecem fé."
+   ],
+   "answer": 4,
+   "explanation": "Arbitra-se a base, não a multa.",
+   "optionNotes": [
+    "Não é sanção.",
+    "É técnica usada no lançamento.",
+    "A lei o exige.",
+    "Assegura-se avaliação contraditória.",
+    "Com avaliação contraditória."
+   ],
+   "trap": "Chamar arbitramento de punição."
+  },
+  {
+   "id": "dtri-q54",
+   "lessonId": "dtri-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O prazo para pleitear restituição de tributo pago a maior é de:",
+   "options": [
+    "2 anos.",
+    "10 anos.",
+    "5 anos.",
+    "1 ano.",
+    "Não há prazo."
+   ],
+   "answer": 2,
+   "explanation": "Cinco anos para pedir.",
+   "optionNotes": [
+    "É o prazo da ação anulatória da decisão denegatória.",
+    "A LC 118/2005 afastou a tese dos 10 anos.",
+    "Art. 168.",
+    "Não há esse prazo.",
+    "Há decadência do direito de pedir."
+   ],
+   "trap": "Trocar 5 por 2 anos."
+  },
+  {
+   "id": "dtri-q55",
+   "lessonId": "dtri-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Comerciante pagou ICMS a maior, repassado no preço. Para obter a restituição deve:",
+   "options": [
+    "Provar que assumiu o encargo ou ter autorização de quem o assumiu.",
+    "Apenas provar o pagamento.",
+    "Ter protestado no ato do pagamento.",
+    "Aguardar ação do consumidor.",
+    "Renunciar, pois não há restituição de indireto."
+   ],
+   "answer": 0,
+   "explanation": "Evita enriquecimento sem causa.",
+   "optionNotes": [
+    "Art. 166.",
+    "Insuficiente em tributo indireto.",
+    "O art. 165 dispensa protesto.",
+    "A lei dá o caminho ao próprio contribuinte.",
+    "Há, com o requisito."
+   ],
+   "trap": "Achar que o repasse extingue o direito em qualquer caso."
+  },
+  {
+   "id": "dtri-q56",
+   "lessonId": "dtri-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contribuinte com liminar em ação que discute um tributo quer compensar o valor pago antes da sentença final. Isso é:",
+   "options": [
+    "Permitido por causa da liminar.",
+    "Permitido se houver depósito.",
+    "Permitido por declaração de compensação.",
+    "Vedado até o trânsito em julgado.",
+    "Obrigatório para evitar prescrição."
+   ],
+   "answer": 3,
+   "explanation": "Crédito contestado não é certo.",
+   "optionNotes": [
+    "A vedação é legal e expressa.",
+    "Depósito não afasta a vedação.",
+    "A declaração não supera o art. 170-A.",
+    "Art. 170-A.",
+    "A prescrição se resguarda com a própria ação."
+   ],
+   "trap": "Confundir suspensão de exigibilidade com direito de compensar."
+  },
+  {
+   "id": "dtri-q57",
+   "lessonId": "dtri-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Negada administrativamente a restituição, a ação para anular essa decisão prescreve em:",
+   "options": [
+    "5 anos.",
+    "2 anos.",
+    "180 dias.",
+    "1 ano.",
+    "10 anos."
+   ],
+   "answer": 1,
+   "explanation": "Art. 169.",
+   "optionNotes": [
+    "É o prazo do pedido original.",
+    "Art. 169.",
+    "Não há esse prazo.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Repetir o prazo do art. 168."
+  },
+  {
+   "id": "dtri-q58",
+   "lessonId": "dtri-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na compensação federal por declaração (PER/DCOMP):",
+   "options": [
+    "O débito só se extingue após a homologação expressa.",
+    "Não há prazo para o Fisco homologar.",
+    "A não homologação não admite defesa.",
+    "Qualquer débito pode ser compensado sem restrição.",
+    "O débito se extingue sob condição resolutória de homologação."
+   ],
+   "answer": 4,
+   "explanation": "Efeito imediato, sujeito a revisão.",
+   "optionNotes": [
+    "Extingue na entrega, sob condição.",
+    "Há homologação tácita em 5 anos.",
+    "Cabe manifestação de inconformidade.",
+    "A lei lista vedações.",
+    "Lei 9.430, art. 74."
+   ],
+   "trap": "Exigir homologação para extinguir."
+  },
+  {
+   "id": "dtri-q59",
+   "lessonId": "dtri-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pagamento indevido por homologação feito em 5/8/2021, sem decisão judicial. O direito de pedir restituição:",
+   "options": [
+    "Vai até 2031.",
+    "Começa só com a homologação tácita.",
+    "Extinguiu-se em agosto de 2026.",
+    "Vai até dezembro de 2027.",
+    "É imprescritível."
+   ],
+   "answer": 2,
+   "explanation": "LC 118: a extinção é no pagamento.",
+   "optionNotes": [
+    "Era a antiga tese dos cinco mais cinco.",
+    "A LC 118/2005 fixou o pagamento.",
+    "Conta-se do pagamento antecipado.",
+    "Não há contagem pelo exercício seguinte.",
+    "Há prazo."
+   ],
+   "trap": "Somar o prazo de homologação."
+  },
+  {
+   "id": "dtri-q60",
+   "lessonId": "dtri-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Fora da falência, prefere ao crédito tributário o crédito:",
+   "options": [
+    "Trabalhista.",
+    "Com garantia real.",
+    "Quirografário.",
+    "De condomínio, sempre.",
+    "Do fornecedor essencial."
+   ],
+   "answer": 0,
+   "explanation": "Ressalva: trabalho e acidente.",
+   "optionNotes": [
+    "Art. 186.",
+    "Fora da falência não prefere ao tributário.",
+    "Fica atrás.",
+    "Não é a ressalva do art. 186.",
+    "Não há essa ressalva."
+   ],
+   "trap": "Levar a ordem da falência para fora dela."
+  },
+  {
+   "id": "dtri-q61",
+   "lessonId": "dtri-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A presunção de fraude do art. 185 incide quando a alienação ocorre depois:",
+   "options": [
+    "Do fato gerador.",
+    "Da citação na execução.",
+    "Da penhora.",
+    "Da inscrição do débito em dívida ativa.",
+    "Do trânsito em julgado."
+   ],
+   "answer": 3,
+   "explanation": "Marco: inscrição.",
+   "optionNotes": [
+    "Cedo demais.",
+    "Era a regra antes de 2005.",
+    "Não se exige penhora.",
+    "Redação da LC 118/2005.",
+    "Não se exige."
+   ],
+   "trap": "Responder citação."
+  },
+  {
+   "id": "dtri-q62",
+   "lessonId": "dtri-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Imóvel recebido em doação com cláusula de inalienabilidade, sem proteção legal de impenhorabilidade:",
+   "options": [
+    "Não responde, pela cláusula.",
+    "Responde pelo crédito tributário.",
+    "Só responde se a cláusula for posterior ao débito.",
+    "Só responde na falência.",
+    "Responde apenas pelos frutos."
+   ],
+   "answer": 1,
+   "explanation": "Só a impenhorabilidade absoluta da lei protege.",
+   "optionNotes": [
+    "A cláusula de vontade não se opõe ao Fisco.",
+    "Art. 184.",
+    "A data não importa.",
+    "A regra é geral.",
+    "O próprio bem responde."
+   ],
+   "trap": "Achar que a cláusula afasta o Fisco."
+  },
+  {
+   "id": "dtri-q63",
+   "lessonId": "dtri-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para o juiz decretar a indisponibilidade do art. 185-A exige-se:",
+   "options": [
+    "Apenas a inscrição em dívida ativa.",
+    "Trânsito em julgado dos embargos.",
+    "Prova de fraude.",
+    "Valor mínimo de R$ 1 milhão.",
+    "Citação sem pagamento nem oferta de bens e insucesso na busca de bens."
+   ],
+   "answer": 4,
+   "explanation": "Medida subsidiária.",
+   "optionNotes": [
+    "A indisponibilidade é medida judicial após a citação.",
+    "Não é exigido.",
+    "Não é requisito.",
+    "Não há.",
+    "Requisitos cumulativos."
+   ],
+   "trap": "Decretar de imediato."
+  },
+  {
+   "id": "dtri-q64",
+   "lessonId": "dtri-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o concurso de preferência entre entes federativos:",
+   "options": [
+    "A União continua preferindo a todos.",
+    "Municípios preferem à União.",
+    "O STF decidiu que a ordem de preferência entre União, Estados e Municípios não é compatível com a Constituição.",
+    "Os Estados preferem à União.",
+    "Vale a data da inscrição como regra constitucional."
+   ],
+   "answer": 2,
+   "explanation": "Federação sem hierarquia.",
+   "optionNotes": [
+    "Foi afastado em 2021.",
+    "Não há inversão.",
+    "ADPF 357.",
+    "Não.",
+    "Não foi essa a decisão."
+   ],
+   "trap": "Repetir a redação antiga do parágrafo único."
+  },
+  {
+   "id": "dtri-q65",
+   "lessonId": "dtri-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É constitucionalmente vedado ao Fisco:",
+   "options": [
+    "Interditar estabelecimento como meio de forçar o pagamento de tributo.",
+    "Inscrever o débito em dívida ativa.",
+    "Protestar a certidão de dívida ativa.",
+    "Ajuizar execução fiscal.",
+    "Exigir certidão para contratar com o poder público."
+   ],
+   "answer": 0,
+   "explanation": "Sanção política é proibida.",
+   "optionNotes": [
+    "Súmula 70 do STF.",
+    "É o caminho legal.",
+    "O protesto é admitido.",
+    "É a cobrança devida.",
+    "A lei prevê."
+   ],
+   "trap": "Confundir cobrança legítima com coação."
+  },
+  {
+   "id": "dtri-q66",
+   "lessonId": "dtri-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na falência, a multa tributária é paga:",
+   "options": [
+    "Junto com o tributo principal.",
+    "Antes dos trabalhistas.",
+    "Antes da garantia real.",
+    "Depois dos créditos quirografários.",
+    "Não pode ser cobrada."
+   ],
+   "answer": 3,
+   "explanation": "Multa é quase a última.",
+   "optionNotes": [
+    "Foi separada dele.",
+    "Nunca.",
+    "Não.",
+    "Art. 83, VII.",
+    "É cobrada, em posição inferior."
+   ],
+   "trap": "Dar à multa a preferência do tributo."
+  },
+  {
+   "id": "dtri-q67",
+   "lessonId": "dtri-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Tributo cujo fato gerador ocorre após a decretação da falência é crédito:",
+   "options": [
+    "Quirografário.",
+    "Extraconcursal.",
+    "Subordinado.",
+    "Concursal tributário.",
+    "Com garantia real."
+   ],
+   "answer": 1,
+   "explanation": "Despesa da própria massa.",
+   "optionNotes": [
+    "Não entra no concurso comum.",
+    "Art. 188 do CTN.",
+    "Não.",
+    "O concursal é o anterior à quebra.",
+    "Não há."
+   ],
+   "trap": "Tratar todo tributo igual."
+  },
+  {
+   "id": "dtri-q68",
+   "lessonId": "dtri-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na falência, o crédito com garantia real, até o valor do bem:",
+   "options": [
+    "Fica atrás do tributário.",
+    "Fica atrás das multas.",
+    "É extraconcursal.",
+    "Equipara-se ao quirografário até o valor do bem.",
+    "Prefere ao crédito tributário."
+   ],
+   "answer": 4,
+   "explanation": "Falência inverte a ordem.",
+   "optionNotes": [
+    "Essa é a ordem fora da falência.",
+    "Não.",
+    "É concursal privilegiado.",
+    "Só o excedente vira quirografário.",
+    "Art. 186, parágrafo único, e art. 83."
+   ],
+   "trap": "Aplicar a regra geral do art. 186."
+  },
+  {
+   "id": "dtri-q69",
+   "lessonId": "dtri-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A empresa falida descontou contribuição previdenciária dos empregados e não recolheu. Esse valor:",
+   "options": [
+    "É quirografário.",
+    "É multa.",
+    "É objeto de restituição, fora da ordem de credores.",
+    "Perde-se com a falência.",
+    "É pago depois dos subordinados."
+   ],
+   "answer": 2,
+   "explanation": "Retido não é da massa.",
+   "optionNotes": [
+    "Não é crédito comum.",
+    "É o principal retido.",
+    "Dinheiro de terceiro.",
+    "Não.",
+    "É pago antes."
+   ],
+   "trap": "Classificar como tributo concursal."
+  },
+  {
+   "id": "dtri-q70",
+   "lessonId": "dtri-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quanto à cobrança do crédito tributário na falência:",
+   "options": [
+    "Não se sujeita a habilitação obrigatória no juízo falimentar.",
+    "Extingue a execução fiscal.",
+    "Exige concordância dos demais credores.",
+    "Só pode ser feita após o encerramento da falência.",
+    "Depende de assembleia de credores."
+   ],
+   "answer": 0,
+   "explanation": "Fazenda tem via própria.",
+   "optionNotes": [
+    "Art. 187 do CTN, com o incidente do art. 7º-A da Lei 11.101 para classificação.",
+    "Não extingue.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Achar que tudo vai para a habilitação comum."
+  },
+  {
+   "id": "dtri-q71",
+   "lessonId": "dtri-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O limite do crédito trabalhista com preferência máxima na falência é de:",
+   "options": [
+    "50 salários mínimos.",
+    "300 salários mínimos.",
+    "Ilimitado.",
+    "150 salários mínimos por credor.",
+    "5 salários mínimos."
+   ],
+   "answer": 3,
+   "explanation": "Excedente vira quirografário.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "O excedente é quirografário.",
+    "Art. 83, I.",
+    "É outro pagamento antecipado, de salários recentes."
+   ],
+   "trap": "Achar que todo o trabalhista tem prioridade."
+  },
+  {
+   "id": "dtri-q72",
+   "lessonId": "dtri-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Tem direito à certidão positiva com efeitos de negativa o contribuinte que:",
+   "options": [
+    "Tem débito vencido e não garantido.",
+    "Tem o débito parcelado e em dia.",
+    "Apenas indicou bens à penhora ainda não aceita.",
+    "Ajuizou ação sem liminar nem depósito.",
+    "Protocolou pedido de parcelamento indeferido."
+   ],
+   "answer": 1,
+   "explanation": "Art. 206.",
+   "optionNotes": [
+    "A certidão é positiva.",
+    "Parcelamento suspende a exigibilidade.",
+    "Exige penhora efetivada.",
+    "A ação sozinha não suspende.",
+    "Não há suspensão."
+   ],
+   "trap": "Achar que discutir em juízo basta."
+  },
+  {
+   "id": "dtri-q73",
+   "lessonId": "dtri-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A presunção de certeza e liquidez da dívida ativa é:",
+   "options": [
+    "Absoluta.",
+    "Inexistente antes da execução.",
+    "Válida só para multas.",
+    "Dependente de confirmação judicial.",
+    "Relativa, podendo ser afastada por prova do sujeito passivo."
+   ],
+   "answer": 4,
+   "explanation": "Ônus da prova se inverte.",
+   "optionNotes": [
+    "Admite prova em contrário.",
+    "Decorre da inscrição regular.",
+    "Vale para o crédito inscrito.",
+    "Não depende.",
+    "Art. 204, parágrafo único."
+   ],
+   "trap": "Marcar absoluta."
+  },
+  {
+   "id": "dtri-q74",
+   "lessonId": "dtri-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A CDA com erro formal pode ser substituída:",
+   "options": [
+    "A qualquer tempo, inclusive para trocar o devedor.",
+    "Nunca.",
+    "Até a decisão de primeira instância, com novo prazo de defesa sobre a parte alterada.",
+    "Só antes da inscrição.",
+    "Após o trânsito em julgado."
+   ],
+   "answer": 2,
+   "explanation": "Sanável até a sentença.",
+   "optionNotes": [
+    "A troca do sujeito passivo é vedada.",
+    "A nulidade é sanável.",
+    "Art. 203.",
+    "A CDA existe após a inscrição.",
+    "Tarde demais."
+   ],
+   "trap": "Permitir trocar o devedor."
+  },
+  {
+   "id": "dtri-q75",
+   "lessonId": "dtri-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre o exame de livros e documentos pela fiscalização:",
+   "options": [
+    "Não se aplicam leis que excluam ou limitem o direito de examiná-los.",
+    "Depende sempre de ordem judicial.",
+    "Não alcança entidades isentas.",
+    "Os livros podem ser descartados após 1 ano.",
+    "Só alcança livros obrigatórios pela lei comercial."
+   ],
+   "answer": 0,
+   "explanation": "Poder amplo de exame.",
+   "optionNotes": [
+    "Art. 195.",
+    "É poder administrativo.",
+    "Alcança.",
+    "Guarda até a prescrição.",
+    "Abrange arquivos e documentos em geral."
+   ],
+   "trap": "Exigir autorização do juiz."
+  },
+  {
+   "id": "dtri-q76",
+   "lessonId": "dtri-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Intimado, um advogado que tem segredo profissional sobre fatos do cliente:",
+   "options": [
+    "Deve informar tudo, pois o Fisco prevalece.",
+    "Só informa com multa paga.",
+    "Perde o sigilo se o cliente for contribuinte.",
+    "Não é obrigado a informar os fatos cobertos pelo sigilo legal.",
+    "Deve entregar os livros do escritório sobre o cliente sem limites."
+   ],
+   "answer": 3,
+   "explanation": "Sigilo profissional limita o dever.",
+   "optionNotes": [
+    "O CTN ressalva o sigilo.",
+    "Não há isso.",
+    "Não.",
+    "Art. 197, parágrafo único.",
+    "O sigilo permanece."
+   ],
+   "trap": "Achar que o dever é ilimitado."
+  },
+  {
+   "id": "dtri-q77",
+   "lessonId": "dtri-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para participar de ato urgente que evite a caducidade de um direito, sem certidão disponível:",
+   "options": [
+    "O ato é nulo.",
+    "A prova de quitação é dispensada, respondendo os participantes pelo tributo devido.",
+    "É preciso liminar.",
+    "Basta certidão antiga, sem consequências.",
+    "O crédito é extinto."
+   ],
+   "answer": 1,
+   "explanation": "Dispensa da prova, não da dívida.",
+   "optionNotes": [
+    "A lei permite.",
+    "Art. 207.",
+    "A dispensa é legal.",
+    "Há responsabilidade.",
+    "Não."
+   ],
+   "trap": "Entender como anistia."
+  },
+  {
+   "id": "dtri-q78",
+   "lessonId": "dtri-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Pode ser divulgada sem violar o sigilo fiscal:",
+   "options": [
+    "O faturamento declarado por uma empresa.",
+    "A declaração de IR de uma pessoa.",
+    "A lista de clientes apurada em fiscalização.",
+    "O saldo bancário obtido do contribuinte.",
+    "A inscrição de um débito em dívida ativa."
+   ],
+   "answer": 4,
+   "explanation": "Lista fechada de divulgações.",
+   "optionNotes": [
+    "É situação econômica.",
+    "Protegida.",
+    "É estado dos negócios.",
+    "Protegido.",
+    "Art. 198, § 3º, II."
+   ],
+   "trap": "Achar que nada pode ser publicado."
+  },
+  {
+   "id": "dtri-q79",
+   "lessonId": "dtri-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Outra autoridade administrativa pode obter dados sigilosos se:",
+   "options": [
+    "Apenas pedir por ofício sem processo.",
+    "For autoridade de qualquer órgão, por curiosidade funcional.",
+    "Houver processo regularmente instaurado para investigar o sujeito passivo por infração administrativa.",
+    "O contribuinte dever tributos.",
+    "Publicar os dados em seguida."
+   ],
+   "answer": 2,
+   "explanation": "Processo instaurado é o requisito.",
+   "optionNotes": [
+    "Exige processo.",
+    "Não.",
+    "Art. 198, § 1º, II.",
+    "Não basta.",
+    "O sigilo se mantém."
+   ],
+   "trap": "Esquecer o requisito."
+  },
+  {
+   "id": "dtri-q80",
+   "lessonId": "dtri-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Benefício fiscal concedido a pessoa jurídica:",
+   "options": [
+    "Pode ser divulgado.",
+    "É sempre sigiloso.",
+    "Só pode ser divulgado por ordem judicial.",
+    "Só após prescrição.",
+    "Só se houver dívida ativa."
+   ],
+   "answer": 0,
+   "explanation": "Transparência de gasto tributário.",
+   "optionNotes": [
+    "Inciso IV, LC 187/2021.",
+    "Deixou de ser.",
+    "Não exige.",
+    "Não.",
+    "Não se condiciona."
+   ],
+   "trap": "Ignorar a inclusão de 2021."
+  },
+  {
+   "id": "dtri-q81",
+   "lessonId": "dtri-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O acesso do Fisco a dados bancários pela LC 105/2001:",
+   "options": [
+    "Depende de autorização judicial em todos os casos.",
+    "Permite publicar os extratos.",
+    "É livre, sem qualquer procedimento.",
+    "Exige processo ou procedimento fiscal em curso e indispensabilidade.",
+    "Só vale para pessoas jurídicas."
+   ],
+   "answer": 3,
+   "explanation": "Transferência de sigilo.",
+   "optionNotes": [
+    "O STF admitiu o acesso direto.",
+    "O sigilo é transferido e mantido.",
+    "Há requisitos.",
+    "Art. 6º.",
+    "Alcança também físicas."
+   ],
+   "trap": "Dizer que só com juiz."
+  },
+  {
+   "id": "dtri-q82",
+   "lessonId": "dtri-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A informação prestada a um juiz que a requisitou no interesse da justiça:",
+   "options": [
+    "Torna-se pública.",
+    "Continua protegida pelo dever de sigilo de quem a recebe.",
+    "Pode ser vendida a terceiros.",
+    "Dispensa processo para a entrega.",
+    "Elimina o sigilo perante a própria Receita."
+   ],
+   "answer": 1,
+   "explanation": "Acesso não é divulgação.",
+   "optionNotes": [
+    "Não.",
+    "O sigilo se transfere.",
+    "Não.",
+    "A entrega é formal.",
+    "Não."
+   ],
+   "trap": "Confundir exceção com publicidade."
+  },
+  {
+   "id": "dtri-q83",
+   "lessonId": "dtri-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Representação fiscal para fins penais:",
+   "options": [
+    "Nunca pode ser informada.",
+    "Só com consentimento do investigado.",
+    "É sigilosa até a sentença penal.",
+    "Só se o crédito estiver extinto.",
+    "Está fora da vedação de divulgação."
+   ],
+   "answer": 4,
+   "explanation": "Primeiro inciso do § 3º.",
+   "optionNotes": [
+    "A lei permite.",
+    "Não.",
+    "O CTN não impõe isso.",
+    "Não.",
+    "Art. 198, § 3º, I."
+   ],
+   "trap": "Tratar como sigilosa."
+  },
+  {
+   "id": "dtri-q84",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O prazo atual para impugnar auto de infração de tributo federal é de:",
+   "options": [
+    "30 dias corridos.",
+    "15 dias úteis.",
+    "20 dias úteis.",
+    "20 dias corridos.",
+    "10 dias úteis."
+   ],
+   "answer": 2,
+   "explanation": "Mudança de 2026.",
+   "optionNotes": [
+    "Era a regra anterior.",
+    "Não há.",
+    "Art. 15, redação da LC 227/2026.",
+    "A contagem é em dias úteis.",
+    "É o prazo residual."
+   ],
+   "trap": "Responder a regra antiga."
+  },
+  {
+   "id": "dtri-q85",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A fase litigiosa do processo começa com:",
+   "options": [
+    "A impugnação da exigência.",
+    "O auto de infração.",
+    "O termo de início de fiscalização.",
+    "O recurso ao CARF.",
+    "A inscrição em dívida ativa."
+   ],
+   "answer": 0,
+   "explanation": "Sem impugnação não há litígio.",
+   "optionNotes": [
+    "Art. 14.",
+    "Formaliza a exigência, sem litígio.",
+    "É fase procedimental.",
+    "É fase posterior.",
+    "É depois do processo."
+   ],
+   "trap": "Confundir autuação com litígio."
+  },
+  {
+   "id": "dtri-q86",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quanto ao período de 20 de dezembro a 20 de janeiro:",
+   "options": [
+    "Interrompe e reinicia a contagem.",
+    "Só suspende prazos do Fisco.",
+    "Não altera prazos, só sessões.",
+    "Suspende o curso dos prazos, preservados os dias já contados.",
+    "Antecipa o vencimento para 19/12."
+   ],
+   "answer": 3,
+   "explanation": "Suspensão preserva o passado.",
+   "optionNotes": [
+    "Interrupção zeraria o prazo.",
+    "Vale para o processo.",
+    "Altera ambos.",
+    "Art. 5º-A.",
+    "Não."
+   ],
+   "trap": "Chamar de interrupção."
+  },
+  {
+   "id": "dtri-q87",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O início do procedimento fiscal:",
+   "options": [
+    "Suspende a decadência indefinidamente.",
+    "Exclui a espontaneidade do sujeito passivo quanto aos atos anteriores.",
+    "Constitui o crédito.",
+    "Impede a apresentação de documentos.",
+    "Só produz efeito após a impugnação."
+   ],
+   "answer": 1,
+   "explanation": "Depois dele não há denúncia espontânea.",
+   "optionNotes": [
+    "Não.",
+    "Art. 7º, § 1º.",
+    "Isso é o lançamento.",
+    "Não.",
+    "É anterior."
+   ],
+   "trap": "Achar que ainda se pode denunciar."
+  },
+  {
+   "id": "dtri-q88",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Contribuinte autuado propõe ação judicial com o mesmo objeto do recurso no CARF. Consequência:",
+   "options": [
+    "O processo judicial é suspenso até o CARF julgar.",
+    "As duas vias correm e vale a decisão mais favorável.",
+    "O recurso é convertido em impugnação.",
+    "Há nulidade do auto.",
+    "Renúncia à discussão administrativa naquilo que coincide."
+   ],
+   "answer": 4,
+   "explanation": "Jurisdição prevalece.",
+   "optionNotes": [
+    "O judicial prevalece.",
+    "Não.",
+    "Não.",
+    "Não há.",
+    "Súmula CARF 1 e art. 208-E do CTN."
+   ],
+   "trap": "Acumular as vias."
+  },
+  {
+   "id": "dtri-q89",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É nula a decisão proferida no processo:",
+   "options": [
+    "Contrária ao pedido do contribuinte.",
+    "Sem concordância do autuante.",
+    "Com preterição do direito de defesa.",
+    "Proferida após 20 dias úteis.",
+    "Que use prova documental."
+   ],
+   "answer": 2,
+   "explanation": "Cerceamento de defesa anula.",
+   "optionNotes": [
+    "Isso é motivo de recurso.",
+    "Não é exigida.",
+    "Art. 59, II.",
+    "Prazo impróprio do julgador.",
+    "É o normal."
+   ],
+   "trap": "Confundir erro de mérito com nulidade."
+  },
+  {
+   "id": "dtri-q90",
+   "lessonId": "dtri-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Documento que o contribuinte já possuía e não juntou na impugnação, sem motivo especial, em regra:",
+   "options": [
+    "Sofre preclusão.",
+    "Pode ser juntado a qualquer tempo sem justificativa.",
+    "Gera nova impugnação.",
+    "Anula o auto.",
+    "Deve ser juntado só no Judiciário."
+   ],
+   "answer": 0,
+   "explanation": "Provas acompanham a impugnação.",
+   "optionNotes": [
+    "Art. 16, § 4º.",
+    "A regra é a preclusão.",
+    "Não.",
+    "Não.",
+    "Há exceções na própria via administrativa."
+   ],
+   "trap": "Deixar prova para o recurso."
   }
  ]
 }
