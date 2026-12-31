@@ -2,7 +2,7 @@
 import json, subprocess, sys, time
 from playwright.sync_api import sync_playwright, expect
 
-URL = 'http://localhost:4173/'
+URL = 'http://localhost:4173/receita-quest/'
 server = subprocess.Popen(['node_modules/.bin/vite', 'preview', '--port', '4173', '--strictPort'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 errors = []
 try:
@@ -110,6 +110,35 @@ try:
         g.set_viewport_size({'width': 390, 'height': 800}); g.goto(URL + '#/aula/eco-l1'); g.screenshot(path='/tmp/mobile.png')
         g.goto(URL + '#/disciplina/dadm')
         assert g.evaluate('document.documentElement.scrollWidth') <= 390, 'rolagem horizontal no celular'
+        # Android: instalável, sem 404 no subcaminho e progresso levado por backup do computador
+        android = b.new_context(**p.devices['Pixel 7'])
+        m = android.new_page()
+        m.on('pageerror', lambda e: errors.append(str(e)))
+        m.on('response', lambda r: r.status >= 400 and errors.append(f'{r.status} {r.url}'))
+        m.goto(URL); m.evaluate('navigator.serviceWorker.ready.then(()=>true)'); m.reload()
+        cdp = android.new_cdp_session(m)
+        manifest = cdp.send('Page.getAppManifest')
+        assert manifest['url'].endswith('/receita-quest/manifest.webmanifest') and not manifest['errors'], manifest
+        problems = [e['errorId'] for e in cdp.send('Page.getInstallabilityErrors')['installabilityErrors']]
+        assert problems in ([], ['in-incognito']), problems  # o contexto de teste é anônimo
+        cached = m.evaluate("caches.keys().then(k=>caches.open(k[0])).then(c=>c.keys()).then(r=>r.map(x=>new URL(x.url).pathname))")
+        assert all(c.startswith('/receita-quest/') for c in cached) and '/receita-quest/icon-512.png' in cached, cached
+        m.goto(URL + '#/ajustes')
+        m.locator('input[type=file]').first.set_input_files(path)
+        m.get_by_role('button', name='Confirmar').click()
+        expect(m.get_by_text('Feito.')).to_be_visible()
+        m.reload(); m.goto(URL + '#/desempenho')
+        expect(m.locator('.stats')).to_contain_text(str(total))
+        m.goto(URL + '#/ajustes')
+        with m.expect_download() as dl:
+            m.get_by_role('button', name='Exportar backup').click()
+        dl.value.save_as('/tmp/backup-android.json')
+        a, c = (json.load(open(f))['data'] for f in (path, '/tmp/backup-android.json'))
+        for k in ('attempts', 'reviews', 'exams', 'essays', 'lessonsRead', 'imported', 'settings'):
+            key = lambda x: json.dumps(x, sort_keys=True)
+            same = sorted(map(key, a[k])) == sorted(map(key, c[k])) if isinstance(a[k], list) else a[k] == c[k]
+            assert same, 'backup diverge em ' + k
+        print('android: instalável; backup computador -> celular idêntico')
         b.close()
 finally:
     server.terminate()

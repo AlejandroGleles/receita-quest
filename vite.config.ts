@@ -16,7 +16,7 @@ function offline(): Plugin {
         type: 'asset',
         fileName: 'sw.js',
         source: `const CACHE='rq-${version}';const FILES=${JSON.stringify(files)};
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('rq-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
 e.respondWith(caches.match(e.request,{ignoreSearch:true,ignoreVary:true,cacheName:CACHE}).then(r=>r||fetch(e.request)))});`,
@@ -25,4 +25,4 @@ e.respondWith(caches.match(e.request,{ignoreSearch:true,ignoreVary:true,cacheNam
   }
 }
 
-export default defineConfig({ base: './', plugins: [react(), offline()] })
+export default defineConfig({ base: '/receita-quest/', plugins: [react(), offline()] })

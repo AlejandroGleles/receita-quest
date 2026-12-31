@@ -40,3 +40,9 @@
 
 ## Próximo passo exato
 Criar scripts/conteudo/cont3.py com os itens de Contabilidade ainda sem aula (instrumentos financeiros, participações societárias, recuperabilidade, intangível, arrendamento), depois dtri 14 a 17 e 19. Antes da aula de processo fiscal, conferir as mudanças da LC 227/2026 no Decreto 70.235.
+
+## Publicação (31/12/2026)
+- GitHub Pages via `.github/workflows/deploy.yml`; `base` do Vite = `/receita-quest/`.
+- Conferido localmente: build limpo, service worker e manifest no subcaminho, instalabilidade no Chromium (Android emulado), uso offline e backup computador → celular.
+- Não conferido: site já publicado e instalação em um aparelho Android real.
+- Interrompido pelo limite de uso: revisão independente das questões e da profundidade das aulas (roteiro a refazer). A tabela de cobertura acima está desatualizada: associação atual 388/912, o que não significa conteúdo dominado.
