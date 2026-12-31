@@ -148,11 +148,7 @@
     },
     {
      "heading": "Destinos do crédito",
-     "body": "- Suspendem (art. 151): moratória, depósito do montante integral, reclamações e recursos, liminar em mandado de segurança, liminar ou tutela em outras ações, parcelamento.\n- Extinguem (art. 156): pagamento, compensação, transação, remissão, prescrição, decadência, entre outros.\n- Excluem (art. 175): isenção e anistia.\n\nDecadência é a perda do direito de lançar; prescrição é a perda do direito de cobrar, ambas, em regra, de cinco anos."
-    },
-    {
-     "heading": "Atualização: LC 236/2026",
-     "body": "Os destinos do crédito ganharam novas hipóteses em 2026: suspendem também a arbitragem especial, a transação aceita, o acordo de mediação e a garantia (seguro ou fiança) aceita em execução fiscal; extinguem também a sentença arbitral favorável transitada em julgado e o cumprimento do acordo de mediação. Detalhes nas aulas de suspensão e de lançamento."
+     "body": "- Suspendem (art. 151): moratória, depósito integral, impugnações e recursos, liminares e tutelas, parcelamento, arbitragem especial, transação aceita, acordo de mediação e garantia aceita em execução fiscal.\n- Extinguem (art. 156): pagamento, compensação, transação, remissão, prescrição, decadência, sentença arbitral favorável e cumprimento de acordo de mediação, entre outros.\n- Excluem (art. 175): isenção e anistia.\n\nDecadência é a perda do direito de lançar; prescrição é a perda do direito de cobrar, ambas, em regra, de cinco anos."
     }
    ],
    "example": {
@@ -297,6 +293,10 @@
     {
      "heading": "Interpretação e integração",
      "body": "Interpreta-se literalmente a lei sobre suspensão ou exclusão do crédito, isenção e dispensa de acessórias (art. 111). Na dúvida sobre penalidade, favorece-se o acusado (art. 112). Na falta de disposição, usam-se, nesta ordem: analogia, princípios de direito tributário, princípios de direito público e equidade (art. 108). Analogia não cria tributo; equidade não dispensa tributo devido."
+    },
+    {
+     "heading": "Consulta e precedentes (LC 236/2026)",
+     "body": "Art. 107, §§ 1º a 3º: dúvidas sobre a legislação tributária e aduaneira resolvem-se por solução de consulta ou parecer jurídico, que vinculam o órgão emissor; a solução de consulta produz efeitos para o consulente.\nArt. 194-A: decisões definitivas do STF e do STJ com efeito vinculante obrigam também a administração tributária, e a Fazenda tem 90 dias úteis para dar publicidade a isso."
     }
    ],
    "example": {
@@ -314,10 +314,12 @@
    ],
    "sourceIds": [
     "dtri-ctn",
-    "dtri-cf"
+    "dtri-cf",
+    "dtri-lc236"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Trechos sobre a LC 236/2026 conferidos em 30/12/2026 por resumo do texto oficial (Planalto). O restante da aula ainda não foi conferido."
   },
   {
    "id": "dtri-l7",
@@ -350,6 +352,10 @@
     {
      "heading": "Solidariedade, capacidade e domicílio",
      "body": "São solidários os que têm interesse comum no fato gerador e os que a lei designar; não há benefício de ordem. Pagamento de um aproveita aos demais. A capacidade tributária passiva independe de capacidade civil ou de a empresa estar regularmente constituída (art. 126). Sem eleição de domicílio: residência habitual da pessoa física; sede da pessoa jurídica; repartição do ente, para pessoa de direito público. O fisco pode recusar domicílio que dificulte a arrecadação."
+    },
+    {
+     "heading": "Intimação eletrônica (LC 236/2026)",
+     "body": "O art. 127-A passou a admitir intimações pelo Domicílio Tributário Eletrônico, inclusive dirigidas a procurador. Não confunda com o domicílio tributário do art. 127, que define o lugar de referência do sujeito passivo."
     }
    ],
    "example": {
@@ -366,10 +372,12 @@
     "Art. 126: capacidade independe da civil."
    ],
    "sourceIds": [
-    "dtri-ctn"
+    "dtri-ctn",
+    "dtri-lc236"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Trechos sobre a LC 236/2026 conferidos em 30/12/2026 por resumo do texto oficial (Planalto). O restante da aula ainda não foi conferido."
   },
   {
    "id": "dtri-l8",
@@ -398,15 +406,11 @@
     },
     {
      "heading": "Infrações e denúncia espontânea",
-     "body": "A responsabilidade por infração independe de intenção, salvo lei em contrário (art. 136). A denúncia espontânea, com pagamento do tributo e juros antes de qualquer procedimento fiscal, exclui a responsabilidade (art. 138). Não se aplica a tributo declarado e pago com atraso (Súmula 360 do STJ)."
+     "body": "A responsabilidade por infração independe de intenção, salvo lei em contrário (art. 136). A denúncia espontânea (art. 138, redação da LC 236/2026) exclui a responsabilidade, inclusive quanto à multa de mora, se vier acompanhada do pagamento do tributo e dos juros de mora (ou do depósito do valor arbitrado, quando depender de apuração) antes de qualquer procedimento fiscal relacionado à infração. Não se aplica a tributo sujeito a homologação regularmente declarado e pago com atraso (Súmula 360 do STJ)."
     },
     {
      "heading": "Substituição",
      "body": "A lei pode atribuir a terceiro vinculado ao fato o dever de pagar (art. 128). Na substituição 'para frente', recolhe-se antes do fato presumido, com direito à restituição se ele não ocorrer (art. 150, § 7º, CF)."
-    },
-    {
-     "heading": "Atualização: denúncia espontânea e multa de mora (LC 236/2026)",
-     "body": "O art. 138 passou a dizer expressamente que a denúncia espontânea exclui a responsabilidade inclusive quanto à MULTA DE MORA. Continuam necessários o pagamento do tributo e dos juros de mora (ou o depósito do valor arbitrado, quando o montante depender de apuração) e a iniciativa antes de qualquer procedimento de fiscalização relacionado à infração.\nAtenção à jurisprudência anterior do STJ (Súmula 360): o benefício não se aplica a tributo sujeito a homologação regularmente declarado e pago com atraso."
     }
    ],
    "example": {
@@ -420,7 +424,7 @@
    "summary": [
     "130-133: sucessão.",
     "134 subsidiária; 135 pessoal.",
-    "138: paga antes da fiscalização."
+    "138: paga tributo e juros antes da fiscalização; afasta também a multa de mora."
    ],
    "sourceIds": [
     "dtri-ctn",
@@ -450,11 +454,11 @@
    "sections": [
     {
      "heading": "Suspensão (art. 151): não se pode cobrar, por ora",
-     "body": "Moratória; depósito do montante integral; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; parcelamento. Não dispensa as obrigações acessórias."
+     "body": "Art. 151, redação da LC 236/2026. Suspendem a exigibilidade:\nI - moratória;\nII - depósito do montante integral;\nIII - impugnações, recursos e manifestação de inconformidade;\nIV - liminar em mandado de segurança;\nV - liminar ou tutela provisória em outras ações;\nVI - parcelamento;\nVII - arbitragem especial tributária e aduaneira;\nVIII - proposta de transação aceita pela administração;\nIX - acordo de mediação, até eventual dissolução;\nX - aceitação de seguro garantia ou carta de fiança bancária em execução fiscal.\nNão dispensa as obrigações acessórias. É vedado exigir caução ou depósito para impugnar ou recorrer. Havendo execução fiscal em curso, a suspensão pela arbitragem depende de suspensão prévia na execução ou de garantia integral.\nLigado ao tema: ação judicial com liminar ou tutela provisória interrompe a multa de mora, da concessão até 30 dias depois da decisão que considerar o tributo devido (art. 161, § 3º)."
     },
     {
      "heading": "Extinção (art. 156): o crédito acaba",
-     "body": "Pagamento; compensação; transação; remissão; prescrição e decadência; conversão de depósito em renda; pagamento antecipado com homologação; consignação em pagamento; decisão administrativa irreformável; decisão judicial transitada em julgado; dação em pagamento em imóveis, na forma da lei."
+     "body": "Art. 156: pagamento; compensação; transação; remissão; prescrição e decadência; conversão de depósito em renda; pagamento antecipado com homologação; consignação em pagamento; decisão administrativa irreformável; decisão judicial transitada em julgado; dação em pagamento em imóveis, na forma da lei; e, desde a LC 236/2026, sentença arbitral favorável ao sujeito passivo transitada em julgado (XII) e cumprimento do acordo de mediação (XIII)."
     },
     {
      "heading": "Exclusão (art. 175): impede que o crédito se constitua",
@@ -462,11 +466,7 @@
     },
     {
      "heading": "Prazos",
-     "body": "Decadência: 5 anos para lançar, em regra do 1º dia do exercício seguinte (art. 173, I); no lançamento por homologação com pagamento antecipado, do fato gerador (art. 150, § 4º). Prescrição: 5 anos para cobrar, da constituição definitiva (art. 174); interrompe-se pelo despacho que ordena a citação, protesto judicial ou extrajudicial, ato que constitua em mora ou reconhecimento do débito."
-    },
-    {
-     "heading": "Atualização: LC 236/2026 (vale sobre a lista tradicional)",
-     "body": "A LC 236, de 4/9/2026, ampliou o CTN.\nSuspendem (art. 151): moratória; depósito do montante integral; impugnações, recursos e manifestação de inconformidade; liminar em mandado de segurança; liminar ou tutela provisória em outras ações; parcelamento; arbitragem especial tributária e aduaneira; proposta de transação aceita pela administração; acordo de mediação; e aceitação de seguro garantia ou fiança bancária em execução fiscal. É vedado exigir caução ou depósito para impugnar ou recorrer.\nExtinguem (art. 156): além dos incisos I a XI, a sentença arbitral favorável ao sujeito passivo transitada em julgado (XII) e o cumprimento do acordo de mediação (XIII).\nPrescrição (art. 174): há novas causas de interrupção ligadas a mediação, arbitragem, não localização do devedor ou de bens, falência ou liquidação e execução extrajudicial; interrompido, o prazo recomeça do ato interruptivo ou do último ato do processo."
+     "body": "Decadência: 5 anos para lançar, em regra do 1º dia do exercício seguinte (art. 173, I); no lançamento por homologação com pagamento antecipado, ainda que parcial, do fato gerador (art. 150, §§ 4º e 6º); com dolo, fraude ou simulação, volta a regra do art. 173, I (§ 5º).\nPrescrição: 5 anos para cobrar, da constituição definitiva (art. 174). Interrompem-na, entre outras causas: o despacho que ordena a citação; o protesto (judicial ou da certidão de dívida ativa); atos que constituam o devedor em mora; o reconhecimento do débito; e, desde a LC 236/2026, causas ligadas a mediação, arbitragem, não localização do devedor ou de bens, informação do crédito em falência ou liquidação e execução extrajudicial. Interrompido, o prazo recomeça do ato interruptivo ou do último ato do processo."
     }
    ],
    "example": {
@@ -475,11 +475,12 @@
    },
    "pitfalls": [
     "Depósito parcial não suspende a exigibilidade.",
-    "Remissão extingue crédito; anistia exclui penalidade.",
-    "Desde a LC 236/2026, seguro garantia ou fiança ACEITOS em execução fiscal suspendem a exigibilidade; o depósito parcial continua sem suspender."
+    "Seguro garantia e fiança só suspendem quando ACEITOS em execução fiscal (inciso X); a simples oferta não basta.",
+    "Remissão extingue crédito; anistia exclui penalidade."
    ],
    "summary": [
-    "Suspende: moratória, depósito integral, impugnações e recursos, liminares, parcelamento e, desde 2026, arbitragem, transação aceita, mediação e garantia aceita em execução.",
+    "Suspende: moratória, depósito integral, impugnações e recursos, liminares, parcelamento, arbitragem, transação aceita, mediação e garantia aceita em execução.",
+    "Extingue: art. 156, incisos I a XIII.",
     "Exclui: isenção e anistia."
    ],
    "sourceIds": [
@@ -1130,7 +1131,7 @@
    "id": "dtri-c24",
    "lessonId": "dtri-l8",
    "front": "Denúncia espontânea exige?",
-   "back": "Pagamento e juros antes de procedimento fiscal."
+   "back": "Pagamento do tributo e juros antes de procedimento fiscal; afasta inclusive a multa de mora."
   },
   {
    "id": "dtri-c25",
@@ -1148,7 +1149,7 @@
    "id": "dtri-c27",
    "lessonId": "dtri-l9",
    "front": "Prazo de prescrição?",
-   "back": "5 anos da constituição definitiva."
+   "back": "5 anos da constituição definitiva; há causas de interrupção."
   },
   {
    "id": "dtri-c28",
@@ -2258,7 +2259,7 @@
     "paga após o início da fiscalização."
    ],
    "answer": 0,
-   "explanation": "Art. 138.",
+   "explanation": "Art. 138: confissão com pagamento antes da fiscalização; desde a LC 236/2026 afasta expressamente também a multa de mora.",
    "optionNotes": [
     "Correta.",
     "Já houve procedimento.",
@@ -2373,16 +2374,16 @@
    "options": [
     "integral e em dinheiro.",
     "de qualquer valor.",
-    "substituível por fiança bancária, com o mesmo efeito.",
+    "substituível por simples oferta de fiança, ainda não aceita pelo credor.",
     "de 30% do débito.",
     "feito após o trânsito em julgado."
    ],
    "answer": 0,
-   "explanation": "Integral e em dinheiro.",
+   "explanation": "Art. 151, II: o depósito suspende se for do montante integral e em dinheiro (Súmula 112 do STJ).",
    "optionNotes": [
     "Correta: Súmula 112 do STJ.",
     "Deve ser integral.",
-    "O STJ não equipara para suspender.",
+    "A garantia só suspende quando aceita em execução fiscal (art. 151, X); a oferta não basta.",
     "Sem previsão.",
     "Perde a utilidade."
    ],
