@@ -6,6 +6,12 @@
    "title": "OpenStax — Introductory Statistics (referência aberta)",
    "url": "https://openstax.org/details/books/introductory-statistics",
    "type": "livro"
+  },
+  {
+   "id": "rlm-mat",
+   "title": "Referência de estudo: matemática, lógica e estatística",
+   "url": "https://openstax.org/subjects/math",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -61,7 +67,13 @@
     "rlm-kit"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "memoria",
+   "covers": [
+    "1.1",
+    "1.1.1",
+    "1.1.2",
+    "1.1.3"
+   ]
   },
   {
    "id": "rlm-l2",
@@ -168,6 +180,299 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "rlm-l4",
+   "topicCode": "1.2",
+   "covers": [
+    "1.1.4",
+    "1.1.5",
+    "1.2",
+    "1.2.1"
+   ],
+   "title": "Quantificadores, predicados e conjuntos com diagramas",
+   "objectives": [
+    "Traduzir frases com 'todo', 'algum' e 'nenhum'",
+    "Operar conjuntos",
+    "Resolver problemas de pesquisa com diagramas"
+   ],
+   "sections": [
+    {
+     "heading": "Predicado e quantificador",
+     "body": "'x é auditor' não é verdadeiro nem falso: é um PREDICADO (sentença aberta). Vira proposição ao dar valor a x ou quantificar: para todo x (universal) ou existe x (existencial)."
+    },
+    {
+     "heading": "Os quatro tipos em diagrama",
+     "body": "Todo A é B: A está dentro de B (A contido em B).\nNenhum A é B: conjuntos sem interseção.\nAlgum A é B: há interseção não vazia.\nAlgum A não é B: há elemento de A fora de B.\nNegações: 'todo' ↔ 'algum não'; 'nenhum' ↔ 'algum'."
+    },
+    {
+     "heading": "Validade de argumentos",
+     "body": "Desenhe as premissas de todas as formas possíveis. A conclusão só é válida se for verdadeira em TODOS os desenhos. De 'todo A é B' e 'algum B é C' NÃO se conclui que algum A é C."
+    },
+    {
+     "heading": "Operações",
+     "body": "União (A ou B), interseção (A e B), diferença A - B (só em A), complementar (fora de A). Um conjunto de n elementos tem 2^n subconjuntos.\nn(A ∪ B) = n(A) + n(B) - n(A ∩ B).\nTrês conjuntos: somam-se os três, subtraem-se as três interseções de pares e soma-se a tripla."
+    },
+    {
+     "heading": "Método para pesquisas",
+     "body": "Preencha o diagrama DE DENTRO PARA FORA: comece pela interseção dos três, depois as de dois (descontando o centro), depois as regiões exclusivas e, por fim, quem está fora de todos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "100 servidores: 60 leem A, 50 leem B, 20 não leem nenhum. Leem algum: 80. Interseção = 60 + 50 - 80 = 30. Só A = 30; só B = 20."
+   },
+   "pitfalls": [
+    "'Algum' significa pelo menos um, podendo ser todos.",
+    "'Todo A é B' não implica 'todo B é A'.",
+    "Não esqueça quem está fora de todos os conjuntos."
+   ],
+   "summary": [
+    "Predicado vira proposição ao quantificar.",
+    "Conclusão válida vale em todos os diagramas.",
+    "Pesquisa: de dentro para fora."
+   ],
+   "sourceIds": [
+    "rlm-mat"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l5",
+   "topicCode": "1.4",
+   "covers": [
+    "1.4",
+    "1.5",
+    "1.5.1",
+    "1.5.2",
+    "1.5.3",
+    "1.5.4"
+   ],
+   "title": "Proporcionalidade e unidades de medida",
+   "objectives": [
+    "Reconhecer grandezas diretas e inversas",
+    "Fazer regra de três composta",
+    "Converter comprimento, área, volume, massa e tempo"
+   ],
+   "sections": [
+    {
+     "heading": "Direta x inversa",
+     "body": "DIRETA: a razão é constante (dobra uma, dobra a outra): y = k·x.\nINVERSA: o produto é constante (dobra uma, a outra cai à metade): x·y = k.\nAntes de calcular, pergunte: 'mais disto exige mais ou menos daquilo?'"
+    },
+    {
+     "heading": "Regra de três composta",
+     "body": "Isole a incógnita e compare cada grandeza com ela, mantendo as demais fixas. Direta: razão no mesmo sentido; inversa: razão invertida. Alternativa segura: calcule a produção unitária (por pessoa por hora)."
+    },
+    {
+     "heading": "Divisão proporcional",
+     "body": "Direta a 2, 3 e 5: total dividido por 10 = uma parte. Inversa a 2 e 3: proporcional a 1/2 e 1/3, ou seja, a 3 e 2."
+    },
+    {
+     "heading": "Conversões",
+     "body": "Comprimento: cada passo vale 10 (km→m: x1.000). Área: cada passo vale 100 (1 m² = 10.000 cm²). Volume: cada passo vale 1.000 (1 m³ = 1.000 L; 1 dm³ = 1 L). Massa: 1 t = 1.000 kg. Tempo não é decimal: 2,5 h = 2 h 30 min; 1 h 45 min = 1,75 h."
+    },
+    {
+     "heading": "Volumes e áreas usuais",
+     "body": "Retângulo: base x altura. Paralelepípedo: comprimento x largura x altura. Cilindro: π·r²·h."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "6 servidores analisam 240 processos em 5 dias. Produção: 240/(6x5) = 8 por servidor por dia. Para 480 processos com 8 servidores: 480/(8x8) = 7,5 dias."
+   },
+   "pitfalls": [
+    "Mais trabalhadores, menos tempo: inversa.",
+    "1,30 h não é 1 h 30 min.",
+    "Em área e volume o fator de conversão é elevado."
+   ],
+   "summary": [
+    "Direta: razão constante; inversa: produto constante.",
+    "Produção unitária resolve a composta.",
+    "1 m³ = 1.000 L."
+   ],
+   "sourceIds": [
+    "rlm-mat"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l6",
+   "topicCode": "1.10",
+   "covers": [
+    "1.10",
+    "2.2",
+    "2.2.1",
+    "2.2.2",
+    "2.2.3"
+   ],
+   "title": "Contagem e probabilidade: princípios, condicional e Bayes",
+   "objectives": [
+    "Escolher entre permutação, arranjo e combinação",
+    "Somar e multiplicar probabilidades",
+    "Aplicar Bayes com tabela"
+   ],
+   "sections": [
+    {
+     "heading": "Contar",
+     "body": "Princípio multiplicativo: etapas sucessivas multiplicam. Aditivo: alternativas excludentes somam.\nPermutação: n! (ordenar todos). Com repetição: divide pelos fatoriais dos repetidos.\nArranjo: escolher k com ordem. Combinação: escolher k SEM ordem, C(n,k) = n!/(k!(n-k)!).\nPergunte: trocar a ordem gera resultado diferente? Sim: arranjo; não: combinação."
+    },
+    {
+     "heading": "Probabilidade",
+     "body": "P = casos favoráveis / possíveis (equiprováveis). Complemento: P(pelo menos um) = 1 - P(nenhum).\nUnião: P(A ou B) = P(A) + P(B) - P(A e B)."
+    },
+    {
+     "heading": "Condicional e independência",
+     "body": "P(A|B) = P(A e B)/P(B). Independentes: P(A e B) = P(A)·P(B), ou seja, saber B não muda A. Mutuamente exclusivos (não ocorrem juntos) com probabilidades positivas NÃO são independentes."
+    },
+    {
+     "heading": "Bayes",
+     "body": "P(causa|efeito) = P(efeito|causa)·P(causa) / P(efeito), em que P(efeito) soma todas as causas. O jeito mais seguro é imaginar 1.000 casos e montar uma tabela."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "2% das declarações têm fraude. O alerta dispara em 90% das fraudes e em 5% das regulares. Em 1.000: 20 fraudes, 18 alertadas; 980 regulares, 49 alertadas. P(fraude|alerta) = 18/67 ≈ 27%."
+   },
+   "pitfalls": [
+    "P(A|B) não é P(B|A).",
+    "Excludente não é independente.",
+    "Sem reposição, as probabilidades mudam a cada retirada."
+   ],
+   "summary": [
+    "Ordem importa: arranjo; não: combinação.",
+    "Pelo menos um: complemento.",
+    "Bayes: tabela com frequências."
+   ],
+   "sourceIds": [
+    "rlm-mat"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l7",
+   "topicCode": "2.2.4",
+   "covers": [
+    "2.2.4",
+    "2.2.4.1",
+    "2.2.4.2",
+    "2.2.4.3",
+    "2.2.4.4"
+   ],
+   "title": "Distribuições binomial, Poisson, normal e exponencial",
+   "objectives": [
+    "Reconhecer qual modelo usar",
+    "Saber média e variância de cada um",
+    "Padronizar pela normal"
+   ],
+   "sections": [
+    {
+     "heading": "Variável aleatória",
+     "body": "Discreta conta (0, 1, 2...); contínua mede. Esperança é a média ponderada pelas probabilidades; variância mede o espalhamento."
+    },
+    {
+     "heading": "Binomial (n, p)",
+     "body": "n ensaios independentes, dois resultados, mesma probabilidade p. P(X=k) = C(n,k)·p^k·(1-p)^(n-k). Média n·p; variância n·p·(1-p)."
+    },
+    {
+     "heading": "Poisson (λ)",
+     "body": "Número de ocorrências em um intervalo, a uma taxa média λ. P(X=k) = e^(-λ)·λ^k/k!. Média = variância = λ. Aproxima a binomial com n grande e p pequeno (λ = n·p)."
+    },
+    {
+     "heading": "Exponencial (λ)",
+     "body": "Tempo até a próxima ocorrência de um processo de Poisson. Média 1/λ; variância 1/λ². Sem memória: já ter esperado não altera o que falta. P(T > t) = e^(-λt)."
+    },
+    {
+     "heading": "Normal (μ, σ)",
+     "body": "Sino simétrico: média = mediana = moda. Padronize: z = (x - μ)/σ. Cerca de 68% a 1σ, 95% a 2σ e 99,7% a 3σ. Pelo teorema central do limite, médias de amostras grandes tendem à normal."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Notas normais com μ = 60 e σ = 10. Nota 80: z = 2; cerca de 95% estão entre 40 e 80, logo cerca de 2,5% acima de 80.\nBinomial n = 3, p = 0,5, k = 2: 3 x 0,25 x 0,5 = 0,375."
+   },
+   "pitfalls": [
+    "Poisson conta; exponencial mede tempo.",
+    "Binomial exige independência e p constante.",
+    "Na contínua, P(X = valor exato) é zero."
+   ],
+   "summary": [
+    "Binomial: np e np(1-p).",
+    "Poisson: λ e λ.",
+    "Normal: z e 68-95-99,7.",
+    "Exponencial: 1/λ."
+   ],
+   "sourceIds": [
+    "rlm-mat"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l8",
+   "topicCode": "1.11",
+   "covers": [
+    "1.11",
+    "1.11.1",
+    "1.11.2",
+    "1.11.3",
+    "1.11.4",
+    "1.11.5",
+    "1.11.6",
+    "1.11.7",
+    "1.12",
+    "1.12.1",
+    "1.12.2"
+   ],
+   "title": "Geometria básica e plano cartesiano",
+   "objectives": [
+    "Usar propriedades de ângulos e polígonos",
+    "Aplicar Pitágoras e semelhança",
+    "Calcular distâncias no plano"
+   ],
+   "sections": [
+    {
+     "heading": "Ângulos",
+     "body": "Complementares somam 90°; suplementares, 180°. Opostos pelo vértice são iguais. Paralelas cortadas por transversal formam alternos internos iguais."
+    },
+    {
+     "heading": "Triângulos",
+     "body": "Soma interna 180°. Cada lado é menor que a soma dos outros dois. Retângulo: a² = b² + c² (ternos 3-4-5, 5-12-13). Área = base x altura / 2."
+    },
+    {
+     "heading": "Polígonos",
+     "body": "Soma dos ângulos internos: (n - 2) x 180°. Externos somam 360°. Diagonais: n(n-3)/2. Círculo: comprimento 2πr, área πr²."
+    },
+    {
+     "heading": "Semelhança",
+     "body": "Figuras semelhantes com razão k: comprimentos (e perímetros) multiplicam por k; áreas por k²; volumes por k³."
+    },
+    {
+     "heading": "Plano cartesiano",
+     "body": "Ponto (x, y). Distância: raiz de (x2-x1)² + (y2-y1)². Ponto médio: média das coordenadas. Inclinação da reta: (y2-y1)/(x2-x1)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Distância de (1,2) a (4,6): diferenças 3 e 4, distância 5.\nMaquete em escala 1:100: 1 cm² da planta representa 10.000 cm², isto é, 1 m²."
+   },
+   "pitfalls": [
+    "Dobrar os lados quadruplica a área.",
+    "Pitágoras só vale no triângulo retângulo.",
+    "Distância nunca é negativa."
+   ],
+   "summary": [
+    "Triângulo: 180°; polígono: (n-2)·180°.",
+    "Semelhança: k, k², k³.",
+    "Distância é Pitágoras nas diferenças."
+   ],
+   "sourceIds": [
+    "rlm-mat"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -254,6 +559,186 @@
    "lessonId": "rlm-l3",
    "front": "Coeficiente de variação?",
    "back": "Desvio padrão dividido pela média."
+  },
+  {
+   "id": "rlm-c15",
+   "lessonId": "rlm-l4",
+   "front": "Negação de 'nenhum A é B'",
+   "back": "Algum A é B."
+  },
+  {
+   "id": "rlm-c16",
+   "lessonId": "rlm-l4",
+   "front": "Subconjuntos de um conjunto com n elementos",
+   "back": "2^n."
+  },
+  {
+   "id": "rlm-c17",
+   "lessonId": "rlm-l4",
+   "front": "União de dois conjuntos",
+   "back": "n(A)+n(B)-n(A∩B)."
+  },
+  {
+   "id": "rlm-c18",
+   "lessonId": "rlm-l4",
+   "front": "A - B é",
+   "back": "Os elementos de A que não estão em B."
+  },
+  {
+   "id": "rlm-c19",
+   "lessonId": "rlm-l4",
+   "front": "Quando um argumento é válido?",
+   "back": "Quando a conclusão vale em todo cenário das premissas."
+  },
+  {
+   "id": "rlm-c20",
+   "lessonId": "rlm-l4",
+   "front": "Ordem para preencher diagramas",
+   "back": "Da interseção central para fora."
+  },
+  {
+   "id": "rlm-c21",
+   "lessonId": "rlm-l5",
+   "front": "Grandezas inversas mantêm constante",
+   "back": "O produto."
+  },
+  {
+   "id": "rlm-c22",
+   "lessonId": "rlm-l5",
+   "front": "1 m² em cm²",
+   "back": "10.000."
+  },
+  {
+   "id": "rlm-c23",
+   "lessonId": "rlm-l5",
+   "front": "1 m³ em litros",
+   "back": "1.000."
+  },
+  {
+   "id": "rlm-c24",
+   "lessonId": "rlm-l5",
+   "front": "2,25 h em horas e minutos",
+   "back": "2 h 15 min."
+  },
+  {
+   "id": "rlm-c25",
+   "lessonId": "rlm-l5",
+   "front": "Dividir inversamente a 2 e 3",
+   "back": "Proporção 3 : 2."
+  },
+  {
+   "id": "rlm-c26",
+   "lessonId": "rlm-l5",
+   "front": "Método para regra composta",
+   "back": "Calcular a produção unitária."
+  },
+  {
+   "id": "rlm-c27",
+   "lessonId": "rlm-l6",
+   "front": "Combinação C(n,k)",
+   "back": "n!/(k!(n-k)!)."
+  },
+  {
+   "id": "rlm-c28",
+   "lessonId": "rlm-l6",
+   "front": "P(pelo menos um)",
+   "back": "1 - P(nenhum)."
+  },
+  {
+   "id": "rlm-c29",
+   "lessonId": "rlm-l6",
+   "front": "Independência",
+   "back": "P(A e B) = P(A)·P(B)."
+  },
+  {
+   "id": "rlm-c30",
+   "lessonId": "rlm-l6",
+   "front": "Probabilidade condicional",
+   "back": "P(A e B)/P(B)."
+  },
+  {
+   "id": "rlm-c31",
+   "lessonId": "rlm-l6",
+   "front": "Truque para Bayes",
+   "back": "Imaginar 1.000 casos."
+  },
+  {
+   "id": "rlm-c32",
+   "lessonId": "rlm-l6",
+   "front": "Anagramas com letras repetidas",
+   "back": "Dividir pelos fatoriais das repetições."
+  },
+  {
+   "id": "rlm-c33",
+   "lessonId": "rlm-l7",
+   "front": "Média e variância da Poisson",
+   "back": "Ambas λ."
+  },
+  {
+   "id": "rlm-c34",
+   "lessonId": "rlm-l7",
+   "front": "Variância da binomial",
+   "back": "n·p·(1-p)."
+  },
+  {
+   "id": "rlm-c35",
+   "lessonId": "rlm-l7",
+   "front": "Média da exponencial",
+   "back": "1/λ."
+  },
+  {
+   "id": "rlm-c36",
+   "lessonId": "rlm-l7",
+   "front": "Escore z",
+   "back": "(x - μ)/σ."
+  },
+  {
+   "id": "rlm-c37",
+   "lessonId": "rlm-l7",
+   "front": "Faixa de 2 desvios na normal",
+   "back": "Cerca de 95%."
+  },
+  {
+   "id": "rlm-c38",
+   "lessonId": "rlm-l7",
+   "front": "Modelo para chegadas por hora",
+   "back": "Poisson."
+  },
+  {
+   "id": "rlm-c39",
+   "lessonId": "rlm-l8",
+   "front": "Soma dos ângulos internos",
+   "back": "(n-2)·180°."
+  },
+  {
+   "id": "rlm-c40",
+   "lessonId": "rlm-l8",
+   "front": "Número de diagonais",
+   "back": "n(n-3)/2."
+  },
+  {
+   "id": "rlm-c41",
+   "lessonId": "rlm-l8",
+   "front": "Razão das áreas de figuras semelhantes",
+   "back": "k²."
+  },
+  {
+   "id": "rlm-c42",
+   "lessonId": "rlm-l8",
+   "front": "Distância entre dois pontos",
+   "back": "Raiz da soma dos quadrados das diferenças."
+  },
+  {
+   "id": "rlm-c43",
+   "lessonId": "rlm-l8",
+   "front": "Área do círculo",
+   "back": "πr²."
+  },
+  {
+   "id": "rlm-c44",
+   "lessonId": "rlm-l8",
+   "front": "Condição de existência do triângulo",
+   "back": "Cada lado menor que a soma dos outros."
   }
  ],
  "questions": [
@@ -544,6 +1029,606 @@
     "Somou desvios sem elevar ao quadrado."
    ],
    "trap": "Usar n − 1 quando se pede populacional."
+  },
+  {
+   "id": "rlm-q13",
+   "lessonId": "rlm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em um grupo de 70, 40 falam inglês, 30 espanhol e 10 as duas línguas. Quantos não falam nenhuma?",
+   "options": [
+    "0",
+    "20",
+    "30",
+    "60",
+    "10"
+   ],
+   "answer": 4,
+   "explanation": "70 - 60.",
+   "optionNotes": [
+    "Somou sem descontar a interseção.",
+    "Descontou a interseção duas vezes.",
+    "É o total de espanhol.",
+    "É a união.",
+    "40 + 30 - 10 = 60."
+   ],
+   "trap": "Esquecer a interseção."
+  },
+  {
+   "id": "rlm-q14",
+   "lessonId": "rlm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Todos os fiscais são servidores. Alguns servidores são contadores. Logo:",
+   "options": [
+    "algum fiscal é necessariamente contador.",
+    "todos os contadores são fiscais de carreira.",
+    "não se pode concluir que algum fiscal seja contador.",
+    "nenhum fiscal pode ser contador também.",
+    "todo servidor é fiscal de algum órgão."
+   ],
+   "answer": 2,
+   "explanation": "Teste todos os desenhos.",
+   "optionNotes": [
+    "Nada obriga.",
+    "Não segue.",
+    "Há diagrama sem interseção.",
+    "Também não segue.",
+    "Inverte a premissa."
+   ],
+   "trap": "Encadear 'algum'."
+  },
+  {
+   "id": "rlm-q15",
+   "lessonId": "rlm-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Quantos subconjuntos tem um conjunto de 4 elementos?",
+   "options": [
+    "16",
+    "4",
+    "8",
+    "15",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "Potência de 2.",
+   "optionNotes": [
+    "2^4.",
+    "São os unitários.",
+    "É 2^3.",
+    "Excluiu o vazio.",
+    "É 4!."
+   ],
+   "trap": "Esquecer o vazio."
+  },
+  {
+   "id": "rlm-q16",
+   "lessonId": "rlm-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pesquisa: 50 usam X, 40 Y, 30 Z; 20 X e Y; 15 X e Z; 10 Y e Z; 5 os três. Usam ao menos um:",
+   "options": [
+    "75",
+    "120",
+    "85",
+    "80",
+    "70"
+   ],
+   "answer": 3,
+   "explanation": "Inclusão e exclusão.",
+   "optionNotes": [
+    "Não somou a tripla.",
+    "Somou sem descontar.",
+    "Somou a tripla duas vezes.",
+    "50+40+30-20-15-10+5.",
+    "Subtraiu a tripla."
+   ],
+   "trap": "Parar nos pares."
+  },
+  {
+   "id": "rlm-q17",
+   "lessonId": "rlm-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A negação de 'algum relatório está atrasado' é:",
+   "options": [
+    "algum relatório não está atrasado.",
+    "nenhum relatório está atrasado.",
+    "todo relatório está atrasado.",
+    "há poucos relatórios atrasados.",
+    "nem todo relatório foi entregue."
+   ],
+   "answer": 1,
+   "explanation": "Algum ↔ nenhum.",
+   "optionNotes": [
+    "Pode coexistir com o original.",
+    "Existencial vira universal negativo.",
+    "É mais forte, não nega.",
+    "Ainda há algum.",
+    "Outro assunto."
+   ],
+   "trap": "Negar só o predicado."
+  },
+  {
+   "id": "rlm-q18",
+   "lessonId": "rlm-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "4 máquinas fazem um serviço em 12 horas. 6 máquinas iguais levam:",
+   "options": [
+    "18 horas.",
+    "10 horas.",
+    "6 horas.",
+    "9 horas.",
+    "8 horas."
+   ],
+   "answer": 4,
+   "explanation": "Inversa.",
+   "optionNotes": [
+    "Tratou como direta.",
+    "Subtraiu 2.",
+    "Sem base.",
+    "Erro.",
+    "48/6."
+   ],
+   "trap": "Usar direta."
+  },
+  {
+   "id": "rlm-q19",
+   "lessonId": "rlm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Dividir R$ 1.000 inversamente a 2 e 3 dá:",
+   "options": [
+    "R$ 400 e R$ 600.",
+    "R$ 500 e R$ 500.",
+    "R$ 600 e R$ 400.",
+    "R$ 667 e R$ 333.",
+    "R$ 700 e R$ 300."
+   ],
+   "answer": 2,
+   "explanation": "Quem tem menor número recebe mais.",
+   "optionNotes": [
+    "É a divisão direta.",
+    "Ignora as razões.",
+    "Proporção 3:2.",
+    "Proporção errada.",
+    "Sem base."
+   ],
+   "trap": "Dividir direto."
+  },
+  {
+   "id": "rlm-q20",
+   "lessonId": "rlm-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Um reservatório de 2,5 m³ comporta:",
+   "options": [
+    "2.500 L.",
+    "250 L.",
+    "25 L.",
+    "25.000 L.",
+    "2,5 L."
+   ],
+   "answer": 0,
+   "explanation": "1 m³ = 1.000 L.",
+   "optionNotes": [
+    "x1.000.",
+    "x100.",
+    "x10.",
+    "x10.000.",
+    "Sem conversão."
+   ],
+   "trap": "Usar fator 100."
+  },
+  {
+   "id": "rlm-q21",
+   "lessonId": "rlm-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "10 pessoas, 6 h por dia, fazem a tarefa em 8 dias. 8 pessoas, 8 h por dia, levam:",
+   "options": [
+    "8,5 dias.",
+    "6 dias.",
+    "10 dias.",
+    "7,5 dias.",
+    "4,8 dias."
+   ],
+   "answer": 3,
+   "explanation": "Total de horas-pessoa.",
+   "optionNotes": [
+    "Erro.",
+    "Inverteu uma razão.",
+    "Ignorou as horas.",
+    "480 h-pessoa / 64.",
+    "Inverteu pessoas."
+   ],
+   "trap": "Somar variações."
+  },
+  {
+   "id": "rlm-q22",
+   "lessonId": "rlm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma sala de 4 m por 5 m, com piso de 50 cm x 50 cm, exige:",
+   "options": [
+    "40 peças.",
+    "80 peças.",
+    "20 peças.",
+    "8 peças.",
+    "400 peças."
+   ],
+   "answer": 1,
+   "explanation": "Área da peça 0,25 m².",
+   "optionNotes": [
+    "Usou 0,5 m².",
+    "20 m² / 0,25 m².",
+    "Uma por m².",
+    "Erro de unidade.",
+    "Converteu errado."
+   ],
+   "trap": "Dividir lados."
+  },
+  {
+   "id": "rlm-q23",
+   "lessonId": "rlm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Comissões de 3 pessoas entre 6:",
+   "options": [
+    "120",
+    "18",
+    "216",
+    "6",
+    "20"
+   ],
+   "answer": 4,
+   "explanation": "Ordem não importa.",
+   "optionNotes": [
+    "Contou a ordem.",
+    "6 x 3.",
+    "Com repetição.",
+    "Sem base.",
+    "C(6,3)."
+   ],
+   "trap": "Usar arranjo."
+  },
+  {
+   "id": "rlm-q24",
+   "lessonId": "rlm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lançando 3 moedas honestas, a chance de ao menos uma cara é:",
+   "options": [
+    "1/8",
+    "3/8",
+    "7/8",
+    "1/2",
+    "3/2"
+   ],
+   "answer": 2,
+   "explanation": "Complemento.",
+   "optionNotes": [
+    "É nenhuma cara.",
+    "Exatamente uma.",
+    "1 - 1/8.",
+    "De uma moeda.",
+    "Impossível."
+   ],
+   "trap": "Somar 1/2 três vezes."
+  },
+  {
+   "id": "rlm-q25",
+   "lessonId": "rlm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Urna com 3 azuis e 2 brancas, duas retiradas sem reposição. P(duas azuis):",
+   "options": [
+    "3/10",
+    "9/25",
+    "6/5",
+    "1/2",
+    "2/5"
+   ],
+   "answer": 0,
+   "explanation": "A segunda muda.",
+   "optionNotes": [
+    "3/5 x 2/4.",
+    "Com reposição.",
+    "Impossível.",
+    "Sem base.",
+    "Só brancas na primeira."
+   ],
+   "trap": "Repor."
+  },
+  {
+   "id": "rlm-q26",
+   "lessonId": "rlm-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "1% tem a irregularidade; o teste acerta 100% dos irregulares e erra 10% dos regulares. Dado alerta, P(irregular) é próxima de:",
+   "options": [
+    "90%",
+    "100%",
+    "1%",
+    "9%",
+    "50%"
+   ],
+   "answer": 3,
+   "explanation": "Base rara domina.",
+   "optionNotes": [
+    "Confundiu com a especificidade.",
+    "É a sensibilidade.",
+    "É a priori.",
+    "10/(10+99).",
+    "Sem base."
+   ],
+   "trap": "Inverter a condicional."
+  },
+  {
+   "id": "rlm-q27",
+   "lessonId": "rlm-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Anagramas da palavra ASA:",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "9",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "A repetido.",
+   "optionNotes": [
+    "Ignorou a repetição.",
+    "3!/2!.",
+    "Erro.",
+    "3x3.",
+    "Erro."
+   ],
+   "trap": "Usar 3!."
+  },
+  {
+   "id": "rlm-q28",
+   "lessonId": "rlm-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Número de autos lavrados por dia, a uma taxa média constante, é modelado por:",
+   "options": [
+    "Normal.",
+    "Exponencial.",
+    "Uniforme.",
+    "Binomial com n = 1.",
+    "Poisson."
+   ],
+   "answer": 4,
+   "explanation": "Contagem.",
+   "optionNotes": [
+    "É contínua.",
+    "Mede tempo.",
+    "Não há indicação.",
+    "Só 0 ou 1.",
+    "Contagem em intervalo."
+   ],
+   "trap": "Confundir com exponencial."
+  },
+  {
+   "id": "rlm-q29",
+   "lessonId": "rlm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Binomial com n = 100 e p = 0,2 tem variância:",
+   "options": [
+    "20",
+    "4",
+    "16",
+    "0,16",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "np(1-p).",
+   "optionNotes": [
+    "É a média.",
+    "É o desvio padrão.",
+    "100 x 0,2 x 0,8.",
+    "Sem n.",
+    "n(1-p)."
+   ],
+   "trap": "Dar a média."
+  },
+  {
+   "id": "rlm-q30",
+   "lessonId": "rlm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em uma normal com μ = 100 e σ = 15, o valor 130 tem z igual a:",
+   "options": [
+    "2",
+    "30",
+    "1,3",
+    "0,5",
+    "8,67"
+   ],
+   "answer": 0,
+   "explanation": "Padronize.",
+   "optionNotes": [
+    "(130-100)/15.",
+    "Não dividiu.",
+    "130/100.",
+    "Invertido.",
+    "Não subtraiu."
+   ],
+   "trap": "Esquecer a média."
+  },
+  {
+   "id": "rlm-q31",
+   "lessonId": "rlm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Tempo médio entre chegadas de 5 minutos (exponencial). A taxa λ é:",
+   "options": [
+    "5 por minuto.",
+    "25 por minuto.",
+    "0,5 por minuto.",
+    "0,2 por minuto.",
+    "1 por minuto."
+   ],
+   "answer": 3,
+   "explanation": "λ = 1/média.",
+   "optionNotes": [
+    "É a média.",
+    "É a variância.",
+    "Erro.",
+    "1/5.",
+    "Sem base."
+   ],
+   "trap": "Usar a média como taxa."
+  },
+  {
+   "id": "rlm-q32",
+   "lessonId": "rlm-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na distribuição exponencial, a propriedade sem memória significa que:",
+   "options": [
+    "a média muda a cada evento observado.",
+    "o tempo já esperado não altera a distribuição do tempo restante.",
+    "os eventos passados definem o próximo.",
+    "a variância é igual à média.",
+    "a distribuição é simétrica."
+   ],
+   "answer": 1,
+   "explanation": "Sem memória.",
+   "optionNotes": [
+    "A taxa é constante.",
+    "P(T > s+t | T > s) = P(T > t).",
+    "Oposto.",
+    "Isso é Poisson.",
+    "É assimétrica."
+   ],
+   "trap": "Falácia do apostador."
+  },
+  {
+   "id": "rlm-q33",
+   "lessonId": "rlm-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A soma dos ângulos internos de um hexágono é:",
+   "options": [
+    "360°",
+    "540°",
+    "1080°",
+    "600°",
+    "720°"
+   ],
+   "answer": 4,
+   "explanation": "(n-2)180.",
+   "optionNotes": [
+    "É a dos externos.",
+    "É do pentágono.",
+    "É do octógono.",
+    "Sem base.",
+    "4 x 180."
+   ],
+   "trap": "Usar n x 180."
+  },
+  {
+   "id": "rlm-q34",
+   "lessonId": "rlm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um retângulo tem lados 5 e 12. A diagonal mede:",
+   "options": [
+    "17",
+    "60",
+    "13",
+    "169",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "Pitágoras.",
+   "optionNotes": [
+    "Somou os lados.",
+    "É a área.",
+    "25 + 144 = 169.",
+    "Faltou a raiz.",
+    "Subtraiu."
+   ],
+   "trap": "Somar."
+  },
+  {
+   "id": "rlm-q35",
+   "lessonId": "rlm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Triplicando todos os lados de um quadrado, a área fica multiplicada por:",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "27",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "Área é quadrática.",
+   "optionNotes": [
+    "k².",
+    "Só o perímetro.",
+    "2k.",
+    "É volume.",
+    "4k."
+   ],
+   "trap": "Usar k."
+  },
+  {
+   "id": "rlm-q36",
+   "lessonId": "rlm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O ponto médio de (2, 8) e (6, 0) é:",
+   "options": [
+    "(8, 8)",
+    "(2, -4)",
+    "(3, 3)",
+    "(4, 4)",
+    "(4, 8)"
+   ],
+   "answer": 3,
+   "explanation": "Média de cada coordenada.",
+   "optionNotes": [
+    "Somas.",
+    "Semidiferenças.",
+    "Erro.",
+    "Médias.",
+    "Só x."
+   ],
+   "trap": "Somar."
+  },
+  {
+   "id": "rlm-q37",
+   "lessonId": "rlm-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Podem ser lados de um triângulo:",
+   "options": [
+    "1, 2 e 4",
+    "4, 5 e 8",
+    "2, 3 e 5",
+    "3, 3 e 7",
+    "5, 5 e 11"
+   ],
+   "answer": 1,
+   "explanation": "Desigualdade triangular.",
+   "optionNotes": [
+    "4 > 3.",
+    "8 < 9.",
+    "Degenerado.",
+    "7 > 6.",
+    "11 > 10."
+   ],
+   "trap": "Aceitar igualdade."
   }
  ]
 }
