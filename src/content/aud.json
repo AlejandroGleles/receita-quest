@@ -12,6 +12,24 @@
    "title": "Lei Complementar nº 105/2001",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm",
    "type": "norma"
+  },
+  {
+   "id": "aud-nbcta",
+   "title": "NBC TA e NBC PA — Normas de Auditoria (CFC)",
+   "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/normas-de-auditoria-independente/",
+   "type": "norma"
+  },
+  {
+   "id": "aud-l9430",
+   "title": "Lei nº 9.430/1996, arts. 40 a 42 (compilada)",
+   "url": "https://planalto.gov.br/ccivil_03/leis/L9430compilada.htm",
+   "type": "norma"
+  },
+  {
+   "id": "aud-rir",
+   "title": "Decreto nº 9.580/2018 (RIR), arts. 293 e seguintes e 528 a 531",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -221,6 +239,795 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "aud-l6",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "1.1"
+   ],
+   "title": "Auditoria: conceitos e Normas Brasileiras (NBC TA e NBC PA)",
+   "objectives": [
+    "Distinguir os tipos de auditoria",
+    "Entender a estrutura das normas",
+    "Reconhecer ceticismo, independência e materialidade"
+   ],
+   "sections": [
+    {
+     "heading": "O que é auditar",
+     "body": "Examinar evidências para concluir se uma informação está de acordo com um critério. Na auditoria das demonstrações contábeis, o objetivo é emitir opinião sobre se foram elaboradas, nos aspectos relevantes, conforme a estrutura de relatório financeiro. A segurança é RAZOÁVEL (alta), nunca absoluta."
+    },
+    {
+     "heading": "Tipos",
+     "body": "Independente (externa): profissional sem vínculo, opina para os usuários.\nInterna: integra a organização, avalia controles, riscos e processos, e reporta à administração.\nFiscal: a autoridade tributária verifica o cumprimento das obrigações, com poder legal de intimar e lançar; não emite opinião sobre demonstrações."
+    },
+    {
+     "heading": "NBC TA e NBC PA",
+     "body": "NBC TA: normas técnicas de auditoria de informação contábil histórica (série 200: princípios; 300 e 400: planejamento e riscos; 500: evidência; 600: trabalho de outros; 700: relatório).\nNBC PA: normas PROFISSIONAIS do auditor independente, como independência, controle e gestão de qualidade e educação continuada."
+    },
+    {
+     "heading": "Postura do auditor",
+     "body": "Ceticismo profissional (mente questionadora e avaliação crítica), julgamento profissional, independência de fato e na aparência e sigilo."
+    },
+    {
+     "heading": "Materialidade e risco",
+     "body": "Distorção é relevante se, sozinha ou somada, puder influenciar decisões dos usuários. Risco de auditoria = risco de distorção relevante (inerente x controle) x risco de detecção. O auditor só controla o de detecção: se o risco de distorção sobe, ele reduz o de detecção com mais e melhores testes."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa com controles fracos no estoque: risco de controle alto. Para manter o risco de auditoria baixo, o auditor amplia a contagem física e a faz mais perto do balanço."
+   },
+   "pitfalls": [
+    "Segurança razoável não é garantia.",
+    "O auditor não elimina o risco inerente nem o de controle.",
+    "Responsabilidade pelas demonstrações é da administração."
+   ],
+   "summary": [
+    "Opinião com segurança razoável.",
+    "TA é técnica; PA é profissional.",
+    "Só a detecção é controlada pelo auditor."
+   ],
+   "sourceIds": [
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l7",
+   "topicCode": "1.3",
+   "covers": [
+    "1.3",
+    "1.5"
+   ],
+   "title": "Testes de observância, substantivos, de superavaliação e de subavaliação",
+   "objectives": [
+    "Diferenciar os dois tipos de teste",
+    "Escolher a direção do teste",
+    "Entender o efeito das partidas dobradas"
+   ],
+   "sections": [
+    {
+     "heading": "Observância (testes de controle)",
+     "body": "Verificam se os controles internos existem, são efetivos e funcionaram continuamente. Ex.: conferir se as notas de compra têm aprovação. Técnicas: indagação, observação, inspeção e reexecução. Controle bom permite reduzir (nunca eliminar) os substantivos."
+    },
+    {
+     "heading": "Substantivos",
+     "body": "Procuram distorções nos SALDOS e TRANSAÇÕES. São de dois tipos: testes de detalhes (confirmação, inspeção, recálculo) e procedimentos analíticos substantivos (relações e tendências esperadas)."
+    },
+    {
+     "heading": "Superavaliação",
+     "body": "Saldo maior que o real. Parte-se do REGISTRO para o DOCUMENTO/existência: o que está lançado existe? Ex.: do razão de clientes para nota e entrega (asserção existência/ocorrência)."
+    },
+    {
+     "heading": "Subavaliação",
+     "body": "Saldo menor que o real. Parte-se do DOCUMENTO ou da fonte externa para o REGISTRO: tudo que aconteceu foi lançado? Ex.: de pagamentos posteriores e notas de fornecedores para o passivo (integridade)."
+    },
+    {
+     "heading": "Atalho das partidas dobradas",
+     "body": "Regra clássica: testar contas devedoras (ativo, despesa) para superavaliação testa indiretamente contas credoras para superavaliação; testar contas credoras (passivo, receita) para subavaliação testa indiretamente devedoras para subavaliação. O risco típico fiscal: receita e passivo oculto subavaliados; despesa e passivo fictício superavaliados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Suspeita de despesa inflada: selecione lançamentos de despesa e busque o documento e a prestação (superavaliação).\nSuspeita de venda sem registro: selecione romaneios de saída e procure a receita (subavaliação)."
+   },
+   "pitfalls": [
+    "A direção do teste define o que ele prova.",
+    "Partir do razão nunca descobre o que não foi lançado.",
+    "Observância não testa o valor do saldo."
+   ],
+   "summary": [
+    "Observância: controles.",
+    "Substantivo: saldos.",
+    "Registro→documento: super.",
+    "Documento→registro: sub."
+   ],
+   "sourceIds": [
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l8",
+   "topicCode": "1.7",
+   "covers": [
+    "1.7",
+    "1.9"
+   ],
+   "title": "Procedimentos de auditoria e relatório do auditor",
+   "objectives": [
+    "Reconhecer cada procedimento",
+    "Ordenar a confiabilidade da evidência",
+    "Escolher o tipo de opinião"
+   ],
+   "sections": [
+    {
+     "heading": "Procedimentos",
+     "body": "Inspeção (documentos ou ativos), observação, confirmação externa (circularização), recálculo, reexecução, procedimentos analíticos e indagação. A indagação sozinha não basta."
+    },
+    {
+     "heading": "Confiabilidade",
+     "body": "Em regra: fonte externa independente > interna; obtida diretamente pelo auditor > indireta; documental > oral; original > cópia. Suficiência é quantidade; adequação é qualidade."
+    },
+    {
+     "heading": "Circularização",
+     "body": "Positiva: o terceiro responde concordando ou não. Negativa: só responde se discordar (evidência mais fraca)."
+    },
+    {
+     "heading": "Relatório",
+     "body": "Sem ressalva: demonstrações adequadas.\nCom RESSALVA: distorção relevante mas não generalizada, ou falta de evidência com possíveis efeitos relevantes não generalizados.\nADVERSA: distorção relevante e GENERALIZADA.\nABSTENÇÃO: não obteve evidência e os possíveis efeitos são relevantes e generalizados."
+    },
+    {
+     "heading": "Outros parágrafos",
+     "body": "Principais assuntos de auditoria (obrigatório para companhias listadas), ênfase (chama atenção para algo adequadamente divulgado) e outros assuntos. Ênfase NÃO modifica a opinião. Incerteza relevante de continuidade tem seção própria quando bem divulgada."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Estoque relevante não contado e sem alternativa, afetando só essa conta: ressalva. Se toda a contabilidade é irrecuperável: abstenção. Todo o conjunto distorcido e comprovado: adversa."
+   },
+   "pitfalls": [
+    "Ênfase não é ressalva.",
+    "Adversa exige evidência; abstenção é falta dela.",
+    "Circularização negativa é mais fraca."
+   ],
+   "summary": [
+    "Sete procedimentos.",
+    "Externa e direta valem mais.",
+    "Ressalva, adversa, abstenção dependem de relevância, generalização e evidência."
+   ],
+   "sourceIds": [
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l9",
+   "topicCode": "2.2.1",
+   "covers": [
+    "2.2.1",
+    "2.2.2"
+   ],
+   "title": "Recomposição do fluxo de caixa e saldo credor de caixa",
+   "objectives": [
+    "Reconstruir a conta caixa dia a dia",
+    "Entender a presunção de omissão de receita",
+    "Saber o que o contribuinte pode provar"
+   ],
+   "sections": [
+    {
+     "heading": "Por que a conta caixa não fica credora",
+     "body": "Caixa é dinheiro: não se paga o que não se tem. Saldo CREDOR (estouro) indica pagamentos feitos com recursos não registrados. A lei trata a indicação de saldo credor na escrituração como presunção de omissão de receita (DL 1.598/1977, art. 12, §2º; RIR art. 293), com prova em contrário pelo contribuinte."
+    },
+    {
+     "heading": "Recomposição",
+     "body": "O fisco refaz o movimento: saldo inicial + entradas comprovadas - saídas efetivas, em ordem cronológica. Retira entradas fictícias ou sem prova (suprimentos, recebimentos antecipados falsos, cheques que passaram só no banco) e inclui pagamentos omitidos, nas datas reais. O saldo que ficar negativo revela a omissão."
+    },
+    {
+     "heading": "Artifícios que escondem o estouro",
+     "body": "Empréstimo de sócio sem prova; lançar venda a prazo como à vista; adiar o registro de pagamento; debitar caixa por cheque compensado sem creditar o pagamento correspondente."
+    },
+    {
+     "heading": "Falta de nota fiscal",
+     "body": "Venda sem documento fiscal entra o dinheiro, mas não o registro. Quando as saídas registradas superam as entradas declaradas, o caixa estoura. A falta de emissão de nota também caracteriza omissão de receita (Lei 8.846/1994)."
+    },
+    {
+     "heading": "Valor tributável",
+     "body": "Em regra considera-se o MAIOR saldo credor do período de apuração, para não tributar o mesmo recurso várias vezes."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Saldo inicial 1.000. Dia 5 entra 'empréstimo do sócio' 5.000 sem comprovação; dia 6 paga 4.000. Escriturado: 2.000. Excluído o suprimento: 1.000 - 4.000 = -3.000: saldo credor, omissão presumida de 3.000."
+   },
+   "pitfalls": [
+    "Ordem cronológica importa: entrada posterior não cobre pagamento anterior.",
+    "Presunção é relativa.",
+    "Somar todos os saldos negativos diários tende a duplicar."
+   ],
+   "summary": [
+    "Caixa credor = omissão presumida.",
+    "Recompor: tirar entradas falsas, incluir saídas omitidas.",
+    "Contribuinte pode provar o contrário."
+   ],
+   "sourceIds": [
+    "aud-l9430",
+    "aud-rir"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Arts. 40 a 42 da Lei 9.430/1996 conferidos no texto compilado do Planalto; limites do art. 42, §3º, II (R$ 12.000/80.000, Lei 9.481/1997) conferidos em reprodução não oficial. Arts. do RIR vistos apenas em reproduções/resumos. Técnicas de auditoria: conhecimento geral."
+  },
+  {
+   "id": "aud-l10",
+   "topicCode": "2.2.3",
+   "covers": [
+    "2.2.3",
+    "2.2.4"
+   ],
+   "title": "Suprimentos sem comprovação e aquisições não contabilizadas",
+   "objectives": [
+    "Exigir prova de origem E entrega",
+    "Identificar falsos aportes e empréstimos",
+    "Detectar compras e pagamentos fora da escrita"
+   ],
+   "sections": [
+    {
+     "heading": "Suprimento de caixa",
+     "body": "Recursos fornecidos à empresa por administradores, sócios ou controladores. Provada a omissão por indícios, o fisco pode arbitrá-la pelo valor suprido se a ORIGEM e a EFETIVA ENTREGA não forem comprovadas (DL 1.598/1977, art. 12, §3º). As duas provas são cumulativas."
+    },
+    {
+     "heading": "Formas usadas para 'esquentar' dinheiro",
+     "body": "Aumento de capital em dinheiro nunca depositado; adiantamento de cliente inexistente; empréstimo de sócio ou de terceiro sem contrato e sem trânsito bancário; prestações ou recebimentos sem origem; venda simulada de investimento ou imobilizado."
+    },
+    {
+     "heading": "Como auditar",
+     "body": "Exigir transferência bancária coincidente em data e valor; verificar capacidade financeira de quem entrega (declaração de renda); contrato registrado; para venda de bem, existência do comprador, transferência de propriedade e saída real do bem."
+    },
+    {
+     "heading": "Aquisições não contabilizadas",
+     "body": "Falta de escrituração de pagamentos caracteriza omissão de receita (Lei 9.430, art. 40): o dinheiro veio de vendas não registradas. Cruzam-se notas eletrônicas emitidas contra a empresa, extratos, registros de fornecedores, cartórios e o estoque físico."
+    },
+    {
+     "heading": "Depósitos bancários",
+     "body": "Créditos em conta sem origem comprovada após intimação são omissão (art. 42), analisados individualmente; excluem-se transferências entre contas do titular. Para pessoa física não entram créditos de até R$ 12.000 cujo total anual não passe de R$ 80.000."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Sócio 'empresta' 200 mil em espécie, com renda declarada de 40 mil ao ano e sem saque nem depósito: não há prova de origem nem de entrega.\nNota de compra de 50 mil contra a empresa, paga e não lançada: omissão presumida de 50 mil."
+   },
+   "pitfalls": [
+    "Recibo ou contrato particular não prova entrega.",
+    "Ter capacidade financeira não basta: falta provar a entrega.",
+    "Registro contábil, sozinho, não é prova de origem."
+   ],
+   "summary": [
+    "Suprimento: origem + entrega.",
+    "Pagamento não escriturado: omissão.",
+    "Depósito sem origem: omissão após intimação."
+   ],
+   "sourceIds": [
+    "aud-l9430",
+    "aud-rir"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Arts. 40 a 42 da Lei 9.430/1996 conferidos no texto compilado do Planalto; limites do art. 42, §3º, II (R$ 12.000/80.000, Lei 9.481/1997) conferidos em reprodução não oficial. Arts. do RIR vistos apenas em reproduções/resumos. Técnicas de auditoria: conhecimento geral."
+  },
+  {
+   "id": "aud-l11",
+   "topicCode": "2.2.5",
+   "covers": [
+    "2.2.5",
+    "2.2.6",
+    "2.2.7"
+   ],
+   "title": "Baixa fictícia de títulos, recebíveis x receitas e superavaliação do estoque",
+   "objectives": [
+    "Testar baixas de duplicatas",
+    "Cotejar recebíveis e receitas",
+    "Entender o efeito do estoque no lucro"
+   ],
+   "sections": [
+    {
+     "heading": "Baixa fictícia de títulos",
+     "body": "Lança-se o recebimento (D Caixa / C Clientes) de título que continua em aberto. Objetivo: criar caixa para encobrir estouro. Testes: circularizar o cliente, ver protestos e cobranças posteriores, extrato bancário. Se o cliente ainda deve, o caixa estava inflado."
+    },
+    {
+     "heading": "Cotejamento",
+     "body": "Cruzar contas a receber, adquirentes de cartão, extratos, notas eletrônicas e receitas contabilizadas. Recebimento sem venda correspondente, ou saldo de clientes que cresce sem receita, indica omissão ou registro errado."
+    },
+    {
+     "heading": "Estoque e lucro",
+     "body": "CMV = estoque inicial + compras - estoque final. Lucro diminui se o CMV for inflado: estoque final SUBAVALIADO, compras fictícias ou estoque inicial superavaliado."
+    },
+    {
+     "heading": "Superavaliação na formação do custo",
+     "body": "Incluir no custo o que não pode: tributos recuperáveis, despesas administrativas e de venda, ociosidade anormal, perdas anormais, juros que não se capitalizam, notas frias. Parte fica no estoque (ativo inflado) e parte vai ao CMV (lucro reduzido)."
+    },
+    {
+     "heading": "Levantamento quantitativo",
+     "body": "Estoque inicial + entradas - saídas deve igualar o estoque final (art. 41 da Lei 9.430 para matérias-primas e mercadorias). Diferença indica venda ou compra omitida; multiplica-se pelo preço médio."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Estoque inicial 100 un., compras 900, vendas registradas 700, final inventariado 150. Deveriam restar 300: 150 un. saíram sem registro. A preço médio de 20, omissão de 3.000.\nICMS recuperável de 180 incluído no custo infla estoque e CMV."
+   },
+   "pitfalls": [
+    "Estoque final menor reduz lucro; não confunda o sentido.",
+    "Baixar título não recebido infla o caixa.",
+    "Tributo recuperável não integra custo."
+   ],
+   "summary": [
+    "Baixa fictícia: circularize.",
+    "Cruze recebíveis e receitas.",
+    "Teste quantidades e composição do custo."
+   ],
+   "sourceIds": [
+    "aud-l9430",
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Arts. 40 a 42 da Lei 9.430/1996 conferidos no texto compilado do Planalto; limites do art. 42, §3º, II (R$ 12.000/80.000, Lei 9.481/1997) conferidos em reprodução não oficial. Arts. do RIR vistos apenas em reproduções/resumos. Técnicas de auditoria: conhecimento geral."
+  },
+  {
+   "id": "aud-l12",
+   "topicCode": "2.3.1",
+   "covers": [
+    "2.3.1",
+    "2.3.1.1",
+    "2.3.1.2",
+    "2.3.3",
+    "2.3.1~2"
+   ],
+   "title": "Auditoria de investimentos, propriedades para investimento e intangível",
+   "objectives": [
+    "Verificar classificação e mensuração",
+    "Testar existência e valor",
+    "Reconhecer intangíveis que não podem ser ativados"
+   ],
+   "sections": [
+    {
+     "heading": "Participações societárias",
+     "body": "Controlada e coligada (influência significativa, presumida com 20% ou mais do capital votante) e empreendimento controlado em conjunto: equivalência patrimonial. Demais: instrumento financeiro, em regra a valor justo. Testes: atos societários, percentual votante, demonstrações da investida na mesma data, eliminação de lucros não realizados, recalcular a equivalência, dividendos reduzindo o investimento e teste do ágio."
+    },
+    {
+     "heading": "Propriedade para investimento",
+     "body": "Conferir a destinação (contrato de aluguel ou intenção de valorização), matrícula, modelo escolhido, laudo e premissas do valor justo, e variações no resultado. Imóvel usado pela empresa classificado aqui é erro."
+    },
+    {
+     "heading": "Intangível: reconhecimento",
+     "body": "Identificável, controlado, com benefícios futuros e custo confiável. Fase de PESQUISA: despesa. DESENVOLVIMENTO: ativa só se demonstrada viabilidade técnica e econômica, intenção e recursos. Goodwill, marcas e listas de clientes gerados internamente NÃO se reconhecem."
+    },
+    {
+     "heading": "Mensuração e testes",
+     "body": "Vida útil definida: amortiza. Indefinida: não amortiza e testa recuperabilidade todo ano (como o goodwill). Testes: registros (INPI, contratos), atas, separação pesquisa x desenvolvimento, gastos de propaganda indevidamente ativados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa ativa 300 de campanha publicitária como 'marca': ativo e lucro superavaliados em 300. Investida lucra 1.000, participação 30%: investimento e receita sobem 300; dividendo de 100 reduz o investimento, sem receita."
+   },
+   "pitfalls": [
+    "Dividendo na equivalência não é receita.",
+    "Marca gerada internamente não é ativo.",
+    "Pesquisa nunca se ativa."
+   ],
+   "summary": [
+    "Equivalência para influência, controle conjunto e controle.",
+    "PPI: destinação e valor.",
+    "Intangível: critérios rígidos."
+   ],
+   "sourceIds": [
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l13",
+   "topicCode": "2.3.2",
+   "covers": [
+    "2.3.2",
+    "2.3.2.1",
+    "2.3.2.2",
+    "2.3.2.3",
+    "2.3.2.4"
+   ],
+   "title": "Auditoria do imobilizado: ativos ocultos, baixas fictícias, depreciação e perdas",
+   "objectives": [
+    "Encontrar ativos ocultos",
+    "Desmascarar alienação fictícia",
+    "Testar depreciação e recuperabilidade"
+   ],
+   "sections": [
+    {
+     "heading": "Objetivo",
+     "body": "Verificar existência, propriedade/controle, integridade, mensuração e apresentação. Testes: inspeção física, escrituras, registros de veículos, notas, inventário patrimonial."
+    },
+    {
+     "heading": "Ativos ocultos",
+     "body": "Bens usados pela empresa e não registrados, muitas vezes pagos com recursos à margem ou lançados como despesa. Pistas: seguro, IPVA, IPTU, manutenção de bem inexistente na contabilidade; inspeção física partindo do bem para o registro."
+    },
+    {
+     "heading": "Alienação fictícia",
+     "body": "Baixa registrada de bem que permanece (para justificar entrada de dinheiro, gerar perda ou retirar patrimônio de credores). Testes: transferência do registro, recebimento bancário, comprador real, inspeção."
+    },
+    {
+     "heading": "Depreciação",
+     "body": "Base depreciável = custo - valor residual, apropriada pela vida útil a partir de quando o bem está disponível para uso. Superestimar reduz lucro e ativo; subestimar os infla. Recalcule e compare com as taxas e com a experiência de uso. Terrenos, em regra, não depreciam. Para o IRPJ valem os limites fiscais, com ajuste no Lalur."
+    },
+    {
+     "heading": "Recuperabilidade",
+     "body": "Perda quando contábil > valor recuperável (maior entre valor justo líquido de venda e valor em uso). Reverte-se se o motivo cessar, exceto goodwill. Testes: indicadores (obsolescência, queda de mercado), premissas e taxa de desconto. Superestimar a perda reduz o lucro agora e reduz a depreciação futura; a despesa de perda em regra é indedutível até a realização."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Máquina de 120, residual 20, vida 5 anos: depreciação anual 20. Lançados 40: ativo e lucro subavaliados em 20.\nContábil 100, valor justo líquido 70, valor em uso 85: recuperável 85, perda 15."
+   },
+   "pitfalls": [
+    "Recuperável é o MAIOR dos dois.",
+    "Ativo oculto se acha partindo do bem, não do razão.",
+    "Depreciação começa quando disponível, não na compra."
+   ],
+   "summary": [
+    "Inspeção nos dois sentidos.",
+    "Baixa exige prova de saída e recebimento.",
+    "Recalcular depreciação e criticar premissas."
+   ],
+   "sourceIds": [
+    "aud-nbcta",
+    "aud-rir"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l14",
+   "topicCode": "2.4.1",
+   "covers": [
+    "2.4.1",
+    "2.4.2",
+    "2.4.3"
+   ],
+   "title": "Auditoria do passivo: não registrado, fictício e já pago",
+   "objectives": [
+    "Buscar passivos omitidos",
+    "Aplicar a presunção do passivo fictício",
+    "Identificar obrigações pagas e não baixadas"
+   ],
+   "sections": [
+    {
+     "heading": "Passivo não registrado",
+     "body": "Obrigação existente sem lançamento, o que infla resultado e liquidez. Testes: pagamentos feitos após o balanço, notas recebidas antes e lançadas depois, circularização de fornecedores (inclusive com saldo zero), atas e advogados."
+    },
+    {
+     "heading": "Passivo fictício",
+     "body": "Obrigação que não existe ou não é comprovada. A manutenção no passivo de obrigação cuja exigibilidade não seja comprovada caracteriza omissão de receita (Lei 9.430, art. 40)."
+    },
+    {
+     "heading": "Pago e não baixado",
+     "body": "A empresa pagou com dinheiro fora da escrita e, para o caixa não estourar, deixa a dívida em aberto. O RIR (art. 293) trata a manutenção no passivo de obrigações já pagas como omissão de receita."
+    },
+    {
+     "heading": "Procedimentos",
+     "body": "Circularizar credores; examinar duplicatas, contratos e quitações; conferir datas de pagamento no título e no extrato do fornecedor; envelhecimento (dívida antiga sem cobrança é suspeita)."
+    },
+    {
+     "heading": "Direção e defesa",
+     "body": "Passivo oculto: teste de subavaliação (documento→registro). Fictício ou pago: superavaliação (registro→documento). A presunção é relativa: documentos hábeis que provem a dívida a afastam."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Balanço mostra 80 com fornecedor que informa quitação em setembro: passivo pago não baixado, omissão presumida de 80.\nPagamento em janeiro de nota de dezembro ausente do balanço: passivo omitido."
+   },
+   "pitfalls": [
+    "Circularize também saldo zero para achar omissão.",
+    "Recibo comprova a data do pagamento real.",
+    "Passivo fictício não é o mesmo que não registrado."
+   ],
+   "summary": [
+    "Omitido: sub.",
+    "Fictício ou pago: super e presunção de omissão.",
+    "Prova documental afasta."
+   ],
+   "sourceIds": [
+    "aud-l9430",
+    "aud-rir",
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Arts. 40 a 42 da Lei 9.430/1996 conferidos no texto compilado do Planalto; limites do art. 42, §3º, II (R$ 12.000/80.000, Lei 9.481/1997) conferidos em reprodução não oficial. Arts. do RIR vistos apenas em reproduções/resumos. Técnicas de auditoria: conhecimento geral."
+  },
+  {
+   "id": "aud-l15",
+   "topicCode": "2.5",
+   "covers": [
+    "2.5",
+    "2.5.2",
+    "2.5.3",
+    "2.5.1"
+   ],
+   "title": "Auditoria do patrimônio líquido: capital, reservas e subvenções",
+   "objectives": [
+    "Testar aumentos de capital",
+    "Conferir constituição e limites de reservas",
+    "Auditar subvenções em reserva de incentivos"
+   ],
+   "sections": [
+    {
+     "heading": "Capital social",
+     "body": "Conferir atos arquivados, boletins de subscrição e a integralização: em dinheiro (extrato, origem e entrega), em bens (laudo e transferência) ou com lucros e reservas (saldo existente). Aporte em dinheiro sem prova é suprimento e indício de omissão de receita."
+    },
+    {
+     "heading": "Reservas de capital",
+     "body": "Ágio na emissão de ações e produto da alienação de partes beneficiárias e bônus de subscrição. Não passam pelo resultado. Testar se receita não foi lançada como reserva de capital para fugir da tributação."
+    },
+    {
+     "heading": "Reservas de lucros",
+     "body": "Legal: 5% do lucro líquido, até 20% do capital; dispensável quando reserva legal + reservas de capital passarem de 30% do capital. Também estatutária, contingências, incentivos fiscais, retenção de lucros e lucros a realizar. Verificar atas, cálculo e limite: o saldo das reservas de lucros (exceto contingências, incentivos e a realizar) não pode exceder o capital. Companhias não mantêm lucros acumulados positivos ao fim do exercício."
+    },
+    {
+     "heading": "Subvenções",
+     "body": "A subvenção passa pelo resultado e só então pode ser destinada à reserva de incentivos fiscais (art. 195-A). Irregularidades: creditar a reserva direto, sem resultado; destinar valor sem lei concessiva; registrar como subvenção o que é receita comum ou empréstimo. Atenção ao regime tributário: a Lei 14.789/2023 mudou o tratamento fiscal das subvenções a partir de 2024, substituindo a exclusão por crédito fiscal nos casos que especifica."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lucro 1.000, capital 5.000, reserva legal 970: constitui só 30 (teto 1.000).\nEmpréstimo estadual reembolsável lançado em reserva de incentivos: é passivo; PL superavaliado."
+   },
+   "pitfalls": [
+    "Teto da reserva legal: 20% do capital; a dispensa é de 30% somando reservas de capital.",
+    "Subvenção não entra direto no PL.",
+    "Ata não substitui a prova do dinheiro."
+   ],
+   "summary": [
+    "Capital: prova da integralização.",
+    "Reservas: cálculo, limite e destinação.",
+    "Subvenção: resultado antes da reserva."
+   ],
+   "sourceIds": [
+    "aud-nbcta",
+    "aud-l9430"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l16",
+   "topicCode": "2.6",
+   "covers": [
+    "2.6",
+    "2.6.1",
+    "2.6.2",
+    "2.6.3",
+    "2.6.3~2"
+   ],
+   "title": "Auditoria das contas de resultado: receitas ocultas e subavaliadas, custos e despesas inflados",
+   "objectives": [
+    "Testar competência e corte",
+    "Reconhecer formas de ocultar receita",
+    "Identificar despesas indedutíveis ou fictícias"
+   ],
+   "sections": [
+    {
+     "heading": "Registro de receitas e despesas",
+     "body": "Asserções: ocorrência, integridade, exatidão, corte e classificação. Receita quando a obrigação de desempenho é cumprida (CPC 47); despesa por competência. Teste de corte: documentos dos dias antes e depois do encerramento."
+    },
+    {
+     "heading": "Ocultação de receitas",
+     "body": "Venda sem nota, 'meia-nota', contabilidade paralela, máquina de cartão de terceiros, contas bancárias fora da escrita, recebimento direto pelo sócio. Testes: cruzar cartões, PIX, extratos, notas, estoque e consumo de insumos."
+    },
+    {
+     "heading": "Subavaliação",
+     "body": "Subfaturar (preço menor que o real), registrar receita líquida de descontos inexistentes, devoluções simuladas, postergar para o período seguinte. Analíticos: margem, preço médio, comparação setorial."
+    },
+    {
+     "heading": "Superavaliação de custos e despesas",
+     "body": "Notas frias de fornecedor inapto ou inexistente, despesa em duplicidade, gasto pessoal do sócio, ativação invertida (bem lançado como despesa), provisões sem base."
+    },
+    {
+     "heading": "Dedutibilidade no IRPJ",
+     "body": "Dedutível é a despesa NECESSÁRIA, usual ou normal à atividade, comprovada. Para nota de fornecedor inidôneo, o adquirente de boa-fé precisa provar o pagamento e o recebimento dos bens ou serviços."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Margem cai de 40% para 22% sem mudança de preços: investigar subavaliação de receita ou custo inflado.\nReforma de 500 no imóvel do sócio lançada como manutenção: despesa superavaliada e indedutível."
+   },
+   "pitfalls": [
+    "Despesa registrada e paga não é automaticamente dedutível.",
+    "Analítico indica, não prova.",
+    "Postergar receita também reduz o tributo do período."
+   ],
+   "summary": [
+    "Testar ocorrência e integridade.",
+    "Cruzar fontes externas.",
+    "Despesa: necessária e comprovada."
+   ],
+   "sourceIds": [
+    "aud-rir",
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l17",
+   "topicCode": "2.7",
+   "covers": [
+    "2.7",
+    "2.7.1",
+    "2.7.2"
+   ],
+   "title": "Distribuição disfarçada de lucros e dividendos",
+   "objectives": [
+    "Conhecer as hipóteses de DDL",
+    "Identificar pessoa ligada",
+    "Entender as distribuições em bens e em pagamento de dívidas"
+   ],
+   "sections": [
+    {
+     "heading": "Ideia",
+     "body": "A empresa transfere vantagem a pessoa ligada sem chamar de lucro: vende barato, compra caro ou paga demais. A lei PRESUME a distribuição e ajusta o lucro real."
+    },
+    {
+     "heading": "Hipóteses (RIR art. 528)",
+     "body": "Negócios com pessoa ligada em que a empresa: aliena bem por valor notoriamente inferior ao de mercado; adquire por valor notoriamente superior; perde sinal ou opção em favor da ligada; transfere direito de preferência à subscrição sem pagamento ou por menos; paga aluguéis, royalties ou assistência técnica muito acima do mercado; ou faz qualquer outro negócio em condições de favorecimento."
+    },
+    {
+     "heading": "Pessoa ligada e prova",
+     "body": "Sócio ou acionista (mesmo pessoa jurídica), administrador ou titular, e cônjuge e parentes até o terceiro grau, inclusive afins, do sócio pessoa física. Negócio por interposta pessoa também alcança o controlador. A presunção é afastada se provado que o negócio foi feito no interesse da empresa e em condições comutativas ou que ela contrataria com terceiros."
+    },
+    {
+     "heading": "Efeitos",
+     "body": "Ajusta-se o lucro real: por exemplo, a diferença a menor na venda é adicionada; o excesso pago na compra ou nos aluguéis não é dedutível."
+    },
+    {
+     "heading": "Lucros em bens e para quitar dívidas",
+     "body": "Na entrega de bens a sócio pode-se usar valor contábil ou de mercado (Lei 9.249, art. 22); acima do contábil, há ganho para a empresa. O auditor compara o valor atribuído com o de mercado: valor artificialmente alto infla o custo do bem para o beneficiário. Na distribuição que compensa obrigação (o dividendo quita dívida do sócio), verificar se a dívida existe, se havia lucro e reservas suficientes e se não se trata de baixa sem pagamento."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Imóvel com mercado de 900 vendido ao filho do sócio por 400: DDL presumida, adição de 500 (salvo prova de condições de mercado).\nAluguel de 30 pago ao administrador quando o mercado é 10: 20 indedutíveis por mês."
+   },
+   "pitfalls": [
+    "Exige disparidade 'notória' no preço.",
+    "Parente até o 3º grau do sócio é pessoa ligada.",
+    "Empréstimo a sócio não está na lista atual do art. 528."
+   ],
+   "summary": [
+    "Favorecimento a ligado presume lucro distribuído.",
+    "Prova de comutatividade afasta.",
+    "Compare sempre com mercado."
+   ],
+   "sourceIds": [
+    "aud-rir"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Hipóteses do art. 528 do RIR conferidas em reprodução não oficial do regulamento (trechos). Pessoa ligada, efeitos e Lei 9.249, art. 22: conhecimento geral."
+  },
+  {
+   "id": "aud-l18",
+   "topicCode": "2.8",
+   "covers": [
+    "2.8"
+   ],
+   "title": "Auditoria em operações de importação",
+   "objectives": [
+    "Reconstituir o custo do bem importado",
+    "Identificar subfaturamento e interposição",
+    "Cruzar documentos aduaneiros, cambiais e contábeis"
+   ],
+   "sections": [
+    {
+     "heading": "Documentos",
+     "body": "Declaração de importação (DI ou Duimp), fatura comercial, conhecimento de carga, packing list, contratos de câmbio, licenças, notas de entrada e comprovantes de tributos."
+    },
+    {
+     "heading": "Custo do importado",
+     "body": "Preço convertido + frete e seguro + II + despesas aduaneiras necessárias + tributos NÃO recuperáveis. IPI, PIS/Cofins-Importação e ICMS recuperáveis vão a tributos a recuperar. Variação cambial após o reconhecimento vai ao resultado, não ao estoque."
+    },
+    {
+     "heading": "Subfaturamento",
+     "body": "Valor declarado menor para pagar menos tributo; a diferença é remetida por fora. Indícios: preço muito abaixo de similares, pagamentos ao exterior sem fatura, adiantamentos a terceiros."
+    },
+    {
+     "heading": "Interposição fraudulenta",
+     "body": "Ocultação do real comprador ou responsável. Indícios: importadora sem capacidade econômica ou estrutura, recursos antecipados por terceiro, revenda imediata a um único cliente. Não comprovar a origem, disponibilidade e transferência dos recursos presume a interposição (DL 1.455/1976, art. 23, §2º). Importação por conta e ordem e por encomenda são lícitas quando declaradas."
+    },
+    {
+     "heading": "Testes",
+     "body": "Conferir câmbio com a DI; rastrear o fluxo financeiro; conferir entrada física; recalcular custo e créditos; analisar partes relacionadas (preços de transferência)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Fatura 100.000 convertida, frete e seguro 10.000, II 15.000, ICMS recuperável 20.000: custo do estoque 125.000 (mais demais despesas necessárias).\nCâmbio remetido 130.000 para fatura de 80.000: investigar subfaturamento."
+   },
+   "pitfalls": [
+    "II compõe o custo; recuperáveis não.",
+    "Conta e ordem declarada não é fraude.",
+    "Compare sempre o financeiro com o documental."
+   ],
+   "summary": [
+    "Custo = preço + acessórios + não recuperáveis.",
+    "Câmbio x fatura x DI.",
+    "Sem origem dos recursos: interposição presumida."
+   ],
+   "sourceIds": [
+    "aud-nbcta"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "aud-l19",
+   "topicCode": "3",
+   "covers": [
+    "3"
+   ],
+   "title": "Sigilo das operações de instituições financeiras (LC 105/2001)",
+   "objectives": [
+    "Saber o que não viola o sigilo",
+    "Entender quando o fisco acessa dados",
+    "Conhecer deveres e crime"
+   ],
+   "sections": [
+    {
+     "heading": "Regra",
+     "body": "Instituições financeiras conservam sigilo em suas operações ativas e passivas e serviços (art. 1º). O conceito de instituição é amplo (bancos, corretoras, administradoras de cartão, factoring, entre outras)."
+    },
+    {
+     "heading": "Não é violação",
+     "body": "Art. 1º, §3º: troca cadastral entre instituições; informes a proteção ao crédito sobre cheques sem fundos e inadimplentes; comunicação de ilícitos às autoridades; revelação com consentimento expresso; informações dos arts. 2º a 7º e 9º; dados para histórico de crédito (LC 166/2019); publicidade sobre pessoas jurídicas beneficiárias de incentivos (LC 224/2025)."
+    },
+    {
+     "heading": "Informes periódicos à Receita (art. 5º)",
+     "body": "O Executivo define periodicidade e limites. Informam-se apenas titulares e MONTANTES GLOBAIS mensais, sem identificar a origem ou a natureza dos gastos. Havendo indícios de falhas ou ilícito, a autoridade pode requisitar documentos e fiscalizar."
+    },
+    {
+     "heading": "Exame pelo fisco (art. 6º)",
+     "body": "Autoridades fiscais da União, Estados, DF e Municípios só examinam documentos e registros de instituições financeiras quando houver processo administrativo instaurado ou procedimento fiscal em curso E o exame for considerado INDISPENSÁVEL pela autoridade competente. O resultado é mantido em sigilo. Na esfera federal regulamenta o Decreto 3.724/2001. O STF julgou o acesso constitucional (transferência de sigilo, sem quebra pública)."
+    },
+    {
+     "heading": "Apuração de ilícitos e crime",
+     "body": "A quebra pode ser decretada em qualquer fase de inquérito ou processo (art. 1º, §4º). Quebrar o sigilo fora das hipóteses é crime: reclusão de 1 a 4 anos e multa (art. 10), o mesmo valendo para omitir, retardar injustificadamente ou prestar falsamente as informações requeridas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Auditor-Fiscal em procedimento aberto, com exame indispensável por omissão suspeita: pode requisitar extratos sem ordem judicial. Sem procedimento, não pode."
+   },
+   "pitfalls": [
+    "O fisco não precisa de ordem judicial, mas precisa de procedimento e indispensabilidade.",
+    "Informe periódico não traz o detalhe dos gastos.",
+    "O dever de sigilo passa a quem recebe."
+   ],
+   "summary": [
+    "Art. 5º: montantes globais periódicos.",
+    "Art. 6º: procedimento em curso + indispensável.",
+    "Art. 10: 1 a 4 anos."
+   ],
+   "sourceIds": [
+    "aud-lc105"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Arts. 1º (§§3º e 4º), 5º, 6º e 10 conferidos em cópia do texto no Planalto; a página não era a versão consolidada. Decreto 3.724 e posição do STF: conhecimento geral."
   }
  ],
  "cards": [
@@ -313,6 +1120,510 @@
    "lessonId": "aud-l5",
    "front": "Teste de corte verifica?",
    "back": "Registro no período correto."
+  },
+  {
+   "id": "aud-c16",
+   "lessonId": "aud-l6",
+   "front": "NBC PA trata de",
+   "back": "Normas profissionais: independência, qualidade e educação."
+  },
+  {
+   "id": "aud-c17",
+   "lessonId": "aud-l6",
+   "front": "Componentes do risco de distorção relevante",
+   "back": "Risco inerente e risco de controle."
+  },
+  {
+   "id": "aud-c18",
+   "lessonId": "aud-l6",
+   "front": "Que risco o auditor controla?",
+   "back": "O de detecção."
+  },
+  {
+   "id": "aud-c19",
+   "lessonId": "aud-l6",
+   "front": "Tipo de segurança da auditoria",
+   "back": "Razoável."
+  },
+  {
+   "id": "aud-c20",
+   "lessonId": "aud-l6",
+   "front": "Quem elabora as demonstrações?",
+   "back": "A administração."
+  },
+  {
+   "id": "aud-c21",
+   "lessonId": "aud-l6",
+   "front": "Ceticismo profissional",
+   "back": "Postura questionadora e avaliação crítica da evidência."
+  },
+  {
+   "id": "aud-c22",
+   "lessonId": "aud-l7",
+   "front": "Teste de observância verifica",
+   "back": "Funcionamento dos controles."
+  },
+  {
+   "id": "aud-c23",
+   "lessonId": "aud-l7",
+   "front": "Direção para superavaliação",
+   "back": "Do registro para o documento."
+  },
+  {
+   "id": "aud-c24",
+   "lessonId": "aud-l7",
+   "front": "Direção para subavaliação",
+   "back": "Do documento para o registro."
+  },
+  {
+   "id": "aud-c25",
+   "lessonId": "aud-l7",
+   "front": "Dois tipos de substantivos",
+   "back": "Detalhes e analíticos."
+  },
+  {
+   "id": "aud-c26",
+   "lessonId": "aud-l7",
+   "front": "Asserção testada na subavaliação",
+   "back": "Integridade."
+  },
+  {
+   "id": "aud-c27",
+   "lessonId": "aud-l7",
+   "front": "Asserção testada na superavaliação",
+   "back": "Existência ou ocorrência."
+  },
+  {
+   "id": "aud-c28",
+   "lessonId": "aud-l8",
+   "front": "Circularização é",
+   "back": "Confirmação externa com terceiros."
+  },
+  {
+   "id": "aud-c29",
+   "lessonId": "aud-l8",
+   "front": "Opinião adversa",
+   "back": "Distorção relevante e generalizada."
+  },
+  {
+   "id": "aud-c30",
+   "lessonId": "aud-l8",
+   "front": "Abstenção",
+   "back": "Falta de evidência com efeito relevante e generalizado."
+  },
+  {
+   "id": "aud-c31",
+   "lessonId": "aud-l8",
+   "front": "Ressalva",
+   "back": "Efeito relevante não generalizado."
+  },
+  {
+   "id": "aud-c32",
+   "lessonId": "aud-l8",
+   "front": "Parágrafo de ênfase modifica a opinião?",
+   "back": "Não."
+  },
+  {
+   "id": "aud-c33",
+   "lessonId": "aud-l8",
+   "front": "Recálculo",
+   "back": "Conferir a exatidão matemática."
+  },
+  {
+   "id": "aud-c34",
+   "lessonId": "aud-l9",
+   "front": "Saldo credor de caixa gera",
+   "back": "Presunção de omissão de receita."
+  },
+  {
+   "id": "aud-c35",
+   "lessonId": "aud-l9",
+   "front": "A presunção é absoluta?",
+   "back": "Não; admite prova em contrário."
+  },
+  {
+   "id": "aud-c36",
+   "lessonId": "aud-l9",
+   "front": "O que se exclui na recomposição?",
+   "back": "Entradas sem comprovação."
+  },
+  {
+   "id": "aud-c37",
+   "lessonId": "aud-l9",
+   "front": "O que se inclui?",
+   "back": "Pagamentos omitidos, na data real."
+  },
+  {
+   "id": "aud-c38",
+   "lessonId": "aud-l9",
+   "front": "Valor usado em regra",
+   "back": "O maior saldo credor do período."
+  },
+  {
+   "id": "aud-c39",
+   "lessonId": "aud-l9",
+   "front": "Lei sobre falta de nota e omissão",
+   "back": "Lei 8.846/1994."
+  },
+  {
+   "id": "aud-c40",
+   "lessonId": "aud-l10",
+   "front": "Duas provas do suprimento",
+   "back": "Origem e efetiva entrega."
+  },
+  {
+   "id": "aud-c41",
+   "lessonId": "aud-l10",
+   "front": "Pagamento não escriturado",
+   "back": "Caracteriza omissão de receita."
+  },
+  {
+   "id": "aud-c42",
+   "lessonId": "aud-l10",
+   "front": "Exigência antes da presunção por depósitos",
+   "back": "Intimação regular para comprovar a origem."
+  },
+  {
+   "id": "aud-c43",
+   "lessonId": "aud-l10",
+   "front": "Transferências entre contas próprias",
+   "back": "Não são consideradas."
+  },
+  {
+   "id": "aud-c44",
+   "lessonId": "aud-l10",
+   "front": "Limites para pessoa física (art. 42)",
+   "back": "Até R$ 12.000 por crédito, soma anual até R$ 80.000."
+  },
+  {
+   "id": "aud-c45",
+   "lessonId": "aud-l10",
+   "front": "Capacidade do sócio basta?",
+   "back": "Não; prove também a entrega."
+  },
+  {
+   "id": "aud-c46",
+   "lessonId": "aud-l11",
+   "front": "Objetivo da baixa fictícia",
+   "back": "Encobrir insuficiência de caixa."
+  },
+  {
+   "id": "aud-c47",
+   "lessonId": "aud-l11",
+   "front": "Fórmula do CMV",
+   "back": "EI + compras - EF."
+  },
+  {
+   "id": "aud-c48",
+   "lessonId": "aud-l11",
+   "front": "EF subavaliado faz o lucro",
+   "back": "Diminuir."
+  },
+  {
+   "id": "aud-c49",
+   "lessonId": "aud-l11",
+   "front": "Tributo recuperável no custo?",
+   "back": "Não."
+  },
+  {
+   "id": "aud-c50",
+   "lessonId": "aud-l11",
+   "front": "Levantamento por espécie está no",
+   "back": "Art. 41 da Lei 9.430."
+  },
+  {
+   "id": "aud-c51",
+   "lessonId": "aud-l11",
+   "front": "Teste para baixa fictícia",
+   "back": "Confirmar com o cliente."
+  },
+  {
+   "id": "aud-c52",
+   "lessonId": "aud-l12",
+   "front": "Presunção de influência significativa",
+   "back": "20% ou mais do capital votante."
+  },
+  {
+   "id": "aud-c53",
+   "lessonId": "aud-l12",
+   "front": "Gasto de pesquisa",
+   "back": "Despesa."
+  },
+  {
+   "id": "aud-c54",
+   "lessonId": "aud-l12",
+   "front": "Marca gerada internamente",
+   "back": "Não se reconhece."
+  },
+  {
+   "id": "aud-c55",
+   "lessonId": "aud-l12",
+   "front": "Intangível de vida indefinida",
+   "back": "Não amortiza; teste anual."
+  },
+  {
+   "id": "aud-c56",
+   "lessonId": "aud-l12",
+   "front": "Dividendo de coligada na equivalência",
+   "back": "Reduz o investimento."
+  },
+  {
+   "id": "aud-c57",
+   "lessonId": "aud-l12",
+   "front": "Imóvel de uso próprio é PPI?",
+   "back": "Não; é imobilizado."
+  },
+  {
+   "id": "aud-c58",
+   "lessonId": "aud-l13",
+   "front": "Direção para achar ativo oculto",
+   "back": "Do bem físico para o registro."
+  },
+  {
+   "id": "aud-c59",
+   "lessonId": "aud-l13",
+   "front": "Base depreciável",
+   "back": "Custo menos valor residual."
+  },
+  {
+   "id": "aud-c60",
+   "lessonId": "aud-l13",
+   "front": "Início da depreciação",
+   "back": "Quando disponível para uso."
+  },
+  {
+   "id": "aud-c61",
+   "lessonId": "aud-l13",
+   "front": "Valor recuperável",
+   "back": "Maior entre valor justo líquido de venda e valor em uso."
+  },
+  {
+   "id": "aud-c62",
+   "lessonId": "aud-l13",
+   "front": "Reversão de perda em goodwill",
+   "back": "Vedada."
+  },
+  {
+   "id": "aud-c63",
+   "lessonId": "aud-l13",
+   "front": "Sinal de alienação fictícia",
+   "back": "Bem continua na posse após a baixa."
+  },
+  {
+   "id": "aud-c64",
+   "lessonId": "aud-l14",
+   "front": "Passivo sem comprovação de exigibilidade",
+   "back": "Omissão de receita."
+  },
+  {
+   "id": "aud-c65",
+   "lessonId": "aud-l14",
+   "front": "Passivo pago não baixado",
+   "back": "Presunção de omissão."
+  },
+  {
+   "id": "aud-c66",
+   "lessonId": "aud-l14",
+   "front": "Teste de passivo não registrado",
+   "back": "Pagamentos subsequentes."
+  },
+  {
+   "id": "aud-c67",
+   "lessonId": "aud-l14",
+   "front": "Circularizar saldo zero serve para",
+   "back": "Achar passivos omitidos."
+  },
+  {
+   "id": "aud-c68",
+   "lessonId": "aud-l14",
+   "front": "Direção para passivo fictício",
+   "back": "Registro para documento."
+  },
+  {
+   "id": "aud-c69",
+   "lessonId": "aud-l14",
+   "front": "Presunção",
+   "back": "Relativa."
+  },
+  {
+   "id": "aud-c70",
+   "lessonId": "aud-l15",
+   "front": "Percentual e teto da reserva legal",
+   "back": "5% do lucro, até 20% do capital."
+  },
+  {
+   "id": "aud-c71",
+   "lessonId": "aud-l15",
+   "front": "Dispensa da reserva legal",
+   "back": "Quando somada às reservas de capital exceder 30% do capital."
+  },
+  {
+   "id": "aud-c72",
+   "lessonId": "aud-l15",
+   "front": "Ágio na emissão de ações",
+   "back": "Reserva de capital."
+  },
+  {
+   "id": "aud-c73",
+   "lessonId": "aud-l15",
+   "front": "Subvenção pode ir direto à reserva?",
+   "back": "Não; passa pelo resultado."
+  },
+  {
+   "id": "aud-c74",
+   "lessonId": "aud-l15",
+   "front": "Aporte sem prova de entrega",
+   "back": "Indício de omissão de receita."
+  },
+  {
+   "id": "aud-c75",
+   "lessonId": "aud-l15",
+   "front": "Base legal da reserva de incentivos",
+   "back": "Art. 195-A da Lei 6.404."
+  },
+  {
+   "id": "aud-c76",
+   "lessonId": "aud-l16",
+   "front": "Teste de corte",
+   "back": "Documentos próximos ao encerramento."
+  },
+  {
+   "id": "aud-c77",
+   "lessonId": "aud-l16",
+   "front": "Requisitos gerais da despesa dedutível",
+   "back": "Necessária, usual/normal e comprovada."
+  },
+  {
+   "id": "aud-c78",
+   "lessonId": "aud-l16",
+   "front": "Meia-nota",
+   "back": "Documento com valor menor que o real."
+  },
+  {
+   "id": "aud-c79",
+   "lessonId": "aud-l16",
+   "front": "Nota inidônea: defesa do adquirente",
+   "back": "Provar pagamento e recebimento."
+  },
+  {
+   "id": "aud-c80",
+   "lessonId": "aud-l16",
+   "front": "Indício analítico",
+   "back": "Queda de margem sem explicação."
+  },
+  {
+   "id": "aud-c81",
+   "lessonId": "aud-l16",
+   "front": "Bem ativável lançado como despesa",
+   "back": "Subavalia ativo e lucro."
+  },
+  {
+   "id": "aud-c82",
+   "lessonId": "aud-l17",
+   "front": "Venda a ligado muito abaixo do mercado",
+   "back": "DDL; a diferença ajusta o lucro real."
+  },
+  {
+   "id": "aud-c83",
+   "lessonId": "aud-l17",
+   "front": "Parentes alcançados",
+   "back": "Até o terceiro grau, inclusive afins, e cônjuge."
+  },
+  {
+   "id": "aud-c84",
+   "lessonId": "aud-l17",
+   "front": "Como afastar a presunção",
+   "back": "Provar interesse da empresa e condições comutativas."
+  },
+  {
+   "id": "aud-c85",
+   "lessonId": "aud-l17",
+   "front": "Aluguel excessivo a sócio",
+   "back": "O excesso é indedutível."
+  },
+  {
+   "id": "aud-c86",
+   "lessonId": "aud-l17",
+   "front": "Valor na entrega de bens a sócio",
+   "back": "Contábil ou de mercado."
+  },
+  {
+   "id": "aud-c87",
+   "lessonId": "aud-l17",
+   "front": "Interposta pessoa",
+   "back": "Também caracteriza quando a ligada é controlador."
+  },
+  {
+   "id": "aud-c88",
+   "lessonId": "aud-l18",
+   "front": "II integra o custo?",
+   "back": "Sim."
+  },
+  {
+   "id": "aud-c89",
+   "lessonId": "aud-l18",
+   "front": "Tributo recuperável na importação",
+   "back": "Vai a tributos a recuperar."
+  },
+  {
+   "id": "aud-c90",
+   "lessonId": "aud-l18",
+   "front": "Variação cambial posterior",
+   "back": "Resultado."
+  },
+  {
+   "id": "aud-c91",
+   "lessonId": "aud-l18",
+   "front": "Indício de interposição",
+   "back": "Importador sem capacidade financeira."
+  },
+  {
+   "id": "aud-c92",
+   "lessonId": "aud-l18",
+   "front": "Documentos centrais",
+   "back": "DI/Duimp, fatura, conhecimento e câmbio."
+  },
+  {
+   "id": "aud-c93",
+   "lessonId": "aud-l18",
+   "front": "Subfaturamento",
+   "back": "Declarar preço menor que o efetivo."
+  },
+  {
+   "id": "aud-c94",
+   "lessonId": "aud-l19",
+   "front": "Requisitos do art. 6º",
+   "back": "Processo ou procedimento fiscal em curso e exame indispensável."
+  },
+  {
+   "id": "aud-c95",
+   "lessonId": "aud-l19",
+   "front": "Precisa de ordem judicial para o fisco?",
+   "back": "Não, cumpridos os requisitos."
+  },
+  {
+   "id": "aud-c96",
+   "lessonId": "aud-l19",
+   "front": "O que vai no informe do art. 5º?",
+   "back": "Titulares e totais mensais."
+  },
+  {
+   "id": "aud-c97",
+   "lessonId": "aud-l19",
+   "front": "Pena da quebra indevida",
+   "back": "Reclusão de 1 a 4 anos e multa."
+  },
+  {
+   "id": "aud-c98",
+   "lessonId": "aud-l19",
+   "front": "Consentimento do interessado",
+   "back": "Afasta a violação."
+  },
+  {
+   "id": "aud-c99",
+   "lessonId": "aud-l19",
+   "front": "Quem recebe os dados deve",
+   "back": "Mantê-los em sigilo."
   }
  ],
  "questions": [
@@ -747,6 +2058,1686 @@
     "Correta."
    ],
    "trap": "Ignorar o efeito no lucro."
+  },
+  {
+   "id": "aud-q19",
+   "lessonId": "aud-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O auditor independente fornece sobre as demonstrações:",
+   "options": [
+    "Garantia absoluta.",
+    "Nenhuma segurança.",
+    "Segurança razoável.",
+    "Segurança limitada.",
+    "Certificação de viabilidade."
+   ],
+   "answer": 2,
+   "explanation": "Há limitações inerentes.",
+   "optionNotes": [
+    "Impossível.",
+    "Há opinião.",
+    "Alta, não absoluta.",
+    "É a das revisões.",
+    "Não é objetivo."
+   ],
+   "trap": "Achar que auditoria garante."
+  },
+  {
+   "id": "aud-q20",
+   "lessonId": "aud-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Aumentado o risco de distorção relevante, para o mesmo risco de auditoria o auditor deve:",
+   "options": [
+    "Reduzir o risco de detecção, ampliando os testes.",
+    "Aumentar o risco de detecção.",
+    "Reduzir os testes.",
+    "Eliminar o risco inerente.",
+    "Abster-se."
+   ],
+   "answer": 0,
+   "explanation": "Inversamente proporcionais.",
+   "optionNotes": [
+    "Relação inversa.",
+    "Elevaria o risco total.",
+    "Contrário.",
+    "Não controla.",
+    "Não é automático."
+   ],
+   "trap": "Relação direta."
+  },
+  {
+   "id": "aud-q21",
+   "lessonId": "aud-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A independência do auditor é tratada principalmente nas:",
+   "options": [
+    "NBC TG.",
+    "NBC TSP.",
+    "NBC TA 530.",
+    "NBC PA.",
+    "Leis orçamentárias."
+   ],
+   "answer": 3,
+   "explanation": "PA = profissional.",
+   "optionNotes": [
+    "Contabilidade.",
+    "Setor público.",
+    "Amostragem.",
+    "Normas profissionais.",
+    "Não."
+   ],
+   "trap": "Confundir com TA."
+  },
+  {
+   "id": "aud-q22",
+   "lessonId": "aud-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A auditoria fiscal distingue-se da independente porque:",
+   "options": [
+    "Emite opinião aos investidores.",
+    "Verifica obrigações tributárias e pode resultar em lançamento.",
+    "É facultativa ao fisco e depende de contrato.",
+    "Não usa evidências.",
+    "É feita por empregado da empresa."
+   ],
+   "answer": 1,
+   "explanation": "Finalidade e poder.",
+   "optionNotes": [
+    "É a independente.",
+    "Função de Estado.",
+    "Decorre de lei.",
+    "Usa.",
+    "É a interna."
+   ],
+   "trap": "Misturar com a externa."
+  },
+  {
+   "id": "aud-q23",
+   "lessonId": "aud-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ceticismo profissional significa:",
+   "options": [
+    "Presumir que a administração é desonesta.",
+    "Aceitar declarações verbais.",
+    "Recusar documentos de terceiros.",
+    "Auditar 100% sempre.",
+    "Questionar e avaliar criticamente as evidências."
+   ],
+   "answer": 4,
+   "explanation": "Nem confiança cega, nem presunção de má-fé.",
+   "optionNotes": [
+    "Não se presume.",
+    "Insuficiente.",
+    "São fortes.",
+    "Não exigido.",
+    "Atenção a indícios de distorção."
+   ],
+   "trap": "Presumir fraude."
+  },
+  {
+   "id": "aud-q24",
+   "lessonId": "aud-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Verificar se as ordens de pagamento têm a assinatura exigida é teste:",
+   "options": [
+    "Substantivo de detalhes.",
+    "Analítico.",
+    "De observância.",
+    "De subavaliação.",
+    "De inventário."
+   ],
+   "answer": 2,
+   "explanation": "Controle, não valor.",
+   "optionNotes": [
+    "Não mede saldo.",
+    "Não compara relações.",
+    "Testa controle.",
+    "Não busca omissão.",
+    "Não."
+   ],
+   "trap": "Chamar de substantivo."
+  },
+  {
+   "id": "aud-q25",
+   "lessonId": "aud-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para descobrir vendas não registradas, parte-se:",
+   "options": [
+    "Dos documentos de saída para o razão de receitas.",
+    "Do razão de receitas para as notas.",
+    "Do balanço para o razão.",
+    "Da despesa para o caixa.",
+    "Do capital social."
+   ],
+   "answer": 0,
+   "explanation": "Origem independente.",
+   "optionNotes": [
+    "Integridade.",
+    "Só confirma o lançado.",
+    "Não revela omissão.",
+    "Outro objetivo.",
+    "Sem relação."
+   ],
+   "trap": "Partir do registro."
+  },
+  {
+   "id": "aud-q26",
+   "lessonId": "aud-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Testar se duplicatas do ativo têm entrega comprovada busca:",
+   "options": [
+    "Subavaliação (integridade).",
+    "Corte de despesas.",
+    "Classificação apenas.",
+    "Superavaliação (existência).",
+    "Observância."
+   ],
+   "answer": 3,
+   "explanation": "O lançado existe?",
+   "optionNotes": [
+    "Direção oposta.",
+    "Não.",
+    "Não.",
+    "Registro para documento.",
+    "É teste de saldo."
+   ],
+   "trap": "Inverter a direção."
+  },
+  {
+   "id": "aud-q27",
+   "lessonId": "aud-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pela lógica das partidas dobradas, testar passivos para subavaliação também testa:",
+   "options": [
+    "Receitas para superavaliação.",
+    "Despesas e ativos para subavaliação.",
+    "Ativos para superavaliação.",
+    "Capital para superavaliação.",
+    "Nada além do passivo."
+   ],
+   "answer": 1,
+   "explanation": "Credora sub ↔ devedora sub.",
+   "optionNotes": [
+    "Credora não é contrapartida usual.",
+    "Contrapartidas devedoras.",
+    "Direção errada.",
+    "Não.",
+    "Há reflexo."
+   ],
+   "trap": "Cruzar sinais."
+  },
+  {
+   "id": "aud-q28",
+   "lessonId": "aud-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Controles avaliados como efetivos permitem:",
+   "options": [
+    "Dispensar toda evidência.",
+    "Emitir opinião sem testes.",
+    "Aumentar o risco de controle.",
+    "Trocar opinião por abstenção.",
+    "Reduzir a extensão dos substantivos, sem eliminá-los."
+   ],
+   "answer": 4,
+   "explanation": "Nunca 100% de confiança no controle.",
+   "optionNotes": [
+    "Vedado.",
+    "Vedado.",
+    "Contrário.",
+    "Sem relação.",
+    "Sempre há substantivos para saldos relevantes."
+   ],
+   "trap": "Eliminar substantivos."
+  },
+  {
+   "id": "aud-q29",
+   "lessonId": "aud-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Carta enviada a bancos para confirmar saldos é:",
+   "options": [
+    "Reexecução.",
+    "Observação.",
+    "Confirmação externa.",
+    "Recálculo.",
+    "Indagação interna."
+   ],
+   "answer": 2,
+   "explanation": "Resposta direta ao auditor.",
+   "optionNotes": [
+    "Refaz controle.",
+    "Assiste a processo.",
+    "Circularização.",
+    "Refaz conta.",
+    "Não é externa."
+   ],
+   "trap": "Chamar de inspeção."
+  },
+  {
+   "id": "aud-q30",
+   "lessonId": "aud-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Evidência em geral mais confiável:",
+   "options": [
+    "Resposta escrita enviada por terceiro diretamente ao auditor.",
+    "Explicação verbal do gerente.",
+    "Planilha interna sem revisão.",
+    "Cópia fornecida pela diretoria.",
+    "E-mail interno."
+   ],
+   "answer": 0,
+   "explanation": "Independência da fonte.",
+   "optionNotes": [
+    "Externa e direta.",
+    "Fraca.",
+    "Interna.",
+    "Indireta.",
+    "Interno."
+   ],
+   "trap": "Valorizar a oral."
+  },
+  {
+   "id": "aud-q31",
+   "lessonId": "aud-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Distorção comprovada, relevante e generalizada leva a opinião:",
+   "options": [
+    "Com ressalva.",
+    "Abstenção.",
+    "Sem ressalva com ênfase.",
+    "Adversa.",
+    "Nenhuma."
+   ],
+   "answer": 3,
+   "explanation": "Generalizada + evidência.",
+   "optionNotes": [
+    "Só se não generalizada.",
+    "É falta de evidência.",
+    "Ênfase não corrige.",
+    "Há evidência e é disseminada.",
+    "Há relatório."
+   ],
+   "trap": "Confundir com abstenção."
+  },
+  {
+   "id": "aud-q32",
+   "lessonId": "aud-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Impossibilidade de obter evidência, com efeitos relevantes não generalizados:",
+   "options": [
+    "Abstenção.",
+    "Ressalva.",
+    "Adversa.",
+    "Sem modificação.",
+    "Ênfase."
+   ],
+   "answer": 1,
+   "explanation": "Extensão do efeito decide.",
+   "optionNotes": [
+    "Exige generalização.",
+    "Limitação não generalizada.",
+    "Exige distorção comprovada.",
+    "Há efeito.",
+    "Não serve."
+   ],
+   "trap": "Abster sempre."
+  },
+  {
+   "id": "aud-q33",
+   "lessonId": "aud-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O parágrafo de ênfase serve para:",
+   "options": [
+    "Substituir a ressalva.",
+    "Corrigir distorção.",
+    "Declarar abstenção.",
+    "Listar honorários.",
+    "Destacar assunto corretamente divulgado sem modificar a opinião."
+   ],
+   "answer": 4,
+   "explanation": "Destaque, não modificação.",
+   "optionNotes": [
+    "Vedado.",
+    "Não.",
+    "Não.",
+    "Não.",
+    "Chama atenção."
+   ],
+   "trap": "Usar como ressalva."
+  },
+  {
+   "id": "aud-q34",
+   "lessonId": "aud-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A escrituração indica caixa com saldo negativo. Isso autoriza:",
+   "options": [
+    "Presunção absoluta.",
+    "Glosar todo o ativo.",
+    "Presumir omissão de receita, salvo prova em contrário.",
+    "Nada, é normal.",
+    "Só multa acessória."
+   ],
+   "answer": 2,
+   "explanation": "Não se paga sem dinheiro.",
+   "optionNotes": [
+    "Admite prova.",
+    "Sem base.",
+    "Presunção relativa.",
+    "É impossível física.",
+    "Há presunção de receita."
+   ],
+   "trap": "Achar absoluta."
+  },
+  {
+   "id": "aud-q35",
+   "lessonId": "aud-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Saldo inicial 500, recebimentos comprovados 2.000, pagamentos 3.200, empréstimo sem prova 1.000. Saldo recomposto:",
+   "options": [
+    "-700.",
+    "300.",
+    "-1.200.",
+    "-1.700.",
+    "-200."
+   ],
+   "answer": 0,
+   "explanation": "Exclua o suprimento não provado.",
+   "optionNotes": [
+    "500 + 2.000 - 3.200.",
+    "Aceitou o empréstimo.",
+    "Ignorou o saldo inicial.",
+    "Subtraiu o empréstimo duas vezes.",
+    "Erro de conta."
+   ],
+   "trap": "Incluir a entrada fictícia."
+  },
+  {
+   "id": "aud-q36",
+   "lessonId": "aud-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na recomposição, um recebimento de 30/12 pode cobrir pagamento de 10/12?",
+   "options": [
+    "Sim, no mesmo mês.",
+    "Sim, se for em cheque.",
+    "Sim, se houver lucro no ano.",
+    "Não; respeita-se a cronologia.",
+    "Só se o sócio declarar."
+   ],
+   "answer": 3,
+   "explanation": "Dia a dia.",
+   "optionNotes": [
+    "Ignora datas.",
+    "Idem.",
+    "Irrelevante.",
+    "O dinheiro ainda não existia.",
+    "Declaração não cria caixa."
+   ],
+   "trap": "Somar o mês inteiro."
+  },
+  {
+   "id": "aud-q37",
+   "lessonId": "aud-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Vários dias com saldo credor no período. Em regra toma-se:",
+   "options": [
+    "A soma de todos.",
+    "O maior saldo credor.",
+    "O último sempre.",
+    "A média.",
+    "O primeiro."
+   ],
+   "answer": 1,
+   "explanation": "O recurso omitido circula.",
+   "optionNotes": [
+    "Duplica.",
+    "Evita dupla tributação do recurso.",
+    "Pode não ser o maior.",
+    "Sem base.",
+    "Idem."
+   ],
+   "trap": "Somar."
+  },
+  {
+   "id": "aud-q38",
+   "lessonId": "aud-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para afastar a presunção, o contribuinte deve:",
+   "options": [
+    "Apenas alegar boa-fé.",
+    "Aguardar o fisco provar a venda.",
+    "Refazer o balanço sem documentos.",
+    "Pagar a multa acessória.",
+    "Provar, com documentos, a origem e a data dos recursos ou o erro de escrituração."
+   ],
+   "answer": 4,
+   "explanation": "Inversão do ônus.",
+   "optionNotes": [
+    "Insuficiente.",
+    "A presunção dispensa.",
+    "Insuficiente.",
+    "Não afasta.",
+    "Ônus invertido."
+   ],
+   "trap": "Esperar prova do fisco."
+  },
+  {
+   "id": "aud-q39",
+   "lessonId": "aud-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para aceitar aumento de capital em dinheiro, o auditor exige:",
+   "options": [
+    "Só a ata.",
+    "Só o lançamento.",
+    "Comprovação da origem e da efetiva entrega.",
+    "Só a renda do sócio.",
+    "Recibo da própria empresa."
+   ],
+   "answer": 2,
+   "explanation": "Extrato e capacidade.",
+   "optionNotes": [
+    "Não prova entrada.",
+    "É o que se testa.",
+    "Cumulativas.",
+    "Falta entrega.",
+    "Interno."
+   ],
+   "trap": "Aceitar a ata."
+  },
+  {
+   "id": "aud-q40",
+   "lessonId": "aud-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compra paga e não registrada indica:",
+   "options": [
+    "Uso de recursos à margem, presumindo omissão de receita.",
+    "Superavaliação de receita.",
+    "Despesa antecipada.",
+    "Passivo fictício.",
+    "Mero erro sem efeito."
+   ],
+   "answer": 0,
+   "explanation": "De onde veio o dinheiro?",
+   "optionNotes": [
+    "Art. 40.",
+    "Oposto.",
+    "Não.",
+    "Passivo não registrado nem pago é outra hipótese.",
+    "Há presunção."
+   ],
+   "trap": "Ver só a despesa omitida."
+  },
+  {
+   "id": "aud-q41",
+   "lessonId": "aud-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na presunção por depósitos bancários:",
+   "options": [
+    "Tributa-se o saldo final.",
+    "Dispensa intimação.",
+    "Transferências próprias somam.",
+    "Exige-se intimação e analisam-se os créditos individualmente.",
+    "Só vale para pessoa jurídica."
+   ],
+   "answer": 3,
+   "explanation": "Crédito por crédito.",
+   "optionNotes": [
+    "São os créditos.",
+    "Exige.",
+    "Excluem-se.",
+    "Art. 42.",
+    "Vale para ambas."
+   ],
+   "trap": "Usar saldo."
+  },
+  {
+   "id": "aud-q42",
+   "lessonId": "aud-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pessoa física: créditos sem origem, todos de até R$ 12.000, somando R$ 95.000 no ano:",
+   "options": [
+    "São todos excluídos por serem pequenos.",
+    "Podem ser considerados, pois a soma supera R$ 80.000.",
+    "Só se excluem R$ 80.000 sempre.",
+    "Nunca se consideram créditos de PF.",
+    "Só o maior é considerado."
+   ],
+   "answer": 1,
+   "explanation": "As duas condições.",
+   "optionNotes": [
+    "Falta a condição anual.",
+    "Condições cumulativas.",
+    "A regra é condicional.",
+    "Consideram-se.",
+    "Sem base."
+   ],
+   "trap": "Olhar só o individual."
+  },
+  {
+   "id": "aud-q43",
+   "lessonId": "aud-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Venda de imobilizado sem comprador identificado e com o bem ainda em uso sugere:",
+   "options": [
+    "Ganho de capital regular.",
+    "Depreciação acelerada.",
+    "Impairment.",
+    "Subvenção.",
+    "Suprimento disfarçado por alienação fictícia."
+   ],
+   "answer": 4,
+   "explanation": "Bem não saiu.",
+   "optionNotes": [
+    "Não há venda.",
+    "Não.",
+    "Não.",
+    "Não.",
+    "Dinheiro sem origem real."
+   ],
+   "trap": "Aceitar o recibo."
+  },
+  {
+   "id": "aud-q44",
+   "lessonId": "aud-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Cliente confirma dever título que consta como recebido em caixa. Conclui-se:",
+   "options": [
+    "Passivo fictício.",
+    "Receita omitida pelo valor já contabilizada duas vezes.",
+    "Houve baixa fictícia e o caixa está inflado.",
+    "Depreciação errada.",
+    "Nada a fazer."
+   ],
+   "answer": 2,
+   "explanation": "Recompor o caixa.",
+   "optionNotes": [
+    "É ativo.",
+    "A venda foi registrada.",
+    "O dinheiro não entrou.",
+    "Não.",
+    "Há distorção."
+   ],
+   "trap": "Confiar no lançamento."
+  },
+  {
+   "id": "aud-q45",
+   "lessonId": "aud-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Estoque inicial 50, compras 400, final 120. CMV:",
+   "options": [
+    "330.",
+    "370.",
+    "570.",
+    "230.",
+    "450."
+   ],
+   "answer": 0,
+   "explanation": "Fórmula.",
+   "optionNotes": [
+    "50 + 400 - 120.",
+    "Ignorou o inicial.",
+    "Somou o final.",
+    "Subtraiu o inicial.",
+    "Ignorou o final."
+   ],
+   "trap": "Trocar sinais."
+  },
+  {
+   "id": "aud-q46",
+   "lessonId": "aud-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Subavaliar o estoque final tem como efeito imediato:",
+   "options": [
+    "Aumentar o lucro.",
+    "Não alterar o resultado.",
+    "Aumentar o ativo.",
+    "Aumentar o CMV e reduzir o lucro.",
+    "Reduzir o CMV."
+   ],
+   "answer": 3,
+   "explanation": "EF entra subtraindo.",
+   "optionNotes": [
+    "Contrário.",
+    "Altera.",
+    "Reduz.",
+    "Relação inversa.",
+    "Aumenta."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "aud-q47",
+   "lessonId": "aud-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Levantamento mostra saída física maior que as vendas registradas. Indica:",
+   "options": [
+    "Compras fictícias.",
+    "Omissão de vendas.",
+    "Superavaliação de receita.",
+    "Passivo não registrado.",
+    "Despesa antecipada."
+   ],
+   "answer": 1,
+   "explanation": "Saiu sem nota.",
+   "optionNotes": [
+    "Dariam falta de entrada física.",
+    "Art. 41.",
+    "Oposto.",
+    "Não é o indício.",
+    "Não."
+   ],
+   "trap": "Ler ao contrário."
+  },
+  {
+   "id": "aud-q48",
+   "lessonId": "aud-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não integra o custo do estoque:",
+   "options": [
+    "Frete sobre compras.",
+    "Preço de compra.",
+    "Tributo não recuperável.",
+    "Seguro do transporte na compra.",
+    "Despesa de vendas."
+   ],
+   "answer": 4,
+   "explanation": "Custo até a condição de venda.",
+   "optionNotes": [
+    "Integra.",
+    "Integra.",
+    "Integra.",
+    "Integra.",
+    "É do período."
+   ],
+   "trap": "Capitalizar tudo."
+  },
+  {
+   "id": "aud-q49",
+   "lessonId": "aud-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Coligada paga dividendo à investidora que usa equivalência. Correto:",
+   "options": [
+    "Reconhecer receita.",
+    "Creditar o capital.",
+    "Reduzir o investimento.",
+    "Aumentar o investimento.",
+    "Lançar em ajuste de avaliação."
+   ],
+   "answer": 2,
+   "explanation": "Sem receita em dobro.",
+   "optionNotes": [
+    "Duplicaria.",
+    "Não.",
+    "O lucro já foi reconhecido.",
+    "Contrário.",
+    "Não."
+   ],
+   "trap": "Dar receita."
+  },
+  {
+   "id": "aud-q50",
+   "lessonId": "aud-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Gastos de pesquisa ativados no intangível geram:",
+   "options": [
+    "Superavaliação de ativo e de lucro.",
+    "Subavaliação de ativo.",
+    "Passivo fictício.",
+    "Omissão de receita.",
+    "Nenhum efeito."
+   ],
+   "answer": 0,
+   "explanation": "Pesquisa é despesa.",
+   "optionNotes": [
+    "Deveriam ser despesa.",
+    "Oposto.",
+    "Não.",
+    "Não.",
+    "Há."
+   ],
+   "trap": "Ativar."
+  },
+  {
+   "id": "aud-q51",
+   "lessonId": "aud-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Participação de 25% das ações votantes, em regra:",
+   "options": [
+    "Controlada.",
+    "Instrumento ao custo sempre.",
+    "Estoque.",
+    "Coligada, avaliada por equivalência.",
+    "Disponibilidade."
+   ],
+   "answer": 3,
+   "explanation": "20% ou mais.",
+   "optionNotes": [
+    "Exige controle.",
+    "Não.",
+    "Não.",
+    "Influência presumida.",
+    "Não."
+   ],
+   "trap": "Exigir 50%."
+  },
+  {
+   "id": "aud-q52",
+   "lessonId": "aud-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Intangível com vida útil indefinida:",
+   "options": [
+    "É amortizado em 10 anos.",
+    "Não é amortizado e é testado ao menos anualmente.",
+    "É baixado de imediato.",
+    "Nunca é testado.",
+    "Vai ao estoque."
+   ],
+   "answer": 1,
+   "explanation": "Teste anual.",
+   "optionNotes": [
+    "Não há regra.",
+    "CPC 01 e 04.",
+    "Não.",
+    "É.",
+    "Não."
+   ],
+   "trap": "Amortizar."
+  },
+  {
+   "id": "aud-q53",
+   "lessonId": "aud-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O procedimento mais adequado para a existência de imóvel registrado como PPI:",
+   "options": [
+    "Indagar o contador.",
+    "Recalcular a depreciação.",
+    "Ver o organograma.",
+    "Somar o razão.",
+    "Examinar a matrícula e inspecionar o imóvel."
+   ],
+   "answer": 4,
+   "explanation": "Evidência externa.",
+   "optionNotes": [
+    "Fraco.",
+    "Não prova existência.",
+    "Irrelevante.",
+    "Só aritmética.",
+    "Propriedade e existência."
+   ],
+   "trap": "Ficar no razão."
+  },
+  {
+   "id": "aud-q54",
+   "lessonId": "aud-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para descobrir bens não contabilizados, o auditor:",
+   "options": [
+    "Parte do razão para o bem.",
+    "Recalcula a depreciação.",
+    "Parte da inspeção física e procura o registro.",
+    "Circulariza clientes.",
+    "Confere o capital."
+   ],
+   "answer": 2,
+   "explanation": "Do mundo para o livro.",
+   "optionNotes": [
+    "Só confirma o lançado.",
+    "Só bens lançados.",
+    "Integridade.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Partir do razão."
+  },
+  {
+   "id": "aud-q55",
+   "lessonId": "aud-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Custo 500, residual 50, vida 9 anos. Depreciação anual linear:",
+   "options": [
+    "50.",
+    "55,56.",
+    "61,11.",
+    "45.",
+    "450."
+   ],
+   "answer": 0,
+   "explanation": "Subtraia o residual.",
+   "optionNotes": [
+    "450 / 9.",
+    "Ignorou o residual.",
+    "Somou o residual.",
+    "Dividiu por 10.",
+    "Total."
+   ],
+   "trap": "Usar o custo."
+  },
+  {
+   "id": "aud-q56",
+   "lessonId": "aud-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contábil 200; valor justo líquido 150; valor em uso 180. Perda:",
+   "options": [
+    "50.",
+    "30.",
+    "Zero.",
+    "20.",
+    "35."
+   ],
+   "answer": 3,
+   "explanation": "Maior dos dois.",
+   "optionNotes": [
+    "Usou o menor.",
+    "Diferença entre as medidas.",
+    "180 é menor que 200.",
+    "200 - 180.",
+    "Média."
+   ],
+   "trap": "Usar o menor."
+  },
+  {
+   "id": "aud-q57",
+   "lessonId": "aud-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Depreciação superestimada provoca:",
+   "options": [
+    "Ativo superavaliado.",
+    "Ativo e lucro subavaliados.",
+    "Receita omitida.",
+    "Passivo fictício.",
+    "Nenhum efeito fiscal."
+   ],
+   "answer": 1,
+   "explanation": "Mais despesa, menos ativo.",
+   "optionNotes": [
+    "Oposto.",
+    "Despesa maior.",
+    "Não.",
+    "Não.",
+    "Pode reduzir base."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "aud-q58",
+   "lessonId": "aud-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Veículo baixado como vendido segue registrado no órgão de trânsito em nome da empresa e em uso. Indica:",
+   "options": [
+    "Ativo oculto apenas por definição de venda.",
+    "Impairment.",
+    "Arrendamento mercantil comprovado.",
+    "Regularidade.",
+    "Possível alienação fictícia."
+   ],
+   "answer": 4,
+   "explanation": "Cruze com registro público.",
+   "optionNotes": [
+    "O problema é a baixa simulada.",
+    "Não.",
+    "Não há contrato.",
+    "Há conflito.",
+    "Posse e registro contradizem."
+   ],
+   "trap": "Aceitar o recibo."
+  },
+  {
+   "id": "aud-q59",
+   "lessonId": "aud-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Obrigação mantida no balanço sem prova de que seja exigível:",
+   "options": [
+    "É reserva.",
+    "É provisão dedutível.",
+    "Caracteriza omissão de receita, salvo prova.",
+    "É mero erro de classificação.",
+    "Só afeta o caixa."
+   ],
+   "answer": 2,
+   "explanation": "Passivo fictício.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Art. 40.",
+    "Há presunção.",
+    "Sem base."
+   ],
+   "trap": "Ignorar."
+  },
+  {
+   "id": "aud-q60",
+   "lessonId": "aud-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Por que não baixar uma dívida já paga?",
+   "options": [
+    "Para ocultar que o dinheiro saiu de recursos não escriturados.",
+    "Para aumentar o lucro legalmente.",
+    "Para reduzir o ativo.",
+    "Para antecipar receita.",
+    "Por exigência fiscal."
+   ],
+   "answer": 0,
+   "explanation": "O lançamento revelaria o estouro.",
+   "optionNotes": [
+    "Evita estouro de caixa.",
+    "Não há efeito lícito.",
+    "Mantém.",
+    "Não.",
+    "Não existe."
+   ],
+   "trap": "Ver como descuido."
+  },
+  {
+   "id": "aud-q61",
+   "lessonId": "aud-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Melhor teste para passivo não registrado:",
+   "options": [
+    "Somar os saldos do razão.",
+    "Recalcular juros das dívidas lançadas.",
+    "Inspecionar o imobilizado.",
+    "Examinar pagamentos feitos após a data do balanço.",
+    "Ler o capital social."
+   ],
+   "answer": 3,
+   "explanation": "Subsequentes.",
+   "optionNotes": [
+    "Só o lançado.",
+    "Não acha omitidas.",
+    "Outro objetivo.",
+    "Revelam dívidas anteriores.",
+    "Não."
+   ],
+   "trap": "Testar só o razão."
+  },
+  {
+   "id": "aud-q62",
+   "lessonId": "aud-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Testar passivo fictício é um teste de:",
+   "options": [
+    "Subavaliação.",
+    "Superavaliação.",
+    "Observância.",
+    "Amostragem.",
+    "Continuidade."
+   ],
+   "answer": 1,
+   "explanation": "Existe o que está lançado?",
+   "optionNotes": [
+    "Oposto.",
+    "O saldo está inflado.",
+    "É de saldo.",
+    "É técnica de seleção.",
+    "Não."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "aud-q63",
+   "lessonId": "aud-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Fornecedor informa saldo zero; o balanço mostra 30, sem documentos. O auditor:",
+   "options": [
+    "Aceita o razão.",
+    "Reconhece receita financeira automática para a empresa.",
+    "Ignora por ser pequeno sempre.",
+    "Lança como capital.",
+    "Exige prova e, não havendo, trata como passivo fictício/pago."
+   ],
+   "answer": 4,
+   "explanation": "Externa prevalece, mas apure.",
+   "optionNotes": [
+    "Interno é mais fraco.",
+    "Primeiro apurar.",
+    "Depende de materialidade e natureza.",
+    "Sem base.",
+    "Evidência externa contrária."
+   ],
+   "trap": "Aceitar o razão."
+  },
+  {
+   "id": "aud-q64",
+   "lessonId": "aud-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Capital 2.000, reserva legal 390, lucro 600. Destina-se à reserva legal:",
+   "options": [
+    "30.",
+    "120.",
+    "10.",
+    "400.",
+    "0."
+   ],
+   "answer": 2,
+   "explanation": "5% limitado a 20% do capital.",
+   "optionNotes": [
+    "Ignorou o teto.",
+    "Usou 20% do lucro.",
+    "Teto 400.",
+    "É o teto total.",
+    "Ainda faltam 10."
+   ],
+   "trap": "Ignorar o saldo."
+  },
+  {
+   "id": "aud-q65",
+   "lessonId": "aud-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Creditar subvenção diretamente em reserva, sem passar pelo resultado, é:",
+   "options": [
+    "Contabilização indevida.",
+    "O procedimento padrão.",
+    "Obrigatório para companhias.",
+    "Permitido se houver ata.",
+    "Indiferente."
+   ],
+   "answer": 0,
+   "explanation": "Resultado primeiro.",
+   "optionNotes": [
+    "CPC 07.",
+    "Era antes das normas atuais.",
+    "Não.",
+    "Ata não muda a norma.",
+    "Distorce DRE."
+   ],
+   "trap": "Ir direto ao PL."
+  },
+  {
+   "id": "aud-q66",
+   "lessonId": "aud-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O produto da alienação de bônus de subscrição é:",
+   "options": [
+    "Receita.",
+    "Reserva legal.",
+    "Passivo.",
+    "Reserva de capital.",
+    "Lucro acumulado."
+   ],
+   "answer": 3,
+   "explanation": "Contribuição de capital.",
+   "optionNotes": [
+    "Não passa no resultado.",
+    "Outra natureza.",
+    "Não.",
+    "Art. 182, §1º.",
+    "Não."
+   ],
+   "trap": "Levar à receita."
+  },
+  {
+   "id": "aud-q67",
+   "lessonId": "aud-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Aumento de capital com bens requer conferir:",
+   "options": [
+    "Só o extrato.",
+    "Avaliação (laudo) e efetiva transferência dos bens.",
+    "Só a intenção do sócio.",
+    "Nada, por não envolver caixa.",
+    "A depreciação do sócio."
+   ],
+   "answer": 1,
+   "explanation": "Existência e valor.",
+   "optionNotes": [
+    "Não é dinheiro.",
+    "Arts. 8º e seguintes.",
+    "Insuficiente.",
+    "Há risco de superavaliação.",
+    "Irrelevante."
+   ],
+   "trap": "Dispensar laudo."
+  },
+  {
+   "id": "aud-q68",
+   "lessonId": "aud-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Recurso público reembolsável registrado como reserva de incentivos:",
+   "options": [
+    "Está correto.",
+    "Subavalia o ativo.",
+    "Gera omissão de despesa apenas.",
+    "É reserva de capital.",
+    "Superavalia o PL e omite passivo."
+   ],
+   "answer": 4,
+   "explanation": "Há devolução? É passivo.",
+   "optionNotes": [
+    "Há dever de devolver.",
+    "O ativo entrou.",
+    "Falta o passivo.",
+    "Não.",
+    "É obrigação."
+   ],
+   "trap": "Chamar de subvenção."
+  },
+  {
+   "id": "aud-q69",
+   "lessonId": "aud-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mercadoria entregue em 30/12 e faturada em 3/1, com controle já transferido. Sem registro em dezembro há:",
+   "options": [
+    "Receita superavaliada.",
+    "Nada, vale a nota.",
+    "Receita subavaliada no ano.",
+    "Passivo fictício.",
+    "Despesa antecipada."
+   ],
+   "answer": 2,
+   "explanation": "Corte.",
+   "optionNotes": [
+    "Oposto.",
+    "Vale o fato.",
+    "Competência.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Seguir a data da nota."
+  },
+  {
+   "id": "aud-q70",
+   "lessonId": "aud-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Cruzamento mostra vendas em cartão maiores que a receita declarada. Indica:",
+   "options": [
+    "Possível omissão de receitas.",
+    "Erro do banco sempre.",
+    "Despesa inflada.",
+    "Superavaliação do estoque.",
+    "Regularidade."
+   ],
+   "answer": 0,
+   "explanation": "Intime e apure.",
+   "optionNotes": [
+    "Fonte externa independente.",
+    "Precisa apurar.",
+    "Outra conta.",
+    "Não é o indício direto.",
+    "Há divergência."
+   ],
+   "trap": "Desprezar terceiros."
+  },
+  {
+   "id": "aud-q71",
+   "lessonId": "aud-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Viagem de férias do sócio paga pela empresa e lançada como despesa:",
+   "options": [
+    "Dedutível se houver nota.",
+    "É ativo intangível.",
+    "É receita.",
+    "É despesa não necessária, a adicionar.",
+    "É reserva."
+   ],
+   "answer": 3,
+   "explanation": "Comprovada não basta.",
+   "optionNotes": [
+    "Falta necessidade.",
+    "Não.",
+    "Não.",
+    "Gasto pessoal.",
+    "Não."
+   ],
+   "trap": "Aceitar pela nota."
+  },
+  {
+   "id": "aud-q72",
+   "lessonId": "aud-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A contabilidade paralela costuma ocultar principalmente:",
+   "options": [
+    "Capital autorizado.",
+    "Receitas.",
+    "Reserva legal.",
+    "Depreciação fiscal.",
+    "Dividendo mínimo."
+   ],
+   "answer": 1,
+   "explanation": "Caixa dois.",
+   "optionNotes": [
+    "Não.",
+    "Caixa dois.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Pensar só em despesas."
+  },
+  {
+   "id": "aud-q73",
+   "lessonId": "aud-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Nota de fornecedor declarado inapto: o adquirente preserva o efeito se:",
+   "options": [
+    "Guardar só a nota.",
+    "Alegar desconhecimento.",
+    "Lançar como investimento.",
+    "Pagar em espécie.",
+    "Comprovar o pagamento e o recebimento dos bens ou serviços."
+   ],
+   "answer": 4,
+   "explanation": "Substância comprovada.",
+   "optionNotes": [
+    "É o documento inidôneo.",
+    "Insuficiente.",
+    "Não resolve.",
+    "Dificulta a prova.",
+    "Lei 9.430, art. 82, parágrafo único."
+   ],
+   "trap": "Bastar a nota."
+  },
+  {
+   "id": "aud-q74",
+   "lessonId": "aud-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Configura DDL:",
+   "options": [
+    "Vender a terceiro independente com desconto normal.",
+    "Pagar salário de mercado a empregado.",
+    "Vender bem a sócio por valor notoriamente inferior ao de mercado.",
+    "Distribuir dividendo declarado.",
+    "Depreciar pela taxa fiscal."
+   ],
+   "answer": 2,
+   "explanation": "Ligado + favorecimento.",
+   "optionNotes": [
+    "Não há ligado.",
+    "Não.",
+    "Art. 528, I.",
+    "É distribuição às claras.",
+    "Não."
+   ],
+   "trap": "Ignorar o vínculo."
+  },
+  {
+   "id": "aud-q75",
+   "lessonId": "aud-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compra de bem de administrador por 700, mercado 500. Efeito:",
+   "options": [
+    "O excesso de 200 não é dedutível.",
+    "Adição de 700.",
+    "Nenhum.",
+    "Dedução extra de 200.",
+    "Receita de 500."
+   ],
+   "answer": 0,
+   "explanation": "Só o que excede.",
+   "optionNotes": [
+    "Adquiriu por valor superior.",
+    "Só o excesso.",
+    "Há DDL.",
+    "Contrário.",
+    "Não."
+   ],
+   "trap": "Atingir o total."
+  },
+  {
+   "id": "aud-q76",
+   "lessonId": "aud-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A presunção de DDL:",
+   "options": [
+    "É absoluta.",
+    "Só vale com confissão.",
+    "Vale para qualquer terceiro.",
+    "Admite prova de que o negócio foi comutativo e no interesse da empresa.",
+    "Dispensa comparação de mercado."
+   ],
+   "answer": 3,
+   "explanation": "Prova contrária.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Exige ligação.",
+    "Relativa.",
+    "É essencial."
+   ],
+   "trap": "Achar absoluta."
+  },
+  {
+   "id": "aud-q77",
+   "lessonId": "aud-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É pessoa ligada:",
+   "options": [
+    "Um fornecedor qualquer.",
+    "O cunhado do sócio pessoa física.",
+    "Um cliente frequente.",
+    "O banco credor.",
+    "Um auditor externo."
+   ],
+   "answer": 1,
+   "explanation": "Inclui afins.",
+   "optionNotes": [
+    "Não.",
+    "Afim em segundo grau.",
+    "Não.",
+    "Não por si.",
+    "Não."
+   ],
+   "trap": "Só parentes de sangue."
+  },
+  {
+   "id": "aud-q78",
+   "lessonId": "aud-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Dividendo lançado para quitar suposto empréstimo ao sócio, sem contrato nem trânsito financeiro. O auditor deve:",
+   "options": [
+    "Aceitar a compensação.",
+    "Tratar como receita da empresa sem apurar.",
+    "Ignorar por não haver caixa.",
+    "Registrar como capital.",
+    "Verificar a existência da dívida e a disponibilidade de lucros."
+   ],
+   "answer": 4,
+   "explanation": "Há dívida real?",
+   "optionNotes": [
+    "Sem prova.",
+    "Precipitado.",
+    "Há efeitos.",
+    "Sem base.",
+    "Substância antes da forma."
+   ],
+   "trap": "Aceitar o lançamento."
+  },
+  {
+   "id": "aud-q79",
+   "lessonId": "aud-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Preço 50.000, frete 5.000, II 8.000, IPI recuperável 3.000. Custo do estoque:",
+   "options": [
+    "66.000.",
+    "55.000.",
+    "63.000.",
+    "58.000.",
+    "50.000."
+   ],
+   "answer": 2,
+   "explanation": "Recuperável não é custo.",
+   "optionNotes": [
+    "Incluiu o IPI.",
+    "Excluiu o II.",
+    "IPI fora.",
+    "Excluiu o frete.",
+    "Só o preço."
+   ],
+   "trap": "Somar tudo."
+  },
+  {
+   "id": "aud-q80",
+   "lessonId": "aud-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Importador sem comprovar a origem dos recursos usados:",
+   "options": [
+    "Sujeita-se à presunção de interposição fraudulenta.",
+    "Tem a importação homologada.",
+    "Só paga multa de câmbio.",
+    "Fica isento.",
+    "Recolhe apenas o ICMS."
+   ],
+   "answer": 0,
+   "explanation": "Origem, disponibilidade, transferência.",
+   "optionNotes": [
+    "DL 1.455, art. 23, §2º.",
+    "Contrário.",
+    "Há a presunção.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Tratar como mero erro."
+  },
+  {
+   "id": "aud-q81",
+   "lessonId": "aud-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Câmbio pago bem superior ao valor da fatura declarada sugere:",
+   "options": [
+    "Superfaturamento de receita.",
+    "Passivo fictício.",
+    "Depreciação.",
+    "Subfaturamento na importação.",
+    "Drawback."
+   ],
+   "answer": 3,
+   "explanation": "Siga o dinheiro.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Parte oculta do preço.",
+    "Regime, não indício."
+   ],
+   "trap": "Aceitar a fatura."
+  },
+  {
+   "id": "aud-q82",
+   "lessonId": "aud-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Importação por conta e ordem regularmente declarada é:",
+   "options": [
+    "Sempre fraude.",
+    "Modalidade lícita.",
+    "Proibida.",
+    "Contrabando.",
+    "Isenta de tributos."
+   ],
+   "answer": 1,
+   "explanation": "O ilícito é ocultar.",
+   "optionNotes": [
+    "Não.",
+    "Adquirente identificado.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com interposição."
+  },
+  {
+   "id": "aud-q83",
+   "lessonId": "aud-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Variação cambial da dívida com o fornecedor após o desembaraço vai para:",
+   "options": [
+    "Custo do estoque.",
+    "Capital social.",
+    "Tributos a recuperar.",
+    "Reserva de capital.",
+    "Resultado financeiro."
+   ],
+   "answer": 4,
+   "explanation": "Depois do reconhecimento: resultado.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Não.",
+    "Não recompõe o estoque."
+   ],
+   "trap": "Somar ao custo."
+  },
+  {
+   "id": "aud-q84",
+   "lessonId": "aud-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O exame de registros bancários pela fiscalização exige:",
+   "options": [
+    "Sempre ordem judicial.",
+    "Consentimento do contribuinte.",
+    "Procedimento fiscal em curso e indispensabilidade do exame.",
+    "Autorização do Congresso.",
+    "Apenas curiosidade fundada."
+   ],
+   "answer": 2,
+   "explanation": "Dois requisitos cumulativos.",
+   "optionNotes": [
+    "Não exigida.",
+    "Não.",
+    "Art. 6º.",
+    "Não.",
+    "Falta procedimento."
+   ],
+   "trap": "Exigir juiz."
+  },
+  {
+   "id": "aud-q85",
+   "lessonId": "aud-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Os informes periódicos do art. 5º contêm:",
+   "options": [
+    "Identificação dos titulares e montantes globais mensais.",
+    "Cada compra detalhada.",
+    "A origem e natureza dos gastos.",
+    "Apenas saldos anuais de PJ.",
+    "Senhas."
+   ],
+   "answer": 0,
+   "explanation": "Sem detalhe.",
+   "optionNotes": [
+    "§2º.",
+    "Vedado.",
+    "Vedado.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Achar que vem o extrato."
+  },
+  {
+   "id": "aud-q86",
+   "lessonId": "aud-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não constitui violação do sigilo:",
+   "options": [
+    "Vender dados a anunciantes.",
+    "Publicar extrato de cliente.",
+    "Informar a um vizinho.",
+    "Revelar com o consentimento expresso do interessado.",
+    "Divulgar saldo na imprensa."
+   ],
+   "answer": 3,
+   "explanation": "Hipóteses legais.",
+   "optionNotes": [
+    "Viola.",
+    "Viola.",
+    "Viola.",
+    "Art. 1º, §3º, V.",
+    "Viola."
+   ],
+   "trap": "Qualquer interesse."
+  },
+  {
+   "id": "aud-q87",
+   "lessonId": "aud-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A pena para a quebra de sigilo fora das hipóteses é:",
+   "options": [
+    "Só advertência.",
+    "Reclusão de 1 a 4 anos e multa.",
+    "Detenção de 1 mês.",
+    "Multa administrativa apenas.",
+    "Reclusão de 8 a 12 anos."
+   ],
+   "answer": 1,
+   "explanation": "Crime.",
+   "optionNotes": [
+    "É crime.",
+    "Art. 10.",
+    "Errado.",
+    "Há pena criminal.",
+    "Errado."
+   ],
+   "trap": "Tratar como infração leve."
+  },
+  {
+   "id": "aud-q88",
+   "lessonId": "aud-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O auditor que obtém os dados:",
+   "options": [
+    "Pode publicá-los.",
+    "Pode usá-los para fim privado.",
+    "Entrega a concorrentes.",
+    "Fica livre do sigilo.",
+    "Deve conservá-los em sigilo, observada a legislação tributária."
+   ],
+   "answer": 4,
+   "explanation": "O sigilo acompanha o dado.",
+   "optionNotes": [
+    "Vedado.",
+    "Vedado.",
+    "Vedado.",
+    "Contrário.",
+    "Transferência de sigilo."
+   ],
+   "trap": "Achar que cessou."
   }
  ]
 }
