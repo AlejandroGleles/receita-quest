@@ -66,3 +66,32 @@ def append(sid, sources, lessons):
 def q(d, stem, right, rnote, wrongs, why, trap):
     """wrongs: lista 'alternativa :: por que está errada'."""
     return (d, stem, right, rnote, [tuple(w.split(" :: ", 1)) for w in wrongs], why, trap)
+
+
+def aprofundar(sid, patches):
+    """Acrescenta seções, pegadinhas e cartões a aulas existentes (idempotente pelo título da seção)."""
+    path = pathlib.Path("src/content", sid + ".json")
+    out = json.loads(path.read_text(encoding="utf8"))
+    by = {l["id"]: l for l in out["lessons"]}
+    nc = max(int(c["id"].rsplit("-c", 1)[1]) for c in out["cards"])
+    done = 0
+    for num, p in patches.items():
+        l = by[f"{sid}-l{num}"]
+        have = {s["heading"] for s in l["sections"]}
+        new = [dict(heading=h, body=b) for h, b in p["sections"] if h not in have]
+        if not new:
+            continue
+        done += 1
+        l["sections"] += new
+        l["pitfalls"] += [x for x in p.get("pitfalls", []) if x not in l["pitfalls"]]
+        fronts = {c["front"] for c in out["cards"]}
+        for front, back in p.get("cards", []):
+            if front not in fronts:
+                nc += 1
+                out["cards"].append(dict(id=f"{sid}-c{nc}", lessonId=l["id"], front=front, back=back))
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    print(sid, done, "aulas aprofundadas")
+
+
+def P(*sections, pitfalls=(), cards=()):
+    return dict(sections=list(sections), pitfalls=list(pitfalls), cards=list(cards))

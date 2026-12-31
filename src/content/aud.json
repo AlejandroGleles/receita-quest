@@ -53,6 +53,10 @@
     {
      "heading": "Dois tipos de teste",
      "body": "Testes de controle (observância): os controles internos funcionaram? Testes substantivos: os saldos e transações estão corretos? Incluem testes de detalhes e procedimentos analíticos. Para superavaliação, parte-se do registro para o documento; para subavaliação ou omissão, do documento para o registro."
+    },
+    {
+     "heading": "Ligando teste, risco e asseguração",
+     "body": "Asseguração razoável (auditoria): opinião positiva. Limitada (revisão): conclusão negativa do tipo 'nada chegou ao conhecimento'. Quanto maior o risco avaliado, mais persuasiva deve ser a evidência: mais extensão, melhor natureza e época mais próxima do balanço."
     }
    ],
    "example": {
@@ -93,6 +97,10 @@
     {
      "heading": "Opinião",
      "body": "- Sem modificação: demonstrações adequadas nos aspectos relevantes.\n- Com ressalva: distorção relevante (ou limitação) não generalizada.\n- Adversa: distorção relevante e generalizada.\n- Abstenção: impossível obter evidência, com possíveis efeitos relevantes e generalizados."
+    },
+    {
+     "heading": "Escolhendo o procedimento pela afirmação",
+     "body": "Existência: inspeção física e confirmação. Integridade: partir de documentos externos. Direitos e obrigações: contratos e matrículas. Valorização: recálculo, preços de mercado, teste de recuperabilidade. Corte: documentos em torno da data do balanço."
     }
    ],
    "example": {
@@ -128,6 +136,10 @@
     {
      "heading": "Como testar",
      "body": "Recompõe-se o fluxo de caixa dia a dia; circularizam-se fornecedores; confrontam-se pagamentos posteriores e documentos; exige-se prova bancária dos aportes. A presunção legal de omissão admite prova em contrário."
+    },
+    {
+     "heading": "Resolvido no estilo de prova",
+     "body": "Fiscal encontra caixa escriturado positivo, mas há aporte de sócio sem prova. 1) Exclui o aporte e recompõe; 2) se surgir saldo credor, presume omissão; 3) intima a comprovar origem e entrega; 4) sem prova, lança. Cada presunção é relativa e depende de fato-base comprovado pelo fisco."
     }
    ],
    "example": {
@@ -171,6 +183,10 @@
     {
      "heading": "Documentação (NBC TA 230)",
      "body": "Os papéis de trabalho permitem que auditor experiente, sem ligação com o trabalho, entenda o que foi feito, os resultados e as conclusões. A montagem final do arquivo deve ocorrer, em regra, em até 60 dias após a data do relatório, e a guarda é de no mínimo cinco anos. São propriedade do auditor."
+    },
+    {
+     "heading": "Amostragem na prática",
+     "body": "Estatística: seleção aleatória e teoria das probabilidades; permite medir o risco amostral. Não estatística: julgamento. Seleção: aleatória, sistemática (intervalo fixo, cuidado com padrões), por unidade monetária (maiores valores têm mais chance), ao acaso e em blocos (inadequada para inferir).\nTamanho: cresce com o risco e a distorção esperada; diminui com maior distorção ou desvio tolerável."
     }
    ],
    "example": {
@@ -220,6 +236,10 @@
     {
      "heading": "Fraudes típicas",
      "body": "Venda fictícia no fim do período; lapping (encobrir desvio com recebimento de outro cliente); estoque inflado; despesa ativada."
+    },
+    {
+     "heading": "Inventário de estoques",
+     "body": "O auditor acompanha a contagem (quando o estoque é relevante), faz testes nos dois sentidos (lista para prateleira e prateleira para lista), verifica corte, itens obsoletos e estoque de terceiros ou em poder de terceiros (confirmação)."
     }
    ],
    "example": {
@@ -1624,6 +1644,12 @@
    "lessonId": "aud-l19",
    "front": "Quem recebe os dados deve",
    "back": "Mantê-los em sigilo."
+  },
+  {
+   "id": "aud-c100",
+   "lessonId": "aud-l4",
+   "front": "Amostragem por unidade monetária favorece?",
+   "back": "Itens de maior valor."
   }
  ],
  "questions": [

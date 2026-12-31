@@ -41,6 +41,18 @@
     {
      "heading": "Implícitos relevantes",
      "body": "Supremacia e indisponibilidade do interesse público, razoabilidade e proporcionalidade, motivação, segurança jurídica e autotutela. Pela autotutela, a Administração anula seus atos ilegais e revoga os inconvenientes, sem precisar do Judiciário (Súmula 473 do STF)."
+    },
+    {
+     "heading": "Como a prova cobra",
+     "body": "Ela descreve uma conduta e pede o princípio MAIS diretamente violado. Procure o núcleo do desvio:\n- favorecer ou perseguir pessoa, promover autoridade: impessoalidade;\n- agir sem base em lei: legalidade;\n- agir dentro da lei, mas de forma desonesta: moralidade;\n- esconder ato que deveria ser conhecido: publicidade;\n- desperdício, demora injustificada: eficiência.\nNepotismo ofende moralidade e impessoalidade (Súmula Vinculante 13)."
+    },
+    {
+     "heading": "Não confunda: anular x revogar x convalidar",
+     "body": "ANULAR: ato ilegal; pode ser feito pela Administração ou pelo Judiciário; em regra efeitos retroativos.\nREVOGAR: ato legal que deixou de ser conveniente; só a Administração; efeitos dali em diante.\nCONVALIDAR: corrigir defeito sanável (competência, forma), sem lesão ao interesse público nem a terceiros (Lei 9.784, art. 55).\nDecadência: 5 anos para anular atos com efeitos favoráveis a destinatários de boa-fé (art. 54)."
+    },
+    {
+     "heading": "Razoabilidade x proporcionalidade",
+     "body": "Na proporcionalidade testam-se três perguntas: o meio é ADEQUADO ao fim? É NECESSÁRIO (não há outro menos gravoso)? O benefício compensa o sacrifício (proporcionalidade em sentido estrito)?"
     }
    ],
    "example": {
@@ -122,6 +134,18 @@
     {
      "heading": "Contratação direta",
      "body": "Inexigibilidade: a competição é inviável (art. 74), como fornecedor exclusivo, artista consagrado, ou serviço técnico especializado prestado por profissional de notória especialização. Dispensa: a competição é possível, mas a lei permite não licitar (art. 75), como valores baixos ou emergência."
+    },
+    {
+     "heading": "Fases da licitação (art. 17)",
+     "body": "1) preparatória; 2) divulgação do edital; 3) propostas e lances; 4) julgamento; 5) habilitação; 6) recursal; 7) homologação.\nRegra: julgamento ANTES da habilitação (só se examinam documentos do vencedor). A inversão é possível, com motivação e previsão no edital."
+    },
+    {
+     "heading": "Critérios de julgamento (art. 33)",
+     "body": "Menor preço; maior desconto; melhor técnica ou conteúdo artístico; técnica e preço; maior lance (leilão); maior retorno econômico (contrato de eficiência)."
+    },
+    {
+     "heading": "Inexigível x dispensável x dispensada",
+     "body": "Teste prático: dá para competir? NÃO: inexigibilidade (rol exemplificativo do art. 74). SIM, mas a lei permite não licitar: dispensa (rol taxativo do art. 75), em que o gestor decide. Licitação DISPENSADA (art. 76) refere-se a certas alienações em que a própria lei já afasta a disputa.\nContratação direta exige processo instruído, com justificativa do preço e da escolha (art. 72)."
     }
    ],
    "example": {
@@ -130,7 +154,8 @@
    },
    "pitfalls": [
     "Na inexigibilidade o rol é exemplificativo; na dispensa, taxativo.",
-    "Publicidade é serviço que não admite inexigibilidade."
+    "Publicidade é serviço que não admite inexigibilidade.",
+    "O rol da dispensa é taxativo; o da inexigibilidade é exemplificativo."
    ],
    "summary": [
     "Cinco modalidades: pregão, concorrência, concurso, leilão, diálogo competitivo.",
@@ -197,6 +222,30 @@
    "lessonId": "dadm-l3",
    "front": "Inexigibilidade x dispensa?",
    "back": "Inviabilidade de competição x autorização legal para não licitar."
+  },
+  {
+   "id": "dadm-c10",
+   "lessonId": "dadm-l1",
+   "front": "Três testes da proporcionalidade?",
+   "back": "Adequação, necessidade e proporcionalidade em sentido estrito."
+  },
+  {
+   "id": "dadm-c11",
+   "lessonId": "dadm-l1",
+   "front": "Prazo para anular ato favorável de boa-fé (Lei 9.784)?",
+   "back": "5 anos."
+  },
+  {
+   "id": "dadm-c12",
+   "lessonId": "dadm-l3",
+   "front": "Ordem entre julgamento e habilitação?",
+   "back": "Em regra, julgamento antes."
+  },
+  {
+   "id": "dadm-c13",
+   "lessonId": "dadm-l3",
+   "front": "Rol da inexigibilidade é?",
+   "back": "Exemplificativo."
   }
  ],
  "questions": [

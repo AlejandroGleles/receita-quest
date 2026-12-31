@@ -29,6 +29,18 @@
     {
      "heading": "Equivalências e negações",
      "body": "- Se p então q equivale a: se não q então não p (contrapositiva); e também a: não p ou q.\n- Negação de 'se p então q': p e não q.\n- De Morgan: não (p e q) é não p ou não q; não (p ou q) é não p e não q.\n- Negação de 'todo A é B': existe A que não é B. Negação de 'algum A é B': nenhum A é B."
+    },
+    {
+     "heading": "Método para negar qualquer proposição",
+     "body": "1) Ache o conectivo PRINCIPAL (o último a ser aplicado).\n2) Aplique a regra dele:\n- não (p e q) = não p OU não q\n- não (p ou q) = não p E não q\n- não (se p então q) = p E não q\n- não (p se e somente se q) = ou p, ou q (um e só um é verdadeiro)\n3) Negue cada parte, repetindo o método se ela for composta.\nQuantificadores: 'todo' vira 'existe um que não'; 'algum' vira 'nenhum'."
+    },
+    {
+     "heading": "Resolvido: tabela-verdade sem desenhar tudo",
+     "body": "Pergunta: 'Se (p e q) então r' é falsa. Quais os valores?\nUm condicional só é falso com antecedente V e consequente F. Logo (p e q) = V e r = F. Uma conjunção verdadeira exige p = V e q = V. Resposta única: V, V, F.\nRaciocínio de prova: comece pelo conectivo que admite UM só caso (condicional falso, conjunção verdadeira, disjunção falsa)."
+    },
+    {
+     "heading": "Não confunda",
+     "body": "- Negação x equivalência: a negação tem valor sempre oposto; a equivalente, sempre igual.\n- Contrapositiva (não q então não p) equivale; recíproca (q então p) e inversa (não p então não q) NÃO equivalem.\n- Condição suficiente é o antecedente; condição necessária é o consequente. Em 'ser auditor é suficiente para ser servidor', auditor → servidor.\n- 'p somente se q' significa p → q; 'p se q' significa q → p."
     }
    ],
    "example": {
@@ -37,7 +49,8 @@
    },
    "pitfalls": [
     "A negação de um condicional não é outro condicional.",
-    "Recíproca (se q então p) não é equivalente."
+    "Recíproca (se q então p) não é equivalente.",
+    "Negação de condicional não é outro condicional."
    ],
    "summary": [
     "Condicional só é falso em V→F.",
@@ -70,6 +83,18 @@
     {
      "heading": "Valor original",
      "body": "Se o preço com aumento de 25% é 500, o original é 500 ÷ 1,25 = 400. Não se deve tirar 25% de 500."
+    },
+    {
+     "heading": "Método do fator multiplicativo",
+     "body": "Transforme cada variação em um fator: +8% = 1,08; -15% = 0,85. Multiplique os fatores e subtraia 1 para achar a variação total.\nPara descobrir o valor ANTES de um aumento ou desconto, divida pelo fator.\nEx.: descontos sucessivos de 10% e 20%: 0,90 x 0,80 = 0,72, desconto total de 28%, não 30%."
+    },
+    {
+     "heading": "Taxas proporcionais x equivalentes",
+     "body": "Juros SIMPLES: taxas proporcionais (2% ao mês = 24% ao ano).\nJuros COMPOSTOS: taxas equivalentes: (1 + i_anual) = (1 + i_mensal)^12. 2% ao mês equivalem a cerca de 26,82% ao ano.\nAntes de calcular, converta a taxa para a unidade do prazo."
+    },
+    {
+     "heading": "Resolvido: comparar regimes",
+     "body": "R$ 10.000 a 5% ao mês.\n3 meses simples: 10.000 x (1 + 0,15) = 11.500.\n3 meses compostos: 10.000 x 1,157625 = 11.576,25.\nPrazo menor que 1 período: os juros simples rendem MAIS que os compostos; igual a 1, rendem o mesmo; maior que 1, rendem menos."
     }
    ],
    "example": {
@@ -78,7 +103,8 @@
    },
    "pitfalls": [
     "Somar percentuais sucessivos.",
-    "Aplicar o percentual sobre o valor final para achar o inicial."
+    "Aplicar o percentual sobre o valor final para achar o inicial.",
+    "Percentuais sucessivos nunca se somam."
    ],
    "summary": [
     "Aumento: multiplique por 1+i.",
@@ -110,6 +136,18 @@
     {
      "heading": "Transformações",
      "body": "Somar uma constante a todos os dados soma à média e não altera o desvio padrão. Multiplicar por k multiplica a média e o desvio padrão por |k| e a variância por k²."
+    },
+    {
+     "heading": "Como escolher a medida",
+     "body": "Dados simétricos sem extremos: média. Com valores muito discrepantes (salários, patrimônio): mediana. Variável categórica (tipo de mercadoria): só a moda faz sentido.\nAssimetria à direita (cauda de valores altos): em geral moda < mediana < média."
+    },
+    {
+     "heading": "Variância passo a passo",
+     "body": "Dados 2, 4, 6, 8.\n1) Média = 5.\n2) Desvios: -3, -1, 1, 3 (somam sempre zero).\n3) Quadrados: 9, 1, 1, 9 = 20.\n4) Populacional: 20/4 = 5; amostral: 20/3 = 6,67.\n5) Desvio padrão populacional: raiz de 5, cerca de 2,24.\nAtalho: variância populacional = média dos quadrados - quadrado da média: (4+16+36+64)/4 - 25 = 30 - 25 = 5."
+    },
+    {
+     "heading": "Comparar dispersões",
+     "body": "Coeficiente de variação = desvio padrão / média. Permite comparar séries de escalas diferentes: desvio 10 com média 100 (10%) dispersa menos, em termos relativos, que desvio 5 com média 20 (25%)."
     }
    ],
    "example": {
@@ -118,7 +156,8 @@
    },
    "pitfalls": [
     "Ordene antes de achar a mediana.",
-    "Somar constante não muda a dispersão."
+    "Somar constante não muda a dispersão.",
+    "Variância tem unidade ao quadrado; desvio padrão volta à unidade original."
    ],
    "summary": [
     "Média sente extremos; mediana resiste.",
@@ -185,6 +224,36 @@
    "lessonId": "rlm-l3",
    "front": "Multiplicar por 3 muda a variância em?",
    "back": "9 vezes."
+  },
+  {
+   "id": "rlm-c10",
+   "lessonId": "rlm-l1",
+   "front": "'p somente se q' em símbolos?",
+   "back": "p → q."
+  },
+  {
+   "id": "rlm-c11",
+   "lessonId": "rlm-l1",
+   "front": "Em p → q, qual é a condição necessária?",
+   "back": "q."
+  },
+  {
+   "id": "rlm-c12",
+   "lessonId": "rlm-l2",
+   "front": "Desconto sucessivo de 10% e 20% equivale a?",
+   "back": "28%."
+  },
+  {
+   "id": "rlm-c13",
+   "lessonId": "rlm-l3",
+   "front": "Atalho da variância?",
+   "back": "Média dos quadrados menos o quadrado da média."
+  },
+  {
+   "id": "rlm-c14",
+   "lessonId": "rlm-l3",
+   "front": "Coeficiente de variação?",
+   "back": "Desvio padrão dividido pela média."
   }
  ],
  "questions": [

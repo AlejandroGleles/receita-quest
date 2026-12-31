@@ -37,6 +37,14 @@
     {
      "heading": "Objetivos (art. 194, parágrafo único)",
      "body": "Universalidade da cobertura e do atendimento; uniformidade e equivalência entre urbanos e rurais; seletividade e distributividade; irredutibilidade do valor; equidade no custeio; diversidade da base de financiamento; caráter democrático e descentralizado da administração. Além disso, nenhum benefício pode ser criado ou majorado sem a fonte de custeio total (art. 195, § 5º)."
+    },
+    {
+     "heading": "Como separar os três ramos no enunciado",
+     "body": "Pergunte: exige contribuição? Previdência sim; saúde e assistência não. Exige necessidade? Só a assistência. BPC: um salário mínimo à pessoa idosa (65 anos) ou com deficiência sem meios de se manter; não é aposentadoria, não paga 13º nem gera pensão."
+    },
+    {
+     "heading": "Competência e gestão",
+     "body": "Legislar sobre seguridade social é competência privativa da União (art. 22, XXIII); previdência social, proteção e defesa da saúde são matéria concorrente (art. 24, XII). A seguridade tem orçamento próprio (art. 165, § 5º, III)."
     }
    ],
    "example": {
@@ -71,6 +79,14 @@
     {
      "heading": "Facultativo e filiação",
      "body": "Facultativo é quem não exerce atividade que o torne obrigatório e decide contribuir, a partir dos 16 anos, como a dona de casa ou o estudante. Para o obrigatório, a filiação decorre automaticamente do exercício da atividade; para o facultativo, depende de inscrição e pagamento. Servidor efetivo com regime próprio está fora do RGPS por esse cargo."
+    },
+    {
+     "heading": "Método para classificar o segurado",
+     "body": "1) Há atividade remunerada? Não: só pode ser facultativo.\n2) Há subordinação a empresa? Empregado. A pessoa ou família sem lucro, mais de 2 dias por semana? Doméstico (até 2 dias, diarista: contribuinte individual).\n3) Várias empresas com intermediação obrigatória de OGMO ou sindicato? Avulso.\n4) Agricultor ou pescador em economia familiar, sem empregados permanentes? Especial.\n5) Demais por conta própria: contribuinte individual."
+    },
+    {
+     "heading": "Casos que confundem",
+     "body": "Aposentado que volta a trabalhar é segurado obrigatório e contribui. Sócio que recebe pró-labore é contribuinte individual. Servidor só com cargo em comissão é empregado no RGPS. Quem exerce duas atividades contribui sobre ambas, respeitado o teto."
     }
    ],
    "example": {
@@ -111,6 +127,14 @@
     {
      "heading": "Recolhimento",
      "body": "A empresa desconta a contribuição do empregado e a recolhe com a sua parte. Presume-se feito o desconto. Deixar de repassar o descontado pode configurar apropriação indébita previdenciária."
+    },
+    {
+     "heading": "Contribuições de cada um",
+     "body": "Empregado, doméstico e avulso: alíquotas progressivas por faixas sobre o salário de contribuição, cada alíquota só na sua faixa (EC 103/2019).\nContribuinte individual e facultativo: regra de 20%, com planos simplificados de alíquota menor.\nEmpresa: 20% sobre a folha, sem teto, mais RAT de 1% a 3% e terceiros."
+    },
+    {
+     "heading": "Parcelas fora da base (exemplos)",
+     "body": "Participação nos lucros paga conforme a lei, férias indenizadas e seu terço, aviso prévio indenizado segundo a jurisprudência, plano de saúde e reembolso-creche nos termos legais. Já o salário-maternidade: o STF afastou a contribuição PATRONAL sobre ele (Tema 72)."
     }
    ],
    "example": {
@@ -119,7 +143,8 @@
    },
    "pitfalls": [
     "O teto limita a contribuição do segurado, não a cota patronal sobre a folha em geral.",
-    "Descontar e não repassar é grave."
+    "Descontar e não repassar é grave.",
+    "O teto limita a contribuição do segurado, não a da empresa sobre a folha."
    ],
    "summary": [
     "Base com piso e teto.",
@@ -150,6 +175,14 @@
     {
      "heading": "Regras ligadas",
      "body": "Preexistência de custeio (contrapartida): nenhum benefício é criado, majorado ou estendido sem fonte (art. 195, § 5º). Contribuições da seguridade: anterioridade de 90 dias (art. 195, § 6º). Saúde: direito de todos; previdência: contributiva e de filiação obrigatória; assistência: a quem precisar, sem contribuição."
+    },
+    {
+     "heading": "Macete de aplicação",
+     "body": "'Todos os riscos e todas as pessoas': universalidade. 'Trabalhador rural com os mesmos benefícios': uniformidade e equivalência. 'Escolher quem mais precisa': seletividade e distributividade. 'Não reduzir o valor': irredutibilidade (nominal para a seguridade; a previdência assegura também o valor real, art. 201, § 4º). 'Quem pode mais paga mais': equidade. 'Várias fontes': diversidade."
+    },
+    {
+     "heading": "Noventena x anterioridade anual",
+     "body": "Contribuições da seguridade do art. 195 só podem ser exigidas 90 dias após a lei que as instituir ou modificar, e NÃO se sujeitam à anterioridade anual. Simples mudança do prazo de recolhimento não exige noventena (Súmula Vinculante 50 trata disso quanto à anterioridade)."
     }
    ],
    "example": {
@@ -190,6 +223,14 @@
     {
      "heading": "Dependentes (art. 16 da Lei 8.213)",
      "body": "1ª classe: cônjuge, companheiro e filho não emancipado menor de 21 anos, inválido ou com deficiência intelectual, mental ou grave. 2ª: pais. 3ª: irmão nas mesmas condições do filho. A existência de uma classe exclui as seguintes. Na 1ª classe a dependência econômica é presumida; nas demais precisa ser comprovada. Enteado e menor tutelado equiparam-se a filho, com declaração e comprovação."
+    },
+    {
+     "heading": "Carência x qualidade de segurado",
+     "body": "Carência é o número mínimo de contribuições para ter direito ao benefício. Qualidade é o vínculo com o sistema. Pensão por morte, auxílio-acidente e salário-família não exigem carência; aposentadorias programadas exigem 180 contribuições; benefícios por incapacidade, em regra, 12, dispensadas em acidentes e doenças especificadas."
+    },
+    {
+     "heading": "Resolvido: pensão",
+     "body": "Falecido deixa cônjuge e dois filhos menores de 21: os três são de 1ª classe e dividem em partes iguais; os pais nada recebem. A cota de quem perde a condição cessa. A EC 103 fixa 50% + 10% por dependente, até 100%, com regra própria para dependente inválido ou com deficiência grave."
     }
    ],
    "example": {
@@ -275,8 +316,8 @@
   {
    "id": "prev-c11",
    "lessonId": "prev-l4",
-   "front": "Regra da contrapartida?",
-   "back": "Não há benefício sem fonte de custeio."
+   "front": "Benefício estendido a novo grupo exige?",
+   "back": "Indicação da fonte de custeio total (art. 195, § 5º)."
   },
   {
    "id": "prev-c12",
@@ -301,6 +342,60 @@
    "lessonId": "prev-l5",
    "front": "Irmão é de qual classe?",
    "back": "3ª."
+  },
+  {
+   "id": "prev-c16",
+   "lessonId": "prev-l1",
+   "front": "BPC gera pensão por morte?",
+   "back": "Não."
+  },
+  {
+   "id": "prev-c17",
+   "lessonId": "prev-l1",
+   "front": "Competência para legislar sobre seguridade?",
+   "back": "Privativa da União."
+  },
+  {
+   "id": "prev-c18",
+   "lessonId": "prev-l2",
+   "front": "Aposentado que trabalha contribui?",
+   "back": "Sim, é segurado obrigatório."
+  },
+  {
+   "id": "prev-c19",
+   "lessonId": "prev-l2",
+   "front": "Cargo só em comissão filia a qual regime?",
+   "back": "RGPS."
+  },
+  {
+   "id": "prev-c20",
+   "lessonId": "prev-l3",
+   "front": "A contribuição patronal sobre a folha tem teto?",
+   "back": "Não."
+  },
+  {
+   "id": "prev-c21",
+   "lessonId": "prev-l3",
+   "front": "Tema 72 do STF?",
+   "back": "Inconstitucional a contribuição patronal sobre salário-maternidade."
+  },
+  {
+   "id": "prev-c22",
+   "lessonId": "prev-l4",
+   "front": "Irredutibilidade na seguridade é?",
+   "back": "Do valor nominal; a previdência garante também o real."
+  },
+  {
+   "id": "prev-c23",
+   "lessonId": "prev-l5",
+   "front": "Pensão por morte exige carência?",
+   "back": "Não."
+  },
+  {
+   "id": "prev-c24",
+   "lessonId": "prev-l5",
+   "front": "Carência da aposentadoria programada?",
+   "back": "180 contribuições."
   }
  ],
  "questions": [

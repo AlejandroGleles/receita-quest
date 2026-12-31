@@ -221,6 +221,14 @@
     {
      "heading": "Comuns",
      "body": "Taxas e contribuições de melhoria podem ser instituídas por qualquer ente, conforme suas atribuições."
+    },
+    {
+     "heading": "Competência x capacidade ativa",
+     "body": "COMPETÊNCIA: poder de criar o tributo por lei; é indelegável, irrenunciável, incaducável e facultativa no exercício (com as consequências da LRF para impostos não instituídos).\nCAPACIDADE ATIVA: arrecadar e fiscalizar; pode ser delegada a outra pessoa de direito público (CTN, art. 7º)."
+    },
+    {
+     "heading": "Classificação",
+     "body": "Privativa (impostos de cada ente), comum (taxas e contribuições de melhoria), residual (União: impostos novos por lei complementar, não cumulativos, sem base própria dos discriminados, art. 154, I), extraordinária (guerra, art. 154, II) e compartilhada (IBS).\nEmpréstimos compulsórios: só União, por lei complementar."
     }
    ],
    "example": {
@@ -229,7 +237,8 @@
    },
    "pitfalls": [
     "Repartir receita não transfere competência.",
-    "Só a União cria empréstimo compulsório e, em regra, contribuições especiais."
+    "Só a União cria empréstimo compulsório e, em regra, contribuições especiais.",
+    "Delegar a arrecadação não transfere a competência."
    ],
    "summary": [
     "Competência: criar; indelegável.",
@@ -1747,6 +1756,18 @@
    "lessonId": "dtri-l20",
    "front": "Art. 118 CTN",
    "back": "O fato gerador independe da validade jurídica dos atos."
+  },
+  {
+   "id": "dtri-c92",
+   "lessonId": "dtri-l4",
+   "front": "Competência residual exige?",
+   "back": "Lei complementar, não cumulatividade e base de cálculo nova."
+  },
+  {
+   "id": "dtri-c93",
+   "lessonId": "dtri-l4",
+   "front": "O que pode ser delegado?",
+   "back": "Arrecadar e fiscalizar (capacidade ativa)."
   }
  ],
  "questions": [

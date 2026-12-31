@@ -37,6 +37,14 @@
     {
      "heading": "Barreiras",
      "body": "Tarifárias: imposto de importação, que pode ser ad valorem (percentual), específico (valor por unidade) ou misto. Não tarifárias: cotas, licenças, normas técnicas e sanitárias abusivas, subsídios. Argumentos protecionistas incluem indústria nascente e segurança nacional; o custo recai sobre consumidores e eficiência."
+    },
+    {
+     "heading": "Resolver vantagem comparativa com tabela de horas",
+     "body": "1) Monte as horas por unidade. 2) Custo de oportunidade de 1 unidade de X = horas de X / horas de Y. 3) Cada país se especializa no bem em que esse número é MENOR. 4) A troca beneficia ambos se o preço relativo ficar entre os dois custos de oportunidade.\nSe a tabela der PRODUÇÃO por hora (e não horas por unidade), a razão se inverte."
+    },
+    {
+     "heading": "Instrumentos comparados",
+     "body": "Tarifa: gera receita ao governo. Cota: limita quantidade; o ganho fica com quem tem a licença. Subsídio à exportação: custa ao governo. Em todos, o consumidor do país protetor tende a perder."
     }
    ],
    "example": {
@@ -73,6 +81,14 @@
     {
      "heading": "Mercosul",
      "body": "O Tratado de Assunção (1991) propõe um mercado comum. O Protocolo de Ouro Preto (1994) define a estrutura institucional e a personalidade jurídica; são órgãos o Conselho do Mercado Comum (decisório superior), o Grupo Mercado Comum (executivo) e a Comissão de Comércio. O Protocolo de Olivos (2002) trata da solução de controvérsias. Na prática, o bloco é uma união aduaneira imperfeita, com TEC e exceções. O regime de origem evita que produto de fora se beneficie da preferência."
+    },
+    {
+     "heading": "Exceções que caem",
+     "body": "A OMC permite blocos regionais como exceção à nação mais favorecida (art. XXIV do GATT). A Cláusula de Habilitação permite preferências entre países em desenvolvimento. A ALADI (Tratado de Montevidéu de 1980) é o marco latino-americano."
+    },
+    {
+     "heading": "TEC e origem",
+     "body": "A TEC usa a NCM. Há listas de exceções. Regras de origem usam critérios como mudança de classificação tarifária e percentual de conteúdo regional. Decisões do CMC, resoluções do GMC e diretrizes da CCM são obrigatórias, tomadas por consenso, e em regra precisam ser internalizadas."
     }
    ],
    "example": {
@@ -112,6 +128,14 @@
     {
      "heading": "Incoterms",
      "body": "Termos da Câmara de Comércio Internacional que repartem custos, riscos e tarefas. Em FOB, o risco passa quando a mercadoria está a bordo no porto de embarque. Em CIF, o vendedor contrata e paga frete e seguro até o destino, mas o risco também passa no embarque. EXW é a menor obrigação do vendedor; DDP, a maior."
+    },
+    {
+     "heading": "Três remédios lado a lado",
+     "body": "Antidumping: conduta de EMPRESA exportadora; dano e nexo; prazo de até 5 anos, revisável.\nCompensatória: SUBSÍDIO de governo; dano e nexo.\nSalvaguarda: surto de importações, sem deslealdade; prejuízo GRAVE; aplica-se em princípio a todas as origens e exige compensação ou liberalização progressiva."
+    },
+    {
+     "heading": "Incoterms 2020 por grupos",
+     "body": "Qualquer modal: EXW, FCA, CPT, CIP, DAP, DPU, DDP. Só aquaviário: FAS, FOB, CFR, CIF.\nNos termos C, o vendedor paga o transporte principal, mas o risco passa na origem: custo e risco se separam. Nos termos D, o risco passa no destino. CIP exige seguro de cobertura mais ampla que o CIF."
     }
    ],
    "example": {
@@ -156,6 +180,14 @@
     {
      "heading": "Câmbio",
      "body": "No Brasil, a taxa é cotada como reais por dólar. Subir a taxa é desvalorização do real: favorece exportar e encarece importar. Regimes: fixo (o banco central defende uma paridade), flutuante (mercado) e administrado ou de flutuação suja (flutua com intervenções). Taxa real corrige a nominal pela inflação dos dois países."
+    },
+    {
+     "heading": "Saldos e sinais",
+     "body": "Saldo em transações correntes + conta capital = capacidade (positivo) ou necessidade (negativo) de financiamento. Na metodologia do BPM6, a conta financeira mostra concessões líquidas menos captações: valor NEGATIVO indica que o país captou. Erros e omissões fecham a igualdade."
+    },
+    {
+     "heading": "Taxa real e política",
+     "body": "Câmbio real = nominal x preços externos / preços internos. Se a inflação interna supera a externa e o nominal não muda, o real se aprecia e a competitividade cai.\nTrindade impossível: não se consegue ao mesmo tempo câmbio fixo, livre fluxo de capitais e política monetária autônoma."
     }
    ],
    "example": {
@@ -202,6 +234,14 @@
     {
      "heading": "Transporte e carga",
      "body": "Marítimo domina o volume. Carga geral, granel sólido ou líquido, contêiner. FCL: contêiner cheio de um embarcador; LCL: consolidado. Operadores: agente de carga e NVOCC (transportador sem navio)."
+    },
+    {
+     "heading": "Quem corre o risco",
+     "body": "Do mais seguro ao exportador para o mais seguro ao importador: pagamento antecipado, carta de crédito, cobrança documentária, remessa direta.\nCarta de crédito confirmada: outro banco soma a sua obrigação, útil contra risco do banco emissor ou do país. Na cobrança, o saque pode ser à vista (D/P) ou a prazo, contra aceite (D/A)."
+    },
+    {
+     "heading": "Conhecimento marítimo",
+     "body": "O B/L cumpre três funções: recibo da carga, prova do contrato de transporte e título de propriedade transferível por endosso. O B/L 'clean' não tem ressalva sobre avarias; o 'house' é emitido pelo agente consolidador e o 'master' pelo armador."
     }
    ],
    "example": {
@@ -313,6 +353,54 @@
    "lessonId": "comex-l5",
    "front": "LCL?",
    "back": "Carga consolidada."
+  },
+  {
+   "id": "comex-c16",
+   "lessonId": "comex-l1",
+   "front": "Faixa do preço que beneficia os dois?",
+   "back": "Entre os custos de oportunidade dos dois países."
+  },
+  {
+   "id": "comex-c17",
+   "lessonId": "comex-l2",
+   "front": "Como decidem os órgãos do Mercosul?",
+   "back": "Por consenso, com presença de todos."
+  },
+  {
+   "id": "comex-c18",
+   "lessonId": "comex-l2",
+   "front": "Artigo do GATT sobre blocos?",
+   "back": "XXIV."
+  },
+  {
+   "id": "comex-c19",
+   "lessonId": "comex-l3",
+   "front": "Incoterms exclusivamente aquaviários?",
+   "back": "FAS, FOB, CFR, CIF."
+  },
+  {
+   "id": "comex-c20",
+   "lessonId": "comex-l3",
+   "front": "Nos termos D o risco passa onde?",
+   "back": "No destino."
+  },
+  {
+   "id": "comex-c21",
+   "lessonId": "comex-l4",
+   "front": "Trindade impossível?",
+   "back": "Câmbio fixo, capital livre e política monetária autônoma não coexistem."
+  },
+  {
+   "id": "comex-c22",
+   "lessonId": "comex-l5",
+   "front": "Três funções do B/L?",
+   "back": "Recibo, contrato de transporte e título de propriedade."
+  },
+  {
+   "id": "comex-c23",
+   "lessonId": "comex-l5",
+   "front": "D/A x D/P?",
+   "back": "Contra aceite x contra pagamento."
   }
  ],
  "questions": [

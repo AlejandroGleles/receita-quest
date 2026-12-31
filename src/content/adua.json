@@ -58,6 +58,14 @@
     {
      "heading": "Recintos",
      "body": "Recinto alfandegado é o local declarado pela autoridade competente, em zona primária ou secundária, onde podem ocorrer movimentação, armazenagem e despacho sob controle aduaneiro. Portos secos são recintos de uso público em zona secundária."
+    },
+    {
+     "heading": "Poderes e precedência",
+     "body": "Nas áreas de controle aduaneiro, a administração aduaneira tem precedência sobre os demais órgãos que ali atuam (CF, art. 37, XVIII, quanto à administração fazendária; Regulamento Aduaneiro). Alfandegamento é o ato que autoriza o local a receber mercadorias sob controle."
+    },
+    {
+     "heading": "Não confunda",
+     "body": "Porto organizado em si não é automaticamente alfandegado: precisa do ato. Zona primária é definida pela demarcação em pontos de entrada e saída; zona secundária é residual. Há ainda zonas de vigilância aduaneira, com restrições a circulação e depósito de mercadorias."
     }
    ],
    "example": {
@@ -97,6 +105,14 @@
     {
      "heading": "Depois",
      "body": "O desembaraço encerra a conferência e autoriza a entrega, sem impedir revisão aduaneira posterior dentro do prazo decadencial."
+    },
+    {
+     "heading": "Linha do tempo de uma importação",
+     "body": "1) Chegada do veículo e manifesto. 2) Descarga e presença de carga. 3) Registro da declaração, com pagamento dos tributos federais (em regra, débito automático). 4) Parametrização. 5) Conferência e exigências. 6) Desembaraço. 7) Entrega. 8) Revisão aduaneira, em regra até 5 anos.\nDiscordando de exigência, o importador pode manifestar inconformidade, levando ao lançamento e ao contencioso."
+    },
+    {
+     "heading": "Documentos de instrução",
+     "body": "Conhecimento de carga, fatura comercial e, quando exigidos, romaneio e licenças ou certificados. Guardá-los pelo prazo decadencial é dever do importador."
     }
    ],
    "example": {
@@ -132,6 +148,14 @@
     {
      "heading": "Regimes especiais",
      "body": "Suspendem os tributos sob condições: trânsito aduaneiro (transporte de um ponto a outro sob controle), admissão temporária (bem que entra e volta), entreposto aduaneiro (armazenagem com suspensão), drawback (insumos usados em produto exportado), Recof (industrialização sob controle informatizado). Descumprida a condição, os tributos são exigidos."
+    },
+    {
+     "heading": "Métodos de valoração, em ordem",
+     "body": "1) valor de transação; 2) valor de mercadorias idênticas; 3) similares; 4) dedutivo (preço de revenda no país); 5) computado (custo de produção); 6) razoabilidade. Só se passa ao seguinte quando o anterior não puder ser usado; 4 e 5 podem ser invertidos a pedido do importador.\nAo preço somam-se, entre outros, comissões de venda, royalties que sejam condição da venda e o custo de embalagens."
+    },
+    {
+     "heading": "Não incidência e devolução",
+     "body": "O II não incide sobre mercadoria destruída sob controle antes do desembaraço, nem sobre a que chega por erro inequívoco e é reexportada, entre outras hipóteses do Regulamento. Para o extravio apurado, há responsabilidade do transportador ou depositário."
     }
    ],
    "example": {
@@ -221,6 +245,14 @@
     {
      "heading": "Áreas especiais",
      "body": "Zona Franca de Manaus, Áreas de Livre Comércio e Zonas de Processamento de Exportação."
+    },
+    {
+     "heading": "Como escolher o regime no caso",
+     "body": "A mercadoria vai ser USADA aqui e voltar? Admissão temporária. Vai ser TRANSFORMADA e exportada? Drawback ou Recof. Só vai ESPERAR destino? Entreposto. Só vai se DESLOCAR sob controle? Trânsito. É bem nacional que sai para voltar? Exportação temporária; se sai para conserto ou industrialização, exportação temporária para aperfeiçoamento passivo, tributando o valor agregado no retorno."
+    },
+    {
+     "heading": "Extinção do regime",
+     "body": "A admissão temporária extingue-se por reexportação, entrega à Fazenda, destruição, transferência para outro regime ou despacho para consumo. Vencido o prazo sem providência, executa-se o termo de responsabilidade e aplica-se multa."
     }
    ],
    "example": {
@@ -399,8 +431,8 @@
   {
    "id": "adua-c10",
    "lessonId": "adua-l4",
-   "front": "Porto seco fica em qual zona?",
-   "back": "Secundária."
+   "front": "Recinto alfandegado pode ficar em que zona?",
+   "back": "Primária ou secundária."
   },
   {
    "id": "adua-c11",
@@ -467,6 +499,36 @@
    "lessonId": "adua-l7",
    "front": "ICMS incide?",
    "back": "Sim."
+  },
+  {
+   "id": "adua-c22",
+   "lessonId": "adua-l1",
+   "front": "Zona secundária é definida como?",
+   "back": "Residual: o restante do território aduaneiro."
+  },
+  {
+   "id": "adua-c23",
+   "lessonId": "adua-l2",
+   "front": "Quando se pagam, em regra, os tributos federais na importação?",
+   "back": "No registro da declaração."
+  },
+  {
+   "id": "adua-c24",
+   "lessonId": "adua-l3",
+   "front": "Primeiro método de valoração?",
+   "back": "Valor de transação."
+  },
+  {
+   "id": "adua-c25",
+   "lessonId": "adua-l3",
+   "front": "Ordem dos métodos 2 e 3?",
+   "back": "Idênticas, depois similares."
+  },
+  {
+   "id": "adua-c26",
+   "lessonId": "adua-l5",
+   "front": "Conserto no exterior de bem nacional?",
+   "back": "Exportação temporária para aperfeiçoamento passivo."
   }
  ],
  "questions": [

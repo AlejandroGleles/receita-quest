@@ -125,6 +125,14 @@
     {
      "heading": "Grupos do balanço",
      "body": "Ativo circulante (realização em até um ano ou no ciclo operacional) e não circulante (realizável a longo prazo, investimentos, imobilizado, intangível). Passivo circulante e não circulante. PL: capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados."
+    },
+    {
+     "heading": "Aplicando o conceito de ativo e passivo",
+     "body": "Pergunte, para ATIVO: há um recurso econômico, controlado pela entidade, resultante de evento passado? Para PASSIVO: há obrigação presente de transferir recurso, resultante de evento passado?\nContrato ainda não cumprido por ninguém (assinar um pedido) em regra não gera ativo nem passivo. Depósito de cliente recebido é ativo (caixa) E passivo, sem efeito no PL."
+    },
+    {
+     "heading": "As três situações líquidas",
+     "body": "PL positivo: ativo > passivo. PL nulo: ativo = passivo. Passivo a descoberto: passivo > ativo. O ativo nunca é negativo."
     }
    ],
    "example": {
@@ -166,6 +174,14 @@
     {
      "heading": "Fórmulas",
      "body": "1ª: um débito e um crédito. 2ª: um débito e vários créditos. 3ª: vários débitos e um crédito. 4ª: vários de cada lado."
+    },
+    {
+     "heading": "Método de três passos para lançar",
+     "body": "1) Quais contas mudam? 2) Qual o grupo de cada uma e se aumentou ou diminuiu? 3) Aplique a natureza: ativo e despesa aumentam a débito; passivo, PL e receita aumentam a crédito. Retificadoras invertem.\nEx.: pagou 1.100 de duplicata de 1.000: D Fornecedores 1.000, D Juros passivos 100, C Caixa 1.100."
+    },
+    {
+     "heading": "Erros que o balancete não pega",
+     "body": "Lançamento omitido, lançado em duplicidade, conta trocada do mesmo lado ou inversão de débito e crédito mantêm os totais iguais. Retificação se faz por estorno, complementação ou transferência, nunca apagando."
     }
    ],
    "example": {
@@ -206,6 +222,14 @@
     {
      "heading": "Impairment",
      "body": "O valor contábil não pode superar o valor recuperável, que é o MAIOR entre o valor justo líquido de despesas de venda e o valor em uso. Se superar, reconhece-se perda no resultado. Perda de goodwill não se reverte."
+    },
+    {
+     "heading": "Três métodos de depreciação",
+     "body": "Linear: mesma quota por período. Soma dos dígitos (decrescente): vida de 4 anos tem soma 10; quotas 4/10, 3/10, 2/10 e 1/10. Unidades produzidas: proporcional ao uso.\nResolvido: custo 11.000, residual 1.000, 4 anos, soma dos dígitos: ano 1 = 4.000; ano 2 = 3.000."
+    },
+    {
+     "heading": "Depois de uma perda",
+     "body": "A depreciação futura usa o novo valor contábil, menos o residual, pela vida útil restante. Ex.: contábil após perda 600, residual zero, restam 3 anos: 200 por ano."
     }
    ],
    "example": {
@@ -249,6 +273,10 @@
     {
      "heading": "Atenção aos aportes",
      "body": "Integralizar capital em dinheiro aumenta o PL sem ser receita: é uma transação com sócios. Muitas provas tratam esse caso como modificativo aumentativo por alterar o PL; o que ele nunca é, é receita."
+    },
+    {
+     "heading": "Teste rápido",
+     "body": "O PL mudou? Não: permutativo. Sim, e só o PL e um elemento patrimonial: modificativo. Sim, mas também houve troca entre ativo ou passivo: misto. Ex.: vender por 80 mercadoria de custo 50: troca de estoque por caixa (50) mais ganho (30): misto aumentativo."
     }
    ],
    "example": {
@@ -293,6 +321,14 @@
     {
      "heading": "Mensuração final",
      "body": "O CPC 16 manda avaliar o estoque pelo MENOR entre o custo e o valor realizável líquido (preço de venda estimado menos custos para concluir e vender). A perda é reconhecida no resultado."
+    },
+    {
+     "heading": "Compra com tributos, resolvido",
+     "body": "Nota de 1.000 com ICMS de 180 por dentro e IPI de 50 por fora, comprador comercial (não recupera IPI): custo = 1.000 + 50 - 180 = 870. Se fosse indústria que recupera o IPI: 1.000 - 180 = 820. PIS/Cofins recuperáveis também saem do custo quando informados."
+    },
+    {
+     "heading": "Devoluções e abatimentos",
+     "body": "Devolução de compra reduz o custo e estorna o crédito; desconto comercial reduz o preço da nota; desconto FINANCEIRO (por pagar antes) é receita financeira e não altera o estoque já contabilizado, salvo ajustes a valor presente."
     }
    ],
    "example": {
@@ -382,6 +418,10 @@
     {
      "heading": "Resultado abrangente (DRA)",
      "body": "Parte do lucro líquido e acrescenta os outros resultados abrangentes: variações que vão direto ao PL, como certos ajustes de avaliação patrimonial, ganhos atuariais e diferenças de conversão de investimentos no exterior. Alguns itens são depois reclassificados para o resultado, outros não."
+    },
+    {
+     "heading": "Montando a DRE em ordem",
+     "body": "Receita bruta - deduções = receita líquida - CMV = lucro bruto - despesas (vendas, administrativas, outras) ± equivalência = resultado antes do financeiro ± resultado financeiro = antes dos tributos - IRPJ/CSLL - participações (debenturistas, empregados, administradores, partes beneficiárias) = lucro líquido.\nParticipações se calculam nessa ordem, cada uma sobre o que resta, deduzidos os prejuízos acumulados (art. 189 e 190 da Lei 6.404)."
     }
    ],
    "example": {
@@ -426,6 +466,14 @@
     {
      "heading": "Método indireto",
      "body": "Parte do lucro líquido e: soma despesas sem caixa (depreciação); tira ganhos que pertencem a outra atividade; soma reduções de ativos operacionais e aumentos de passivos operacionais; subtrai o contrário. Regra curta: ativo operacional subiu, caixa caiu; passivo operacional subiu, caixa subiu."
+    },
+    {
+     "heading": "Método indireto, resolvido",
+     "body": "Lucro 500; depreciação 80; aumento de clientes 120; aumento de fornecedores 70.\nCaixa operacional = 500 + 80 - 120 + 70 = 530.\nRegra de sinais: aumento de ativo operacional subtrai; aumento de passivo operacional soma; despesa sem caixa soma; ganho na venda de imobilizado subtrai (o dinheiro da venda vai ao investimento)."
+    },
+    {
+     "heading": "Classificação",
+     "body": "Operacional: atividade principal. Investimento: compra e venda de ativos de longo prazo e participações. Financiamento: captações, amortizações, aportes e dividendos. Juros e dividendos admitem classificações alternativas pela norma, usadas de modo consistente."
     }
    ],
    "example": {
@@ -468,6 +516,14 @@
     {
      "heading": "Termômetro",
      "body": "- Perda provável: provisiona.\n- Perda possível: só nota.\n- Perda remota: nada.\n- Ganho provável: só nota.\n- Ganho praticamente certo: ativo."
+    },
+    {
+     "heading": "Árvore de decisão",
+     "body": "Há obrigação presente por evento passado? A saída é provável? Há estimativa confiável? Três sins: PROVISÃO no passivo.\nSaída apenas possível ou estimativa impossível: passivo CONTINGENTE, só nota. Remota: nada.\nAtivo contingente: nunca se reconhece; divulga-se se provável; praticamente certo deixa de ser contingente."
+    },
+    {
+     "heading": "Medição",
+     "body": "Melhor estimativa: para muitos itens, valor esperado ponderado; para obrigação única, o desfecho mais provável. Efeito relevante do tempo exige valor presente. Não se provisionam perdas operacionais futuras; contrato oneroso é provisionado."
     }
    ],
    "example": {
@@ -512,6 +568,14 @@
     {
      "heading": "Vertical e horizontal",
      "body": "Análise vertical mostra o peso de cada item no total (no balanço, o ativo; na DRE, a receita líquida). Horizontal mostra a evolução entre períodos. Índice sozinho diz pouco: compare com anos anteriores e com o setor."
+    },
+    {
+     "heading": "Calculando e interpretando",
+     "body": "Dados: AC 400, estoques 150, PC 200, passivo total 500, PL 500, lucro 100, ativo total 1.000, vendas 2.000.\nLiquidez corrente 2,0; seca (400-150)/200 = 1,25; endividamento 500/1.000 = 50%; ROE 100/500 = 20%; ROA 10%; margem 5%; giro 2.\nDuPont: ROA = margem x giro = 5% x 2."
+    },
+    {
+     "heading": "Armadilha",
+     "body": "Liquidez alta não significa boa gestão: pode haver caixa ocioso ou estoque encalhado. Pagar dívida de curto prazo com caixa AUMENTA a liquidez corrente se ela já era maior que 1."
     }
    ],
    "example": {

@@ -35,6 +35,18 @@
     {
      "heading": "Junções e nulos",
      "body": "INNER JOIN traz só o que casa nas duas tabelas. LEFT JOIN mantém todas as linhas da esquerda, com NULL onde não houver par. NULL significa desconhecido: testa-se com IS NULL, não com = NULL. COUNT(*) conta linhas; COUNT(coluna) ignora nulos."
+    },
+    {
+     "heading": "Ordem lógica de execução",
+     "body": "Escreve-se SELECT primeiro, mas o banco processa: FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.\nPor isso WHERE não aceita SUM ou COUNT (o grupo ainda não existe) e, em muitos bancos, um apelido criado no SELECT só pode ser usado no ORDER BY."
+    },
+    {
+     "heading": "Resolvido: leitura de consulta",
+     "body": "SELECT cnpj, COUNT(*) FROM decl WHERE ano = 2026 GROUP BY cnpj HAVING COUNT(*) > 2 ORDER BY 2 DESC;\n1) fica só o ano de 2026; 2) junta por CNPJ; 3) mantém CNPJs com 3 ou mais; 4) lista do maior para o menor.\nRegra: coluna do SELECT sem função de agregação precisa estar no GROUP BY."
+    },
+    {
+     "heading": "Famílias de comandos e junções",
+     "body": "DDL define estrutura (CREATE, ALTER, DROP). DML manipula dados (INSERT, UPDATE, DELETE; SELECT às vezes é classificado como DQL). DCL: GRANT e REVOKE. TCL: COMMIT e ROLLBACK.\nRIGHT JOIN preserva a direita; FULL OUTER preserva os dois lados. UNION remove duplicadas; UNION ALL mantém.\nDELETE sem WHERE apaga todas as linhas; DROP elimina a tabela."
     }
    ],
    "example": {
@@ -43,7 +55,8 @@
    },
    "pitfalls": [
     "Usar WHERE com função de agregação.",
-    "Comparar com = NULL."
+    "Comparar com = NULL.",
+    "Filtro em coluna da direita no WHERE pode anular o efeito do LEFT JOIN."
    ],
    "summary": [
     "WHERE filtra linhas; HAVING filtra grupos.",
@@ -75,6 +88,18 @@
     {
      "heading": "O fator humano",
      "body": "Phishing é a isca por e-mail; smishing, por SMS; vishing, por voz. Autenticação multifator reduz o dano de senha roubada. Desconfie de urgência e pedidos fora do canal oficial."
+    },
+    {
+     "heading": "Assinatura e sigilo: quem usa qual chave",
+     "body": "SIGILO: cifra com a chave PÚBLICA do destinatário; só a privada dele abre.\nASSINATURA: o remetente assina o hash com a sua chave PRIVADA; qualquer um verifica com a pública dele. Garante autenticidade, integridade e não repúdio, mas NÃO sigilo.\nCertificado digital liga a chave pública a uma identidade, atestado por autoridade certificadora (no Brasil, ICP-Brasil)."
+    },
+    {
+     "heading": "Ameaças que se parecem",
+     "body": "Vírus precisa de um hospedeiro e de execução; worm se propaga sozinho pela rede; trojan se disfarça de programa útil; ransomware cifra dados e pede resgate; spyware coleta informações; DDoS esgota recursos com muitos atacantes."
+    },
+    {
+     "heading": "Controles",
+     "body": "Backup 3-2-1: três cópias, em duas mídias, uma fora do local (protege disponibilidade). Menor privilégio: só o acesso necessário. Fatores de autenticação: algo que sabe, algo que tem, algo que é; duas senhas não são MFA."
     }
    ],
    "example": {
@@ -115,6 +140,18 @@
     {
      "heading": "Uso no serviço público",
      "body": "Um bom prompt informa contexto, tarefa, restrições e formato. A saída deve ser verificada em fonte oficial. A decisão continua sendo do agente humano. Dados pessoais ou protegidos por sigilo fiscal não devem ser inseridos em ferramentas não autorizadas."
+    },
+    {
+     "heading": "Como funciona, sem jargão",
+     "body": "O texto é dividido em tokens; o modelo estima o próximo token a partir do contexto. A 'janela de contexto' limita quanto texto ele considera. A 'temperatura' controla a aleatoriedade: baixa dá respostas mais previsíveis, o que não as torna verdadeiras."
+    },
+    {
+     "heading": "Técnicas",
+     "body": "Zero-shot (sem exemplos) e few-shot (com exemplos no prompt).\nRAG: recupera documentos relevantes e os fornece ao modelo na hora; atualiza a informação sem retreinar.\nFine-tuning: ajusta o modelo com novos dados de treino.\nInjeção de prompt: instruções maliciosas escondidas em um conteúdo tentam desviar o comportamento do sistema."
+    },
+    {
+     "heading": "Não confunda",
+     "body": "IA preditiva ou classificatória rotula ou estima (ex.: risco de uma declaração); generativa produz conteúdo novo. Aprendizado supervisionado usa dados rotulados; não supervisionado procura grupos e padrões."
     }
    ],
    "example": {
@@ -191,6 +228,42 @@
    "lessonId": "dados-l3",
    "front": "Prompt bom contém?",
    "back": "Contexto, tarefa, restrições e formato."
+  },
+  {
+   "id": "dados-c10",
+   "lessonId": "dados-l1",
+   "front": "UNION x UNION ALL?",
+   "back": "UNION remove duplicadas."
+  },
+  {
+   "id": "dados-c11",
+   "lessonId": "dados-l1",
+   "front": "GRANT pertence a?",
+   "back": "DCL."
+  },
+  {
+   "id": "dados-c12",
+   "lessonId": "dados-l2",
+   "front": "Assinatura digital garante sigilo?",
+   "back": "Não."
+  },
+  {
+   "id": "dados-c13",
+   "lessonId": "dados-l2",
+   "front": "Worm x vírus?",
+   "back": "O worm se propaga sozinho."
+  },
+  {
+   "id": "dados-c14",
+   "lessonId": "dados-l3",
+   "front": "RAG é?",
+   "back": "Recuperar documentos e fornecê-los ao modelo ao gerar a resposta."
+  },
+  {
+   "id": "dados-c15",
+   "lessonId": "dados-l3",
+   "front": "Few-shot?",
+   "back": "Prompt com alguns exemplos."
   }
  ],
  "questions": [

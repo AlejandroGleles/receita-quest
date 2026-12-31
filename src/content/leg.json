@@ -83,6 +83,14 @@
     {
      "heading": "Critérios constitucionais",
      "body": "Generalidade (todas as pessoas), universalidade (todas as rendas) e progressividade (alíquotas maiores para bases maiores), no art. 153, § 2º, I. A competência é da União. Pessoa física tem retenções e carnê-leão ao longo do ano e ajuste anual."
+    },
+    {
+     "heading": "Como decidir se há renda",
+     "body": "Pergunte: o patrimônio CRESCEU? Há disponibilidade (dinheiro ou direito exigível)? Se o valor só repõe uma perda (dano emergente), não; se substitui um ganho que seria tributado (lucros cessantes), em regra sim. Juros de mora seguem análise própria: o STF afastou o IR sobre juros de mora por atraso no pagamento de remuneração por cargo ou emprego (Tema 808)."
+    },
+    {
+     "heading": "Regimes de tributação da pessoa física",
+     "body": "Ajuste anual: rendimentos vão à tabela progressiva, com deduções. Tributação exclusiva na fonte: o imposto é definitivo (ex.: 13º salário). Tributação definitiva em separado: ganho de capital. Rendimentos isentos ou não tributáveis: informados, mas não entram na base.\nAtenção: a Lei 15.270/2025 alterou o IRPF a partir de 2026 (redução para rendas menores e tributação mínima de altas rendas, incluindo dividendos); estude o texto vigente."
     }
    ],
    "example": {
@@ -119,6 +127,10 @@
     {
      "heading": "Alíquotas e ajustes",
      "body": "O IRPJ tem alíquota de 15%, com adicional de 10% sobre o que exceder R$ 20 mil por mês do período. No lucro real, adição aumenta a base (despesa indedutível, como multa punitiva) e exclusão reduz (receita não tributável). Prejuízos fiscais podem ser compensados, em regra, até 30% do lucro líquido ajustado."
+    },
+    {
+     "heading": "Atenção: LC 224/2025 no lucro presumido",
+     "body": "A LC 224/2025 acrescentou 10% aos percentuais de presunção (8% passa a 8,8%; 32% a 35,2%), APENAS sobre a parcela da receita bruta que exceder R$ 5 milhões no ano-calendário, com o limite aplicado proporcionalmente aos períodos de apuração. Vale para o IRPJ desde 2026; para a CSLL, a partir de abril de 2026, pela noventena. A constitucionalidade é discutida no Judiciário.\nResolvido: comércio com receita anual de 7 milhões: base = 5 milhões x 8% + 2 milhões x 8,8% = 400 mil + 176 mil = 576 mil (antes das demais receitas)."
     }
    ],
    "example": {
@@ -138,7 +150,8 @@
     "leg-l9430"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Somente o acréscimo da LC 224/2025 à presunção foi conferido, em fontes secundárias (artigos e decisões que transcrevem o art. 4º), não no texto oficial. O restante é conhecimento geral."
   },
   {
    "id": "leg-l3",
@@ -156,6 +169,18 @@
     {
      "heading": "Como funciona a CBS",
      "body": "Incide sobre operações com bens e serviços, em regra onerosas, com base ampla, cobrada no destino. É não cumulativa: o contribuinte credita-se do tributo cobrado nas aquisições, com exceções, como bens de uso ou consumo pessoal. A alíquota não integra a própria base (cálculo por fora). Exportações são imunes, com manutenção dos créditos, e importações são tributadas."
+    },
+    {
+     "heading": "Diferenças que a prova explora",
+     "body": "CBS x PIS/Cofins: crédito amplo (financeiro) em vez de lista restrita; alíquota por fora; incidência no destino.\nIBS x CBS: mesmas regras de fato gerador, base e não cumulatividade; o IBS tem gestão compartilhada por Comitê Gestor.\nImposto Seletivo: monofásico, extrafiscal, não gera crédito."
+    },
+    {
+     "heading": "Transição",
+     "body": "2026: ano de teste, com alíquotas simbólicas (CBS 0,9% e IBS 0,1%).\n2027: CBS plena e Imposto Seletivo; PIS e Cofins extintos.\n2029 a 2032: ICMS e ISS reduzidos gradualmente e IBS elevado.\n2033: ICMS e ISS extintos."
+    },
+    {
+     "heading": "Mecanismos novos",
+     "body": "Split payment: o tributo é separado na liquidação financeira. Cashback: devolução a famílias de baixa renda. Regimes diferenciados com redução de alíquota e cesta básica nacional com alíquota zero."
     }
    ],
    "example": {
@@ -252,6 +277,10 @@
     {
      "heading": "Alíquotas",
      "body": "A regra geral é 9%. Instituições financeiras e seguradoras têm alíquotas maiores, alteradas várias vezes; confira a vigente."
+    },
+    {
+     "heading": "CSLL presumida e LC 224/2025",
+     "body": "O mesmo acréscimo de 10% na presunção alcança a CSLL sobre a receita que exceder R$ 5 milhões anuais (12% passa a 13,2%), a partir de abril de 2026. A LC 224/2025 também alterou alíquotas de CSLL de setores financeiros específicos: confira a tabela vigente."
     }
    ],
    "example": {
@@ -270,7 +299,8 @@
     "leg-l7689"
    ],
    "reviewedAt": "2026-12-30",
-   "verification": "memoria"
+   "verification": "parcial",
+   "checked": "Somente o acréscimo da LC 224/2025 à presunção foi conferido, em fontes secundárias (artigos e decisões que transcrevem o art. 4º), não no texto oficial. O restante é conhecimento geral."
   },
   {
    "id": "leg-l6",
@@ -300,6 +330,14 @@
     {
      "heading": "Exportação e fim",
      "body": "Receitas de exportação são imunes a contribuições sociais sobre receita. Com a reforma, PIS e Cofins são extintos em 2027 e a CBS os substitui. A prova pode cobrar os dois: o regime atual e o novo."
+    },
+    {
+     "heading": "Método para calcular",
+     "body": "1) Identifique o regime (cumulativo: presumido, em regra; não cumulativo: real, em regra).\n2) Separe receitas excluídas (exportação, receitas monofásicas já tributadas, vendas canceladas e descontos incondicionais).\n3) Aplique as alíquotas ao débito.\n4) Só no não cumulativo, calcule créditos pelas MESMAS alíquotas sobre as aquisições permitidas.\nMão de obra paga a pessoa física não gera crédito."
+    },
+    {
+     "heading": "Monofásico e substituição",
+     "body": "Monofásico: a tributação se concentra em uma etapa (indústria ou importador), com alíquota maior; as etapas seguintes têm alíquota zero. Substituição tributária: um sujeito recolhe antecipadamente o que seria devido por outro. Não são a mesma coisa."
     }
    ],
    "example": {
@@ -353,6 +391,14 @@
     {
      "heading": "Base, apuração e reforma",
      "body": "Base: valor da operação na saída; na importação, valor aduaneiro mais o II e encargos. Apuração por créditos e débitos, com a alíquota da TIPI. A partir de 2027, as alíquotas são reduzidas a zero, exceto para produtos que competem com os incentivados da Zona Franca de Manaus."
+    },
+    {
+     "heading": "Base e não cumulatividade, resolvido",
+     "body": "Indústria compra insumo por 1.000 + IPI de 100 (crédito). Vende produto por 3.000 com IPI de 5% = 150. Recolhe 150 - 100 = 50.\nO IPI é calculado por fora. Não há crédito na aquisição de bem para o ativo imobilizado (Súmula 495 do STJ)."
+    },
+    {
+     "heading": "Não confunda",
+     "body": "IPI: seletividade OBRIGATÓRIA (essencialidade). ICMS: seletividade facultativa.\nSuspensão: adia a exigência sob condição. Isenção: dispensa legal. Alíquota zero: há incidência, com alíquota nula. NT: produto fora do campo do imposto."
     }
    ],
    "example": {
@@ -406,6 +452,14 @@
     {
      "heading": "ITR: cálculo",
      "body": "Base: valor da terra nua tributável (VTNt), declarado pelo contribuinte (lançamento por homologação). A alíquota cresce com a área e diminui com o grau de utilização."
+    },
+    {
+     "heading": "Alíquota e fato gerador do IOF",
+     "body": "Crédito: entrega ou disponibilização do valor. Câmbio: entrega da moeda na liquidação. Seguro: emissão da apólice ou recebimento do prêmio. Títulos: emissão, transmissão, pagamento ou resgate (CTN, art. 63). Alíquotas e exceções mudam com frequência por decreto: não decore percentuais sem data."
+    },
+    {
+     "heading": "ITR x IPTU",
+     "body": "Critério geral é a localização (zona urbana definida em lei municipal), mas imóvel em área urbana usado em exploração rural pode sujeitar-se ao ITR (entendimento do STJ, DL 57/1966).\nGrau de utilização = área efetivamente utilizada / área aproveitável."
     }
    ],
    "example": {
@@ -450,6 +504,14 @@
     {
      "heading": "Regras",
      "body": "Incide uma única vez (monofásico), sem aproveitamento de créditos. Não incide sobre exportações nem sobre operações com energia elétrica e telecomunicações; na extração mineral pode incidir independentemente do destino, com alíquota máxima de 1%. Integra a base do ICMS, do ISS, do IBS e da CBS. As alíquotas são definidas em lei ordinária."
+    },
+    {
+     "heading": "Características para a prova",
+     "body": "Competência federal (art. 153, VIII), criado pela EC 132/2023 e regulado pela LC 214/2025. Incide uma única vez sobre o bem ou serviço (monofásico), sem crédito. Não incide sobre exportações nem sobre energia elétrica e telecomunicações. Pode integrar a base do ICMS, ISS, IBS e CBS. Sujeita-se à anterioridade anual e à nonagesimal."
+    },
+    {
+     "heading": "Alcance e finalidade",
+     "body": "Atinge itens prejudiciais à saúde ou ao ambiente: veículos, embarcações e aeronaves, produtos fumígenos, bebidas alcoólicas e açucaradas, bens minerais, concursos de prognósticos e fantasy sport. A finalidade é desestimular o consumo (extrafiscal). Arrecadação partilhada com Estados e Municípios."
     }
    ],
    "example": {
@@ -458,7 +520,8 @@
    },
    "pitfalls": [
     "IS é extrafiscal: não confundir com a seletividade do IPI ou do ICMS.",
-    "Não gera crédito."
+    "Não gera crédito.",
+    "O Seletivo não é não cumulativo."
    ],
    "summary": [
     "Saúde e meio ambiente.",
@@ -494,6 +557,14 @@
     {
      "heading": "Cálculo",
      "body": "A opção é anual e irretratável para o ano. A alíquota efetiva usa a receita dos 12 meses anteriores (RBT12): (RBT12 × alíquota nominal − parcela a deduzir) / RBT12, aplicada à receita do mês. Administração pelo Comitê Gestor do Simples Nacional."
+    },
+    {
+     "heading": "Como calcular a alíquota efetiva",
+     "body": "Fórmula: (RBT12 x alíquota nominal - parcela a deduzir) / RBT12, em que RBT12 é a receita bruta dos 12 meses anteriores. A alíquota efetiva aplica-se à receita do mês.\nEx.: RBT12 300.000, nominal 9,5% e dedução 13.860 (dados do enunciado): (28.500 - 13.860)/300.000 = 4,88%."
+    },
+    {
+     "heading": "Limites e vedações",
+     "body": "Microempresa: receita anual até R$ 360.000. Empresa de pequeno porte: até R$ 4,8 milhões. O sublimite para ICMS e ISS é de R$ 3,6 milhões. Há vedações de atividade e de sócio (ex.: sócio pessoa jurídica). O recolhimento é em guia única (DAS) e abrange vários tributos, não todos: IOF, II, ITR e ganho de capital ficam fora."
     }
    ],
    "example": {
@@ -695,6 +766,84 @@
    "lessonId": "leg-l10",
    "front": "Guia única?",
    "back": "DAS."
+  },
+  {
+   "id": "leg-c31",
+   "lessonId": "leg-l1",
+   "front": "Lucros cessantes são tributáveis?",
+   "back": "Em regra, sim."
+  },
+  {
+   "id": "leg-c32",
+   "lessonId": "leg-l1",
+   "front": "Tributação do 13º salário?",
+   "back": "Exclusiva na fonte."
+  },
+  {
+   "id": "leg-c33",
+   "lessonId": "leg-l3",
+   "front": "Alíquotas de teste em 2026?",
+   "back": "CBS 0,9% e IBS 0,1%."
+  },
+  {
+   "id": "leg-c34",
+   "lessonId": "leg-l3",
+   "front": "Ano de extinção do ICMS e ISS?",
+   "back": "2033."
+  },
+  {
+   "id": "leg-c35",
+   "lessonId": "leg-l6",
+   "front": "Salário pago a pessoa física gera crédito?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c36",
+   "lessonId": "leg-l7",
+   "front": "Há crédito de IPI na compra de máquina para o imobilizado?",
+   "back": "Não (Súmula 495 do STJ)."
+  },
+  {
+   "id": "leg-c37",
+   "lessonId": "leg-l7",
+   "front": "Alíquota zero x isenção?",
+   "back": "Na zero há incidência com alíquota nula; na isenção, a lei dispensa."
+  },
+  {
+   "id": "leg-c38",
+   "lessonId": "leg-l8",
+   "front": "Grau de utilização do ITR?",
+   "back": "Área utilizada dividida pela aproveitável."
+  },
+  {
+   "id": "leg-c39",
+   "lessonId": "leg-l9",
+   "front": "O Imposto Seletivo gera crédito?",
+   "back": "Não; é monofásico."
+  },
+  {
+   "id": "leg-c40",
+   "lessonId": "leg-l9",
+   "front": "Incide sobre energia e telecomunicações?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c41",
+   "lessonId": "leg-l10",
+   "front": "Limite de receita da ME e da EPP?",
+   "back": "R$ 360 mil e R$ 4,8 milhões."
+  },
+  {
+   "id": "leg-c42",
+   "lessonId": "leg-l10",
+   "front": "Sublimite de ICMS/ISS?",
+   "back": "R$ 3,6 milhões."
+  },
+  {
+   "id": "leg-c43",
+   "lessonId": "leg-l2",
+   "front": "LC 224/2025 no presumido?",
+   "back": "Acréscimo de 10% na presunção sobre a receita que exceder R$ 5 milhões ao ano."
   }
  ],
  "questions": [

@@ -24,6 +24,18 @@
     {
      "heading": "Disfunções da burocracia",
      "body": "Quando o meio vira fim: apego excessivo a regras, resistência à mudança, formalismo e lentidão."
+    },
+    {
+     "heading": "O que cada escola tentou resolver",
+     "body": "Clássica: baixa produtividade; respondeu com método, especialização e padronização (homem econômico).\nRelações humanas: o trabalhador não reage só a dinheiro (homem social).\nBurocrática: favoritismo e imprevisibilidade; respondeu com regras e mérito.\nSistêmica e contingencial: ambiente mutável; a solução depende da situação."
+    },
+    {
+     "heading": "Taylor x Fayol",
+     "body": "Taylor parte da BASE (tarefa do operário): tempos e movimentos, seleção e treinamento, incentivo por produção.\nFayol parte do TOPO (estrutura): funções de prever, organizar, comandar, coordenar e controlar, e princípios como unidade de comando, divisão do trabalho e hierarquia.\nUnidade de comando (um só chefe) não é unidade de direção (um plano para atividades de mesmo objetivo)."
+    },
+    {
+     "heading": "Como identificar no enunciado",
+     "body": "Palavras-chave: 'cronometrar' (Taylor); 'um único superior' (Fayol); 'cargos, normas escritas, impessoalidade' (Weber); 'grupo informal, moral' (Mayo); 'entradas, saídas, sinergia' (sistêmica); 'depende do ambiente ou tecnologia' (contingência)."
     }
    ],
    "example": {
@@ -65,6 +77,18 @@
     {
      "heading": "Indicadores",
      "body": "Eficiência é fazer com bom uso de recursos. Eficácia é atingir a meta. Efetividade é gerar o impacto pretendido na sociedade. Uma meta boa é específica, mensurável, atingível, relevante e com prazo."
+    },
+    {
+     "heading": "Ferramentas de planejamento",
+     "body": "SWOT: Forças e Fraquezas (internas), Oportunidades e Ameaças (externas).\nBSC: perspectivas financeira, clientes, processos internos e aprendizado e crescimento, ligadas por relações de causa e efeito; no setor público o foco maior é a sociedade.\nOKR: objetivo qualitativo com resultados-chave mensuráveis.\nPDCA: planejar, executar, verificar e agir."
+    },
+    {
+     "heading": "Os Es, com um mesmo exemplo",
+     "body": "Campanha de regularização:\n- economicidade: comprou o material mais barato adequado;\n- eficiência: regularizou mais CPFs por real gasto;\n- eficácia: atingiu a meta de 10 mil regularizações;\n- efetividade: a inadimplência caiu na sociedade."
+    },
+    {
+     "heading": "Momento do controle",
+     "body": "Preventivo (antes), concorrente (durante) e posterior ou corretivo (depois)."
     }
    ],
    "example": {
@@ -73,7 +97,8 @@
    },
    "pitfalls": [
     "Trocar eficiência por eficácia.",
-    "Controle não é só punir: é realimentar o plano."
+    "Controle não é só punir: é realimentar o plano.",
+    "Oportunidade e ameaça são sempre externas, mesmo que afetem a equipe."
    ],
    "summary": [
     "PODC.",
@@ -101,6 +126,18 @@
     {
      "heading": "Governança x gestão",
      "body": "Governança avalia, direciona e monitora a gestão, por mecanismos de liderança, estratégia e controle. A gestão planeja, executa e controla as atividades. Accountability é o dever de prestar contas e responder pelos atos."
+    },
+    {
+     "heading": "Burocrático x gerencial: o contraste que cai",
+     "body": "Controle: burocrático controla PROCEDIMENTOS a priori; gerencial enfatiza RESULTADOS a posteriori.\nConfiança: desconfiança prévia x autonomia com responsabilização.\nFoco: a própria máquina x o cidadão.\nO gerencial não elimina concurso, legalidade nem controle."
+    },
+    {
+     "heading": "Nova Gestão Pública e Novo Serviço Público",
+     "body": "Nova Gestão Pública: importa práticas privadas (metas, contratos de gestão, cidadão-cliente).\nNovo Serviço Público: critica a visão de cliente; o cidadão é titular de direitos e participa da definição do interesse público.\nGovernança pública: coordenação e prestação de contas entre Estado e sociedade."
+    },
+    {
+     "heading": "Princípios de governança no Executivo federal",
+     "body": "O Decreto 9.203/2017 lista: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência."
     }
    ],
    "example": {
@@ -176,6 +213,42 @@
    "lessonId": "adm-l3",
    "front": "Accountability?",
    "back": "Prestar contas e responder."
+  },
+  {
+   "id": "adm-c10",
+   "lessonId": "adm-l1",
+   "front": "Unidade de comando x de direção?",
+   "back": "Um só chefe por pessoa x um plano por conjunto de atividades afins."
+  },
+  {
+   "id": "adm-c11",
+   "lessonId": "adm-l1",
+   "front": "Taylor parte de onde?",
+   "back": "Da tarefa do operário."
+  },
+  {
+   "id": "adm-c12",
+   "lessonId": "adm-l2",
+   "front": "Quadrantes internos da SWOT?",
+   "back": "Forças e fraquezas."
+  },
+  {
+   "id": "adm-c13",
+   "lessonId": "adm-l2",
+   "front": "Perspectivas do BSC?",
+   "back": "Financeira, clientes, processos internos, aprendizado e crescimento."
+  },
+  {
+   "id": "adm-c14",
+   "lessonId": "adm-l3",
+   "front": "Controle no modelo gerencial?",
+   "back": "Ênfase em resultados, a posteriori."
+  },
+  {
+   "id": "adm-c15",
+   "lessonId": "adm-l3",
+   "front": "Novo Serviço Público vê o cidadão como?",
+   "back": "Titular de direitos que participa, não mero cliente."
   }
  ],
  "questions": [
