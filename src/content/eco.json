@@ -12,6 +12,24 @@
    "title": "Ministério da Fazenda – Nova sistemática de meta para a inflação (2024)",
    "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2024/junho/nova-sistematica-de-meta-para-a-inflacao-1",
    "type": "oficial"
+  },
+  {
+   "id": "eco-bcb",
+   "title": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br",
+   "type": "referencia"
+  },
+  {
+   "id": "eco-lrf",
+   "title": "Lei Complementar nº 101/2000 (LRF)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+   "type": "norma"
+  },
+  {
+   "id": "eco-lc200",
+   "title": "Lei Complementar nº 200/2023 (regime fiscal sustentável)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -203,6 +221,300 @@
    ],
    "reviewedAt": "2026-12-29",
    "verification": "memoria"
+  },
+  {
+   "id": "eco-l5",
+   "topicCode": "1.4",
+   "covers": [
+    "1",
+    "1.1",
+    "1.4",
+    "1.5"
+   ],
+   "title": "Consumidor e produtor: escolha, utilidade, produção e custos",
+   "objectives": [
+    "Explicar a escolha ótima",
+    "Separar efeitos renda e substituição",
+    "Relacionar produção e custos"
+   ],
+   "sections": [
+    {
+     "heading": "Problema econômico",
+     "body": "Recursos escassos e desejos ilimitados obrigam a escolher; o custo de oportunidade é a melhor alternativa sacrificada. No fluxo circular, famílias vendem fatores e compram bens; firmas fazem o inverso. FLUXO se mede por período (renda, investimento); ESTOQUE, num instante (riqueza, capital, dívida)."
+    },
+    {
+     "heading": "Consumidor",
+     "body": "Restrição orçamentária: p1·x1 + p2·x2 = renda; inclinação -p1/p2. Curvas de indiferença ligam cestas de mesma satisfação; descendentes, não se cruzam. Ótimo interior: tangência, com TMS = p1/p2, ou seja, UMg1/p1 = UMg2/p2."
+    },
+    {
+     "heading": "Efeitos do preço",
+     "body": "Queda do preço: efeito SUBSTITUIÇÃO (o bem ficou relativamente barato, consome-se mais) e efeito RENDA (poder de compra subiu: mais se o bem é normal, menos se inferior). Bem de Giffen: inferior cujo efeito renda supera o substituição. Excedente do consumidor: disposição a pagar menos o preço."
+    },
+    {
+     "heading": "Produção",
+     "body": "Curto prazo: algum fator fixo. Rendimentos marginais DECRESCENTES: acrescentando um fator a outros fixos, o produto adicional cai. Rendimentos de ESCALA (longo prazo): todos os fatores variam juntos; crescentes, constantes ou decrescentes."
+    },
+    {
+     "heading": "Custos",
+     "body": "CT = fixo + variável. CMg = ΔCT/Δq. CMg cruza o custo médio e o variável médio em seus mínimos. Custo econômico inclui o de oportunidade. Excedente do produtor: preço menos o mínimo para ofertar (área acima da oferta)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "UMg de A = 30 e p = 10 (3 por real); UMg de B = 20 e p = 5 (4 por real). Redistribua gasto de A para B até igualar."
+   },
+   "pitfalls": [
+    "Rendimento marginal decrescente não é retorno de escala.",
+    "Custo fixo não altera o custo marginal.",
+    "Inclinação da restrição depende dos preços, não da renda."
+   ],
+   "summary": [
+    "Ótimo: UMg/p iguais.",
+    "Preço: substituição e renda.",
+    "CMg corta os médios no mínimo."
+   ],
+   "sourceIds": [
+    "eco-bcb"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l6",
+   "topicCode": "1.6",
+   "covers": [
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9",
+    "1.10"
+   ],
+   "title": "Estruturas de mercado, eficiência e falhas",
+   "objectives": [
+    "Comparar concorrência, monopólio, monopsônio e oligopólio",
+    "Usar vantagem comparativa",
+    "Identificar falhas de mercado"
+   ],
+   "sections": [
+    {
+     "heading": "Concorrência perfeita",
+     "body": "Muitos agentes, produto homogêneo, livre entrada, informação completa. Firma é tomadora de preço: produz onde P = CMg (no trecho crescente). Curto prazo: produz se P ≥ custo variável médio. Longo prazo: P = CMg = CMe mínimo e lucro econômico zero."
+    },
+    {
+     "heading": "Poder de mercado",
+     "body": "Monopólio: maximiza com RMg = CMg e cobra o preço na curva de demanda; P > CMg gera peso morto. Monopsônio: comprador único, paga menos e compra menos. Oligopólio: poucas firmas interdependentes (cartel, liderança de preço, teoria dos jogos: Cournot em quantidades, Bertrand em preços)."
+    },
+    {
+     "heading": "Eficiência e comércio",
+     "body": "Pareto: não se melhora alguém sem piorar outro. A fronteira de possibilidades de produção mostra o máximo; seu formato côncavo reflete custo de oportunidade crescente. VANTAGEM COMPARATIVA: especialize-se onde o custo de oportunidade é menor, mesmo sem vantagem absoluta."
+    },
+    {
+     "heading": "Falhas",
+     "body": "Externalidade: efeito sobre terceiros não precificado (negativa: produz-se demais; positiva: de menos). Bem público: não rival e não excludente, gera carona. Assimetria: SELEÇÃO ADVERSA antes do contrato (só os piores riscos aceitam); RISCO MORAL depois (comportamento muda)."
+    },
+    {
+     "heading": "Economia comportamental",
+     "body": "Sistema 1 rápido e intuitivo; Sistema 2 lento e deliberado. Heurísticas (ancoragem, disponibilidade, representatividade) geram vieses. Aversão à perda, viés do status quo, comportamento de manada, sobrecarga de opções. NUDGE: muda a arquitetura da escolha sem proibir nem mudar muito os incentivos (ex.: opção padrão, declaração pré-preenchida)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "País A faz 10 vinhos ou 20 tecidos; B, 4 vinhos ou 16 tecidos. Custo de 1 vinho: A = 2 tecidos; B = 4. A se especializa em vinho; B em tecido, embora A produza mais de ambos."
+   },
+   "pitfalls": [
+    "Monopolista não tem curva de oferta.",
+    "Vantagem comparativa é custo de oportunidade, não produtividade absoluta.",
+    "Nudge não é proibição nem imposto pesado."
+   ],
+   "summary": [
+    "Competitivo: P = CMg; monopólio: RMg = CMg.",
+    "Seleção adversa antes; risco moral depois.",
+    "Nudge preserva a liberdade de escolha."
+   ],
+   "sourceIds": [
+    "eco-bcb"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l7",
+   "topicCode": "2.2",
+   "covers": [
+    "2",
+    "2.2",
+    "2.3",
+    "2.4"
+   ],
+   "title": "Setor externo, câmbio, inflação e moeda",
+   "objectives": [
+    "Ler o balanço de pagamentos",
+    "Distinguir regimes cambiais",
+    "Explicar inflação e agregados monetários"
+   ],
+   "sections": [
+    {
+     "heading": "Balanço de pagamentos (BPM6)",
+     "body": "Transações correntes (balança comercial, serviços, renda primária — juros e lucros — e renda secundária — transferências), conta capital, conta financeira (investimento direto, carteira, derivativos, outros e reservas) e erros e omissões, que fecham a diferença estatística. Déficit em corrente é financiado por capitais ou reservas."
+    },
+    {
+     "heading": "Câmbio",
+     "body": "Taxa nominal: preço da moeda estrangeira em reais. Alta = desvalorização/depreciação do real: estimula exportar e encarece importar. Real: ajusta pelos preços (e·P*/P). Regimes: fixo, flutuante, flutuante sujo (intervenções) e bandas. O Brasil adota flutuação desde 1999."
+    },
+    {
+     "heading": "Inflação",
+     "body": "Alta generalizada e contínua. Causas: demanda, custos (oferta), inercial (indexação). IPCA (IBGE) é a referência da meta; INPC (famílias de menor renda); IGP-M (FGV, muito sensível a preços no atacado e câmbio). Deflação: queda; desinflação: alta menor."
+    },
+    {
+     "heading": "Moeda",
+     "body": "Funções: meio de troca, unidade de conta, reserva de valor. M1 = papel-moeda em poder do público + depósitos à vista. M2, M3 e M4 incorporam, progressivamente, depósitos a prazo e de poupança e títulos, conforme a metodologia do Banco Central."
+    },
+    {
+     "heading": "Criação e controle",
+     "body": "Bancos criam moeda ao emprestar; o multiplicador cai quando o compulsório sobe. Instrumentos: compulsório, redesconto, operações de mercado aberto e a meta da Selic. Demanda por moeda: transação, precaução e especulação (cai quando os juros sobem)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Câmbio vai de 5 para 5,50: real se depreciou. Importado de US$ 100 passa de R$ 500 a R$ 550.\nBC vende títulos: retira reais de circulação; política contracionista."
+   },
+   "pitfalls": [
+    "Remessa de lucros está em transações correntes (renda primária).",
+    "Desinflação não é deflação.",
+    "Compulsório maior reduz o multiplicador."
+   ],
+   "summary": [
+    "Corrente + capital + financeira + erros.",
+    "Depreciação favorece exportação.",
+    "Vender títulos contrai a moeda."
+   ],
+   "sourceIds": [
+    "eco-bcb"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l8",
+   "topicCode": "2.6",
+   "covers": [
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9"
+   ],
+   "title": "Política fiscal, IS-LM, ciclos e planos de estabilização",
+   "objectives": [
+    "Prever efeitos no IS-LM",
+    "Entender ciclos e estabilização",
+    "Situar os planos econômicos"
+   ],
+   "sections": [
+    {
+     "heading": "Política fiscal",
+     "body": "Expansionista: mais gasto ou menos tributo. Multiplicador simples dos gastos: 1/(1 - c), em que c é a propensão a consumir; o dos tributos é menor em módulo (-c/(1 - c))."
+    },
+    {
+     "heading": "IS-LM",
+     "body": "IS: equilíbrio no mercado de bens (juros sobem, investimento cai: inclinação negativa). LM: equilíbrio monetário (positiva). Fiscal expansionista desloca IS à direita: renda e juros sobem, com 'crowding out' do investimento. Monetária expansionista desloca LM à direita: renda sobe e juros caem. Armadilha da liquidez: LM horizontal, monetária ineficaz."
+    },
+    {
+     "heading": "Ciclos",
+     "body": "Expansão, pico, recessão, vale. Política anticíclica: expandir na baixa e conter na alta. Estabilizadores automáticos (imposto de renda progressivo, seguro-desemprego) agem sem nova decisão."
+    },
+    {
+     "heading": "Planos brasileiros",
+     "body": "Cruzado (1986): congelamento e gatilho salarial. Bresser (1987) e Verão (1989): novos congelamentos. Collor I (1990): bloqueio de ativos financeiros. Collor II (1991): novo congelamento e desindexação. Real (1994): ajuste fiscal, URV como unidade de conta de transição e nova moeda, com âncora cambial inicial."
+    },
+    {
+     "heading": "Ideia central",
+     "body": "Os planos com congelamento falharam porque não atacaram a indexação nem o desequilíbrio; o Real desfez a inércia pela URV."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "c = 0,8: multiplicador dos gastos = 5; dos tributos = -4. Aumentar G e T em 100 eleva a renda em 100 (orçamento equilibrado)."
+   },
+   "pitfalls": [
+    "Fiscal expansionista eleva juros no IS-LM usual.",
+    "URV não foi moeda de pagamento: era unidade de conta.",
+    "Estabilizador automático não depende de lei nova."
+   ],
+   "summary": [
+    "IS desloca com fiscal; LM com moeda.",
+    "Multiplicador 1/(1-c).",
+    "Real: URV para quebrar a inércia."
+   ],
+   "sourceIds": [
+    "eco-bcb"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "eco-l9",
+   "topicCode": "2.10",
+   "covers": [
+    "2.10",
+    "2.11",
+    "3",
+    "3.1",
+    "3.1.1",
+    "3.1.2",
+    "3.1.3",
+    "3.2",
+    "3.2.1",
+    "3.2.2",
+    "3.2.3"
+   ],
+   "title": "Resultados fiscais, regras fiscais e funções do Estado",
+   "objectives": [
+    "Calcular resultados primário e nominal",
+    "Conhecer o regime da LC 200/2023",
+    "Classificar funções e receitas"
+   ],
+   "sections": [
+    {
+     "heading": "Resultados",
+     "body": "PRIMÁRIO: receitas menos despesas sem os juros. NOMINAL: inclui os juros (NFSP nominal = necessidade de financiamento). OPERACIONAL: nominal sem a correção monetária (parte inflacionária). Dívida bruta e líquida se medem em relação ao PIB; estabilizá-la depende do primário, dos juros reais e do crescimento."
+    },
+    {
+     "heading": "Regras fiscais",
+     "body": "LRF (LC 101/2000): metas, limites de pessoal e de dívida, compensação para renúncia e despesa continuada. LC 200/2023: regime fiscal sustentável; a despesa cresce em ritmo ligado à receita (70% do crescimento real, ou 50% se a meta anterior não foi cumprida), limitada ao intervalo real de 0,6% a 2,5% ao ano, com metas de primário."
+    },
+    {
+     "heading": "Funções do Estado (Musgrave)",
+     "body": "ALOCATIVA: prover bens e corrigir falhas. DISTRIBUTIVA: reduzir desigualdades (IR progressivo, transferências). ESTABILIZADORA: emprego, preços e crescimento."
+    },
+    {
+     "heading": "Financiamento",
+     "body": "Ingresso é toda entrada de recursos; receita pública, a que se incorpora sem compromisso de devolução (cauções são ingressos sem receita). Originárias (patrimônio e atividade do Estado) x derivadas (tributos, multas). Correntes x de capital (empréstimos, alienações, amortizações recebidas)."
+    },
+    {
+     "heading": "Tributação",
+     "body": "Fiscal (arrecadar) e extrafiscal (induzir condutas: IE, II, IPI seletivo)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Receitas não financeiras 1.000; despesas sem juros 950; juros 120. Primário: +50. Nominal: -70."
+   },
+   "pitfalls": [
+    "Superávit primário pode coexistir com déficit nominal.",
+    "Empréstimo é receita de capital no orçamento, mas aumenta o endividamento.",
+    "Caução não é receita."
+   ],
+   "summary": [
+    "Primário exclui juros.",
+    "Alocativa, distributiva, estabilizadora.",
+    "LC 200: 70%, piso 0,6% e teto 2,5% reais."
+   ],
+   "sourceIds": [
+    "eco-lrf",
+    "eco-lc200"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -325,6 +637,186 @@
    "lessonId": "eco-l4",
    "front": "Canal do câmbio quando os juros sobem",
    "back": "Entrada de capital tende a apreciar a moeda e baratear importados."
+  },
+  {
+   "id": "eco-c21",
+   "lessonId": "eco-l5",
+   "front": "Custo de oportunidade",
+   "back": "Melhor alternativa sacrificada."
+  },
+  {
+   "id": "eco-c22",
+   "lessonId": "eco-l5",
+   "front": "Condição de ótimo do consumidor",
+   "back": "UMg1/p1 = UMg2/p2."
+  },
+  {
+   "id": "eco-c23",
+   "lessonId": "eco-l5",
+   "front": "Bem de Giffen",
+   "back": "Inferior com efeito renda dominante."
+  },
+  {
+   "id": "eco-c24",
+   "lessonId": "eco-l5",
+   "front": "Rendimentos de escala",
+   "back": "Todos os fatores variando."
+  },
+  {
+   "id": "eco-c25",
+   "lessonId": "eco-l5",
+   "front": "CMg e CMe mínimo",
+   "back": "Cruzam-se nesse ponto."
+  },
+  {
+   "id": "eco-c26",
+   "lessonId": "eco-l5",
+   "front": "Estoque x fluxo",
+   "back": "Instante x período."
+  },
+  {
+   "id": "eco-c27",
+   "lessonId": "eco-l6",
+   "front": "Regra do monopolista",
+   "back": "RMg = CMg, preço pela demanda."
+  },
+  {
+   "id": "eco-c28",
+   "lessonId": "eco-l6",
+   "front": "Lucro de longo prazo competitivo",
+   "back": "Econômico zero."
+  },
+  {
+   "id": "eco-c29",
+   "lessonId": "eco-l6",
+   "front": "Bem público",
+   "back": "Não rival e não excludente."
+  },
+  {
+   "id": "eco-c30",
+   "lessonId": "eco-l6",
+   "front": "Seleção adversa x risco moral",
+   "back": "Antes x depois do contrato."
+  },
+  {
+   "id": "eco-c31",
+   "lessonId": "eco-l6",
+   "front": "Sistema 2",
+   "back": "Lento e analítico."
+  },
+  {
+   "id": "eco-c32",
+   "lessonId": "eco-l6",
+   "front": "Exemplo de nudge",
+   "back": "Opção padrão pré-marcada."
+  },
+  {
+   "id": "eco-c33",
+   "lessonId": "eco-l7",
+   "front": "Onde entram juros e lucros remetidos",
+   "back": "Renda primária, em transações correntes."
+  },
+  {
+   "id": "eco-c34",
+   "lessonId": "eco-l7",
+   "front": "Índice da meta de inflação",
+   "back": "IPCA."
+  },
+  {
+   "id": "eco-c35",
+   "lessonId": "eco-l7",
+   "front": "M1",
+   "back": "Papel-moeda em poder do público + depósitos à vista."
+  },
+  {
+   "id": "eco-c36",
+   "lessonId": "eco-l7",
+   "front": "BC compra títulos",
+   "back": "Expande a moeda."
+  },
+  {
+   "id": "eco-c37",
+   "lessonId": "eco-l7",
+   "front": "Depreciação do real",
+   "back": "Mais reais por dólar."
+  },
+  {
+   "id": "eco-c38",
+   "lessonId": "eco-l7",
+   "front": "Desinflação",
+   "back": "Inflação positiva porém menor."
+  },
+  {
+   "id": "eco-c39",
+   "lessonId": "eco-l8",
+   "front": "Fiscal expansionista no IS-LM",
+   "back": "IS à direita: renda e juros sobem."
+  },
+  {
+   "id": "eco-c40",
+   "lessonId": "eco-l8",
+   "front": "Monetária expansionista",
+   "back": "LM à direita: juros caem."
+  },
+  {
+   "id": "eco-c41",
+   "lessonId": "eco-l8",
+   "front": "Multiplicador dos gastos",
+   "back": "1/(1-c)."
+  },
+  {
+   "id": "eco-c42",
+   "lessonId": "eco-l8",
+   "front": "Crowding out",
+   "back": "Gasto público reduz investimento privado via juros."
+  },
+  {
+   "id": "eco-c43",
+   "lessonId": "eco-l8",
+   "front": "Collor I",
+   "back": "Bloqueio de ativos financeiros."
+  },
+  {
+   "id": "eco-c44",
+   "lessonId": "eco-l8",
+   "front": "URV",
+   "back": "Unidade de conta de transição do Real."
+  },
+  {
+   "id": "eco-c45",
+   "lessonId": "eco-l9",
+   "front": "Resultado primário",
+   "back": "Sem juros."
+  },
+  {
+   "id": "eco-c46",
+   "lessonId": "eco-l9",
+   "front": "Resultado operacional",
+   "back": "Nominal sem a correção monetária."
+  },
+  {
+   "id": "eco-c47",
+   "lessonId": "eco-l9",
+   "front": "Faixa real de crescimento da despesa na LC 200",
+   "back": "0,6% a 2,5%."
+  },
+  {
+   "id": "eco-c48",
+   "lessonId": "eco-l9",
+   "front": "Receita originária",
+   "back": "Do patrimônio do próprio Estado."
+  },
+  {
+   "id": "eco-c49",
+   "lessonId": "eco-l9",
+   "front": "Função distributiva",
+   "back": "Reduzir desigualdades."
+  },
+  {
+   "id": "eco-c50",
+   "lessonId": "eco-l9",
+   "front": "Caução",
+   "back": "Ingresso que não é receita."
   }
  ],
  "questions": [
@@ -711,6 +1203,606 @@
     "Juros altos reduzem o crédito."
    ],
    "trap": "Achar que a política monetária resolve sem custo um choque de oferta."
+  },
+  {
+   "id": "eco-q17",
+   "lessonId": "eco-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É variável-estoque:",
+   "options": [
+    "o PIB do ano.",
+    "a dívida pública.",
+    "o investimento anual.",
+    "o salário mensal.",
+    "o déficit do exercício."
+   ],
+   "answer": 1,
+   "explanation": "Foto x filme.",
+   "optionNotes": [
+    "Fluxo.",
+    "Medida em uma data.",
+    "Fluxo.",
+    "Fluxo.",
+    "Fluxo."
+   ],
+   "trap": "Confundir dívida e déficit."
+  },
+  {
+   "id": "eco-q18",
+   "lessonId": "eco-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um aumento de renda, com preços constantes, desloca a restrição orçamentária:",
+   "options": [
+    "girando em torno de um eixo.",
+    "paralelamente para dentro.",
+    "mudando sua inclinação.",
+    "sem qualquer alteração.",
+    "paralelamente para fora."
+   ],
+   "answer": 4,
+   "explanation": "Preços definem inclinação.",
+   "optionNotes": [
+    "Isso é mudança de um preço.",
+    "Seria queda de renda.",
+    "Depende dos preços.",
+    "Há mais poder de compra.",
+    "Inclinação inalterada."
+   ],
+   "trap": "Girar a reta."
+  },
+  {
+   "id": "eco-q19",
+   "lessonId": "eco-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um só fator variável e produto marginal cadente ilustram:",
+   "options": [
+    "deseconomias de escala.",
+    "retornos constantes de escala.",
+    "rendimentos marginais decrescentes.",
+    "efeito renda negativo.",
+    "custo fixo crescente."
+   ],
+   "answer": 2,
+   "explanation": "Curto prazo.",
+   "optionNotes": [
+    "Todos variam.",
+    "Outro conceito.",
+    "Curto prazo.",
+    "Consumidor.",
+    "Fixo não cresce."
+   ],
+   "trap": "Confundir com escala."
+  },
+  {
+   "id": "eco-q20",
+   "lessonId": "eco-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Custo total: 100 + 5q. O custo marginal é:",
+   "options": [
+    "5",
+    "100",
+    "105",
+    "100/q + 5",
+    "5q"
+   ],
+   "answer": 0,
+   "explanation": "Variação.",
+   "optionNotes": [
+    "Derivada.",
+    "É o fixo.",
+    "CT de 1 unidade.",
+    "É o médio.",
+    "É o variável."
+   ],
+   "trap": "Dar o médio."
+  },
+  {
+   "id": "eco-q21",
+   "lessonId": "eco-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para um bem inferior que não é de Giffen, se o preço cai:",
+   "options": [
+    "a quantidade cai, pois a renda sempre domina.",
+    "os dois efeitos aumentam a quantidade.",
+    "não há efeito substituição algum.",
+    "a quantidade sobe, pois a substituição supera o efeito renda.",
+    "a demanda torna-se vertical."
+   ],
+   "answer": 3,
+   "explanation": "Sinais opostos.",
+   "optionNotes": [
+    "Seria Giffen.",
+    "Isso é bem normal.",
+    "Sempre há.",
+    "Lei da demanda preservada.",
+    "Não decorre."
+   ],
+   "trap": "Todo inferior ser Giffen."
+  },
+  {
+   "id": "eco-q22",
+   "lessonId": "eco-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No longo prazo em concorrência perfeita:",
+   "options": [
+    "o lucro econômico é sempre positivo.",
+    "o preço iguala o custo médio mínimo.",
+    "o preço supera o custo marginal.",
+    "há uma única firma produtora.",
+    "a firma determina o preço."
+   ],
+   "answer": 1,
+   "explanation": "Entrada e saída.",
+   "optionNotes": [
+    "Atrairia entrada.",
+    "Livre entrada zera o lucro.",
+    "Poder de mercado.",
+    "Monopólio.",
+    "É tomadora."
+   ],
+   "trap": "Achar lucro contábil zero."
+  },
+  {
+   "id": "eco-q23",
+   "lessonId": "eco-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Poluição não precificada leva o mercado a:",
+   "options": [
+    "produzir abaixo do nível socialmente ótimo.",
+    "atingir naturalmente o ótimo de Pareto.",
+    "eliminar o excedente do produtor.",
+    "tornar o bem um bem público.",
+    "produzir acima do nível socialmente ótimo."
+   ],
+   "answer": 4,
+   "explanation": "Externalidade negativa.",
+   "optionNotes": [
+    "Externalidade positiva.",
+    "Há falha.",
+    "Não.",
+    "Outro conceito.",
+    "Custo social > privado."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "eco-q24",
+   "lessonId": "eco-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um segurado que passa a descuidar do bem após contratar ilustra:",
+   "options": [
+    "seleção adversa.",
+    "bem público.",
+    "risco moral.",
+    "monopsônio.",
+    "aversão à perda."
+   ],
+   "answer": 2,
+   "explanation": "Depois.",
+   "optionNotes": [
+    "Antes do contrato.",
+    "Outro.",
+    "Pós-contrato.",
+    "Comprador único.",
+    "Viés."
+   ],
+   "trap": "Trocar os dois."
+  },
+  {
+   "id": "eco-q25",
+   "lessonId": "eco-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A produz 6 A ou 3 B; C produz 2 A ou 2 B. Segundo a vantagem comparativa, C deve se especializar em:",
+   "options": [
+    "B, onde seu custo de oportunidade é menor.",
+    "A, pois ali produz tanto quanto em B.",
+    "nenhum, pois não tem vantagem absoluta.",
+    "A e B em partes sempre iguais.",
+    "A, pois o custo é de 1 B e menor."
+   ],
+   "answer": 0,
+   "explanation": "Custo de oportunidade.",
+   "optionNotes": [
+    "1 A contra 2 A em A.",
+    "Ignora custo relativo.",
+    "Comércio ainda é vantajoso.",
+    "Sem especialização.",
+    "Em A custa 0,5 B."
+   ],
+   "trap": "Olhar só o absoluto."
+  },
+  {
+   "id": "eco-q26",
+   "lessonId": "eco-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Pré-preencher a declaração para facilitar o cumprimento é exemplo de:",
+   "options": [
+    "monopólio natural.",
+    "externalidade negativa.",
+    "sobretaxa punitiva.",
+    "nudge.",
+    "efeito substituição."
+   ],
+   "answer": 3,
+   "explanation": "Facilita sem obrigar.",
+   "optionNotes": [
+    "Outro.",
+    "Outro.",
+    "Não há sanção.",
+    "Arquitetura da escolha.",
+    "Preço relativo."
+   ],
+   "trap": "Achar que é coerção."
+  },
+  {
+   "id": "eco-q27",
+   "lessonId": "eco-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Integram as transações correntes:",
+   "options": [
+    "investimento direto recebido.",
+    "lucros e juros remetidos ao exterior.",
+    "empréstimo externo tomado.",
+    "variação das reservas.",
+    "compra de ações por estrangeiros."
+   ],
+   "answer": 1,
+   "explanation": "Rendas são correntes.",
+   "optionNotes": [
+    "Conta financeira.",
+    "Renda primária.",
+    "Conta financeira.",
+    "Conta financeira.",
+    "Carteira."
+   ],
+   "trap": "Misturar fluxo de capital."
+  },
+  {
+   "id": "eco-q28",
+   "lessonId": "eco-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O BC quer reduzir a liquidez. Deve:",
+   "options": [
+    "comprar títulos públicos.",
+    "reduzir o compulsório.",
+    "baratear o redesconto.",
+    "reduzir a meta da Selic.",
+    "vender títulos públicos."
+   ],
+   "answer": 4,
+   "explanation": "Mercado aberto.",
+   "optionNotes": [
+    "Expande.",
+    "Expande.",
+    "Expande.",
+    "Estimula crédito.",
+    "Recolhe reais."
+   ],
+   "trap": "Inverter compra e venda."
+  },
+  {
+   "id": "eco-q29",
+   "lessonId": "eco-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Inflação que se perpetua por indexação é chamada:",
+   "options": [
+    "de demanda.",
+    "de custos.",
+    "inercial.",
+    "importada.",
+    "reprimida."
+   ],
+   "answer": 2,
+   "explanation": "Repassa o passado.",
+   "optionNotes": [
+    "Excesso de gasto.",
+    "Choque de oferta.",
+    "Memória inflacionária.",
+    "Câmbio/preços externos.",
+    "Controle de preços."
+   ],
+   "trap": "Confundir com custos."
+  },
+  {
+   "id": "eco-q30",
+   "lessonId": "eco-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Se a inflação passa de 8% para 4% ao ano, houve:",
+   "options": [
+    "desinflação.",
+    "deflação.",
+    "estagflação.",
+    "apreciação real.",
+    "hiperinflação."
+   ],
+   "answer": 0,
+   "explanation": "Ritmo menor.",
+   "optionNotes": [
+    "Preços ainda sobem.",
+    "Seria negativa.",
+    "Estagnação com inflação.",
+    "Câmbio.",
+    "Oposto."
+   ],
+   "trap": "Chamar de deflação."
+  },
+  {
+   "id": "eco-q31",
+   "lessonId": "eco-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Depreciação real do câmbio tende a:",
+   "options": [
+    "estimular importações e reduzir exportações.",
+    "eliminar o déficit fiscal.",
+    "reduzir o preço dos importados.",
+    "estimular exportações e desestimular importações.",
+    "não alterar os fluxos de comércio."
+   ],
+   "answer": 3,
+   "explanation": "Competitividade.",
+   "optionNotes": [
+    "É apreciação.",
+    "Sem relação direta.",
+    "Encarece.",
+    "Preços relativos.",
+    "Altera."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "eco-q32",
+   "lessonId": "eco-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No IS-LM usual, aumentar gastos públicos:",
+   "options": [
+    "eleva a renda e reduz os juros.",
+    "eleva a renda e os juros.",
+    "reduz a renda e os juros.",
+    "não altera nenhuma variável.",
+    "desloca apenas a curva LM."
+   ],
+   "answer": 1,
+   "explanation": "Sobe pela LM.",
+   "optionNotes": [
+    "Seria monetária.",
+    "IS à direita.",
+    "Contracionista.",
+    "Altera.",
+    "Desloca a IS."
+   ],
+   "trap": "Trocar curvas."
+  },
+  {
+   "id": "eco-q33",
+   "lessonId": "eco-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com propensão marginal a consumir de 0,75, o multiplicador simples dos gastos é:",
+   "options": [
+    "0,75",
+    "3",
+    "1,33",
+    "0,25",
+    "4"
+   ],
+   "answer": 4,
+   "explanation": "1/(1-c).",
+   "optionNotes": [
+    "É a propensão.",
+    "É o dos tributos em módulo.",
+    "1/0,75.",
+    "É a poupança.",
+    "1/0,25."
+   ],
+   "trap": "Dividir por c."
+  },
+  {
+   "id": "eco-q34",
+   "lessonId": "eco-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Ficou conhecido pelo bloqueio de ativos financeiros o plano:",
+   "options": [
+    "Cruzado.",
+    "Bresser.",
+    "Collor I.",
+    "Verão.",
+    "Real."
+   ],
+   "answer": 2,
+   "explanation": "Confisco.",
+   "optionNotes": [
+    "Congelamento de 1986.",
+    "1987.",
+    "1990.",
+    "1989.",
+    "URV."
+   ],
+   "trap": "Confundir com o Cruzado."
+  },
+  {
+   "id": "eco-q35",
+   "lessonId": "eco-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na armadilha da liquidez:",
+   "options": [
+    "a política monetária perde eficácia sobre a renda.",
+    "a política fiscal perde toda a eficácia.",
+    "os juros sobem sem limite.",
+    "a IS torna-se horizontal.",
+    "a demanda por moeda é nula."
+   ],
+   "answer": 0,
+   "explanation": "Juros no piso.",
+   "optionNotes": [
+    "LM horizontal.",
+    "É eficaz.",
+    "Estão no piso.",
+    "É a LM.",
+    "É muito elástica."
+   ],
+   "trap": "Inverter as políticas."
+  },
+  {
+   "id": "eco-q36",
+   "lessonId": "eco-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É estabilizador automático:",
+   "options": [
+    "uma nova obra aprovada na recessão.",
+    "um congelamento de preços decretado.",
+    "a venda de reservas pelo BC.",
+    "o imposto de renda progressivo.",
+    "uma emenda que corta despesas."
+   ],
+   "answer": 3,
+   "explanation": "Sem decisão nova.",
+   "optionNotes": [
+    "Discricionária.",
+    "Controle.",
+    "Cambial.",
+    "Arrecada mais na alta.",
+    "Discricionária."
+   ],
+   "trap": "Confundir com discricionária."
+  },
+  {
+   "id": "eco-q37",
+   "lessonId": "eco-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Receitas primárias 500, despesas primárias 520, juros 30. O déficit nominal é:",
+   "options": [
+    "20",
+    "50",
+    "30",
+    "10",
+    "550"
+   ],
+   "answer": 1,
+   "explanation": "Primário + juros.",
+   "optionNotes": [
+    "É o primário.",
+    "20 + 30.",
+    "São os juros.",
+    "Subtraiu.",
+    "Somou despesas."
+   ],
+   "trap": "Esquecer juros."
+  },
+  {
+   "id": "eco-q38",
+   "lessonId": "eco-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A transferência de renda a famílias pobres exerce principalmente a função:",
+   "options": [
+    "alocativa.",
+    "estabilizadora.",
+    "regulatória de preços.",
+    "fiscalizadora.",
+    "distributiva."
+   ],
+   "answer": 4,
+   "explanation": "Renda.",
+   "optionNotes": [
+    "Provisão de bens.",
+    "Ciclo.",
+    "Não é o caso.",
+    "Não integra a tríade.",
+    "Equidade."
+   ],
+   "trap": "Confundir com estabilizadora."
+  },
+  {
+   "id": "eco-q39",
+   "lessonId": "eco-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É receita derivada:",
+   "options": [
+    "o aluguel de imóvel público.",
+    "o dividendo de estatal.",
+    "o imposto de renda.",
+    "o preço de um serviço industrial.",
+    "a caução em contrato."
+   ],
+   "answer": 2,
+   "explanation": "Coação.",
+   "optionNotes": [
+    "Originária.",
+    "Originária.",
+    "Poder de império.",
+    "Originária.",
+    "Nem é receita."
+   ],
+   "trap": "Trocar as duas."
+  },
+  {
+   "id": "eco-q40",
+   "lessonId": "eco-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pela LC 200/2023, o crescimento real da despesa limitada fica entre:",
+   "options": [
+    "0,6% e 2,5% ao ano.",
+    "0% e a inflação do ano.",
+    "1% e 5% ao ano.",
+    "70% e 100% da receita.",
+    "2,5% e 7% ao ano."
+   ],
+   "answer": 0,
+   "explanation": "Banda.",
+   "optionNotes": [
+    "Piso e teto.",
+    "Regra do teto antigo.",
+    "Não.",
+    "70% é da variação.",
+    "Não."
+   ],
+   "trap": "Confundir 70% com o teto."
+  },
+  {
+   "id": "eco-q41",
+   "lessonId": "eco-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O resultado operacional difere do nominal por excluir:",
+   "options": [
+    "todos os juros pagos.",
+    "as receitas tributárias.",
+    "as despesas de capital.",
+    "a parcela de correção monetária.",
+    "as transferências a estados."
+   ],
+   "answer": 3,
+   "explanation": "Componente inflacionário.",
+   "optionNotes": [
+    "É o primário.",
+    "Não.",
+    "Não.",
+    "Inflação sobre a dívida.",
+    "Não."
+   ],
+   "trap": "Confundir com primário."
   }
  ]
 }
