@@ -12,6 +12,18 @@
    "title": "Edital RFB nº 1/2026 — Anexo I (conteúdo programático)",
    "url": "",
    "type": "edital"
+  },
+  {
+   "id": "port-volp",
+   "title": "Academia Brasileira de Letras — Vocabulário Ortográfico (VOLP)",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
+   "type": "referencia"
+  },
+  {
+   "id": "port-man",
+   "title": "Manual de Redação da Presidência da República",
+   "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -203,6 +215,362 @@
    ],
    "reviewedAt": "2026-12-29",
    "verification": "memoria"
+  },
+  {
+   "id": "port-l5",
+   "topicCode": "2",
+   "covers": [
+    "2",
+    "2.1",
+    "2.2",
+    "2.3"
+   ],
+   "title": "Tipos textuais: narrar, descrever e argumentar",
+   "objectives": [
+    "Identificar o tipo predominante",
+    "Separar tese, argumento e exemplo",
+    "Reconhecer estratégias argumentativas"
+   ],
+   "sections": [
+    {
+     "heading": "Três tipos do edital",
+     "body": "NARRAÇÃO: fatos em sequência no tempo, com personagens e mudança de estado (verbos de ação no passado).\nDESCRIÇÃO: retrato simultâneo de um ser, lugar ou cena (adjetivos, verbos de ligação, presente ou imperfeito).\nARGUMENTAÇÃO: defende uma tese com razões (conectivos lógicos, presente)."
+    },
+    {
+     "heading": "Tipo não é gênero",
+     "body": "Gênero é a forma social (crônica, editorial, relatório). Um mesmo gênero mistura tipos: o enunciado pede o PREDOMINANTE, definido pela finalidade do texto."
+    },
+    {
+     "heading": "Anatomia da argumentação",
+     "body": "Tese: a posição defendida. Argumento: a razão que a sustenta. Teste: coloque 'porque' entre a tese e o argumento; deve fazer sentido. Contra-argumento e refutação: o autor apresenta a objeção e a responde ('é certo que..., mas...')."
+    },
+    {
+     "heading": "Estratégias",
+     "body": "Autoridade (cita especialista ou norma), exemplo, dado estatístico, comparação ou analogia, causa e consequência. A banca pergunta QUAL foi usada e a função de um trecho no raciocínio."
+    },
+    {
+     "heading": "Método de leitura",
+     "body": "Leia o comando primeiro. Ache a tese (costuma estar no início ou no fim). Só marque o que o texto autoriza: desconfie de 'sempre', 'nunca', 'somente' e de opiniões que o autor não emitiu."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "'A fiscalização eletrônica é necessária (tese), pois o volume de operações impede a conferência manual (argumento: causa).' Trocando: 'O volume impede a conferência manual, logo a fiscalização eletrônica é necessária': mesma relação."
+   },
+   "pitfalls": [
+    "Narrativa dentro de texto opinativo não o transforma em narração.",
+    "Informação verdadeira no mundo, mas ausente do texto, não responde à questão.",
+    "Tese não é o tema: o tema é o assunto; a tese é a posição sobre ele."
+   ],
+   "summary": [
+    "Narrar: tempo e mudança. Descrever: retrato. Argumentar: tese e razões.",
+    "Perguntar a função de cada parágrafo."
+   ],
+   "sourceIds": [
+    "port-man"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l6",
+   "topicCode": "3",
+   "covers": [
+    "3",
+    "3.1",
+    "3.1.1",
+    "3.1.3",
+    "4",
+    "4.1",
+    "4.2",
+    "4.3"
+   ],
+   "title": "Coesão, coerência e sentido das palavras",
+   "objectives": [
+    "Rastrear referentes",
+    "Usar conectivos com o sentido correto",
+    "Distinguir denotação, conotação e polissemia"
+   ],
+   "sections": [
+    {
+     "heading": "Coesão x coerência",
+     "body": "Coesão: ligações visíveis (pronomes, conectivos, repetições). Coerência: o conjunto faz sentido, sem contradição. Um texto pode ter conectivos e ser incoerente."
+    },
+    {
+     "heading": "Referenciação",
+     "body": "Anáfora retoma o que veio antes; catáfora antecipa ('só quero isto: transparência'). Pronomes: 'este' aponta o que se vai dizer ou o mais próximo; 'esse', o já dito; 'aquele', o mais distante. Em 'Ana e Bia chegaram; esta atrasada', 'esta' é Bia. Substituição por sinônimo, hiperônimo (veículo por carro) ou elipse evita repetição."
+    },
+    {
+     "heading": "Conectivos e progressão",
+     "body": "Adição: além disso. Oposição: mas, porém, contudo. Concessão: embora, ainda que. Causa: porque, visto que. Consequência: de modo que. Conclusão: logo, portanto. Condição: se, caso. Finalidade: para que. Conformidade: conforme, segundo."
+    },
+    {
+     "heading": "Semântica",
+     "body": "Sinônimos raramente são intercambiáveis em todo contexto. Antônimos opõem sentidos. POLISSEMIA: uma palavra, sentidos relacionados (banco de dados, banco de praça já é visto por muitos como homonímia: origem diferente ou sentidos sem relação percebida)."
+    },
+    {
+     "heading": "Literal e figurado",
+     "body": "Denotação: sentido de dicionário. Conotação: figurado. Metáfora compara sem 'como'; metonímia troca por proximidade ('a Receita decidiu'); ironia diz o contrário do que se pensa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "'O leão voltou a morder os salários.' Leão: metonímia/metáfora para a tributação do IR; morder: sentido figurado.\n'Embora chova, sairemos' equivale a 'Vai chover, mas sairemos'."
+   },
+   "pitfalls": [
+    "'Mas' e 'embora' exprimem oposição, porém pedem modos verbais diferentes.",
+    "'Porquanto' é causa; 'portanto' é conclusão.",
+    "Retomada ambígua é defeito: verifique os dois candidatos."
+   ],
+   "summary": [
+    "Coesão liga; coerência dá sentido.",
+    "Anáfora atrás, catáfora à frente.",
+    "Conectivo define a relação lógica."
+   ],
+   "sourceIds": [
+    "port-man"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l7",
+   "topicCode": "5",
+   "covers": [
+    "5",
+    "5.1",
+    "5.2",
+    "5.3"
+   ],
+   "title": "Classes de palavras, formação e verbos",
+   "objectives": [
+    "Reconhecer a classe pelo uso",
+    "Conjugar os casos que mais caem",
+    "Entender o valor dos tempos e modos"
+   ],
+   "sections": [
+    {
+     "heading": "As dez classes",
+     "body": "Variáveis: substantivo, adjetivo, artigo, pronome, numeral, verbo. Invariáveis: advérbio, preposição, conjunção, interjeição. A classe depende da função: em 'fala baixo', 'baixo' é advérbio; em 'muro baixo', adjetivo. 'O porém' é substantivo."
+    },
+    {
+     "heading": "Formação",
+     "body": "Derivação prefixal (refazer), sufixal (fiscalização), parassintética (entardecer: prefixo e sufixo simultâneos), regressiva (o combate, de combater), imprópria (mudança de classe). Composição por justaposição (guarda-chuva) ou aglutinação (planalto). Sigla e abreviação."
+    },
+    {
+     "heading": "Modos e tempos",
+     "body": "Indicativo: certeza. Subjuntivo: hipótese. Imperativo: ordem. Presente: agora ou verdade geral. Pretérito perfeito: concluído; imperfeito: habitual ou em curso no passado; mais-que-perfeito: passado anterior a outro passado. Futuro do presente: certeza futura; futuro do pretérito: hipótese ou informação não confirmada."
+    },
+    {
+     "heading": "Conjugações que caem",
+     "body": "Futuro do subjuntivo vem do perfeito: se eu FIZER, VIR (de ver), VIER (de vir), PUSER, MANTIVER. Derivados seguem o primitivo: interveio, reouve, deteve.\nHaver no sentido de existir é impessoal: houve erros; deve haver erros. Fazer indicando tempo: faz dez anos."
+    },
+    {
+     "heading": "Voz passiva",
+     "body": "Analítica: ser + particípio (o imposto foi pago). Sintética: verbo + se com sujeito (pagam-se impostos: o verbo concorda). Com verbo transitivo indireto, o 'se' indetermina: precisa-se de auditores."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "'Quando você VIR o processo, avise' (ver). 'Quando você VIER à repartição, traga o documento' (vir).\n'Vendem-se casas' (casas é sujeito) x 'Trata-se de casos raros' (singular)."
+   },
+   "pitfalls": [
+    "'Intermedia' está errado: intermedeia.",
+    "'Houveram problemas' está errado.",
+    "'Se eu ver' está errado: 'se eu vir'."
+   ],
+   "summary": [
+    "Classe pela função.",
+    "Futuro do subjuntivo a partir do perfeito.",
+    "Passiva sintética concorda."
+   ],
+   "sourceIds": [
+    "port-volp",
+    "port-man"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l8",
+   "topicCode": "6",
+   "covers": [
+    "6",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.5",
+    "6.6"
+   ],
+   "title": "Sintaxe: termos, orações, regência e colocação pronominal",
+   "objectives": [
+    "Achar sujeito e complementos",
+    "Classificar relações entre orações",
+    "Aplicar regência e colocação"
+   ],
+   "sections": [
+    {
+     "heading": "Frase, oração, período",
+     "body": "Frase: enunciado com sentido. Oração: tem verbo. Período: simples (uma oração) ou composto."
+    },
+    {
+     "heading": "Termos",
+     "body": "Ache o verbo, pergunte quem (sujeito). Objeto direto sem preposição obrigatória; indireto com preposição. Predicativo atribui qualidade via verbo. Adjunto adnominal pertence ao nome; complemento nominal completa nome de sentido incompleto ('necessidade de controle'). Aposto explica; vocativo chama. Sujeito não se separa do verbo por vírgula."
+    },
+    {
+     "heading": "Coordenação e subordinação",
+     "body": "Coordenadas são sintaticamente independentes (aditivas, adversativas, alternativas, conclusivas, explicativas). Subordinadas exercem função na principal: substantivas ('espero QUE venha'), adjetivas (restritiva sem vírgula: os servidores que faltaram; explicativa com vírgula: os servidores, que faltaram, ...), adverbiais (causa, condição, concessão etc.)."
+    },
+    {
+     "heading": "Regência que cai",
+     "body": "assistir A (ver); visar A (objetivar); aspirar A (desejar); obedecer A; preferir X A Y (sem 'do que'); implicar (acarretar) sem 'em'; esquecer algo / esquecer-se DE algo; chegar A; informar algo a alguém ou alguém de algo."
+    },
+    {
+     "heading": "Colocação",
+     "body": "Próclise (antes) com palavra atrativa: não, nunca, que, quando, se, pronomes relativos e indefinidos, advérbios sem vírgula. Ênclise no início de frase ('Informa-se'). Mesóclise com futuros sem atrativo ('dir-se-ia'). Nunca ênclise após futuro ou particípio."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "'Os contribuintes que omitem receita são autuados' (só os que omitem). 'Os contribuintes, que omitem receita, são autuados' (todos omitem).\n'A decisão implica custos' (não 'em custos')."
+   },
+   "pitfalls": [
+    "Vírgula muda restritiva em explicativa e altera o sentido.",
+    "'Me informe' no início é informal; norma: 'Informe-me'.",
+    "Crase depende de a regência pedir 'a' e o termo aceitar artigo."
+   ],
+   "summary": [
+    "Verbo primeiro, depois os termos.",
+    "Restritiva sem vírgula.",
+    "Palavra negativa atrai o pronome."
+   ],
+   "sourceIds": [
+    "port-man",
+    "port-volp"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l9",
+   "topicCode": "7",
+   "covers": [
+    "7",
+    "7.1",
+    "7.2",
+    "9",
+    "9.1",
+    "9.2"
+   ],
+   "title": "Ortografia, acentuação e pontuação",
+   "objectives": [
+    "Aplicar as regras de acento",
+    "Resolver porquês e pares confundidos",
+    "Pontuar pelo critério sintático"
+   ],
+   "sections": [
+    {
+     "heading": "Acentuação",
+     "body": "Proparoxítonas: todas. Paroxítonas: as terminadas em l, n, r, x, ps, ã, ão, i(s), u(s), um, ditongo. Oxítonas: a, e, o, em, ens. Hiato: i e u tônicos, sós ou com s (saída, país; mas rainha, juiz)."
+    },
+    {
+     "heading": "Acordo ortográfico",
+     "body": "Sem acento: ideia, assembleia, heroico (ditongos abertos em paroxítonas); voo, leem; para (verbo). Mantêm: pôde/pode, pôr/por, têm/tem, vêm/vem. Trema abolido."
+    },
+    {
+     "heading": "Pares que caem",
+     "body": "Por que (pergunta ou 'pelo qual'), por quê (fim de frase), porque (causa), porquê (substantivo). Mal x bem; mau x bom. A fim de (finalidade) x afim (semelhante). Há (passado) x a (futuro). Ratificar (confirmar) x retificar (corrigir)."
+    },
+    {
+     "heading": "Vírgula",
+     "body": "Usa: enumeração, aposto, vocativo, adjunto adverbial longo antecipado, orações adverbiais antepostas, explicativas, antes de mas/porém. Proibida entre sujeito e verbo e entre verbo e complemento. Intercaladas pedem DUAS."
+    },
+    {
+     "heading": "Outros sinais e efeitos",
+     "body": "Ponto e vírgula separa itens complexos. Dois-pontos anunciam explicação ou citação. Travessão e parênteses intercalam, com efeito de destaque ou de informação secundária. Aspas marcam citação, ironia ou estrangeirismo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "'O relatório, apresentado ontem, foi aprovado' (duas vírgulas). Errado: 'O relatório apresentado ontem, foi aprovado'.\n'Não sei por que saiu; saiu porque quis.'"
+   },
+   "pitfalls": [
+    "'Juiz' não tem acento; 'juízes' tem.",
+    "Uma só vírgula em termo intercalado é erro.",
+    "'Há dez anos atrás' é redundante."
+   ],
+   "summary": [
+    "Proparoxítonas sempre.",
+    "Nunca separar sujeito do verbo.",
+    "Sentido muda com a vírgula."
+   ],
+   "sourceIds": [
+    "port-volp",
+    "port-man"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "port-l10",
+   "topicCode": "10",
+   "covers": [
+    "10",
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "11",
+    "11.1",
+    "11.2"
+   ],
+   "title": "Reescrita, paralelismo e variação linguística",
+   "objectives": [
+    "Verificar se a reescrita preserva sentido e correção",
+    "Manter paralelismo",
+    "Adequar o registro"
+   ],
+   "sections": [
+    {
+     "heading": "Dois testes",
+     "body": "Toda alternativa de reescrita tem de passar em (1) correção gramatical e (2) mesmo sentido. Leia o comando: às vezes pede só um deles."
+    },
+    {
+     "heading": "O que altera o sentido",
+     "body": "Trocar certeza por possibilidade (é por pode ser); 'todos' por 'muitos'; mudar o alcance de 'só' e 'apenas' ('só ele revisou o texto' x 'ele revisou só o texto'); trocar causa por consequência; deslocar adjetivo ('um grande homem' x 'um homem grande'); tirar vírgulas de oração adjetiva."
+    },
+    {
+     "heading": "Deslocamentos",
+     "body": "Inverter a ordem pode exigir vírgula ('Por falta de dados, o exame parou') ou criar ambiguidade. Passiva para ativa preserva o sentido se mantiver agente, paciente e tempo."
+    },
+    {
+     "heading": "Paralelismo",
+     "body": "Itens coordenados com a mesma forma: 'Cabe ao auditor fiscalizar, orientar e autuar' (três infinitivos), e não 'fiscalizar, orientação e que autue'. Pares: não só... mas também; tanto... como."
+    },
+    {
+     "heading": "Variação e adequação",
+     "body": "Há variação regional, social, histórica e de situação. Nenhuma variedade é inferior, mas a redação oficial exige norma-padrão, clareza, precisão, concisão, impessoalidade e formalidade."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Original: 'O atraso pode gerar multa.' Reescrita: 'O atraso gera multa.' Incorreta quanto ao sentido: eliminou a possibilidade."
+   },
+   "pitfalls": [
+    "Frase correta pode mudar o sentido.",
+    "'Onde' só para lugar; para os demais, 'em que'.",
+    "'A gente vamos' é inadequado na escrita formal."
+   ],
+   "summary": [
+    "Correção e sentido são testes separados.",
+    "Coordenados com a mesma estrutura.",
+    "Registro segue a situação."
+   ],
+   "sourceIds": [
+    "port-man"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -325,6 +693,222 @@
    "lessonId": "port-l4",
    "front": "'Refiro-me a medidas' leva crase?",
    "back": "Não: 'a' é só preposição, pois está no singular antes de plural."
+  },
+  {
+   "id": "port-c21",
+   "lessonId": "port-l5",
+   "front": "Marca central da narração",
+   "back": "Progressão temporal com mudança de estado."
+  },
+  {
+   "id": "port-c22",
+   "lessonId": "port-l5",
+   "front": "Teste da tese e argumento",
+   "back": "Tese, porque argumento."
+  },
+  {
+   "id": "port-c23",
+   "lessonId": "port-l5",
+   "front": "Tema x tese",
+   "back": "Assunto x posição sobre o assunto."
+  },
+  {
+   "id": "port-c24",
+   "lessonId": "port-l5",
+   "front": "Argumento de autoridade",
+   "back": "Apoia-se em especialista, instituição ou norma."
+  },
+  {
+   "id": "port-c25",
+   "lessonId": "port-l5",
+   "front": "Gênero x tipo",
+   "back": "Forma social x modo de organização."
+  },
+  {
+   "id": "port-c26",
+   "lessonId": "port-l5",
+   "front": "Refutação",
+   "back": "Resposta a uma objeção antecipada."
+  },
+  {
+   "id": "port-c27",
+   "lessonId": "port-l6",
+   "front": "Anáfora x catáfora",
+   "back": "Retoma x antecipa."
+  },
+  {
+   "id": "port-c28",
+   "lessonId": "port-l6",
+   "front": "Embora indica",
+   "back": "Concessão (com subjuntivo)."
+  },
+  {
+   "id": "port-c29",
+   "lessonId": "port-l6",
+   "front": "Porquanto",
+   "back": "Porque (causa/explicação)."
+  },
+  {
+   "id": "port-c30",
+   "lessonId": "port-l6",
+   "front": "Hiperônimo",
+   "back": "Termo mais amplo: veículo para carro."
+  },
+  {
+   "id": "port-c31",
+   "lessonId": "port-l6",
+   "front": "Metonímia",
+   "back": "Troca por relação de proximidade."
+  },
+  {
+   "id": "port-c32",
+   "lessonId": "port-l6",
+   "front": "Este x esse",
+   "back": "A dizer ou mais próximo x já dito."
+  },
+  {
+   "id": "port-c33",
+   "lessonId": "port-l7",
+   "front": "Futuro do subjuntivo de ver",
+   "back": "Se eu vir."
+  },
+  {
+   "id": "port-c34",
+   "lessonId": "port-l7",
+   "front": "Futuro do subjuntivo de vir",
+   "back": "Se eu vier."
+  },
+  {
+   "id": "port-c35",
+   "lessonId": "port-l7",
+   "front": "Haver = existir",
+   "back": "Impessoal, 3ª do singular."
+  },
+  {
+   "id": "port-c36",
+   "lessonId": "port-l7",
+   "front": "Parassíntese",
+   "back": "Prefixo e sufixo ao mesmo tempo."
+  },
+  {
+   "id": "port-c37",
+   "lessonId": "port-l7",
+   "front": "Futuro do pretérito em notícia",
+   "back": "Informação não confirmada."
+  },
+  {
+   "id": "port-c38",
+   "lessonId": "port-l7",
+   "front": "Precisa-se de fiscais",
+   "back": "Sujeito indeterminado; verbo no singular."
+  },
+  {
+   "id": "port-c39",
+   "lessonId": "port-l8",
+   "front": "Restritiva x explicativa",
+   "back": "Sem vírgula delimita; com vírgula generaliza."
+  },
+  {
+   "id": "port-c40",
+   "lessonId": "port-l8",
+   "front": "Preferir",
+   "back": "Preferir X a Y."
+  },
+  {
+   "id": "port-c41",
+   "lessonId": "port-l8",
+   "front": "Implicar (acarretar)",
+   "back": "Sem preposição."
+  },
+  {
+   "id": "port-c42",
+   "lessonId": "port-l8",
+   "front": "Visar no sentido de objetivar",
+   "back": "Visar a."
+  },
+  {
+   "id": "port-c43",
+   "lessonId": "port-l8",
+   "front": "Atrativo de próclise",
+   "back": "Negação, relativos, conjunções subordinativas."
+  },
+  {
+   "id": "port-c44",
+   "lessonId": "port-l8",
+   "front": "Complemento nominal",
+   "back": "Completa nome: necessidade de controle."
+  },
+  {
+   "id": "port-c45",
+   "lessonId": "port-l9",
+   "front": "Ideia tem acento?",
+   "back": "Não."
+  },
+  {
+   "id": "port-c46",
+   "lessonId": "port-l9",
+   "front": "Pôde x pode",
+   "back": "Passado x presente."
+  },
+  {
+   "id": "port-c47",
+   "lessonId": "port-l9",
+   "front": "Por que em pergunta",
+   "back": "Separado, sem acento no meio da frase."
+  },
+  {
+   "id": "port-c48",
+   "lessonId": "port-l9",
+   "front": "Retificar",
+   "back": "Corrigir."
+  },
+  {
+   "id": "port-c49",
+   "lessonId": "port-l9",
+   "front": "Vírgula entre sujeito e verbo",
+   "back": "Proibida."
+  },
+  {
+   "id": "port-c50",
+   "lessonId": "port-l9",
+   "front": "Há x a no tempo",
+   "back": "Há: passado; a: futuro."
+  },
+  {
+   "id": "port-c51",
+   "lessonId": "port-l10",
+   "front": "Dois testes de reescrita",
+   "back": "Correção e preservação de sentido."
+  },
+  {
+   "id": "port-c52",
+   "lessonId": "port-l10",
+   "front": "Paralelismo",
+   "back": "Mesma forma para termos coordenados."
+  },
+  {
+   "id": "port-c53",
+   "lessonId": "port-l10",
+   "front": "'Onde' usa-se para",
+   "back": "Lugar físico."
+  },
+  {
+   "id": "port-c54",
+   "lessonId": "port-l10",
+   "front": "Modalizador 'pode'",
+   "back": "Indica possibilidade, não certeza."
+  },
+  {
+   "id": "port-c55",
+   "lessonId": "port-l10",
+   "front": "Redação oficial pede",
+   "back": "Clareza, precisão, concisão, impessoalidade, formalidade."
+  },
+  {
+   "id": "port-c56",
+   "lessonId": "port-l10",
+   "front": "Posição de 'só'",
+   "back": "Muda o que é restringido."
   }
  ],
  "questions": [
@@ -711,6 +1295,726 @@
     "Todas as posições estão trocadas."
    ],
    "trap": "Acentuar 'sexta' por ser palavra feminina."
+  },
+  {
+   "id": "port-q17",
+   "lessonId": "port-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "'O prédio era cinza, baixo, de janelas estreitas.' Predomina:",
+   "options": [
+    "a narração.",
+    "a descrição.",
+    "a argumentação.",
+    "a instrução.",
+    "o diálogo."
+   ],
+   "answer": 1,
+   "explanation": "Adjetivos e verbo de ligação.",
+   "optionNotes": [
+    "Não há sucessão de fatos.",
+    "Retrato estático.",
+    "Não há tese.",
+    "Não há comando.",
+    "Não há falas."
+   ],
+   "trap": "Ver passado e marcar narração."
+  },
+  {
+   "id": "port-q18",
+   "lessonId": "port-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'Deve-se simplificar o sistema, já que a complexidade eleva o custo de cumprir a lei.' O trecho após 'já que' é:",
+   "options": [
+    "tese principal do texto.",
+    "contra-argumento a ser refutado.",
+    "exemplo de caso concreto.",
+    "conclusão do raciocínio.",
+    "argumento que sustenta a tese."
+   ],
+   "answer": 4,
+   "explanation": "Teste do porquê.",
+   "optionNotes": [
+    "A tese é simplificar.",
+    "Apoia, não se opõe.",
+    "É generalização causal.",
+    "É a premissa.",
+    "Razão."
+   ],
+   "trap": "Inverter tese e argumento."
+  },
+  {
+   "id": "port-q19",
+   "lessonId": "port-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'Segundo o instituto de estatística, o índice caiu 2%.' A estratégia é:",
+   "options": [
+    "analogia entre situações.",
+    "narrativa de experiência pessoal.",
+    "dado estatístico com fonte de autoridade.",
+    "ironia sobre o índice.",
+    "definição de conceito."
+   ],
+   "answer": 2,
+   "explanation": "Número atribuído.",
+   "optionNotes": [
+    "Não compara.",
+    "Não há.",
+    "Número e fonte.",
+    "Sem marcas.",
+    "Não define."
+   ],
+   "trap": "Ignorar a fonte."
+  },
+  {
+   "id": "port-q20",
+   "lessonId": "port-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'É verdade que o controle tem custo; a omissão, porém, custa mais.' O autor:",
+   "options": [
+    "concede uma objeção e a supera.",
+    "abandona a própria tese.",
+    "narra dois episódios.",
+    "apresenta duas teses sem escolher.",
+    "descreve um procedimento."
+   ],
+   "answer": 0,
+   "explanation": "É verdade... porém.",
+   "optionNotes": [
+    "Concessão e refutação.",
+    "Reforça.",
+    "Não narra.",
+    "Escolhe a segunda.",
+    "Não descreve."
+   ],
+   "trap": "Tomar a concessão como posição."
+  },
+  {
+   "id": "port-q21",
+   "lessonId": "port-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A finalidade principal de um texto argumentativo é:",
+   "options": [
+    "contar uma sequência de eventos.",
+    "retratar um objeto em detalhes.",
+    "ensinar a montar um aparelho.",
+    "convencer sobre uma posição.",
+    "registrar falas de personagens."
+   ],
+   "answer": 3,
+   "explanation": "Finalidade.",
+   "optionNotes": [
+    "Narração.",
+    "Descrição.",
+    "Injunção.",
+    "Persuasão.",
+    "Diálogo."
+   ],
+   "trap": "Confundir com informar."
+  },
+  {
+   "id": "port-q22",
+   "lessonId": "port-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "'Comprou um carro. O veículo é azul.' A coesão se faz por:",
+   "options": [
+    "catáfora.",
+    "hiperônimo.",
+    "elipse.",
+    "antonímia.",
+    "conectivo lógico."
+   ],
+   "answer": 1,
+   "explanation": "Veículo inclui carro.",
+   "optionNotes": [
+    "Retoma, não antecipa.",
+    "Termo mais amplo.",
+    "Nada foi omitido.",
+    "Não há oposição.",
+    "Não há."
+   ],
+   "trap": "Chamar de repetição."
+  },
+  {
+   "id": "port-q23",
+   "lessonId": "port-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'Embora estivesse cansado, concluiu o relatório' equivale a:",
+   "options": [
+    "Estava cansado, logo concluiu o relatório.",
+    "Concluiu o relatório porque estava cansado.",
+    "Se estivesse cansado, concluiria o relatório.",
+    "Estava cansado para concluir o relatório.",
+    "Estava cansado, mas concluiu o relatório."
+   ],
+   "answer": 4,
+   "explanation": "Concessão ≈ adversidade.",
+   "optionNotes": [
+    "Conclusão indevida.",
+    "Causa.",
+    "Condição.",
+    "Finalidade.",
+    "Oposição mantida."
+   ],
+   "trap": "Trocar por causa."
+  },
+  {
+   "id": "port-q24",
+   "lessonId": "port-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'Só peço uma coisa: silêncio.' A expressão 'uma coisa' é:",
+   "options": [
+    "anafórica, pois retoma 'silêncio'.",
+    "um caso de elipse do objeto.",
+    "catafórica, pois antecipa 'silêncio'.",
+    "um hipônimo de 'silêncio'.",
+    "um conectivo de explicação."
+   ],
+   "answer": 2,
+   "explanation": "Posição.",
+   "optionNotes": [
+    "O termo vem depois.",
+    "Está expresso.",
+    "Aponta para a frente.",
+    "É mais geral.",
+    "Não é."
+   ],
+   "trap": "Confundir direção."
+  },
+  {
+   "id": "port-q25",
+   "lessonId": "port-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 'a proposta não se sustenta, porquanto ignora os custos', 'porquanto' significa:",
+   "options": [
+    "porque.",
+    "portanto.",
+    "entretanto.",
+    "enquanto.",
+    "embora."
+   ],
+   "answer": 0,
+   "explanation": "Falsa semelhança.",
+   "optionNotes": [
+    "Causa.",
+    "Conclusão.",
+    "Oposição.",
+    "Tempo.",
+    "Concessão."
+   ],
+   "trap": "Ler como portanto."
+  },
+  {
+   "id": "port-q26",
+   "lessonId": "port-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Há sentido figurado em:",
+   "options": [
+    "O ácido corroeu o cano.",
+    "O salário foi depositado hoje.",
+    "A inflação mensal foi de 1%.",
+    "A inflação corroeu o salário.",
+    "O servidor recebeu o salário."
+   ],
+   "answer": 3,
+   "explanation": "Metáfora.",
+   "optionNotes": [
+    "Literal.",
+    "Literal.",
+    "Literal.",
+    "Corroer no sentido de reduzir.",
+    "Literal."
+   ],
+   "trap": "Ver verbo e não o sujeito."
+  },
+  {
+   "id": "port-q27",
+   "lessonId": "port-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Está correta a frase:",
+   "options": [
+    "Se o contribuinte manter os livros, evitará problemas.",
+    "Se o contribuinte mantiver os livros, evitará problemas.",
+    "Se o fiscal ver o erro, anotará o fato.",
+    "Houveram muitas autuações no ano passado.",
+    "O chefe interviu na discussão de ontem."
+   ],
+   "answer": 1,
+   "explanation": "Siga o primitivo.",
+   "optionNotes": [
+    "Mantiver.",
+    "Derivado de ter.",
+    "Vir.",
+    "Houve.",
+    "Interveio."
+   ],
+   "trap": "Usar o infinitivo."
+  },
+  {
+   "id": "port-q28",
+   "lessonId": "port-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 'Analisam-se os processos', a forma plural se justifica porque:",
+   "options": [
+    "o 'se' indetermina o sujeito.",
+    "'os processos' é objeto indireto.",
+    "o verbo é impessoal no caso.",
+    "há sujeito oculto 'eles'.",
+    "'os processos' é o sujeito."
+   ],
+   "answer": 4,
+   "explanation": "Processos são analisados.",
+   "optionNotes": [
+    "Então ficaria no singular.",
+    "Não há preposição.",
+    "Impessoais não vão ao plural.",
+    "A construção é passiva.",
+    "Passiva sintética."
+   ],
+   "trap": "Ler como objeto."
+  },
+  {
+   "id": "port-q29",
+   "lessonId": "port-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em 'Ela fala alto', 'alto' é:",
+   "options": [
+    "adjetivo.",
+    "substantivo.",
+    "advérbio.",
+    "preposição.",
+    "conjunção."
+   ],
+   "answer": 2,
+   "explanation": "Invariável: elas falam alto.",
+   "optionNotes": [
+    "Não qualifica nome.",
+    "Não nomeia.",
+    "Modifica o verbo.",
+    "Não liga termos.",
+    "Não liga orações."
+   ],
+   "trap": "Classificar pela forma."
+  },
+  {
+   "id": "port-q30",
+   "lessonId": "port-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'O suspeito teria ocultado bens' indica:",
+   "options": [
+    "informação ainda não confirmada.",
+    "certeza sobre a ocultação.",
+    "ordem para ocultar bens.",
+    "ação habitual no passado.",
+    "promessa para o futuro."
+   ],
+   "answer": 0,
+   "explanation": "Cautela jornalística.",
+   "optionNotes": [
+    "Futuro do pretérito de cautela.",
+    "Seria 'ocultou'.",
+    "Imperativo.",
+    "Imperfeito.",
+    "Futuro do presente."
+   ],
+   "trap": "Ler como fato."
+  },
+  {
+   "id": "port-q31",
+   "lessonId": "port-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A palavra 'entardecer' é formada por:",
+   "options": [
+    "derivação prefixal apenas.",
+    "derivação sufixal apenas.",
+    "composição por aglutinação.",
+    "parassíntese.",
+    "derivação regressiva."
+   ],
+   "answer": 3,
+   "explanation": "Retire um afixo: não sobra palavra.",
+   "optionNotes": [
+    "'Entarde' não existe.",
+    "'Tardecer' não é o caso usual.",
+    "Há um só radical.",
+    "en + tarde + ecer juntos.",
+    "Não há redução."
+   ],
+   "trap": "Chamar de prefixal."
+  },
+  {
+   "id": "port-q32",
+   "lessonId": "port-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Atende à norma-padrão:",
+   "options": [
+    "Prefiro o relatório escrito do que o oral.",
+    "Prefiro o relatório escrito ao oral.",
+    "A mudança implicará em novos custos.",
+    "O servidor visa o cargo de chefia.",
+    "Nunca informaram-me sobre o prazo."
+   ],
+   "answer": 1,
+   "explanation": "Regência.",
+   "optionNotes": [
+    "Sem 'do que'.",
+    "Preferir a.",
+    "Implicará novos custos.",
+    "Visa ao cargo.",
+    "Próclise: nunca me."
+   ],
+   "trap": "Usar a fala."
+  },
+  {
+   "id": "port-q33",
+   "lessonId": "port-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Retirando as vírgulas de 'Os auditores, que são concursados, votam', passa-se a entender que:",
+   "options": [
+    "todos os auditores são concursados e votam.",
+    "nenhum auditor concursado vota.",
+    "os auditores votam para serem concursados.",
+    "o sentido permanece inalterado.",
+    "apenas os auditores concursados votam."
+   ],
+   "answer": 4,
+   "explanation": "Delimitação.",
+   "optionNotes": [
+    "Era o sentido original.",
+    "Negação inexistente.",
+    "Finalidade.",
+    "Muda.",
+    "Vira restritiva."
+   ],
+   "trap": "Achar que vírgula é só pausa."
+  },
+  {
+   "id": "port-q34",
+   "lessonId": "port-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em 'Chegaram os documentos', 'os documentos' é:",
+   "options": [
+    "objeto direto.",
+    "objeto indireto.",
+    "sujeito.",
+    "aposto.",
+    "vocativo."
+   ],
+   "answer": 2,
+   "explanation": "O que chegou?",
+   "optionNotes": [
+    "Chegar é intransitivo.",
+    "Não há preposição.",
+    "Concorda com o verbo.",
+    "Não explica termo.",
+    "Não há chamamento."
+   ],
+   "trap": "Posposto parecer objeto."
+  },
+  {
+   "id": "port-q35",
+   "lessonId": "port-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A colocação pronominal está correta em:",
+   "options": [
+    "Não se admitem rasuras.",
+    "Não admitem-se rasuras.",
+    "Farei-lhe o pedido amanhã.",
+    "Me disseram que viriam.",
+    "Tinha informado-o do fato."
+   ],
+   "answer": 0,
+   "explanation": "Atrativos.",
+   "optionNotes": [
+    "Negação atrai.",
+    "Próclise obrigatória.",
+    "Futuro pede mesóclise.",
+    "Não se inicia frase.",
+    "Sem ênclise a particípio."
+   ],
+   "trap": "Ênclise automática."
+  },
+  {
+   "id": "port-q36",
+   "lessonId": "port-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Em 'Espero que o sistema funcione', a oração introduzida por 'que' é:",
+   "options": [
+    "adjetiva restritiva.",
+    "adverbial consecutiva.",
+    "coordenada explicativa.",
+    "substantiva objetiva direta.",
+    "substantiva subjetiva."
+   ],
+   "answer": 3,
+   "explanation": "Trocar por 'isso'.",
+   "optionNotes": [
+    "Não se refere a nome.",
+    "Não indica consequência.",
+    "É dependente.",
+    "Objeto de 'espero'.",
+    "O sujeito é 'eu'."
+   ],
+   "trap": "Todo 'que' ser adjetivo."
+  },
+  {
+   "id": "port-q37",
+   "lessonId": "port-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Estão corretamente grafadas:",
+   "options": [
+    "idéia, heróico, saída.",
+    "ideia, heroico, saída.",
+    "ideia, heroico, saida.",
+    "ideia, juíz, país.",
+    "voô, ideia, país."
+   ],
+   "answer": 1,
+   "explanation": "Ditongo aberto em paroxítona.",
+   "optionNotes": [
+    "Ditongos sem acento.",
+    "Acordo vigente.",
+    "Saída leva acento.",
+    "Juiz sem acento.",
+    "Voo sem acento."
+   ],
+   "trap": "Regra antiga."
+  },
+  {
+   "id": "port-q38",
+   "lessonId": "port-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A pontuação está correta em:",
+   "options": [
+    "O sistema de controle, será encerrado.",
+    "A chefia informou, que haverá mudança.",
+    "O fiscal, que já saiu voltará amanhã.",
+    "Os servidores entregaram, o relatório.",
+    "Ao final do prazo, o sistema será encerrado."
+   ],
+   "answer": 4,
+   "explanation": "Termos essenciais juntos.",
+   "optionNotes": [
+    "Separa sujeito do verbo.",
+    "Separa o objeto.",
+    "Falta a segunda vírgula.",
+    "Separa o complemento.",
+    "Adjunto antecipado."
+   ],
+   "trap": "Pausa da fala."
+  },
+  {
+   "id": "port-q39",
+   "lessonId": "port-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Complete: 'Não revelou o ___ da decisão.'",
+   "options": [
+    "porque",
+    "por que",
+    "porquê",
+    "por quê",
+    "pôr que"
+   ],
+   "answer": 2,
+   "explanation": "Artigo antes.",
+   "optionNotes": [
+    "Conjunção.",
+    "Pergunta.",
+    "Substantivado com artigo.",
+    "Fim de frase.",
+    "Não existe."
+   ],
+   "trap": "Usar 'porque'."
+  },
+  {
+   "id": "port-q40",
+   "lessonId": "port-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "'O gestor ___ os termos do contrato, confirmando-os.'",
+   "options": [
+    "ratificou",
+    "retificou",
+    "rateou",
+    "requereu",
+    "revogou"
+   ],
+   "answer": 0,
+   "explanation": "Ratificar = confirmar.",
+   "optionNotes": [
+    "Confirmar.",
+    "Corrigir.",
+    "Dividir.",
+    "Pedir.",
+    "Anular ato."
+   ],
+   "trap": "Trocar os parônimos."
+  },
+  {
+   "id": "port-q41",
+   "lessonId": "port-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Os travessões em 'A medida — criticada por muitos — passou' servem para:",
+   "options": [
+    "indicar fala de personagem.",
+    "separar o sujeito de modo obrigatório.",
+    "marcar uma enumeração.",
+    "destacar informação intercalada.",
+    "substituir um ponto final."
+   ],
+   "answer": 3,
+   "explanation": "Poderiam ser vírgulas.",
+   "optionNotes": [
+    "Não há diálogo.",
+    "Isolam um termo.",
+    "Não há lista.",
+    "Inserção.",
+    "A frase continua."
+   ],
+   "trap": "Ler como fala."
+  },
+  {
+   "id": "port-q42",
+   "lessonId": "port-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Preserva o sentido de 'Talvez o relatório contenha erros':",
+   "options": [
+    "O relatório contém erros.",
+    "É possível que o relatório contenha erros.",
+    "O relatório não contém erros.",
+    "O relatório deve conter erros.",
+    "O relatório sempre conteve erros."
+   ],
+   "answer": 1,
+   "explanation": "Modalização.",
+   "optionNotes": [
+    "Afirma certeza.",
+    "Mesma modalidade.",
+    "Nega.",
+    "Indica obrigação ou forte probabilidade.",
+    "Frequência."
+   ],
+   "trap": "Ignorar o 'talvez'."
+  },
+  {
+   "id": "port-q43",
+   "lessonId": "port-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Há paralelismo correto em:",
+   "options": [
+    "O plano visa à redução de custos e ampliar a arrecadação.",
+    "O plano quer cortar custos e que a arrecadação suba.",
+    "O plano é eficiente, rápido e com economia.",
+    "Gosta de ler e da escrita.",
+    "O plano visa reduzir custos e ampliar a arrecadação."
+   ],
+   "answer": 4,
+   "explanation": "Mesma forma.",
+   "optionNotes": [
+    "Nome e verbo.",
+    "Infinitivo e oração.",
+    "Adjetivos e locução.",
+    "Verbo e nome.",
+    "Dois infinitivos."
+   ],
+   "trap": "Aceitar pelo sentido."
+  },
+  {
+   "id": "port-q44",
+   "lessonId": "port-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "'Só o chefe assinou o parecer' e 'O chefe assinou só o parecer':",
+   "options": [
+    "são equivalentes em qualquer contexto.",
+    "diferem apenas quanto à norma-padrão.",
+    "diferem: restringem o agente e o objeto, respectivamente.",
+    "significam que ninguém assinou o parecer.",
+    "diferem apenas no tempo verbal."
+   ],
+   "answer": 2,
+   "explanation": "O que vem após 'só'.",
+   "optionNotes": [
+    "O foco muda.",
+    "Ambas corretas.",
+    "Alcance.",
+    "Não.",
+    "Mesmo tempo."
+   ],
+   "trap": "Achar equivalentes."
+  },
+  {
+   "id": "port-q45",
+   "lessonId": "port-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em um ofício, é adequado escrever:",
+   "options": [
+    "Solicitamos o envio dos documentos até sexta-feira.",
+    "A gente queria os papéis até sexta, tá?",
+    "Manda os documentos logo, por favor.",
+    "Vimos, mui respeitosa e humildemente, rogar os papéis.",
+    "Precisamos dos docs até sexta, valeu."
+   ],
+   "answer": 0,
+   "explanation": "Concisão e formalidade.",
+   "optionNotes": [
+    "Formal e direto.",
+    "Coloquial.",
+    "Informal.",
+    "Rebuscado.",
+    "Abreviações informais."
+   ],
+   "trap": "Confundir formal com rebuscado."
+  },
+  {
+   "id": "port-q46",
+   "lessonId": "port-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'A situação onde estamos é grave.' Na norma-padrão, prefere-se:",
+   "options": [
+    "A situação aonde estamos é grave.",
+    "A situação cuja estamos é grave.",
+    "A situação que estamos é grave.",
+    "A situação em que estamos é grave.",
+    "A situação da qual estamos é grave."
+   ],
+   "answer": 3,
+   "explanation": "Onde = lugar.",
+   "optionNotes": [
+    "Aonde é movimento.",
+    "Cujo indica posse.",
+    "Falta preposição.",
+    "Não é lugar físico.",
+    "Preposição errada."
+   ],
+   "trap": "Usar onde para tudo."
   }
  ]
 }
