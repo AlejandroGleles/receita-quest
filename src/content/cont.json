@@ -72,6 +72,36 @@
    "title": "ITG 2000 (R1) — Escrituração Contábil; SPED/ECD",
    "url": "https://cfc.org.br/",
    "type": "norma"
+  },
+  {
+   "id": "cont-cpc15",
+   "title": "CPC 15 / NBC TG 15 (R4) — Combinação de Negócios; CPC 46 — Valor Justo",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-cpc31",
+   "title": "CPC 27, CPC 28 e CPC 31 — Imobilizado, Propriedade para Investimento e Ativo Mantido para Venda",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-cpc07",
+   "title": "CPC 07 / NBC TG 07 (R2) — Subvenção e Assistência Governamentais",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-cpc23",
+   "title": "CPC 09 (DVA), CPC 23 (políticas, estimativas e erros), CPC 26 (apresentação)",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-l6404c",
+   "title": "Lei nº 6.404/1976 (debêntures, partes beneficiárias e demonstrações)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -1133,6 +1163,285 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "cont-l21",
+   "topicCode": "9",
+   "covers": [
+    "9",
+    "23"
+   ],
+   "title": "Combinação de negócios, goodwill e valor justo",
+   "objectives": [
+    "Aplicar o método de aquisição",
+    "Calcular goodwill e compra vantajosa",
+    "Usar a hierarquia do valor justo"
+   ],
+   "sections": [
+    {
+     "heading": "O que é combinação de negócios",
+     "body": "Operação em que um adquirente obtém o CONTROLE de um ou mais negócios. Pode ser compra de ações, de ativos líquidos, incorporação ou fusão. Comprar um grupo de ativos que não forma um negócio é apenas aquisição de ativos (sem goodwill)."
+    },
+    {
+     "heading": "Método de aquisição",
+     "body": "1) identificar o adquirente;\n2) definir a data de aquisição (quando obtém o controle);\n3) reconhecer e medir a VALOR JUSTO os ativos identificáveis e passivos assumidos (inclusive intangíveis que a adquirida não registrava e passivos contingentes presentes mensuráveis) e a participação dos não controladores;\n4) apurar goodwill ou ganho por compra vantajosa.\nCustos da aquisição (assessoria, advogados) são DESPESA."
+    },
+    {
+     "heading": "A conta do goodwill",
+     "body": "Goodwill = contraprestação transferida + participação dos não controladores + valor justo da participação que o adquirente já tinha - valor justo dos ativos líquidos identificáveis.\nPositivo: goodwill, ativo não amortizado, com teste anual de recuperabilidade.\nNegativo: compra vantajosa. Primeiro reavalia-se toda a identificação e medição; confirmado, é GANHO no resultado.\nNo balanço individual, a parcela fica dentro do investimento; no consolidado, o goodwill vai ao intangível."
+    },
+    {
+     "heading": "Valor justo (NBC TG 46)",
+     "body": "É o preço que seria recebido pela venda de um ativo ou pago pela transferência de um passivo em uma transação NÃO FORÇADA entre participantes do mercado, na data da mensuração. É preço de SAÍDA, baseado no mercado, não na intenção da entidade. Custos de transação não integram o valor justo."
+    },
+    {
+     "heading": "Técnicas e hierarquia",
+     "body": "Abordagens: de mercado, de custo (reposição) e de receita (fluxos descontados).\nDados: nível 1, preços cotados em mercado ativo para ativos idênticos; nível 2, outros dados observáveis (similares, curvas de juros); nível 3, dados não observáveis (premissas próprias). Priorizam-se os observáveis. Em ativo não financeiro considera-se o melhor uso possível."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Alfa paga 800 por 80% de Beta. PL contábil de Beta: 600. Imobilizado vale 100 acima do contábil e há marca não registrada de 50. Ativos líquidos a valor justo: 750 (tributos diferidos ignorados). Não controladores medidos pela fração: 20% x 750 = 150.\nGoodwill = 800 + 150 - 750 = 200.\nSe Alfa pagasse 500: 500 + 150 - 750 = -100: reavaliar e, confirmado, ganho de 100."
+   },
+   "pitfalls": [
+    "Gasto com a aquisição não entra no goodwill.",
+    "Goodwill não é amortizado.",
+    "Compra vantajosa vai ao resultado, após revisão.",
+    "Valor justo é preço de saída."
+   ],
+   "summary": [
+    "Aquisição: ativos líquidos a valor justo.",
+    "Goodwill = pago + não controladores + anterior - líquidos.",
+    "Hierarquia: níveis 1, 2 e 3."
+   ],
+   "sourceIds": [
+    "cont-cpc15"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l22",
+   "topicCode": "20",
+   "covers": [
+    "12",
+    "20"
+   ],
+   "title": "Gastos subsequentes, ativo mantido para venda, operação descontinuada e propriedade para investimento",
+   "objectives": [
+    "Separar gasto de capital de despesa",
+    "Aplicar as regras de mantido para venda",
+    "Mensurar propriedade para investimento"
+   ],
+   "sections": [
+    {
+     "heading": "Gasto de capital x despesa do período",
+     "body": "Manutenção do dia a dia (limpeza, lubrificação, pequenos reparos) é DESPESA: apenas mantém o bem.\nÉ ATIVADO o gasto que atende ao critério de reconhecimento (benefício futuro provável e custo confiável): ampliação, aumento de capacidade ou de vida útil, substituição de componente relevante e grandes inspeções obrigatórias. Ao ativar a peça nova, baixa-se o valor contábil da substituída."
+    },
+    {
+     "heading": "Mantido para venda (NBC TG 31)",
+     "body": "Classifica-se quando o valor será recuperado principalmente pela VENDA e o ativo está disponível para venda imediata, sendo a venda altamente provável: administração comprometida com o plano, busca ativa de comprador, preço razoável e conclusão esperada em até um ano.\nMede-se pelo MENOR entre valor contábil e valor justo menos despesas de venda. PARA de depreciar e amortizar. Apresenta-se separado no circulante. Ativo a ser abandonado não entra."
+    },
+    {
+     "heading": "Operação descontinuada",
+     "body": "Componente já baixado ou mantido para venda que representa uma linha de negócios ou área geográfica importante, é parte de plano coordenado para vendê-la, ou é controlada adquirida só para revenda. Seu resultado, líquido de tributos, aparece em linha separada na DRE, com reapresentação do comparativo."
+    },
+    {
+     "heading": "Propriedade para investimento (NBC TG 28)",
+     "body": "Terreno ou edificação mantido para aluguel ou valorização, e não para uso, produção ou venda no curso normal. Vai ao subgrupo INVESTIMENTOS. Medida inicial ao custo; depois a entidade escolhe, para todas: modelo do CUSTO (deprecia, divulga o valor justo) ou do VALOR JUSTO (variações no RESULTADO, sem depreciação).\nImóvel usado pela própria empresa é imobilizado; imóvel à venda no negócio é estoque."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Máquina com contábil 100, valor justo 90 e despesas de venda 5, classificada como mantida para venda: fica por 85, perda de 15, sem depreciação.\nTroca do motor: novo por 40; o antigo tem contábil de 10: baixa 10 (perda) e ativa 40.\nSala alugada a terceiros pelo valor justo: sobe de 500 para 540: ganho de 40 no resultado."
+   },
+   "pitfalls": [
+    "Mantido para venda não deprecia.",
+    "Menor valor: nunca aumenta acima do contábil.",
+    "Ajuste de PPI a valor justo vai ao resultado, não ao PL.",
+    "Pequeno reparo não se ativa."
+   ],
+   "summary": [
+    "Ativa o que aumenta benefícios ou substitui componente.",
+    "Venda altamente provável em 1 ano: menor valor, sem depreciação.",
+    "PPI: custo ou valor justo no resultado."
+   ],
+   "sourceIds": [
+    "cont-cpc31"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l23",
+   "topicCode": "15",
+   "covers": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "title": "Debêntures, partes beneficiárias, empréstimos, ajuste a valor presente e antecipações",
+   "objectives": [
+    "Contabilizar empréstimos e debêntures",
+    "Calcular variação monetária e valor presente",
+    "Tratar despesas e receitas antecipadas"
+   ],
+   "sections": [
+    {
+     "heading": "Debêntures (arts. 52 e seguintes)",
+     "body": "Títulos de DÍVIDA emitidos pela companhia; dão ao titular direito de crédito. Podem ter juros, correção, participação nos lucros e ser conversíveis em ações. São passivo (conversíveis podem ter componente no PL). Custos de emissão REDUZEM o passivo e prêmio recebido o aumenta; ambos são apropriados ao resultado pela taxa efetiva."
+    },
+    {
+     "heading": "Partes beneficiárias (arts. 46 a 51)",
+     "body": "Títulos sem valor nominal, estranhos ao capital, que dão direito de crédito EVENTUAL sobre os lucros (no máximo 10%). Companhias ABERTAS não podem emiti-las. Quando alienadas, o produto vai para reserva de capital; a participação nos lucros é deduzida na DRE como participação, após empregados e administradores."
+    },
+    {
+     "heading": "Empréstimos: principal, juros e encargos",
+     "body": "Na captação: D Caixa, D Juros a transcorrer (retificadora) e C Empréstimos, ou registro direto pelo valor líquido. Os juros entram no resultado PELA COMPETÊNCIA, não no pagamento. Variação monetária ou cambial atualiza o saldo: passiva (despesa) quando a dívida aumenta; ativa (receita) quando um direito aumenta."
+    },
+    {
+     "heading": "Ajuste a valor presente",
+     "body": "Ativos e passivos de longo prazo, e os de curto prazo com efeito relevante, são registrados pelo valor presente (Lei 6.404, arts. 183, VIII, e 184, III). O ajuste é retificadora e vira receita ou despesa financeira ao longo do prazo. VP = VF / (1 + i)^n."
+    },
+    {
+     "heading": "Despesas e receitas antecipadas",
+     "body": "DESPESA ANTECIPADA: pagou antes de consumir (seguro, assinatura, aluguel). É ATIVO, apropriado à medida do consumo.\nRECEITA ANTECIPADA: recebeu antes de entregar. É PASSIVO (obrigação de entregar ou devolver), reconhecido como receita quando cumprida. O antigo grupo 'resultados de exercícios futuros' foi extinto e virou passivo não circulante (receitas diferidas)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empréstimo de 10.000 em 1º/11 a 2% ao mês simples: em 31/12 reconhecem-se 400 de despesa (2 meses), mesmo sem pagamento.\nSeguro anual de 1.200 pago em 1º/10: ativo 1.200; no ano, despesa 300; saldo 900.\nVenda a prazo de 12.100 em 2 anos a 10% ao ano: VP 10.000; ajuste 2.100, apropriado 1.000 no ano 1 e 1.100 no ano 2.\nDívida de US$ 1.000 com câmbio de 5,00 para 5,40: variação passiva de 400."
+   },
+   "pitfalls": [
+    "Juros seguem competência.",
+    "Seguro pago é ativo, não despesa imediata.",
+    "Adiantamento de cliente é passivo, não receita.",
+    "Companhia aberta não emite parte beneficiária."
+   ],
+   "summary": [
+    "Debênture: dívida.",
+    "Parte beneficiária: até 10% dos lucros, sem valor nominal.",
+    "AVP: VF/(1+i)^n, apropriado no tempo.",
+    "Antecipadas: despesa é ativo; receita é passivo."
+   ],
+   "sourceIds": [
+    "cont-l6404c"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l24",
+   "topicCode": "17",
+   "covers": [
+    "17"
+   ],
+   "title": "Folha de pagamento: cálculos, encargos e provisões",
+   "objectives": [
+    "Separar encargo do empregado e do empregador",
+    "Contabilizar a folha por competência",
+    "Provisionar férias e 13º"
+   ],
+   "sections": [
+    {
+     "heading": "Dois tipos de valor",
+     "body": "DESCONTOS do empregado (INSS dele, IRRF, vale-transporte): a empresa apenas retém e repassa. NÃO aumentam a despesa; reduzem o salário líquido a pagar.\nENCARGOS do empregador (contribuição patronal, RAT, terceiros, FGTS): são despesa ADICIONAL ao salário bruto."
+    },
+    {
+     "heading": "Lançamentos",
+     "body": "Folha: D Despesa de salários (bruto) / C Salários a pagar.\nRetenções: D Salários a pagar / C INSS a recolher; C IRRF a recolher.\nEncargos: D Despesa de encargos / C INSS a recolher; C FGTS a recolher.\nA despesa é do mês trabalhado, mesmo com pagamento no mês seguinte."
+    },
+    {
+     "heading": "Alíquotas de referência",
+     "body": "Contribuição patronal sobre a folha: 20% como regra, mais o RAT (1%, 2% ou 3%, ajustado pelo FAP) e contribuições a terceiros. FGTS: 8%. A contribuição do empregado é progressiva por faixas, e as tabelas mudam todo ano: a questão costuma informá-las. Há regimes com tratamento próprio (Simples, desoneração)."
+    },
+    {
+     "heading": "Férias e 13º",
+     "body": "O direito nasce mês a mês: provisiona-se 1/12 do 13º e, para férias, 1/12 do salário acrescido de 1/3, além dos encargos sobre esses valores."
+    },
+    {
+     "heading": "Outros itens",
+     "body": "Salário-família e salário-maternidade pagos pela empresa são, em regra, compensados com as contribuições devidas: não são despesa. Honorários de administradores são despesa com pessoal; participação nos lucros é deduzida na DRE como participação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Salário bruto 10.000; INSS retido 900; IRRF 600; patronal + RAT + terceiros 27,8%; FGTS 8%.\nLíquido = 8.500. Encargos do empregador = 2.780 + 800 = 3.580.\nDespesa total = 13.580 (os 1.500 retidos já estão nos 10.000).\nProvisão mensal de férias com 1/3: 10.000 x 4/3 / 12 = 1.111,11, mais encargos."
+   },
+   "pitfalls": [
+    "Desconto do empregado não é despesa da empresa.",
+    "FGTS é encargo do empregador, não desconto.",
+    "A competência é a do trabalho.",
+    "Férias incluem o terço."
+   ],
+   "summary": [
+    "Despesa = bruto + encargos patronais + provisões.",
+    "Líquido = bruto - descontos.",
+    "Férias e 13º: 1/12 por mês."
+   ],
+   "sourceIds": [
+    "cont-l6404c"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l25",
+   "topicCode": "24",
+   "covers": [
+    "24",
+    "25.4",
+    "25.6",
+    "26"
+   ],
+   "title": "Subvenção governamental, DMPL, DVA e mudanças de políticas, estimativas e erros",
+   "objectives": [
+    "Reconhecer subvenções",
+    "Ler a DMPL e montar a DVA",
+    "Escolher entre ajuste retrospectivo e prospectivo"
+   ],
+   "sections": [
+    {
+     "heading": "Subvenção governamental (NBC TG 07)",
+     "body": "Assistência do governo como transferência de recursos em troca do cumprimento de condições. Reconhece-se quando há segurança razoável de que as condições serão cumpridas e o benefício recebido. Vai ao RESULTADO de forma sistemática, confrontada com os custos que compensa; NUNCA direto no PL.\nLigada a ativo: receita diferida no passivo ou dedução do valor do ativo. Depois de passar pelo resultado, a parcela de incentivo pode ser destinada à reserva de incentivos fiscais (Lei 6.404, art. 195-A), fora da base do dividendo obrigatório. Se houver de ser devolvida, trata-se como mudança de estimativa."
+    },
+    {
+     "heading": "DMPL",
+     "body": "Mostra a movimentação de TODAS as contas do PL no período: saldos iniciais, ajustes de exercícios anteriores, aumentos de capital, lucro, outros resultados abrangentes, constituição e reversão de reservas, dividendos, ações em tesouraria e saldos finais. A Lei 6.404 exige a DLPA, que pode ser incluída na DMPL; a NBC TG 26 exige a DMPL. Movimentos entre contas do PL não mudam o total."
+    },
+    {
+     "heading": "DVA",
+     "body": "Mostra a riqueza gerada e para quem foi distribuída. Obrigatória para companhias abertas.\nReceitas - insumos adquiridos de terceiros = valor adicionado bruto; - depreciação = VA líquido; + VA recebido em transferência (equivalência, receitas financeiras) = VA total a distribuir.\nDistribuição: pessoal; impostos, taxas e contribuições; capitais de terceiros (juros e aluguéis); capitais próprios (dividendos, JCP e lucros retidos). Receitas e insumos entram COM os tributos, ao contrário da DRE."
+    },
+    {
+     "heading": "Políticas, estimativas e erros (NBC TG 23)",
+     "body": "POLÍTICA contábil (critério, ex.: método de custeio): muda só se uma norma exigir ou se der informação mais relevante; aplicação RETROSPECTIVA, ajustando o saldo inicial do PL e o comparativo.\nESTIMATIVA (vida útil, perdas esperadas): revisão PROSPECTIVA, sem refazer o passado.\nERRO de período anterior: correção RETROSPECTIVA por reapresentação, contra lucros ou prejuízos acumulados; não passa no resultado atual. Na dúvida entre política e estimativa, trata-se como estimativa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Receitas 1.000; insumos de terceiros 400; depreciação 50; receita financeira 20.\nVA bruto 600; líquido 550; total a distribuir 570.\nPessoal 200 + tributos 220 + juros e aluguéis 60 + acionistas 90 = 570.\nEm 2026 descobre-se depreciação de 30 esquecida em 2025: ajusta-se o saldo inicial de lucros acumulados. Já mudar a vida útil de 10 para 8 anos altera só os períodos seguintes."
+   },
+   "pitfalls": [
+    "Subvenção não vai direto ao PL.",
+    "Vida útil é estimativa: prospectiva.",
+    "Erro anterior não entra no resultado do ano.",
+    "Na DVA, depreciação vem depois do valor adicionado bruto."
+   ],
+   "summary": [
+    "Subvenção: resultado sistemático.",
+    "DMPL: todas as contas do PL.",
+    "DVA: gera e distribui riqueza.",
+    "Política e erro: retrospectivo; estimativa: prospectivo."
+   ],
+   "sourceIds": [
+    "cont-cpc07",
+    "cont-cpc23",
+    "cont-l6404c"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1675,6 +1984,186 @@
    "lessonId": "cont-l20",
    "front": "Um erro que o balancete não revela",
    "back": "Omissão integral de um lançamento."
+  },
+  {
+   "id": "cont-c91",
+   "lessonId": "cont-l21",
+   "front": "Fórmula do goodwill",
+   "back": "Contraprestação + não controladores + participação anterior a valor justo - ativos líquidos identificáveis a valor justo."
+  },
+  {
+   "id": "cont-c92",
+   "lessonId": "cont-l21",
+   "front": "Custos de aquisição",
+   "back": "Despesa."
+  },
+  {
+   "id": "cont-c93",
+   "lessonId": "cont-l21",
+   "front": "Compra vantajosa",
+   "back": "Ganho no resultado, após reavaliar a mensuração."
+  },
+  {
+   "id": "cont-c94",
+   "lessonId": "cont-l21",
+   "front": "Definição de valor justo",
+   "back": "Preço de venda do ativo ou transferência do passivo em transação não forçada na data da mensuração."
+  },
+  {
+   "id": "cont-c95",
+   "lessonId": "cont-l21",
+   "front": "Nível 1 da hierarquia",
+   "back": "Preço cotado em mercado ativo para item idêntico."
+  },
+  {
+   "id": "cont-c96",
+   "lessonId": "cont-l21",
+   "front": "Goodwill é amortizado?",
+   "back": "Não; é testado anualmente."
+  },
+  {
+   "id": "cont-c97",
+   "lessonId": "cont-l22",
+   "front": "Medida do ativo mantido para venda",
+   "back": "Menor entre valor contábil e valor justo menos despesas de venda."
+  },
+  {
+   "id": "cont-c98",
+   "lessonId": "cont-l22",
+   "front": "Ele é depreciado?",
+   "back": "Não."
+  },
+  {
+   "id": "cont-c99",
+   "lessonId": "cont-l22",
+   "front": "Prazo esperado para a venda",
+   "back": "Até um ano."
+  },
+  {
+   "id": "cont-c100",
+   "lessonId": "cont-l22",
+   "front": "O que é propriedade para investimento?",
+   "back": "Imóvel para aluguel ou valorização."
+  },
+  {
+   "id": "cont-c101",
+   "lessonId": "cont-l22",
+   "front": "Variação no modelo de valor justo",
+   "back": "Resultado do período."
+  },
+  {
+   "id": "cont-c102",
+   "lessonId": "cont-l22",
+   "front": "Manutenção rotineira é",
+   "back": "Despesa."
+  },
+  {
+   "id": "cont-c103",
+   "lessonId": "cont-l23",
+   "front": "Debênture representa",
+   "back": "Dívida da companhia."
+  },
+  {
+   "id": "cont-c104",
+   "lessonId": "cont-l23",
+   "front": "Limite das partes beneficiárias sobre o lucro",
+   "back": "10%."
+  },
+  {
+   "id": "cont-c105",
+   "lessonId": "cont-l23",
+   "front": "Quem não pode emitir partes beneficiárias?",
+   "back": "Companhias abertas."
+  },
+  {
+   "id": "cont-c106",
+   "lessonId": "cont-l23",
+   "front": "Custo de emissão de debêntures",
+   "back": "Reduz o passivo e é apropriado pela taxa efetiva."
+  },
+  {
+   "id": "cont-c107",
+   "lessonId": "cont-l23",
+   "front": "Despesa antecipada é",
+   "back": "Ativo."
+  },
+  {
+   "id": "cont-c108",
+   "lessonId": "cont-l23",
+   "front": "Fórmula do valor presente",
+   "back": "VP = VF / (1 + i)^n."
+  },
+  {
+   "id": "cont-c109",
+   "lessonId": "cont-l24",
+   "front": "O INSS retido do empregado aumenta a despesa?",
+   "back": "Não; já está no salário bruto."
+  },
+  {
+   "id": "cont-c110",
+   "lessonId": "cont-l24",
+   "front": "O FGTS é descontado do empregado?",
+   "back": "Não; é encargo do empregador."
+  },
+  {
+   "id": "cont-c111",
+   "lessonId": "cont-l24",
+   "front": "Alíquota do FGTS",
+   "back": "8%."
+  },
+  {
+   "id": "cont-c112",
+   "lessonId": "cont-l24",
+   "front": "Provisão mensal de férias",
+   "back": "Salário x 4/3 / 12, mais encargos."
+  },
+  {
+   "id": "cont-c113",
+   "lessonId": "cont-l24",
+   "front": "Quando reconhecer a despesa de salários?",
+   "back": "No mês trabalhado."
+  },
+  {
+   "id": "cont-c114",
+   "lessonId": "cont-l24",
+   "front": "Salário-maternidade pago pela empresa",
+   "back": "Em regra compensado; não é despesa."
+  },
+  {
+   "id": "cont-c115",
+   "lessonId": "cont-l25",
+   "front": "Subvenção vai direto ao PL?",
+   "back": "Não; passa pelo resultado."
+  },
+  {
+   "id": "cont-c116",
+   "lessonId": "cont-l25",
+   "front": "Tratamento de mudança de estimativa",
+   "back": "Prospectivo."
+  },
+  {
+   "id": "cont-c117",
+   "lessonId": "cont-l25",
+   "front": "Tratamento de erro de período anterior",
+   "back": "Retrospectivo, por reapresentação."
+  },
+  {
+   "id": "cont-c118",
+   "lessonId": "cont-l25",
+   "front": "Quatro destinos do valor adicionado",
+   "back": "Pessoal, governo, capitais de terceiros e capitais próprios."
+  },
+  {
+   "id": "cont-c119",
+   "lessonId": "cont-l25",
+   "front": "DVA é obrigatória para quem (Lei 6.404)?",
+   "back": "Companhias abertas."
+  },
+  {
+   "id": "cont-c120",
+   "lessonId": "cont-l25",
+   "front": "A DLPA pode ser incluída em qual demonstração?",
+   "back": "Na DMPL."
   }
  ],
  "questions": [
@@ -4293,6 +4782,726 @@
     "Exige."
    ],
    "trap": "Trocar ECD e ECF."
+  },
+  {
+   "id": "cont-q110",
+   "lessonId": "cont-l21",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Os honorários de consultoria pagos para concluir uma aquisição de controle são:",
+   "options": [
+    "Despesa do período.",
+    "Parte do goodwill.",
+    "Ativo intangível.",
+    "Redutor do capital.",
+    "Ajuste de avaliação patrimonial."
+   ],
+   "answer": 0,
+   "explanation": "Custo da transação é despesa.",
+   "optionNotes": [
+    "Não fazem parte da contraprestação.",
+    "Vedado.",
+    "Não há ativo identificável.",
+    "Não é emissão.",
+    "Não."
+   ],
+   "trap": "Ativar no investimento consolidado."
+  },
+  {
+   "id": "cont-q111",
+   "lessonId": "cont-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Paga-se 900 por 100% de empresa com ativos líquidos contábeis de 500 e valor justo de 700. Goodwill:",
+   "options": [
+    "400.",
+    "700.",
+    "100.",
+    "200.",
+    "Zero."
+   ],
+   "answer": 3,
+   "explanation": "Compare com o valor justo.",
+   "optionNotes": [
+    "Comparou com o contábil.",
+    "É o valor justo líquido.",
+    "Erro de conta.",
+    "900 - 700.",
+    "Há excesso pago."
+   ],
+   "trap": "Usar o PL contábil."
+  },
+  {
+   "id": "cont-q112",
+   "lessonId": "cont-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Confirmada uma compra vantajosa, o adquirente:",
+   "options": [
+    "Registra goodwill negativo no passivo.",
+    "Reconhece ganho no resultado.",
+    "Reduz o imobilizado proporcionalmente.",
+    "Lança em reserva de capital.",
+    "Difere para amortizar."
+   ],
+   "answer": 1,
+   "explanation": "Ganho imediato.",
+   "optionNotes": [
+    "Não existe.",
+    "Após revisar as medições.",
+    "Os ativos ficam a valor justo.",
+    "Não é aporte.",
+    "Vai direto ao resultado."
+   ],
+   "trap": "Criar deságio diferido."
+  },
+  {
+   "id": "cont-q113",
+   "lessonId": "cont-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Valor justo é:",
+   "options": [
+    "O custo histórico atualizado.",
+    "O valor em uso da entidade.",
+    "O preço de reposição sempre.",
+    "O preço de venda forçada.",
+    "Um preço de saída baseado nas premissas dos participantes do mercado."
+   ],
+   "answer": 4,
+   "explanation": "Mercado, não a entidade.",
+   "optionNotes": [
+    "Outra base.",
+    "Valor em uso é específico da entidade.",
+    "É só uma técnica.",
+    "Exclui-se.",
+    "NBC TG 46."
+   ],
+   "trap": "Confundir com valor em uso."
+  },
+  {
+   "id": "cont-q114",
+   "lessonId": "cont-l21",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Mensuração baseada em fluxo de caixa com premissas próprias não observáveis relevantes classifica-se no nível:",
+   "options": [
+    "1.",
+    "2.",
+    "3.",
+    "Fora da hierarquia.",
+    "1, se auditado."
+   ],
+   "answer": 2,
+   "explanation": "Observabilidade define.",
+   "optionNotes": [
+    "Exige cotação de item idêntico.",
+    "Exige dados observáveis.",
+    "Dados não observáveis.",
+    "Está dentro.",
+    "Auditoria não muda o nível."
+   ],
+   "trap": "Classificar pela técnica."
+  },
+  {
+   "id": "cont-q115",
+   "lessonId": "cont-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A aquisição de um conjunto de máquinas que não constitui negócio:",
+   "options": [
+    "Não gera goodwill.",
+    "Gera goodwill pela diferença.",
+    "Gera ganho obrigatório.",
+    "Exige consolidação.",
+    "É despesa integral."
+   ],
+   "answer": 0,
+   "explanation": "Sem negócio, sem goodwill.",
+   "optionNotes": [
+    "É aquisição de ativos.",
+    "Não há combinação.",
+    "Não.",
+    "Não há controlada.",
+    "São ativos."
+   ],
+   "trap": "Aplicar o CPC 15 a qualquer compra."
+  },
+  {
+   "id": "cont-q116",
+   "lessonId": "cont-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Gasto com lubrificação periódica de máquinas é:",
+   "options": [
+    "Adição ao imobilizado.",
+    "Intangível.",
+    "Redução da depreciação acumulada.",
+    "Despesa do período.",
+    "Despesa antecipada de cinco anos."
+   ],
+   "answer": 3,
+   "explanation": "Mantém, não amplia.",
+   "optionNotes": [
+    "Não aumenta benefícios.",
+    "Não.",
+    "Não.",
+    "Manutenção rotineira.",
+    "Não."
+   ],
+   "trap": "Ativar tudo que envolve a máquina."
+  },
+  {
+   "id": "cont-q117",
+   "lessonId": "cont-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ativo mantido para venda: contábil 200, valor justo 240, despesas de venda 10. Valor no balanço:",
+   "options": [
+    "230.",
+    "200.",
+    "240.",
+    "190.",
+    "210."
+   ],
+   "answer": 1,
+   "explanation": "Menor dos dois.",
+   "optionNotes": [
+    "Não se aumenta acima do contábil.",
+    "Menor entre 200 e 230.",
+    "Ignora a regra.",
+    "Subtraiu despesa do contábil.",
+    "Sem fundamento."
+   ],
+   "trap": "Reavaliar para cima."
+  },
+  {
+   "id": "cont-q118",
+   "lessonId": "cont-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Imóvel alugado a terceiros, no modelo do valor justo, valorizou. O ganho vai para:",
+   "options": [
+    "Ajuste de avaliação patrimonial.",
+    "Reserva de capital.",
+    "Depreciação acumulada.",
+    "Não se registra.",
+    "O resultado do período."
+   ],
+   "answer": 4,
+   "explanation": "Valor justo pelo resultado.",
+   "optionNotes": [
+    "Não é o tratamento.",
+    "Não.",
+    "Não há depreciação.",
+    "Registra-se.",
+    "NBC TG 28."
+   ],
+   "trap": "Levar ao PL."
+  },
+  {
+   "id": "cont-q119",
+   "lessonId": "cont-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É requisito para classificar como mantido para venda:",
+   "options": [
+    "Contrato já assinado.",
+    "Ativo totalmente depreciado.",
+    "Venda altamente provável e ativo disponível para venda imediata.",
+    "Intenção de abandonar.",
+    "Prejuízo no exercício."
+   ],
+   "answer": 2,
+   "explanation": "Alta probabilidade.",
+   "optionNotes": [
+    "Não se exige.",
+    "Irrelevante.",
+    "Critérios da norma.",
+    "Abandono não conta.",
+    "Irrelevante."
+   ],
+   "trap": "Exigir contrato."
+  },
+  {
+   "id": "cont-q120",
+   "lessonId": "cont-l22",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O resultado de uma operação descontinuada é apresentado:",
+   "options": [
+    "Em linha separada da DRE, líquido de tributos.",
+    "Somado às receitas de vendas.",
+    "Direto no PL.",
+    "Só em nota, sem efeito na DRE.",
+    "No ativo circulante."
+   ],
+   "answer": 0,
+   "explanation": "Separar o que não se repete.",
+   "optionNotes": [
+    "Permite prever os resultados continuados.",
+    "Mistura o continuado.",
+    "Passa pelo resultado.",
+    "Há linha própria.",
+    "É resultado."
+   ],
+   "trap": "Misturar com continuadas."
+  },
+  {
+   "id": "cont-q121",
+   "lessonId": "cont-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Imóvel usado como sede administrativa é:",
+   "options": [
+    "Propriedade para investimento.",
+    "Estoque.",
+    "Intangível.",
+    "Imobilizado.",
+    "Realizável a longo prazo."
+   ],
+   "answer": 3,
+   "explanation": "Uso define.",
+   "optionNotes": [
+    "Não gera aluguel nem é para valorização.",
+    "Não se destina à venda.",
+    "Tem substância.",
+    "Usado pela própria entidade.",
+    "Não é direito."
+   ],
+   "trap": "Classificar imóvel sempre como investimento."
+  },
+  {
+   "id": "cont-q122",
+   "lessonId": "cont-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Aluguel de um ano pago antecipadamente é, na data do pagamento:",
+   "options": [
+    "Despesa integral.",
+    "Ativo (despesa antecipada).",
+    "Passivo.",
+    "Receita.",
+    "Redução do PL."
+   ],
+   "answer": 1,
+   "explanation": "Consome-se no tempo.",
+   "optionNotes": [
+    "Fere a competência.",
+    "Benefício a consumir.",
+    "Quem deve é o locador.",
+    "Não.",
+    "É troca de ativos."
+   ],
+   "trap": "Lançar tudo como despesa."
+  },
+  {
+   "id": "cont-q123",
+   "lessonId": "cont-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Recebimento antecipado por serviço ainda não prestado gera:",
+   "options": [
+    "Receita imediata.",
+    "Ativo.",
+    "Reserva de lucros.",
+    "Capital.",
+    "Passivo."
+   ],
+   "answer": 4,
+   "explanation": "Receita só com a entrega.",
+   "optionNotes": [
+    "Não houve prestação.",
+    "O ativo é o caixa, a contrapartida é passivo.",
+    "Não.",
+    "Não.",
+    "Obrigação de entregar."
+   ],
+   "trap": "Reconhecer no caixa."
+  },
+  {
+   "id": "cont-q124",
+   "lessonId": "cont-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Valor presente de 13.310 a receber em 3 anos a 10% ao ano:",
+   "options": [
+    "10.237.",
+    "11.000.",
+    "10.000.",
+    "12.100.",
+    "9.317."
+   ],
+   "answer": 2,
+   "explanation": "Juros compostos.",
+   "optionNotes": [
+    "Usou juros simples (13.310/1,3).",
+    "Um período.",
+    "13.310 / 1,331.",
+    "Um período a menos.",
+    "Descontou errado."
+   ],
+   "trap": "Descontar linearmente."
+  },
+  {
+   "id": "cont-q125",
+   "lessonId": "cont-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre partes beneficiárias:",
+   "options": [
+    "Não têm valor nominal e dão crédito eventual sobre os lucros.",
+    "Representam fração do capital.",
+    "Dão juros fixos obrigatórios.",
+    "Podem ser emitidas por companhias abertas.",
+    "Podem levar 25% dos lucros."
+   ],
+   "answer": 0,
+   "explanation": "Eventual e sem capital.",
+   "optionNotes": [
+    "Art. 46.",
+    "São estranhas ao capital.",
+    "O direito depende de lucro.",
+    "Vedado.",
+    "O teto é 10%."
+   ],
+   "trap": "Confundir com ações ou debêntures."
+  },
+  {
+   "id": "cont-q126",
+   "lessonId": "cont-l23",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Debêntures de 1.000 emitidas com custo de 40. O passivo inicial é:",
+   "options": [
+    "1.040.",
+    "1.000 com despesa de 40.",
+    "1.000 com ativo diferido de 40.",
+    "960.",
+    "40."
+   ],
+   "answer": 3,
+   "explanation": "Custo amortiza pela taxa efetiva.",
+   "optionNotes": [
+    "Somou o custo.",
+    "O custo não vai direto à despesa.",
+    "Não há mais diferido.",
+    "Custos reduzem o passivo.",
+    "Sem sentido."
+   ],
+   "trap": "Ativar o custo."
+  },
+  {
+   "id": "cont-q127",
+   "lessonId": "cont-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Aumento do câmbio sobre dívida em moeda estrangeira gera:",
+   "options": [
+    "Variação ativa.",
+    "Variação cambial passiva (despesa).",
+    "Ajuste de capital.",
+    "Receita operacional.",
+    "Nada até o pagamento."
+   ],
+   "answer": 1,
+   "explanation": "Atualize no balanço.",
+   "optionNotes": [
+    "Seria se a dívida caísse.",
+    "A dívida cresce em reais.",
+    "Não.",
+    "Não.",
+    "Reconhece-se por competência."
+   ],
+   "trap": "Esperar o pagamento."
+  },
+  {
+   "id": "cont-q128",
+   "lessonId": "cont-l24",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Salário bruto 5.000, INSS retido 500, IRRF 200, FGTS 400. O líquido a pagar é:",
+   "options": [
+    "3.900.",
+    "5.000.",
+    "5.400.",
+    "4.500.",
+    "4.300."
+   ],
+   "answer": 4,
+   "explanation": "FGTS não é desconto.",
+   "optionNotes": [
+    "Descontou o FGTS.",
+    "Ignorou descontos.",
+    "Somou o FGTS.",
+    "Ignorou o IRRF.",
+    "5.000 - 700."
+   ],
+   "trap": "Abater FGTS."
+  },
+  {
+   "id": "cont-q129",
+   "lessonId": "cont-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com os mesmos dados, mais patronal de 1.000, a despesa da empresa é:",
+   "options": [
+    "7.100.",
+    "5.700.",
+    "6.400.",
+    "6.000.",
+    "4.300."
+   ],
+   "answer": 2,
+   "explanation": "Bruto mais encargos.",
+   "optionNotes": [
+    "Somou as retenções de novo.",
+    "Somou retenções no lugar de encargos.",
+    "5.000 + 400 + 1.000.",
+    "Esqueceu o FGTS.",
+    "É o líquido."
+   ],
+   "trap": "Somar descontos à despesa."
+  },
+  {
+   "id": "cont-q130",
+   "lessonId": "cont-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Provisão mensal de 13º para salário de 6.000, sem encargos:",
+   "options": [
+    "500.",
+    "6.000.",
+    "666,67.",
+    "1.000.",
+    "250."
+   ],
+   "answer": 0,
+   "explanation": "Um doze avos.",
+   "optionNotes": [
+    "6.000 / 12.",
+    "É o total anual.",
+    "É a de férias com um terço.",
+    "Errado.",
+    "Errado."
+   ],
+   "trap": "Aplicar o terço ao 13º."
+  },
+  {
+   "id": "cont-q131",
+   "lessonId": "cont-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O IRRF sobre salários, para a empresa, é:",
+   "options": [
+    "Despesa tributária da empresa.",
+    "Ativo a recuperar.",
+    "Receita.",
+    "Obrigação a recolher em nome do empregado.",
+    "Redução do capital."
+   ],
+   "answer": 3,
+   "explanation": "Retenção é passivo.",
+   "optionNotes": [
+    "O ônus é do empregado.",
+    "Não.",
+    "Não.",
+    "A empresa é responsável pela retenção.",
+    "Não."
+   ],
+   "trap": "Lançar como despesa."
+  },
+  {
+   "id": "cont-q132",
+   "lessonId": "cont-l24",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Salários de dezembro pagos em 5 de janeiro:",
+   "options": [
+    "São despesa de janeiro.",
+    "São despesa de dezembro, com passivo no balanço.",
+    "Não entram no balanço de dezembro.",
+    "São ativo em dezembro.",
+    "São ajuste de exercício anterior."
+   ],
+   "answer": 1,
+   "explanation": "Fato gerador da despesa é o trabalho.",
+   "optionNotes": [
+    "Seria regime de caixa.",
+    "Competência.",
+    "Há obrigação.",
+    "Não.",
+    "Não há erro."
+   ],
+   "trap": "Seguir o pagamento."
+  },
+  {
+   "id": "cont-q133",
+   "lessonId": "cont-l24",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É encargo do empregador:",
+   "options": [
+    "IRRF.",
+    "INSS do segurado.",
+    "Pensão alimentícia descontada.",
+    "Vale-transporte descontado.",
+    "FGTS."
+   ],
+   "answer": 4,
+   "explanation": "Quem suporta?",
+   "optionNotes": [
+    "Ônus do empregado.",
+    "Ônus do empregado.",
+    "Do empregado.",
+    "Do empregado.",
+    "Não sai do salário."
+   ],
+   "trap": "Misturar retenção e encargo."
+  },
+  {
+   "id": "cont-q134",
+   "lessonId": "cont-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A mudança na estimativa de vida útil de um bem é aplicada:",
+   "options": [
+    "Retrospectivamente.",
+    "Só com ajuste de lucros acumulados.",
+    "Prospectivamente.",
+    "Como correção de erro.",
+    "Direto no capital."
+   ],
+   "answer": 2,
+   "explanation": "Passado não é refeito.",
+   "optionNotes": [
+    "Vale para política e erro.",
+    "Não.",
+    "É estimativa.",
+    "Não houve erro.",
+    "Não."
+   ],
+   "trap": "Ajustar saldos antigos."
+  },
+  {
+   "id": "cont-q135",
+   "lessonId": "cont-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Erro material de 2025 descoberto em 2026 é corrigido:",
+   "options": [
+    "Ajustando o saldo inicial de lucros acumulados e o comparativo.",
+    "Como despesa de 2026.",
+    "Só em nota.",
+    "Prospectivamente.",
+    "No capital social."
+   ],
+   "answer": 0,
+   "explanation": "Reapresentar.",
+   "optionNotes": [
+    "Retrospectivo.",
+    "Distorce o ano.",
+    "Há ajuste.",
+    "É para estimativas.",
+    "Não."
+   ],
+   "trap": "Passar pelo resultado atual."
+  },
+  {
+   "id": "cont-q136",
+   "lessonId": "cont-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Subvenção recebida para compensar despesas futuras:",
+   "options": [
+    "Vai direto à reserva de capital.",
+    "É receita integral na entrada.",
+    "Aumenta o capital.",
+    "Fica no passivo até ser reconhecida no resultado junto às despesas.",
+    "Não é contabilizada."
+   ],
+   "answer": 3,
+   "explanation": "Receita acompanha o custo.",
+   "optionNotes": [
+    "Vedado.",
+    "Deve confrontar.",
+    "Não é aporte de sócio.",
+    "Confrontação.",
+    "É."
+   ],
+   "trap": "Creditar o PL."
+  },
+  {
+   "id": "cont-q137",
+   "lessonId": "cont-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na DVA, receitas 800, insumos 300, depreciação 100, sem transferências. VA total a distribuir:",
+   "options": [
+    "500.",
+    "400.",
+    "700.",
+    "900.",
+    "300."
+   ],
+   "answer": 1,
+   "explanation": "Bruto menos depreciação.",
+   "optionNotes": [
+    "É o bruto.",
+    "800 - 300 - 100.",
+    "Ignorou insumos.",
+    "Somou.",
+    "São os insumos."
+   ],
+   "trap": "Parar no bruto."
+  },
+  {
+   "id": "cont-q138",
+   "lessonId": "cont-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na DVA, os aluguéis pagos são classificados em:",
+   "options": [
+    "Insumos de terceiros.",
+    "Pessoal.",
+    "Tributos.",
+    "Capitais próprios.",
+    "Remuneração de capitais de terceiros."
+   ],
+   "answer": 4,
+   "explanation": "Aluguel remunera capital alheio.",
+   "optionNotes": [
+    "Não na DVA.",
+    "Não.",
+    "Não.",
+    "São de sócios.",
+    "Com os juros."
+   ],
+   "trap": "Tratar como insumo."
+  },
+  {
+   "id": "cont-q139",
+   "lessonId": "cont-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A constituição de reserva legal, na DMPL:",
+   "options": [
+    "Aumenta o PL.",
+    "Reduz o PL.",
+    "Transfere valor entre contas sem alterar o total do PL.",
+    "Gera saída de caixa.",
+    "É resultado abrangente."
+   ],
+   "answer": 2,
+   "explanation": "Só muda a composição.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Movimento interno.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Somar como aumento."
   }
  ]
 }
