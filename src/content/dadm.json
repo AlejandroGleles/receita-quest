@@ -18,6 +18,18 @@
    "title": "Lei nº 14.133/2021",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
    "type": "norma"
+  },
+  {
+   "id": "dadm-l8112",
+   "title": "Lei nº 8.112/1990",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l8429",
+   "title": "Lei nº 8.429/1992 (com a Lei 14.230/2021)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -166,6 +178,364 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "dadm-l4",
+   "topicCode": "2",
+   "covers": [
+    "2",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ],
+   "title": "Poderes administrativos e abuso de poder",
+   "objectives": [
+    "Distinguir os quatro poderes",
+    "Reconhecer os atributos do poder de polícia",
+    "Separar excesso de poder de desvio de finalidade"
+   ],
+   "sections": [
+    {
+     "heading": "Poder-dever",
+     "body": "Os poderes são instrumentos para atender o interesse público. Quem os tem não pode renunciar a usá-los quando a lei manda."
+    },
+    {
+     "heading": "Hierárquico e disciplinar",
+     "body": "HIERÁRQUICO: organiza a relação entre superiores e subordinados dentro da mesma pessoa jurídica: ordenar, fiscalizar, rever, delegar e avocar. Não há hierarquia entre Administração direta e autarquia (há vinculação ou tutela).\nDISCIPLINAR: punir infrações de servidores e de particulares com vínculo especial (ex.: contratado). Multa de trânsito a um cidadão qualquer não é disciplinar."
+    },
+    {
+     "heading": "Regulamentar",
+     "body": "O Chefe do Executivo expede decretos para a fiel execução da lei (art. 84, IV): não cria obrigação nova. Exceção: decreto AUTÔNOMO (art. 84, VI) para organizar a Administração sem aumento de despesa nem criação ou extinção de órgãos, e extinguir funções ou cargos vagos. O Congresso pode sustar ato que exorbite (art. 49, V)."
+    },
+    {
+     "heading": "Poder de polícia",
+     "body": "Limita direitos e atividades dos particulares em favor do interesse público (CTN, art. 78). Ciclo: ordem, consentimento, fiscalização e sanção. Atributos usuais: discricionariedade, autoexecutoriedade (executar sem ir ao Judiciário, quando a lei permite ou há urgência) e coercibilidade. Multa não é autoexecutória: a cobrança exige execução fiscal. Delegação: o STF admite a entidades de direito privado integrantes da Administração, de capital majoritariamente público, que prestem serviço público em regime não concorrencial, exceto a ordem de polícia (Tema 532)."
+    },
+    {
+     "heading": "Abuso de poder",
+     "body": "EXCESSO: o agente vai além da sua competência.\nDESVIO DE FINALIDADE: tem competência, mas busca fim diverso do interesse público ou do fim da norma (ex.: remover servidor para castigá-lo).\nOmissão indevida também é abuso."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Superior remove servidor para puni-lo por uma crítica: a remoção existe na lei, mas o fim é outro: desvio de finalidade, ato nulo.\nFiscal interdita estabelecimento sem competência para isso: excesso de poder."
+   },
+   "pitfalls": [
+    "Hierarquia só existe dentro da mesma pessoa jurídica.",
+    "Regulamento não inova na ordem jurídica, salvo o autônomo.",
+    "Cobrança de multa não é autoexecutória."
+   ],
+   "summary": [
+    "Hierárquico organiza; disciplinar pune quem tem vínculo.",
+    "Polícia limita particulares em geral.",
+    "Excesso é competência; desvio é finalidade."
+   ],
+   "sourceIds": [
+    "dadm-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l5",
+   "topicCode": "4",
+   "covers": [
+    "4",
+    "4.1",
+    "4.2",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4"
+   ],
+   "title": "Organização administrativa: direta, indireta e entidades",
+   "objectives": [
+    "Separar desconcentração de descentralização",
+    "Comparar as quatro entidades da indireta",
+    "Aplicar o regime de criação"
+   ],
+   "sections": [
+    {
+     "heading": "Dois movimentos",
+     "body": "DESCONCENTRAÇÃO: distribuir competências DENTRO da mesma pessoa, criando órgãos (há hierarquia).\nDESCENTRALIZAÇÃO: transferir a outra pessoa. Por outorga (lei cria entidade e transfere titularidade e execução) ou por delegação (contrato ou ato transfere só a execução, como na concessão).\nCentralizada é a atuação pelos próprios órgãos do ente."
+    },
+    {
+     "heading": "Direta e indireta",
+     "body": "Direta: União, Estados, DF e Municípios, por seus órgãos. Indireta (DL 200/1967 e CF): autarquias, fundações públicas, empresas públicas e sociedades de economia mista, além dos consórcios públicos de direito público."
+    },
+    {
+     "heading": "Criação (art. 37, XIX)",
+     "body": "Lei específica CRIA a autarquia. Lei específica AUTORIZA a instituição de empresa pública, sociedade de economia mista e fundação; nessas, a personalidade nasce com o registro. Lei complementar define as áreas de atuação da fundação. Subsidiárias também exigem autorização legislativa."
+    },
+    {
+     "heading": "Comparação",
+     "body": "Autarquia: direito público; atividades típicas de Estado; bens públicos; responsabilidade objetiva; prerrogativas como prazos em dobro e precatórios.\nFundação: patrimônio afetado a fim social; pode ser de direito público (espécie de autarquia) ou privado.\nEmpresa pública: direito privado, capital 100% público, qualquer forma societária; causas na Justiça Federal quando federal.\nSociedade de economia mista: direito privado, obrigatoriamente S.A., maioria do capital votante público; causas na Justiça Estadual (Súmula 556 do STF)."
+    },
+    {
+     "heading": "Estatais",
+     "body": "Exploradora de atividade econômica segue o regime das empresas privadas quanto a obrigações (art. 173, § 1º), mas faz concurso e se submete ao Tribunal de Contas. Empregados são celetistas. A Lei 13.303/2016 é o estatuto das estatais. Não se sujeitam à falência (Lei 11.101, art. 2º, I)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Criar uma delegacia nova na Receita é desconcentração. Criar o INSS como autarquia é descentralização por outorga. Conceder rodovia a empresa privada é delegação.\nBanco do Brasil: sociedade de economia mista (S.A., capital misto). Caixa: empresa pública (capital todo público)."
+   },
+   "pitfalls": [
+    "Órgão não tem personalidade jurídica.",
+    "Lei CRIA só a autarquia; às demais autoriza.",
+    "Economia mista é sempre S.A."
+   ],
+   "summary": [
+    "Desconcentrar cria órgão; descentralizar cria ou usa outra pessoa.",
+    "Autarquia: pública; estatais: privadas.",
+    "EP 100% público; SEM maioria votante."
+   ],
+   "sourceIds": [
+    "dadm-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l6",
+   "topicCode": "8.1",
+   "covers": [
+    "7",
+    "7.1",
+    "7.2",
+    "7.3",
+    "8",
+    "8.1",
+    "8.1.1",
+    "8.1.2",
+    "8.1.3",
+    "8.1.4",
+    "8.1.5"
+   ],
+   "title": "Servidores: cargo, emprego, função e Lei 8.112 (provimento, vacância e deslocamentos)",
+   "objectives": [
+    "Distinguir cargo, emprego e função",
+    "Listar provimentos e vacâncias",
+    "Dominar prazos de posse, exercício e estágio"
+   ],
+   "sections": [
+    {
+     "heading": "Cargo, emprego, função",
+     "body": "CARGO: conjunto de atribuições criado por lei, ocupado por servidor estatutário (efetivo ou em comissão).\nEMPREGO: vínculo celetista (empresas estatais).\nFUNÇÃO: atribuição sem cargo ou emprego correspondente, como a função de confiança (só para efetivos) ou a contratação temporária."
+    },
+    {
+     "heading": "Provimento (art. 8º)",
+     "body": "Nomeação (única forma ORIGINÁRIA), promoção, readaptação (limitação física ou mental), reversão (retorno do aposentado), aproveitamento (do disponível), reintegração (demissão invalidada) e recondução (volta ao cargo anterior por inabilitação em estágio ou reintegração do antigo ocupante)."
+    },
+    {
+     "heading": "Prazos",
+     "body": "Posse: 30 dias da publicação da nomeação. Exercício: 15 dias da posse. Não tomar posse: o ato fica sem efeito. Não entrar em exercício: exoneração. Estabilidade: 3 anos de efetivo exercício (CF, art. 41), com avaliação; o texto da Lei 8.112 ainda menciona 24 meses para o estágio, mas aplica-se o prazo de 36 meses."
+    },
+    {
+     "heading": "Vacância (art. 33)",
+     "body": "Exoneração, demissão (é PENALIDADE), promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento."
+    },
+    {
+     "heading": "Deslocamentos",
+     "body": "REMOÇÃO: desloca o SERVIDOR, no mesmo quadro, de ofício ou a pedido (com ou sem mudança de sede).\nREDISTRIBUIÇÃO: desloca o CARGO para outro órgão do mesmo Poder, no interesse da administração.\nSUBSTITUIÇÃO: titulares de função ou cargo de direção e chefia têm substitutos; após 30 dias, o substituto faz jus à retribuição pelos dias que excederem, escolhendo a remuneração."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Servidor demitido consegue anular a demissão na Justiça: reintegração, com ressarcimento. O ocupante atual do cargo, se estável, é reconduzido ao cargo de origem, aproveitado ou posto em disponibilidade."
+   },
+   "pitfalls": [
+    "Demissão é punição; exoneração não.",
+    "Ascensão e transferência não existem mais.",
+    "Remoção move a pessoa; redistribuição, o cargo."
+   ],
+   "summary": [
+    "Nomeação é originário.",
+    "Posse 30 dias; exercício 15.",
+    "Reintegração: demitido; reversão: aposentado; aproveitamento: disponível."
+   ],
+   "sourceIds": [
+    "dadm-l8112",
+    "dadm-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l7",
+   "topicCode": "8.3",
+   "covers": [
+    "8.3",
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.4"
+   ],
+   "title": "Regime disciplinar e processo administrativo disciplinar",
+   "objectives": [
+    "Graduar as penalidades",
+    "Aplicar prazos de prescrição",
+    "Seguir as fases do PAD"
+   ],
+   "sections": [
+    {
+     "heading": "Deveres, proibições e acumulação",
+     "body": "Deveres no art. 116; proibições no art. 117. Acumulação remunerada é vedada, salvo, com compatibilidade de horários: dois cargos de professor; um de professor com outro técnico ou científico; dois privativos de profissionais de saúde (CF, art. 37, XVI)."
+    },
+    {
+     "heading": "Responsabilidades",
+     "body": "Civil, penal e administrativa, independentes e cumuláveis. A absolvição penal só vincula a administrativa se negar a EXISTÊNCIA do fato ou a AUTORIA (art. 126)."
+    },
+    {
+     "heading": "Penalidades (art. 127)",
+     "body": "Advertência (escrita; faltas leves). Suspensão (até 90 dias; reincidência ou faltas médias; pode converter-se em multa de 50% por dia). Demissão (crime contra a administração, improbidade, abandono por mais de 30 dias consecutivos, inassiduidade de 60 dias interpolados em 12 meses, corrupção, entre outras). Cassação de aposentadoria ou disponibilidade. Destituição de cargo em comissão ou função."
+    },
+    {
+     "heading": "Prescrição e registro",
+     "body": "5 anos (demissão e cassação), 2 anos (suspensão), 180 dias (advertência), contados do conhecimento do fato; a instauração interrompe. Infração que também é crime segue o prazo penal. Registro cancelado após 3 anos (advertência) e 5 (suspensão) sem nova infração."
+    },
+    {
+     "heading": "Apuração",
+     "body": "SINDICÂNCIA: pode resultar em arquivamento, advertência ou suspensão de até 30 dias, ou PAD; prazo de 30 dias, prorrogável.\nPAD: instauração, inquérito (instrução, defesa e relatório) e julgamento. Comissão de 3 servidores estáveis. Prazo de 60 dias, prorrogável por igual período. Afastamento preventivo de até 60 dias, prorrogável, com remuneração. Defesa em 10 dias (20 se dois ou mais indiciados; 15 para citado por edital). Falta de advogado não anula (Súmula Vinculante 5). Há rito sumário para acumulação ilegal, abandono e inassiduidade."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Servidor falta 35 dias seguidos, sem justificativa: abandono de cargo, demissão, rito sumário.\nAbsolvido no crime por falta de provas: a punição disciplinar continua possível."
+   },
+   "pitfalls": [
+    "Absolvição por falta de provas não vincula.",
+    "Suspensão máxima: 90 dias.",
+    "Demissão exige PAD."
+   ],
+   "summary": [
+    "Leve: advertência; média: suspensão; grave: demissão.",
+    "Prescrição 180 dias, 2 e 5 anos.",
+    "PAD: comissão de 3 estáveis."
+   ],
+   "sourceIds": [
+    "dadm-l8112",
+    "dadm-cf"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l8",
+   "topicCode": "9",
+   "covers": [
+    "9"
+   ],
+   "title": "Processo administrativo federal (Lei 9.784/1999)",
+   "objectives": [
+    "Aplicar os princípios e direitos",
+    "Controlar competência, impedimento e prazos",
+    "Usar recurso e revisão"
+   ],
+   "sections": [
+    {
+     "heading": "Alcance",
+     "body": "Normas básicas do processo na Administração federal direta e indireta; aplica-se também a Legislativo e Judiciário quando exercem função administrativa. Leis específicas (como o processo fiscal) prevalecem, e a 9.784 atua subsidiariamente."
+    },
+    {
+     "heading": "Princípios e direitos",
+     "body": "Art. 2º: legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. Vedada a aplicação retroativa de nova interpretação. O interessado pode ver autos, obter cópias, apresentar alegações e fazer-se assistir por advogado (facultativo)."
+    },
+    {
+     "heading": "Competência",
+     "body": "É irrenunciável. DELEGAÇÃO é possível (parcial, revogável, publicada), mas VEDADA para atos normativos, decisão de recursos administrativos e matérias de competência exclusiva (art. 13). AVOCAÇÃO é excepcional e temporária."
+    },
+    {
+     "heading": "Impedimento x suspeição",
+     "body": "IMPEDIMENTO (art. 18): interesse direto ou indireto, participação como perito, testemunha ou representante (inclusive parentes até 3º grau), litígio com o interessado. Dever de comunicar.\nSUSPEIÇÃO (art. 20): amizade íntima ou inimizade notória."
+    },
+    {
+     "heading": "Decisão, recurso e revisão",
+     "body": "Dever de decidir em 30 dias, prorrogáveis por mais 30 (art. 49). Motivação obrigatória em hipóteses como negar direitos, impor sanção ou decidir recurso. Recurso: 10 dias, dirigido à autoridade que decidiu, que pode reconsiderar em 5 dias; no máximo três instâncias; em regra sem efeito suspensivo e sem caução. Pode haver agravamento no recurso, com ciência para alegações. REVISÃO de sanção: a qualquer tempo, com fatos novos, sem agravar. Prazos contam excluindo o começo e incluindo o vencimento."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Autoridade tem poder de julgar recursos e quer delegar a um assessor: vedado. Se quiser delegar a assinatura de atos de gestão: pode.\nJulgador é primo do interessado (4º grau): não há impedimento por parentesco por esse dispositivo, mas pode haver suspeição se houver amizade íntima."
+   },
+   "pitfalls": [
+    "Não se delega: norma, recurso e competência exclusiva.",
+    "Recurso pode agravar; revisão não.",
+    "Amizade é suspeição; interesse é impedimento."
+   ],
+   "summary": [
+    "Competência irrenunciável, delegável com limites.",
+    "30+30 para decidir; 10 para recorrer.",
+    "Revisão a qualquer tempo, sem agravar."
+   ],
+   "sourceIds": [
+    "dadm-l9784"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l9",
+   "topicCode": "11",
+   "covers": [
+    "10",
+    "10.1",
+    "10.2",
+    "10.3",
+    "11",
+    "12"
+   ],
+   "title": "Controle da Administração, responsabilidade do Estado e improbidade",
+   "objectives": [
+    "Classificar os controles",
+    "Aplicar a responsabilidade objetiva",
+    "Dominar a improbidade após a Lei 14.230/2021"
+   ],
+   "sections": [
+    {
+     "heading": "Três controles",
+     "body": "ADMINISTRATIVO: da própria Administração (autotutela, recursos); revê legalidade e mérito.\nJUDICIAL: provocado, examina legalidade (e legitimidade), não o mérito. Instrumentos: mandado de segurança, ação popular, ação civil pública.\nLEGISLATIVO: político (CPI, sustar atos) e financeiro, com o Tribunal de Contas (arts. 70 e 71), que julga contas de administradores e apenas APRECIA, com parecer, as do Presidente."
+    },
+    {
+     "heading": "Responsabilidade civil (art. 37, § 6º)",
+     "body": "Pessoas de direito público e de direito privado prestadoras de serviço público respondem OBJETIVAMENTE pelos danos que seus agentes, nessa qualidade, causem a terceiros: basta conduta, dano e nexo. Há regresso contra o agente em caso de dolo ou culpa. Risco administrativo admite excludentes: culpa exclusiva da vítima, força maior, fato de terceiro. A culpa concorrente reduz a indenização."
+    },
+    {
+     "heading": "Omissão e dupla garantia",
+     "body": "Na omissão, prevalece a exigência de falha do serviço (culpa), salvo quando há dever específico de guarda (preso, aluno), em que a responsabilidade é objetiva. A vítima aciona o Estado, não diretamente o agente (STF, Tema 940). Prazo prescricional: 5 anos (Decreto 20.910)."
+    },
+    {
+     "heading": "Improbidade: tipos",
+     "body": "Três grupos: enriquecimento ilícito (art. 9º), prejuízo ao erário (art. 10) e violação de princípios (art. 11, hoje com rol TAXATIVO). Desde a Lei 14.230/2021 exige-se DOLO específico em todos: não há mais improbidade culposa."
+    },
+    {
+     "heading": "Improbidade: sanções e prazos",
+     "body": "Art. 12: perda de bens ilicitamente obtidos, ressarcimento, perda da função, suspensão dos direitos políticos (até 14 anos no art. 9º; até 12 no art. 10), multa e proibição de contratar. No art. 11, apenas multa e proibição de contratar. Ação proposta pelo Ministério Público (o STF admitiu também a pessoa jurídica lesada). Prescrição: 8 anos do fato, com prescrição intercorrente pela metade. Ressarcimento por ato DOLOSO de improbidade é imprescritível (STF, Tema 897). Natureza civil, não penal."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Viatura em serviço bate em carro particular: o ente responde sem a vítima provar culpa; depois cobra o motorista se ele agiu com culpa.\nGestor erra por imperícia e causa prejuízo, sem intenção: não há improbidade, mas pode haver dever de ressarcir e sanção disciplinar."
+   },
+   "pitfalls": [
+    "Improbidade exige dolo.",
+    "Tribunal de Contas não julga as contas do Presidente.",
+    "Regresso exige dolo ou culpa."
+   ],
+   "summary": [
+    "Controle: administrativo, judicial e legislativo.",
+    "Estado: objetiva, com excludentes.",
+    "Improbidade: 9, 10, 11; dolo; 8 anos."
+   ],
+   "sourceIds": [
+    "dadm-cf",
+    "dadm-l8429"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -246,6 +616,222 @@
    "lessonId": "dadm-l3",
    "front": "Rol da inexigibilidade é?",
    "back": "Exemplificativo."
+  },
+  {
+   "id": "dadm-c14",
+   "lessonId": "dadm-l4",
+   "front": "Há hierarquia entre União e autarquia?",
+   "back": "Não; há tutela (vinculação)."
+  },
+  {
+   "id": "dadm-c15",
+   "lessonId": "dadm-l4",
+   "front": "Sanção a contratado pela Administração decorre do poder",
+   "back": "Disciplinar."
+  },
+  {
+   "id": "dadm-c16",
+   "lessonId": "dadm-l4",
+   "front": "Atributos do poder de polícia",
+   "back": "Discricionariedade, autoexecutoriedade e coercibilidade."
+  },
+  {
+   "id": "dadm-c17",
+   "lessonId": "dadm-l4",
+   "front": "Desvio de finalidade",
+   "back": "Competente, mas com fim diverso."
+  },
+  {
+   "id": "dadm-c18",
+   "lessonId": "dadm-l4",
+   "front": "Quem susta decreto que exorbita?",
+   "back": "O Congresso Nacional."
+  },
+  {
+   "id": "dadm-c19",
+   "lessonId": "dadm-l4",
+   "front": "Decreto autônomo pode criar órgão?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c20",
+   "lessonId": "dadm-l5",
+   "front": "Desconcentração cria",
+   "back": "Órgãos, sem personalidade."
+  },
+  {
+   "id": "dadm-c21",
+   "lessonId": "dadm-l5",
+   "front": "Como nasce a autarquia?",
+   "back": "Por lei específica."
+  },
+  {
+   "id": "dadm-c22",
+   "lessonId": "dadm-l5",
+   "front": "Forma da sociedade de economia mista",
+   "back": "Sempre sociedade anônima."
+  },
+  {
+   "id": "dadm-c23",
+   "lessonId": "dadm-l5",
+   "front": "Capital da empresa pública",
+   "back": "Integralmente público."
+  },
+  {
+   "id": "dadm-c24",
+   "lessonId": "dadm-l5",
+   "front": "Foro da empresa pública federal",
+   "back": "Justiça Federal."
+  },
+  {
+   "id": "dadm-c25",
+   "lessonId": "dadm-l5",
+   "front": "Outorga x delegação",
+   "back": "Titularidade e execução por lei x só execução por contrato ou ato."
+  },
+  {
+   "id": "dadm-c26",
+   "lessonId": "dadm-l6",
+   "front": "Única forma de provimento originário",
+   "back": "Nomeação."
+  },
+  {
+   "id": "dadm-c27",
+   "lessonId": "dadm-l6",
+   "front": "Prazo de posse",
+   "back": "30 dias."
+  },
+  {
+   "id": "dadm-c28",
+   "lessonId": "dadm-l6",
+   "front": "Prazo para exercício",
+   "back": "15 dias."
+  },
+  {
+   "id": "dadm-c29",
+   "lessonId": "dadm-l6",
+   "front": "Reversão é",
+   "back": "Retorno do aposentado."
+  },
+  {
+   "id": "dadm-c30",
+   "lessonId": "dadm-l6",
+   "front": "Redistribuição desloca",
+   "back": "O cargo."
+  },
+  {
+   "id": "dadm-c31",
+   "lessonId": "dadm-l6",
+   "front": "Estabilidade após",
+   "back": "3 anos de efetivo exercício."
+  },
+  {
+   "id": "dadm-c32",
+   "lessonId": "dadm-l7",
+   "front": "Prazo máximo de suspensão",
+   "back": "90 dias."
+  },
+  {
+   "id": "dadm-c33",
+   "lessonId": "dadm-l7",
+   "front": "Prescrição da demissão",
+   "back": "5 anos."
+  },
+  {
+   "id": "dadm-c34",
+   "lessonId": "dadm-l7",
+   "front": "Quando a absolvição penal vincula?",
+   "back": "Se negar o fato ou a autoria."
+  },
+  {
+   "id": "dadm-c35",
+   "lessonId": "dadm-l7",
+   "front": "Membros da comissão de PAD",
+   "back": "Três servidores estáveis."
+  },
+  {
+   "id": "dadm-c36",
+   "lessonId": "dadm-l7",
+   "front": "Abandono de cargo",
+   "back": "Ausência intencional por mais de 30 dias consecutivos."
+  },
+  {
+   "id": "dadm-c37",
+   "lessonId": "dadm-l7",
+   "front": "Falta de advogado no PAD anula?",
+   "back": "Não (SV 5)."
+  },
+  {
+   "id": "dadm-c38",
+   "lessonId": "dadm-l8",
+   "front": "O que não se delega",
+   "back": "Atos normativos, decisão de recursos e competência exclusiva."
+  },
+  {
+   "id": "dadm-c39",
+   "lessonId": "dadm-l8",
+   "front": "Prazo do recurso",
+   "back": "10 dias."
+  },
+  {
+   "id": "dadm-c40",
+   "lessonId": "dadm-l8",
+   "front": "Máximo de instâncias",
+   "back": "Três."
+  },
+  {
+   "id": "dadm-c41",
+   "lessonId": "dadm-l8",
+   "front": "Na revisão pode agravar?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c42",
+   "lessonId": "dadm-l8",
+   "front": "Amizade íntima gera",
+   "back": "Suspeição."
+  },
+  {
+   "id": "dadm-c43",
+   "lessonId": "dadm-l8",
+   "front": "Prazo para decidir",
+   "back": "30 dias, prorrogável por 30."
+  },
+  {
+   "id": "dadm-c44",
+   "lessonId": "dadm-l9",
+   "front": "Elementos da responsabilidade objetiva",
+   "back": "Conduta, dano e nexo causal."
+  },
+  {
+   "id": "dadm-c45",
+   "lessonId": "dadm-l9",
+   "front": "Excludentes",
+   "back": "Culpa exclusiva da vítima, força maior e fato de terceiro."
+  },
+  {
+   "id": "dadm-c46",
+   "lessonId": "dadm-l9",
+   "front": "Improbidade culposa existe?",
+   "back": "Não, desde a Lei 14.230/2021."
+  },
+  {
+   "id": "dadm-c47",
+   "lessonId": "dadm-l9",
+   "front": "Prescrição da improbidade",
+   "back": "8 anos do fato."
+  },
+  {
+   "id": "dadm-c48",
+   "lessonId": "dadm-l9",
+   "front": "Quem julga as contas do Presidente?",
+   "back": "O Congresso, após parecer do TCU."
+  },
+  {
+   "id": "dadm-c49",
+   "lessonId": "dadm-l9",
+   "front": "Judiciário controla o mérito?",
+   "back": "Não; controla a legalidade."
   }
  ],
  "questions": [
@@ -536,6 +1122,726 @@
     "Serviço técnico admitido."
    ],
    "trap": "Notória especialização não abre toda porta."
+  },
+  {
+   "id": "dadm-q13",
+   "lessonId": "dadm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um órgão aplica advertência a servidor que descumpriu dever funcional. O poder exercido é o",
+   "options": [
+    "de polícia, pois restringe um direito individual do agente.",
+    "regulamentar, pois aplica a norma ao caso concreto.",
+    "vinculante, pois decorre de súmula.",
+    "hierárquico, sem qualquer outro poder envolvido.",
+    "disciplinar."
+   ],
+   "answer": 4,
+   "explanation": "Sanção interna.",
+   "optionNotes": [
+    "Polícia alcança particulares em geral.",
+    "Regulamentar expede atos gerais.",
+    "Não é poder administrativo.",
+    "A punição é disciplinar, ainda que ligada à hierarquia.",
+    "Pune quem tem vínculo."
+   ],
+   "trap": "Parar na hierarquia."
+  },
+  {
+   "id": "dadm-q14",
+   "lessonId": "dadm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Interdição, pela vigilância sanitária, de restaurante com alimentos estragados exemplifica",
+   "options": [
+    "poder disciplinar sobre o particular fiscalizado.",
+    "poder hierárquico sobre o estabelecimento privado.",
+    "poder de polícia com autoexecutoriedade.",
+    "poder regulamentar exercido em caso concreto.",
+    "medida que depende sempre de autorização judicial."
+   ],
+   "answer": 2,
+   "explanation": "Proteção coletiva imediata.",
+   "optionNotes": [
+    "Não há vínculo especial.",
+    "Não há hierarquia.",
+    "Urgência e lei permitem agir sem juiz.",
+    "Não é norma geral.",
+    "Há autoexecutoriedade."
+   ],
+   "trap": "Exigir liminar."
+  },
+  {
+   "id": "dadm-q15",
+   "lessonId": "dadm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Autoridade competente usa a remoção de ofício para punir um desafeto. Há",
+   "options": [
+    "desvio de finalidade.",
+    "excesso de poder, pois ultrapassou a competência.",
+    "mero vício de forma, sempre sanável.",
+    "exercício regular do poder hierárquico.",
+    "revogação implícita do vínculo funcional."
+   ],
+   "answer": 0,
+   "explanation": "Competência existe; fim não.",
+   "optionNotes": [
+    "Fim diverso do legal.",
+    "Ela era competente.",
+    "O vício é de finalidade.",
+    "O fim é ilícito.",
+    "Não há."
+   ],
+   "trap": "Chamar de excesso."
+  },
+  {
+   "id": "dadm-q16",
+   "lessonId": "dadm-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o decreto autônomo do art. 84, VI, é correto que pode",
+   "options": [
+    "criar órgãos públicos sem aumento de despesa.",
+    "instituir tributo em situação urgente.",
+    "criar penalidade para particulares.",
+    "extinguir cargos públicos vagos.",
+    "extinguir cargos ocupados por servidores estáveis."
+   ],
+   "answer": 3,
+   "explanation": "Só vagos.",
+   "optionNotes": [
+    "Vedado criar.",
+    "Reserva legal.",
+    "Reserva de lei.",
+    "Alínea b.",
+    "Só vagos."
+   ],
+   "trap": "Ampliar o alcance."
+  },
+  {
+   "id": "dadm-q17",
+   "lessonId": "dadm-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não existe relação de hierarquia entre",
+   "options": [
+    "um chefe de seção e seus subordinados diretos.",
+    "um ministério e uma autarquia a ele vinculada.",
+    "um secretário e os diretores da mesma secretaria.",
+    "um delegado da Receita e os chefes da delegacia.",
+    "o superintendente e os servidores da superintendência."
+   ],
+   "answer": 1,
+   "explanation": "Vinculação não é subordinação.",
+   "optionNotes": [
+    "Há hierarquia.",
+    "São pessoas distintas.",
+    "Há.",
+    "Há.",
+    "Há."
+   ],
+   "trap": "Confundir com tutela."
+  },
+  {
+   "id": "dadm-q18",
+   "lessonId": "dadm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A criação de novas coordenações dentro de um ministério é exemplo de",
+   "options": [
+    "descentralização por outorga a nova entidade.",
+    "delegação de serviço público a terceiro.",
+    "descentralização territorial em ente local.",
+    "criação de entidade da Administração indireta.",
+    "desconcentração."
+   ],
+   "answer": 4,
+   "explanation": "Órgãos.",
+   "optionNotes": [
+    "Não surge pessoa.",
+    "Não há terceiro.",
+    "Não é território.",
+    "Órgão não é entidade.",
+    "Mesma pessoa jurídica."
+   ],
+   "trap": "Confundir os prefixos."
+  },
+  {
+   "id": "dadm-q19",
+   "lessonId": "dadm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A personalidade jurídica de uma empresa pública nasce com",
+   "options": [
+    "a publicação da lei específica que a cria diretamente.",
+    "o decreto do Executivo, sem qualquer lei anterior.",
+    "o registro do ato constitutivo, após autorização em lei.",
+    "a nomeação do primeiro dirigente pela autoridade.",
+    "a aprovação das contas pelo Tribunal de Contas."
+   ],
+   "answer": 2,
+   "explanation": "Autoriza, depois registra.",
+   "optionNotes": [
+    "É o caso da autarquia.",
+    "Exige autorização legal.",
+    "A lei só autoriza.",
+    "Irrelevante.",
+    "Posterior."
+   ],
+   "trap": "Achar que a lei cria."
+  },
+  {
+   "id": "dadm-q20",
+   "lessonId": "dadm-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Deve adotar obrigatoriamente a forma de sociedade anônima a",
+   "options": [
+    "sociedade de economia mista.",
+    "empresa pública, qualquer que seja sua atividade.",
+    "autarquia de regime especial.",
+    "fundação pública de direito privado.",
+    "agência reguladora federal."
+   ],
+   "answer": 0,
+   "explanation": "Só a mista.",
+   "optionNotes": [
+    "DL 200.",
+    "Pode adotar outra forma.",
+    "Não é sociedade.",
+    "Não é sociedade.",
+    "É autarquia."
+   ],
+   "trap": "Estender à empresa pública."
+  },
+  {
+   "id": "dadm-q21",
+   "lessonId": "dadm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Pertence à Administração indireta e tem personalidade de direito público a",
+   "options": [
+    "empresa pública exploradora de atividade econômica.",
+    "sociedade de economia mista prestadora de serviço.",
+    "concessionária privada de serviço público.",
+    "autarquia.",
+    "organização social qualificada por decreto."
+   ],
+   "answer": 3,
+   "explanation": "Regime público.",
+   "optionNotes": [
+    "Direito privado.",
+    "Direito privado.",
+    "Não integra a Administração.",
+    "Função típica de Estado.",
+    "Terceiro setor."
+   ],
+   "trap": "Incluir delegatárias."
+  },
+  {
+   "id": "dadm-q22",
+   "lessonId": "dadm-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre empresa pública que explora atividade econômica, é correto que",
+   "options": [
+    "goza de todos os privilégios fiscais negados às empresas privadas.",
+    "se submete ao regime das empresas privadas em obrigações trabalhistas e tributárias.",
+    "contrata sem concurso, por ser de direito privado.",
+    "está fora do controle do Tribunal de Contas.",
+    "pode ter a falência decretada como qualquer empresa."
+   ],
+   "answer": 1,
+   "explanation": "Concorrência leal.",
+   "optionNotes": [
+    "O § 2º veda privilégios não extensivos.",
+    "Art. 173, § 1º, II.",
+    "Concurso é exigido.",
+    "Há controle.",
+    "A Lei 11.101 exclui."
+   ],
+   "trap": "Dar privilégios."
+  },
+  {
+   "id": "dadm-q23",
+   "lessonId": "dadm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O retorno à atividade do servidor aposentado denomina-se",
+   "options": [
+    "reintegração, pois ele volta ao mesmo cargo.",
+    "recondução ao cargo anteriormente ocupado.",
+    "aproveitamento, pela extinção da aposentadoria.",
+    "readaptação a cargo de atribuições compatíveis.",
+    "reversão."
+   ],
+   "answer": 4,
+   "explanation": "Aposentado reverte.",
+   "optionNotes": [
+    "É para demissão invalidada.",
+    "É outra hipótese.",
+    "É para disponibilidade.",
+    "É por limitação de saúde.",
+    "Art. 25."
+   ],
+   "trap": "Trocar os 're'."
+  },
+  {
+   "id": "dadm-q24",
+   "lessonId": "dadm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Nomeado que toma posse e não entra em exercício no prazo será",
+   "options": [
+    "demitido, após processo disciplinar regular.",
+    "mantido no cargo, com desconto dos dias.",
+    "exonerado do cargo.",
+    "colocado em disponibilidade remunerada.",
+    "readaptado em outra função compatível."
+   ],
+   "answer": 2,
+   "explanation": "Posse sem exercício.",
+   "optionNotes": [
+    "Não é punição.",
+    "Não.",
+    "Art. 15, § 2º.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com posse não tomada."
+  },
+  {
+   "id": "dadm-q25",
+   "lessonId": "dadm-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O deslocamento de um cargo para outro órgão do mesmo Poder é",
+   "options": [
+    "redistribuição.",
+    "remoção a pedido do servidor interessado.",
+    "transferência entre quadros distintos.",
+    "substituição temporária do titular.",
+    "promoção para classe superior da carreira."
+   ],
+   "answer": 0,
+   "explanation": "Move o cargo.",
+   "optionNotes": [
+    "Art. 37.",
+    "Move o servidor.",
+    "Extinta.",
+    "Outro instituto.",
+    "Outro."
+   ],
+   "trap": "Confundir com remoção."
+  },
+  {
+   "id": "dadm-q26",
+   "lessonId": "dadm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É forma de vacância que também constitui penalidade",
+   "options": [
+    "a exoneração de ofício no estágio probatório.",
+    "a aposentadoria voluntária do servidor.",
+    "a posse em outro cargo inacumulável.",
+    "a demissão.",
+    "a readaptação por limitação de saúde."
+   ],
+   "answer": 3,
+   "explanation": "Demissão pune.",
+   "optionNotes": [
+    "Não é penalidade.",
+    "Não.",
+    "Não.",
+    "Sanção disciplinar.",
+    "Não."
+   ],
+   "trap": "Igualar a exoneração."
+  },
+  {
+   "id": "dadm-q27",
+   "lessonId": "dadm-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Função de confiança, na Administração federal, é exercida",
+   "options": [
+    "por qualquer pessoa de livre escolha da autoridade.",
+    "exclusivamente por servidor ocupante de cargo efetivo.",
+    "apenas por empregados celetistas cedidos.",
+    "somente por contratados temporários.",
+    "por aposentados mediante gratificação."
+   ],
+   "answer": 1,
+   "explanation": "Função só para efetivo.",
+   "optionNotes": [
+    "Isso é cargo em comissão.",
+    "CF, art. 37, V.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com cargo em comissão."
+  },
+  {
+   "id": "dadm-q28",
+   "lessonId": "dadm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Servidor absolvido criminalmente por insuficiência de provas:",
+   "options": [
+    "não pode mais sofrer qualquer sanção disciplinar.",
+    "deve ser reintegrado com pagamento em dobro.",
+    "só pode receber advertência verbal.",
+    "depende de nova ação penal para ser punido.",
+    "ainda pode ser punido na esfera administrativa."
+   ],
+   "answer": 4,
+   "explanation": "Falta de provas não nega o fato.",
+   "optionNotes": [
+    "Só se negado o fato ou a autoria.",
+    "Sem base.",
+    "Não há essa limitação.",
+    "Não depende.",
+    "Instâncias independentes."
+   ],
+   "trap": "Achar que sempre vincula."
+  },
+  {
+   "id": "dadm-q29",
+   "lessonId": "dadm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A pena de suspensão não pode exceder",
+   "options": [
+    "30 dias, como na sindicância.",
+    "60 dias, prorrogáveis por igual período.",
+    "90 dias.",
+    "120 dias, convertidos em multa.",
+    "180 dias, na reincidência específica."
+   ],
+   "answer": 2,
+   "explanation": "Teto legal.",
+   "optionNotes": [
+    "É o teto da sindicância.",
+    "É o prazo do PAD.",
+    "Art. 130.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com prazos."
+  },
+  {
+   "id": "dadm-q30",
+   "lessonId": "dadm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A ação disciplinar quanto à demissão prescreve em",
+   "options": [
+    "5 anos do conhecimento do fato.",
+    "2 anos da data em que o fato foi praticado.",
+    "180 dias do conhecimento do fato pela chefia.",
+    "8 anos, independentemente do fato ser crime.",
+    "10 anos, contados da posse do servidor."
+   ],
+   "answer": 0,
+   "explanation": "5-2-180.",
+   "optionNotes": [
+    "Art. 142.",
+    "É a suspensão, e conta do conhecimento.",
+    "É a advertência.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Contar da prática."
+  },
+  {
+   "id": "dadm-q31",
+   "lessonId": "dadm-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "É correto sobre o PAD:",
+   "options": [
+    "a comissão pode ser formada por dois comissionados.",
+    "o afastamento preventivo suspende a remuneração.",
+    "o julgamento é feito pela própria comissão.",
+    "a falta de defesa técnica por advogado não o torna nulo.",
+    "dispensa defesa escrita nas faltas graves."
+   ],
+   "answer": 3,
+   "explanation": "SV 5.",
+   "optionNotes": [
+    "Três estáveis.",
+    "É remunerado.",
+    "Cabe à autoridade.",
+    "Súmula Vinculante 5.",
+    "Defesa é obrigatória."
+   ],
+   "trap": "Exigir advogado."
+  },
+  {
+   "id": "dadm-q32",
+   "lessonId": "dadm-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Admite-se a acumulação remunerada, com horários compatíveis, de",
+   "options": [
+    "dois cargos técnicos de nível médio em órgãos distintos.",
+    "um cargo de professor com outro técnico ou científico.",
+    "três cargos de professor em redes diferentes.",
+    "um cargo administrativo com outro de fiscal.",
+    "dois cargos de auditor em entes diferentes."
+   ],
+   "answer": 1,
+   "explanation": "Rol fechado.",
+   "optionNotes": [
+    "Não previsto.",
+    "Art. 37, XVI, b.",
+    "Só dois.",
+    "Não previsto.",
+    "Não previsto."
+   ],
+   "trap": "Ampliar o rol."
+  },
+  {
+   "id": "dadm-q33",
+   "lessonId": "dadm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É vedada a delegação de",
+   "options": [
+    "assinatura de atos de gestão de pessoal da unidade.",
+    "competência a órgão não subordinado, se conveniente.",
+    "parte das atribuições de um órgão colegiado.",
+    "atos de execução de despesas rotineiras.",
+    "decisão de recursos administrativos."
+   ],
+   "answer": 4,
+   "explanation": "NO-RE-EX.",
+   "optionNotes": [
+    "Em regra delegável.",
+    "O art. 12 permite.",
+    "Pode, ao presidente.",
+    "Em regra delegável.",
+    "Art. 13, II."
+   ],
+   "trap": "Delegar o recurso."
+  },
+  {
+   "id": "dadm-q34",
+   "lessonId": "dadm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em recurso administrativo, a decisão pode agravar a situação do recorrente?",
+   "options": [
+    "Não, em nenhuma hipótese, por vedação legal.",
+    "Sim, sem necessidade de qualquer ciência prévia.",
+    "Sim, desde que ele possa antes apresentar alegações.",
+    "Somente com autorização judicial específica.",
+    "Apenas se o processo não tiver sanção."
+   ],
+   "answer": 2,
+   "explanation": "Recurso pode agravar.",
+   "optionNotes": [
+    "Isso vale para a revisão.",
+    "Exige ciência.",
+    "Art. 64, parágrafo único.",
+    "Não.",
+    "Sem base."
+   ],
+   "trap": "Aplicar a regra da revisão."
+  },
+  {
+   "id": "dadm-q35",
+   "lessonId": "dadm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O prazo para interpor recurso, salvo disposição legal específica, é de",
+   "options": [
+    "10 dias.",
+    "5 dias, contados da decisão.",
+    "15 dias, contados da publicação.",
+    "30 dias, prorrogáveis por igual prazo.",
+    "8 dias, contados da intimação pessoal."
+   ],
+   "answer": 0,
+   "explanation": "Dez.",
+   "optionNotes": [
+    "Art. 59.",
+    "É o da reconsideração.",
+    "Não.",
+    "É o de decidir.",
+    "Não."
+   ],
+   "trap": "Usar o do processo fiscal."
+  },
+  {
+   "id": "dadm-q36",
+   "lessonId": "dadm-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Servidor que tem inimizade notória com o interessado incorre em",
+   "options": [
+    "impedimento, com dever de se declarar.",
+    "nulidade automática de todo o processo.",
+    "infração penal de prevaricação.",
+    "suspeição.",
+    "delegação obrigatória ao superior."
+   ],
+   "answer": 3,
+   "explanation": "Relação afetiva: suspeição.",
+   "optionNotes": [
+    "Impedimento é o art. 18.",
+    "Deve ser arguida.",
+    "Não.",
+    "Art. 20.",
+    "Não é o instituto."
+   ],
+   "trap": "Chamar de impedimento."
+  },
+  {
+   "id": "dadm-q37",
+   "lessonId": "dadm-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a revisão do processo sancionador:",
+   "options": [
+    "está sujeita ao prazo de 10 dias do recurso comum.",
+    "pode ser pedida a qualquer tempo diante de fatos novos, sem agravar a sanção.",
+    "pode aumentar a penalidade se surgirem provas.",
+    "só cabe por decisão judicial anterior.",
+    "exige caução em dinheiro do interessado."
+   ],
+   "answer": 1,
+   "explanation": "Favorece ou mantém.",
+   "optionNotes": [
+    "Não tem prazo.",
+    "Art. 65.",
+    "Vedado agravar.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com recurso."
+  },
+  {
+   "id": "dadm-q38",
+   "lessonId": "dadm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Após a Lei 14.230/2021, ato de improbidade exige",
+   "options": [
+    "ao menos culpa grave, nos casos de dano ao erário.",
+    "apenas o resultado danoso, sem elemento subjetivo.",
+    "condenação criminal prévia pelo mesmo fato.",
+    "enriquecimento do agente em todas as modalidades.",
+    "conduta dolosa do agente."
+   ],
+   "answer": 4,
+   "explanation": "Dolo específico.",
+   "optionNotes": [
+    "A culpa foi retirada.",
+    "Nunca.",
+    "Instâncias independentes.",
+    "Há outras.",
+    "Art. 1º, §§ 1º e 2º."
+   ],
+   "trap": "Manter a regra antiga."
+  },
+  {
+   "id": "dadm-q39",
+   "lessonId": "dadm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ônibus de concessionária atropela pedestre que não era usuário. A responsabilidade é",
+   "options": [
+    "subjetiva, porque a vítima não usava o serviço.",
+    "inexistente, pois a empresa é privada.",
+    "objetiva, ainda que a vítima não seja usuária.",
+    "exclusiva do motorista, por ato próprio.",
+    "solidária apenas se houver dolo do concedente."
+   ],
+   "answer": 2,
+   "explanation": "Usuário ou não.",
+   "optionNotes": [
+    "O STF afasta a distinção.",
+    "Presta serviço público.",
+    "STF, Tema 130.",
+    "A empresa responde.",
+    "Não."
+   ],
+   "trap": "Limitar a usuários."
+  },
+  {
+   "id": "dadm-q40",
+   "lessonId": "dadm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compete ao Tribunal de Contas da União",
+   "options": [
+    "julgar as contas dos administradores de recursos federais.",
+    "julgar as contas anuais do Presidente da República.",
+    "sustar contratos diretamente em qualquer caso.",
+    "revogar atos administrativos inconvenientes.",
+    "legislar sobre finanças públicas federais."
+   ],
+   "answer": 0,
+   "explanation": "Apreciar x julgar.",
+   "optionNotes": [
+    "Art. 71, II.",
+    "Só emite parecer.",
+    "Cabe primeiro ao Congresso.",
+    "Não revoga.",
+    "Não legisla."
+   ],
+   "trap": "Trocar."
+  },
+  {
+   "id": "dadm-q41",
+   "lessonId": "dadm-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o ato que viola princípios (art. 11), é correto que",
+   "options": [
+    "o rol é exemplificativo e admite modalidade culposa.",
+    "a sanção máxima é a suspensão por 14 anos.",
+    "exige dano ao erário comprovado para existir.",
+    "o rol é taxativo e não há suspensão de direitos políticos.",
+    "prescreve em 2 anos após o fim do mandato."
+   ],
+   "answer": 3,
+   "explanation": "Art. 11 ficou restrito.",
+   "optionNotes": [
+    "Taxativo e doloso.",
+    "É do art. 9º.",
+    "Não exige.",
+    "Redação atual.",
+    "São 8 anos."
+   ],
+   "trap": "Aplicar sanções do 9º."
+  },
+  {
+   "id": "dadm-q42",
+   "lessonId": "dadm-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É excludente da responsabilidade do Estado no risco administrativo",
+   "options": [
+    "a ausência de culpa do agente público.",
+    "a culpa exclusiva da vítima.",
+    "o fato de o agente ser temporário.",
+    "a falta de previsão orçamentária.",
+    "a licitude da conduta estatal."
+   ],
+   "answer": 1,
+   "explanation": "Sem nexo.",
+   "optionNotes": [
+    "Irrelevante na objetiva.",
+    "Rompe o nexo.",
+    "Continua agente.",
+    "Irrelevante.",
+    "Ato lícito também pode indenizar."
+   ],
+   "trap": "Exigir culpa."
   }
  ]
 }
