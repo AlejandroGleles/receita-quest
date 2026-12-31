@@ -221,7 +221,7 @@
    "difficulty": 2,
    "stem": "Uma norma constitucional determina que certo direito será exercido nos termos de lei específica, sem a qual não pode ser fruído. Essa lei nunca foi editada. É correto afirmar que a norma",
    "options": [
-    "é de eficácia contida, pois aguarda lei.",
+    "é de eficácia contida, pois nada produz enquanto a lei regulamentadora não for editada.",
     "tem eficácia limitada, mas já impede leis que a contrariem.",
     "não produz efeito jurídico algum.",
     "tem aplicação direta, imediata e integral.",
@@ -365,7 +365,7 @@
    "difficulty": 3,
    "stem": "O STF declara a inconstitucionalidade de uma lei tributária em ADI e quer que a decisão valha apenas dali em diante. Para isso é necessário",
    "options": [
-    "apenas maioria simples.",
+    "apenas a maioria simples dos ministros presentes à sessão de julgamento, sem requisito adicional.",
     "resolução do Senado Federal.",
     "lei complementar posterior.",
     "concordância do Presidente da República.",
@@ -414,7 +414,7 @@
    "stem": "Auditores pretendem ingressar, contra a vontade do responsável, em sala reservada de escritório contábil para apreender documentos, sem ordem judicial e sem flagrante. A medida é",
    "options": [
     "inadmissível, pois o local está protegido pela inviolabilidade domiciliar.",
-    "admissível, pois o poder de fiscalização é irrestrito.",
+    "admissível, pois o poder de fiscalização tributária é irrestrito e dispensa consentimento do morador.",
     "admissível durante o dia, por autoexecutoriedade.",
     "admissível se houver auto de infração anterior.",
     "inadmissível apenas à noite."
@@ -461,7 +461,7 @@
    "difficulty": 3,
    "stem": "Sobre os direitos fundamentais, é correto afirmar que",
    "options": [
-    "o rol do art. 5º é taxativo.",
+    "são absolutos, porque o rol do art. 5º é taxativo e não admite ponderação com outros bens.",
     "podem sofrer limitação proporcional diante de outros bens constitucionais.",
     "dependem sempre de lei para serem aplicados.",
     "protegem apenas brasileiros natos.",

@@ -455,7 +455,7 @@
    "difficulty": 2,
    "stem": "A prefeitura estuda reajustar a tarifa de um estacionamento público. Estudos indicam elasticidade-preço da demanda de -0,4. Um aumento moderado da tarifa tende a:",
    "options": [
-    "reduzir a receita, porque a demanda é elástica.",
+    "reduzir a receita, porque a demanda é elástica e a quantidade cai mais do que o preço sobe.",
     "manter a receita, porque a elasticidade é negativa.",
     "aumentar a quantidade de usuários e a receita.",
     "aumentar a receita, porque a quantidade cai proporcionalmente menos que o preço sobe.",

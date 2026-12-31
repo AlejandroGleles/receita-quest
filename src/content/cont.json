@@ -2262,7 +2262,7 @@
    "difficulty": 2,
    "stem": "A compra a prazo de um veículo provoca",
    "options": [
-    "aumento do ativo e do PL.",
+    "aumento do ativo e do patrimônio líquido em valores iguais.",
     "aumento do ativo e do passivo em igual valor.",
     "redução do ativo.",
     "permuta apenas dentro do ativo.",
@@ -2310,7 +2310,7 @@
    "difficulty": 3,
    "stem": "Sobre o conceito de ativo na Estrutura Conceitual, é correto afirmar que",
    "options": [
-    "só há ativo com propriedade jurídica.",
+    "só existe ativo quando há propriedade jurídica registrada em nome da entidade.",
     "todo gasto é ativo.",
     "o controle do recurso é essencial, ainda que não haja propriedade legal.",
     "ativo depende de entrada certa de caixa.",
@@ -2409,7 +2409,7 @@
     "receita de R$ 300 apenas.",
     "aumento do ativo de R$ 900.",
     "aumento do passivo de R$ 600.",
-    "nenhum efeito até o recebimento.",
+    "nenhum efeito no patrimônio até que o cliente efetue o pagamento da duplicata.",
     "lucro bruto de R$ 300 e aumento líquido do ativo de R$ 300."
    ],
    "answer": 4,
@@ -2502,7 +2502,7 @@
    "difficulty": 3,
    "stem": "A depreciação de um imobilizado deve começar quando o bem",
    "options": [
-    "é pago integralmente.",
+    "é integralmente pago ao fornecedor, com a quitação de todas as parcelas.",
     "está disponível para uso na forma pretendida.",
     "é pedido ao fornecedor.",
     "gera a primeira receita.",
@@ -2790,7 +2790,7 @@
    "difficulty": 1,
    "stem": "Ações da própria companhia mantidas em tesouraria são apresentadas como",
    "options": [
-    "ativo circulante.",
+    "registro no ativo circulante, por representar direito realizável no curto prazo.",
     "investimentos.",
     "redução do patrimônio líquido.",
     "passivo circulante.",
@@ -2935,7 +2935,7 @@
    "stem": "Os dividendos declarados aos acionistas",
    "options": [
     "são destinação do lucro, fora da DRE.",
-    "são despesa operacional.",
+    "são despesa operacional e reduzem o resultado do exercício.",
     "reduzem a receita líquida.",
     "são despesa financeira.",
     "integram o CMV."
@@ -2984,7 +2984,7 @@
    "options": [
     "a receita de vendas.",
     "o ajuste de conversão de investimento no exterior.",
-    "a depreciação do período.",
+    "a depreciação dos bens do imobilizado reconhecida no período.",
     "o ganho na venda de imobilizado.",
     "a despesa de juros incorrida."
    ],
@@ -3175,7 +3175,7 @@
    "stem": "A empresa espera ganhar uma ação, com entrada provável mas não certa. Deve",
    "options": [
     "divulgar o ativo contingente, sem reconhecê-lo.",
-    "reconhecer o ativo e a receita.",
+    "reconhecer desde já o ativo e a receita correspondente no resultado.",
     "não mencionar.",
     "reduzir provisões com o valor.",
     "registrar em reservas."
@@ -3367,7 +3367,7 @@
    "stem": "Uma entidade mantém títulos para receber os fluxos contratuais e também para vendê-los. Os fluxos são só principal e juros. A categoria é:",
    "options": [
     "Custo amortizado.",
-    "Valor justo por meio do resultado.",
+    "Valor justo com todas as variações reconhecidas por meio do resultado.",
     "Equivalência patrimonial.",
     "Custo histórico sem atualização.",
     "Valor justo por meio de outros resultados abrangentes."
@@ -3631,7 +3631,7 @@
    "stem": "O PL de uma coligada ficou negativo e a investidora não assumiu obrigação nem fez pagamentos por ela. A investidora deve:",
    "options": [
     "Manter investimento negativo no ativo.",
-    "Reconhecer passivo pelo total do PL negativo.",
+    "Reconhecer passivo pelo total do patrimônio líquido negativo, ainda que sem obrigação assumida.",
     "Reduzir o investimento a zero e parar de reconhecer perdas adicionais.",
     "Voltar ao custo de aquisição.",
     "Passar a consolidar a coligada."
@@ -3895,7 +3895,7 @@
    "stem": "Sobre intangível com vida útil indefinida:",
    "options": [
     "Não é amortizado e passa por teste anual de recuperabilidade.",
-    "É amortizado em no máximo 10 anos.",
+    "É amortizado em no máximo dez anos e testado apenas quando houver indício de perda.",
     "Nunca sofre perda.",
     "É reavaliado anualmente.",
     "É baixado em cinco anos."
@@ -3966,7 +3966,7 @@
    "difficulty": 1,
    "stem": "Pela norma atual, o arrendatário de um imóvel por 5 anos, sem isenção aplicável, reconhece:",
    "options": [
-    "Apenas despesa de aluguel mensal.",
+    "Apenas a despesa de aluguel, reconhecida mensalmente conforme os pagamentos.",
     "O imóvel pelo valor de mercado.",
     "Somente notas explicativas.",
     "Um ativo sem passivo.",
@@ -3991,7 +3991,7 @@
    "stem": "Qual contrato pode usar a isenção de reconhecimento?",
    "options": [
     "Aluguel por 10 meses com opção de compra.",
-    "Arrendamento de caminhão por 4 anos.",
+    "Arrendamento de caminhão por quatro anos, sem opção de compra ao final.",
     "Aluguel de equipamento por 10 meses, sem opção de compra.",
     "Arrendamento de prédio por 24 meses.",
     "Arrendamento de carro usado por 3 anos."
@@ -4110,7 +4110,7 @@
    "difficulty": 2,
    "stem": "Quanto ao arrendador, a norma:",
    "options": [
-    "Obriga a reconhecer ativo de direito de uso.",
+    "Obriga o arrendador a reconhecer ativo de direito de uso e passivo de arrendamento.",
     "Acaba com a receita de aluguel.",
     "Mantém a classificação em arrendamento financeiro ou operacional.",
     "Manda baixar o bem em qualquer contrato.",
@@ -4160,7 +4160,7 @@
    "options": [
     "É sempre exata.",
     "Foi auditada.",
-    "Ocupa mais notas explicativas.",
+    "Ocupa mais espaço nas notas explicativas que as demais informações.",
     "Tem valor preditivo, confirmatório ou ambos.",
     "Favorece a entidade."
    ],
@@ -4207,7 +4207,7 @@
    "stem": "Sobre a entidade que reporta:",
    "options": [
     "Deve ser uma pessoa jurídica.",
-    "É sempre a controladora isolada.",
+    "É sempre a controladora, considerada isoladamente das controladas.",
     "Só existe nas companhias abertas.",
     "É o sócio majoritário.",
     "Pode ser uma parte de uma entidade ou um grupo de entidades."
@@ -4255,7 +4255,7 @@
    "stem": "Informação apresentada fora do prazo útil, porém correta:",
    "options": [
     "Perde utilidade por falta de tempestividade, sem deixar de ser fidedigna.",
-    "Passa a ser infiel.",
+    "Passa a ser infiel, pois a data de divulgação altera o que ela representa.",
     "Deixa de ser material em qualquer caso.",
     "Ganha verificabilidade.",
     "Torna-se incompreensível."
@@ -4278,7 +4278,7 @@
    "difficulty": 1,
    "stem": "Patrimônio líquido é:",
    "options": [
-    "A soma do ativo e do passivo.",
+    "A soma do ativo total com todos os passivos da entidade na data do balanço.",
     "O dinheiro em caixa.",
     "O lucro do exercício.",
     "O valor residual dos ativos depois de deduzidos os passivos.",
@@ -4328,7 +4328,7 @@
    "options": [
     "Passivo circulante.",
     "Ativo imobilizado.",
-    "Provisão.",
+    "Uma provisão no passivo pelo valor total previsto no contrato.",
     "Reserva de capital.",
     "Nenhum ativo ou passivo a reconhecer."
    ],
@@ -4353,7 +4353,7 @@
     "Estoque de mercadorias.",
     "Máquina em uso.",
     "Participação permanente em outra sociedade.",
-    "Marca adquirida.",
+    "Marca adquirida de terceiros para uso nas atividades da empresa.",
     "Duplicata de cliente."
    ],
    "answer": 2,
@@ -4375,7 +4375,7 @@
    "stem": "Dívida de R$ 90.000 paga em 18 parcelas mensais iguais, iniciando em janeiro. No balanço de 31/12 anterior:",
    "options": [
     "R$ 60.000 no circulante e R$ 30.000 no não circulante.",
-    "R$ 90.000 no circulante.",
+    "R$ 90.000 integralmente no circulante, pois o contrato é um só.",
     "R$ 90.000 no não circulante.",
     "R$ 45.000 em cada.",
     "R$ 5.000 no circulante."
@@ -4398,7 +4398,7 @@
    "difficulty": 3,
    "stem": "Sobre o ativo segundo a Estrutura Conceitual:",
    "options": [
-    "Exige propriedade registrada.",
+    "Exige propriedade legal registrada em nome da entidade que o reconhece.",
     "Exige benefício certo.",
     "Precisa ter forma física.",
     "Pode existir sem propriedade legal, se houver controle do recurso.",
@@ -4446,7 +4446,7 @@
    "difficulty": 2,
    "stem": "A incorporação de reserva de lucros ao capital social:",
    "options": [
-    "Aumenta o PL.",
+    "Aumenta o patrimônio líquido no valor total das novas ações emitidas.",
     "Reduz o PL.",
     "Gera receita.",
     "Cria passivo.",
@@ -4566,7 +4566,7 @@
    "difficulty": 1,
    "stem": "A reserva legal é formada com:",
    "options": [
-    "20% do lucro, até 5% do capital.",
+    "20% do lucro líquido do exercício, até o limite de 5% do capital social.",
     "25% do lucro líquido.",
     "5% da receita bruta.",
     "10% do capital a cada ano.",
@@ -4830,7 +4830,7 @@
    "difficulty": 3,
    "stem": "Sobre o SPED:",
    "options": [
-    "Dispensa a escrituração contábil.",
+    "Dispensa a empresa de manter escrituração contábil regular em livros próprios.",
     "A ECF substitui o balanço.",
     "A ECD transmite em meio digital o Diário, o Razão e auxiliares.",
     "Só alcança o ICMS.",
@@ -4927,7 +4927,7 @@
    "stem": "Valor justo é:",
    "options": [
     "O custo histórico atualizado.",
-    "O valor em uso da entidade.",
+    "O valor em uso, calculado com as premissas específicas da própria entidade.",
     "O preço de reposição sempre.",
     "O preço de venda forçada.",
     "Um preço de saída baseado nas premissas dos participantes do mercado."
@@ -5070,7 +5070,7 @@
    "difficulty": 2,
    "stem": "É requisito para classificar como mantido para venda:",
    "options": [
-    "Contrato já assinado.",
+    "Contrato de compra e venda já assinado com o comprador definitivo.",
     "Ativo totalmente depreciado.",
     "Venda altamente provável e ativo disponível para venda imediata.",
     "Intenção de abandonar.",
@@ -5095,7 +5095,7 @@
    "stem": "O resultado de uma operação descontinuada é apresentado:",
    "options": [
     "Em linha separada da DRE, líquido de tributos.",
-    "Somado às receitas de vendas.",
+    "Somado às receitas de vendas, junto com as operações continuadas.",
     "Direto no PL.",
     "Só em nota, sem efeito na DRE.",
     "No ativo circulante."
@@ -5215,7 +5215,7 @@
    "stem": "Sobre partes beneficiárias:",
    "options": [
     "Não têm valor nominal e dão crédito eventual sobre os lucros.",
-    "Representam fração do capital.",
+    "Representam uma fração do capital social e conferem direito de voto.",
     "Dão juros fixos obrigatórios.",
     "Podem ser emitidas por companhias abertas.",
     "Podem levar 25% dos lucros."
@@ -5262,7 +5262,7 @@
    "difficulty": 1,
    "stem": "Aumento do câmbio sobre dívida em moeda estrangeira gera:",
    "options": [
-    "Variação ativa.",
+    "Variação cambial ativa (receita), pelo aumento do saldo em reais.",
     "Variação cambial passiva (despesa).",
     "Ajuste de capital.",
     "Receita operacional.",
@@ -5358,7 +5358,7 @@
    "difficulty": 2,
    "stem": "O IRRF sobre salários, para a empresa, é:",
    "options": [
-    "Despesa tributária da empresa.",
+    "Despesa tributária da própria empresa, somada aos encargos sociais.",
     "Ativo a recuperar.",
     "Receita.",
     "Obrigação a recolher em nome do empregado.",
@@ -5382,7 +5382,7 @@
    "difficulty": 3,
    "stem": "Salários de dezembro pagos em 5 de janeiro:",
    "options": [
-    "São despesa de janeiro.",
+    "São despesa de janeiro, mês em que ocorre o desembolso do dinheiro.",
     "São despesa de dezembro, com passivo no balanço.",
     "Não entram no balanço de dezembro.",
     "São ativo em dezembro.",
@@ -5455,7 +5455,7 @@
    "stem": "Erro material de 2025 descoberto em 2026 é corrigido:",
    "options": [
     "Ajustando o saldo inicial de lucros acumulados e o comparativo.",
-    "Como despesa de 2026.",
+    "Como despesa no resultado de 2026, ano em que o erro foi descoberto.",
     "Só em nota.",
     "Prospectivamente.",
     "No capital social."
@@ -5478,7 +5478,7 @@
    "difficulty": 2,
    "stem": "Subvenção recebida para compensar despesas futuras:",
    "options": [
-    "Vai direto à reserva de capital.",
+    "Vai direto à reserva de capital, sem transitar pelo resultado do período.",
     "É receita integral na entrada.",
     "Aumenta o capital.",
     "Fica no passivo até ser reconhecida no resultado junto às despesas.",
@@ -5526,7 +5526,7 @@
    "difficulty": 2,
    "stem": "Na DVA, os aluguéis pagos são classificados em:",
    "options": [
-    "Insumos de terceiros.",
+    "Insumos adquiridos de terceiros, deduzidos para achar o valor adicionado.",
     "Pessoal.",
     "Tributos.",
     "Capitais próprios.",
@@ -5550,7 +5550,7 @@
    "difficulty": 1,
    "stem": "A constituição de reserva legal, na DMPL:",
    "options": [
-    "Aumenta o PL.",
+    "Aumenta o patrimônio líquido no valor destinado à nova reserva.",
     "Reduz o PL.",
     "Transfere valor entre contas sem alterar o total do PL.",
     "Gera saída de caixa.",

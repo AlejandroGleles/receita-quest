@@ -506,7 +506,7 @@
     "empregado.",
     "avulso.",
     "especial.",
-    "facultativo."
+    "segurado facultativo, pois não há vínculo de emprego."
    ],
    "answer": 0,
    "explanation": "Autônomo é individual.",
@@ -697,7 +697,7 @@
     "universalidade do atendimento.",
     "irredutibilidade.",
     "uniformidade rural-urbana.",
-    "preexistência de custeio.",
+    "preexistência da fonte de custeio em relação ao benefício.",
     "equidade na forma de participação no custeio."
    ],
    "answer": 4,
@@ -744,7 +744,7 @@
    "options": [
     "a quem dela necessitar, independentemente de contribuição.",
     "apenas a segurados.",
-    "a todos, indistintamente.",
+    "a todos, indistintamente, ainda que tenham meios de se manter.",
     "mediante contribuição mínima.",
     "somente a aposentados."
    ],

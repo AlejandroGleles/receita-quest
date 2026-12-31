@@ -856,7 +856,7 @@
    "options": [
     "posse de patrimônio elevado.",
     "movimentação bancária em si.",
-    "emissão de nota fiscal.",
+    "emissão de nota fiscal ou de outro documento que registre a operação.",
     "aquisição de disponibilidade econômica ou jurídica de renda ou proventos.",
     "circulação de mercadoria."
    ],
@@ -926,7 +926,7 @@
    "difficulty": 3,
    "stem": "Sobre rendimentos obtidos de atividade ilícita, é correto que",
    "options": [
-    "não podem, pois o Estado não tributa o ilícito.",
+    "não podem ser tributados, pois o Estado não pode tirar proveito do ilícito.",
     "só após condenação penal definitiva.",
     "podem ser tributados, pois o fato gerador independe da licitude.",
     "são tributados como multa.",
@@ -1024,7 +1024,7 @@
    "options": [
     "a alíquota de 15% diretamente sobre o ativo.",
     "o percentual sobre o lucro contábil.",
-    "adições e exclusões ao lucro líquido.",
+    "adições e exclusões ao lucro líquido apurado na contabilidade.",
     "o valor das despesas.",
     "percentual de presunção sobre a receita bruta, com acréscimos legais."
    ],
@@ -1121,7 +1121,7 @@
     "substituir o imposto de renda.",
     "incidir sobre bens e serviços prejudiciais à saúde ou ao meio ambiente.",
     "ser municipal.",
-    "incidir sobre todas as operações com alíquota única.",
+    "incidir sobre todas as operações com bens e serviços, com alíquota única.",
     "alcançar as exportações como regra."
    ],
    "answer": 1,
@@ -1216,7 +1216,7 @@
    "options": [
     "de qualquer valor.",
     "acima de R$ 5 mil no mês.",
-    "somados de todas as empresas.",
+    "somados de todas as empresas, qualquer que seja o valor pago no mês.",
     "acima de R$ 50 mil no mês por uma mesma empresa.",
     "acima de R$ 600 mil no mês."
    ],
@@ -1238,7 +1238,7 @@
    "difficulty": 3,
    "stem": "Sobre a tributação mínima instituída em 2025, é correto afirmar que",
    "options": [
-    "substitui a tabela progressiva para todos.",
+    "substitui a tabela progressiva mensal para todos os contribuintes.",
     "atinge rendimentos anuais acima de R$ 600 mil e considera o imposto já pago.",
     "incide sobre patrimônio.",
     "tem alíquota de 27,5%.",
@@ -1578,7 +1578,7 @@
     "cresce com a utilização.",
     "depende da renda do dono.",
     "cresce com a área e cai com o grau de utilização.",
-    "é fixada por cada Município."
+    "é única em cada Município, que a fixa conforme o uso do solo."
    ],
    "answer": 3,
    "explanation": "Extrafiscalidade.",
@@ -1649,7 +1649,7 @@
     "essenciais.",
     "exportados.",
     "prejudiciais à saúde ou ao meio ambiente.",
-    "de luxo, apenas.",
+    "considerados de luxo, independentemente do efeito que causem.",
     "de qualquer natureza."
    ],
    "answer": 2,
@@ -1671,7 +1671,7 @@
    "stem": "Sobre a incidência do IS, é correto afirmar que ela é",
    "options": [
     "monofásica e sem aproveitamento de créditos.",
-    "plurifásica com créditos.",
+    "plurifásica, com aproveitamento de créditos em cada etapa.",
     "apenas no varejo.",
     "anual sobre o lucro.",
     "facultativa por Estado."
@@ -1766,7 +1766,7 @@
    "difficulty": 3,
    "stem": "A alíquota efetiva do Simples é determinada",
    "options": [
-    "pela receita do mês vezes a alíquota nominal.",
+    "pela receita do mês multiplicada diretamente pela alíquota nominal.",
     "pelo lucro contábil.",
     "pela receita bruta acumulada nos 12 meses anteriores, com parcela a deduzir.",
     "por valor fixo mensal.",

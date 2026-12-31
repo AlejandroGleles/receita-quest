@@ -567,7 +567,7 @@
     "recintos alfandegados de uso público em zona secundária.",
     "recintos de zona primária.",
     "áreas fora do controle aduaneiro.",
-    "depósitos privados sem alfandegamento."
+    "depósitos privados de uso exclusivo, que dispensam alfandegamento."
    ],
    "answer": 1,
    "explanation": "Interiorizam o despacho.",
@@ -611,7 +611,7 @@
    "difficulty": 3,
    "stem": "Sobre a zona secundária, é correto que",
    "options": [
-    "está fora da jurisdição aduaneira.",
+    "está fora da jurisdição aduaneira, salvo nos portos secos ali instalados.",
     "restringe-se a portos secos.",
     "compreende o restante do território, também sujeito à fiscalização.",
     "coincide com a zona primária.",
@@ -734,7 +734,7 @@
     "da assinatura do contrato.",
     "do pagamento ao exportador.",
     "do registro da declaração de importação.",
-    "do embarque no exterior.",
+    "do embarque da mercadoria no porto de origem, no exterior.",
     "da venda no mercado interno."
    ],
    "answer": 2,
@@ -803,7 +803,7 @@
    "difficulty": 3,
    "stem": "Beneficiário de drawback suspensão não exporta o produto no prazo nem toma outra providência regular. A consequência é",
    "options": [
-    "a conversão automática em isenção.",
+    "a conversão automática da suspensão em isenção definitiva.",
     "a exigência dos tributos suspensos, com acréscimos cabíveis.",
     "o perdão dos tributos.",
     "a imunidade dos insumos.",
@@ -851,7 +851,7 @@
    "difficulty": 2,
    "stem": "Na importação por encomenda, a importadora",
    "options": [
-    "age como mandatária com dinheiro do cliente.",
+    "age como simples mandatária, usando dinheiro antecipado pelo cliente.",
     "importa sem saber o destinatário.",
     "adquire com recursos próprios para revenda a encomendante predeterminado.",
     "é dispensada de habilitação.",
@@ -1046,7 +1046,7 @@
     "um imposto sobre exportação.",
     "uma certificação voluntária que concede facilidades a intervenientes confiáveis.",
     "um regime de perdimento.",
-    "obrigatório para todo importador.",
+    "um cadastro obrigatório para todo importador que pretenda operar.",
     "uma zona franca."
    ],
    "answer": 1,

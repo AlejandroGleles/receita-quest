@@ -360,7 +360,7 @@
    "stem": "Leia: \"Cruzar dados permite localizar incoerências que passariam despercebidas. A incoerência, porém, é o começo da apuração, e não a sua conclusão.\" A tese do trecho é a de que",
    "options": [
     "o achado do cruzamento de dados ainda precisa ser apurado antes de qualquer conclusão.",
-    "o cruzamento de dados é um recurso pouco confiável.",
+    "o cruzamento de dados é um recurso pouco confiável, que deve ser abandonado pela administração tributária.",
     "toda incoerência revela uma infração já comprovada.",
     "a apuração pode dispensar o uso de dados.",
     "as incoerências quase sempre decorrem de erro de digitação."
@@ -384,7 +384,7 @@
    "stem": "Leia: \"Alguns contribuintes regularizam suas pendências assim que recebem um aviso preventivo. Para esse grupo, orientar pode ser mais eficiente do que autuar de imediato.\" Assinale a afirmação autorizada pelo texto.",
    "options": [
     "Todos os contribuintes regularizam pendências quando avisados.",
-    "A autuação deve ser abolida.",
+    "A autuação imediata deve ser abolida, porque a orientação prévia sempre produz resultado superior ao dela.",
     "Avisos preventivos são sempre mais baratos que autuações.",
     "Quem não recebe aviso deixa de regularizar suas pendências.",
     "Há casos em que a orientação prévia pode produzir melhor resultado que a autuação imediata."
@@ -407,7 +407,7 @@
    "difficulty": 3,
    "stem": "Leia: \"Embora a automação tenha reduzido o tempo de despacho das cargas de baixo risco, seria ingênuo medir o êxito da aduana apenas pela rapidez: liberar depressa o que deveria ser retido não é eficiência.\" Depreende-se do texto que o autor",
    "options": [
-    "condena a automação por ter enfraquecido o controle aduaneiro.",
+    "condena a automação porque ela, ao acelerar o despacho, necessariamente enfraqueceu o controle aduaneiro.",
     "admite o ganho de agilidade, mas sustenta que a avaliação do êxito precisa considerar também a qualidade do controle.",
     "defende que todas as cargas sejam retidas para conferência.",
     "considera a rapidez irrelevante para a eficiência.",

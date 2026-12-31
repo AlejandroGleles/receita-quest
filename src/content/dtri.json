@@ -1899,7 +1899,7 @@
    "stem": "Lei publicada em 1º de dezembro majora alíquota do imposto de renda. Para fatos geradores a partir de 1º de janeiro seguinte, a majoração",
    "options": [
     "deve aguardar 90 dias.",
-    "só vale no segundo exercício seguinte.",
+    "só pode ser aplicada no segundo exercício seguinte ao da publicação.",
     "vale desde a publicação.",
     "pode ser aplicada, pois o IR não se submete à espera de 90 dias.",
     "retroage a todo o ano em curso."
@@ -1922,7 +1922,7 @@
    "difficulty": 2,
    "stem": "Lei majora contribuição para a seguridade social. Sua exigência é possível",
    "options": [
-    "apenas no exercício seguinte.",
+    "apenas no exercício seguinte, independentemente do prazo de noventa dias.",
     "após 90 dias da publicação, mesmo no mesmo exercício.",
     "imediatamente.",
     "após 90 dias e só no ano seguinte.",
@@ -1995,7 +1995,7 @@
    "stem": "Lei perdoa multas por infrações praticadas antes de sua vigência. Trata-se de",
    "options": [
     "anistia, que exclui o crédito relativo à penalidade.",
-    "remissão de tributo.",
+    "remissão, que extingue o crédito relativo ao tributo principal.",
     "isenção.",
     "moratória.",
     "imunidade."
@@ -2044,7 +2044,7 @@
    "options": [
     "fica suspensa por inteiro.",
     "não há suspensão por depósito, que exige o montante integral em dinheiro.",
-    "fica suspensa porque há ação judicial.",
+    "fica suspensa automaticamente, porque há ação judicial em andamento.",
     "o crédito se extingue pela metade.",
     "há exclusão do crédito."
    ],
@@ -2115,7 +2115,7 @@
    "stem": "A atribuição, a uma autarquia, das funções de arrecadar e fiscalizar um tributo é",
    "options": [
     "delegação de capacidade tributária ativa.",
-    "delegação de competência.",
+    "delegação da própria competência para instituir o tributo.",
     "repartição de receita.",
     "isenção.",
     "substituição tributária."
@@ -2138,7 +2138,7 @@
    "difficulty": 2,
    "stem": "O imposto residual da União exige",
    "options": [
-    "lei ordinária e qualquer base.",
+    "apenas lei ordinária, admitida qualquer base de cálculo já existente.",
     "medida provisória.",
     "resolução do Senado.",
     "lei complementar, não cumulatividade e base e fato gerador não discriminados na Constituição.",
@@ -2162,7 +2162,7 @@
    "difficulty": 3,
    "stem": "Município que não institui ISS e um Estado que pretende fazê-lo em seu lugar: o Estado",
    "options": [
-    "pode, por competência supletiva.",
+    "pode, por competência supletiva, enquanto durar a omissão do titular.",
     "não pode, pois a competência é privativa e não se transfere.",
     "pode, se o Senado autorizar.",
     "pode, com convênio.",
@@ -2210,7 +2210,7 @@
    "difficulty": 1,
    "stem": "A imunidade recíproca impede a cobrança, entre os entes, de",
    "options": [
-    "qualquer tributo.",
+    "qualquer tributo, inclusive taxas e contribuições cobradas entre si.",
     "taxas.",
     "impostos sobre patrimônio, renda e serviços.",
     "contribuições de melhoria.",
@@ -2258,7 +2258,7 @@
    "difficulty": 2,
    "stem": "A imunidade dos livros alcança",
    "options": [
-    "a renda da editora.",
+    "a renda da editora obtida com a venda dos livros que publica.",
     "todas as contribuições da editora.",
     "o imóvel da livraria.",
     "o papel destinado à sua impressão e o livro digital.",
@@ -2330,7 +2330,7 @@
    "difficulty": 2,
    "stem": "Lei nova que reduz a alíquota de um imposto aplica-se a fato gerador ocorrido no ano anterior?",
    "options": [
-    "Sim, pois é mais benéfica.",
+    "Sim, porque a lei posterior mais benéfica sempre retroage no lançamento.",
     "Sim, se não houver lançamento.",
     "Não; o lançamento segue a lei vigente no fato gerador.",
     "Sim, se houver processo pendente.",
@@ -2476,7 +2476,7 @@
    "options": [
     "não é oponível à Fazenda, salvo lei em contrário.",
     "altera o contribuinte.",
-    "extingue a obrigação do vendedor.",
+    "extingue a obrigação tributária que antes cabia ao vendedor do bem.",
     "cria solidariedade automática.",
     "é nula entre as partes."
    ],
@@ -2595,7 +2595,7 @@
    "stem": "Há denúncia espontânea quando o contribuinte",
    "options": [
     "confessa a infração e paga tributo e juros antes de qualquer fiscalização.",
-    "parcela o débito após o auto de infração.",
+    "obtém o parcelamento do débito depois de lavrado o auto de infração.",
     "declara e paga com atraso tributo já declarado.",
     "apenas comunica, sem pagar.",
     "paga após o início da fiscalização."
@@ -2618,7 +2618,7 @@
    "difficulty": 2,
    "stem": "Comprado um imóvel em hasta pública, os débitos de IPTU anteriores",
    "options": [
-    "passam ao arrematante.",
+    "passam integralmente ao arrematante, junto com a propriedade do bem.",
     "são extintos.",
     "ficam com o leiloeiro.",
     "sub-rogam-se no preço da arrematação.",
@@ -2690,7 +2690,7 @@
    "difficulty": 1,
    "stem": "Isenção e anistia são modalidades de",
    "options": [
-    "extinção.",
+    "extinção do crédito tributário já regularmente constituído.",
     "suspensão.",
     "exclusão do crédito tributário.",
     "imunidade.",
@@ -2882,7 +2882,7 @@
    "difficulty": 3,
    "stem": "Empresa com créditos federais irregulares de R$ 18 milhões e patrimônio conhecido de R$ 40 milhões, em atraso há 8 meses seguidos, sem justificativa,",
    "options": [
-    "é contumaz, pois passa de R$ 15 milhões.",
+    "é contumaz, pois basta o débito ultrapassar R$ 15 milhões.",
     "não preenche o requisito da inadimplência substancial no critério federal.",
     "é contumaz, pois há reiteração.",
     "só não é contumaz se depositar o valor.",
@@ -3027,7 +3027,7 @@
    "stem": "Sobre o arbitramento do art. 148:",
    "options": [
     "É penalidade pela infração.",
-    "É quarta modalidade de lançamento.",
+    "É uma quarta modalidade de lançamento, ao lado das três do CTN.",
     "Dispensa processo regular.",
     "Impede contestação.",
     "É técnica para fixar o valor quando declarações e documentos não merecem fé."
@@ -3075,7 +3075,7 @@
    "stem": "Comerciante pagou ICMS a maior, repassado no preço. Para obter a restituição deve:",
    "options": [
     "Provar que assumiu o encargo ou ter autorização de quem o assumiu.",
-    "Apenas provar o pagamento.",
+    "Apenas comprovar que o pagamento indevido foi efetivamente realizado.",
     "Ter protestado no ato do pagamento.",
     "Aguardar ação do consumidor.",
     "Renunciar, pois não há restituição de indireto."
@@ -3219,7 +3219,7 @@
    "stem": "A presunção de fraude do art. 185 incide quando a alienação ocorre depois:",
    "options": [
     "Do fato gerador.",
-    "Da citação na execução.",
+    "Da citação do devedor na ação de execução fiscal proposta.",
     "Da penhora.",
     "Da inscrição do débito em dívida ativa.",
     "Do trânsito em julgado."
@@ -3266,7 +3266,7 @@
    "difficulty": 2,
    "stem": "Para o juiz decretar a indisponibilidade do art. 185-A exige-se:",
    "options": [
-    "Apenas a inscrição em dívida ativa.",
+    "Apenas a inscrição do débito em dívida ativa, sem outras providências.",
     "Trânsito em julgado dos embargos.",
     "Prova de fraude.",
     "Valor mínimo de R$ 1 milhão.",
@@ -3290,7 +3290,7 @@
    "difficulty": 3,
    "stem": "Sobre o concurso de preferência entre entes federativos:",
    "options": [
-    "A União continua preferindo a todos.",
+    "A União continua preferindo a Estados e Municípios, como prevê o CTN.",
     "Municípios preferem à União.",
     "O STF decidiu que a ordem de preferência entre União, Estados e Municípios não é compatível com a Constituição.",
     "Os Estados preferem à União.",
@@ -3316,7 +3316,7 @@
    "options": [
     "Interditar estabelecimento como meio de forçar o pagamento de tributo.",
     "Inscrever o débito em dívida ativa.",
-    "Protestar a certidão de dívida ativa.",
+    "Protestar em cartório a certidão de dívida ativa para cobrar o crédito.",
     "Ajuizar execução fiscal.",
     "Exigir certidão para contratar com o poder público."
    ],
@@ -3410,7 +3410,7 @@
    "difficulty": 3,
    "stem": "A empresa falida descontou contribuição previdenciária dos empregados e não recolheu. Esse valor:",
    "options": [
-    "É quirografário.",
+    "É crédito quirografário, pago depois dos créditos tributários.",
     "É multa.",
     "É objeto de restituição, fora da ordem de credores.",
     "Perde-se com a falência.",
@@ -3459,7 +3459,7 @@
    "stem": "O limite do crédito trabalhista com preferência máxima na falência é de:",
    "options": [
     "50 salários mínimos.",
-    "300 salários mínimos.",
+    "300 salários mínimos por credor, sem distinção de natureza.",
     "Ilimitado.",
     "150 salários mínimos por credor.",
     "5 salários mínimos."
@@ -3506,7 +3506,7 @@
    "difficulty": 1,
    "stem": "A presunção de certeza e liquidez da dívida ativa é:",
    "options": [
-    "Absoluta.",
+    "Absoluta, não podendo ser afastada depois da inscrição do débito.",
     "Inexistente antes da execução.",
     "Válida só para multas.",
     "Dependente de confirmação judicial.",
@@ -3530,7 +3530,7 @@
    "difficulty": 2,
    "stem": "A CDA com erro formal pode ser substituída:",
    "options": [
-    "A qualquer tempo, inclusive para trocar o devedor.",
+    "A qualquer tempo, inclusive para substituir o sujeito passivo da cobrança.",
     "Nunca.",
     "Até a decisão de primeira instância, com novo prazo de defesa sobre a parte alterada.",
     "Só antes da inscrição.",
@@ -3555,7 +3555,7 @@
    "stem": "Sobre o exame de livros e documentos pela fiscalização:",
    "options": [
     "Não se aplicam leis que excluam ou limitem o direito de examiná-los.",
-    "Depende sempre de ordem judicial.",
+    "O exame dos livros depende sempre de prévia ordem judicial.",
     "Não alcança entidades isentas.",
     "Os livros podem ser descartados após 1 ano.",
     "Só alcança livros obrigatórios pela lei comercial."
@@ -3602,7 +3602,7 @@
    "difficulty": 3,
    "stem": "Para participar de ato urgente que evite a caducidade de um direito, sem certidão disponível:",
    "options": [
-    "O ato é nulo.",
+    "O ato é nulo, por não ter sido apresentada a certidão de quitação.",
     "A prova de quitação é dispensada, respondendo os participantes pelo tributo devido.",
     "É preciso liminar.",
     "Basta certidão antiga, sem consequências.",
@@ -3651,7 +3651,7 @@
    "stem": "Outra autoridade administrativa pode obter dados sigilosos se:",
    "options": [
     "Apenas pedir por ofício sem processo.",
-    "For autoridade de qualquer órgão, por curiosidade funcional.",
+    "A autoridade for de qualquer órgão e alegar interesse funcional no dado.",
     "Houver processo regularmente instaurado para investigar o sujeito passivo por infração administrativa.",
     "O contribuinte dever tributos.",
     "Publicar os dados em seguida."
@@ -3698,7 +3698,7 @@
    "difficulty": 2,
    "stem": "O acesso do Fisco a dados bancários pela LC 105/2001:",
    "options": [
-    "Depende de autorização judicial em todos os casos.",
+    "Depende de autorização judicial em todos os casos, sem exceção alguma.",
     "Permite publicar os extratos.",
     "É livre, sem qualquer procedimento.",
     "Exige processo ou procedimento fiscal em curso e indispensabilidade.",
@@ -3818,7 +3818,7 @@
    "difficulty": 2,
    "stem": "Quanto ao período de 20 de dezembro a 20 de janeiro:",
    "options": [
-    "Interrompe e reinicia a contagem.",
+    "Interrompe os prazos e reinicia a contagem por inteiro após o recesso.",
     "Só suspende prazos do Fisco.",
     "Não altera prazos, só sessões.",
     "Suspende o curso dos prazos, preservados os dias já contados.",
@@ -3842,7 +3842,7 @@
    "difficulty": 2,
    "stem": "O início do procedimento fiscal:",
    "options": [
-    "Suspende a decadência indefinidamente.",
+    "Suspende o prazo de decadência enquanto durar a ação fiscal.",
     "Exclui a espontaneidade do sujeito passivo quanto aos atos anteriores.",
     "Constitui o crédito.",
     "Impede a apresentação de documentos.",
@@ -4011,7 +4011,7 @@
    "stem": "Fiança bancária aceita em execução fiscal, quanto ao crime tributário:",
    "options": [
     "Extingue a punibilidade.",
-    "Suspende a punibilidade como o parcelamento.",
+    "Suspende a punibilidade, do mesmo modo que o parcelamento do débito.",
     "Não equivale a pagamento e não extingue nem suspende a ação penal.",
     "Torna o fato atípico.",
     "Anula o lançamento."
@@ -4035,7 +4035,7 @@
    "stem": "Sobre o devedor contumaz e a extinção da punibilidade pelo pagamento, após a LC 225/2026:",
    "options": [
     "Não se aplica ao declarado contumaz por decisão definitiva e inscrito no Cadin.",
-    "Aplica-se normalmente a todos.",
+    "Aplica-se normalmente a todos os devedores, sem qualquer exceção.",
     "Aplica-se em dobro.",
     "Depende de parcelamento prévio.",
     "Vale apenas para crimes aduaneiros."
@@ -4058,7 +4058,7 @@
    "difficulty": 2,
    "stem": "Deixar de recolher ao INSS a contribuição descontada do empregado configura:",
    "options": [
-    "Sonegação previdenciária do art. 337-A.",
+    "Sonegação de contribuição previdenciária, do art. 337-A do CP.",
     "Peculato.",
     "Descaminho.",
     "Apropriação indébita previdenciária (art. 168-A do CP).",
@@ -4106,7 +4106,7 @@
    "difficulty": 1,
    "stem": "A medida cautelar fiscal produz, de imediato:",
    "options": [
-    "A expropriação dos bens.",
+    "A expropriação imediata dos bens do devedor para quitar o crédito.",
     "A extinção do crédito.",
     "A prisão do devedor.",
     "A inscrição em dívida ativa.",
@@ -4131,7 +4131,7 @@
    "stem": "Autoriza a cautelar fiscal a existência de débitos que ultrapassem:",
    "options": [
     "10% do patrimônio.",
-    "50% do faturamento.",
+    "50% do faturamento anual declarado pelo devedor no exercício.",
     "30% do patrimônio conhecido do devedor.",
     "100% do capital social.",
     "R$ 15 milhões."
@@ -4178,7 +4178,7 @@
    "difficulty": 2,
    "stem": "Na cautelar preparatória, a execução fiscal deve ser proposta em:",
    "options": [
-    "30 dias da liminar.",
+    "30 dias contados da intimação da liminar concedida na cautelar.",
     "5 anos.",
     "15 dias da citação.",
     "60 dias da data em que a exigência se tornar irrecorrível administrativamente.",
@@ -4275,7 +4275,7 @@
    "stem": "O art. 116, parágrafo único, do CTN autoriza desconsiderar atos:",
    "options": [
     "Praticados para dissimular a ocorrência do fato gerador.",
-    "Que apenas resultem em menos tributo.",
+    "Que apenas resultem em menor carga de tributos para o contribuinte.",
     "Celebrados entre parentes.",
     "Sem registro em cartório.",
     "Anteriores ao fato gerador, sempre."
@@ -4299,7 +4299,7 @@
    "stem": "Sobre o julgamento da ADI 2.446 pelo STF:",
    "options": [
     "A norma é inconstitucional.",
-    "Proíbe qualquer elisão.",
+    "A norma proíbe qualquer forma de elisão ou planejamento tributário.",
     "Permite tributar por analogia.",
     "A norma é constitucional e não impede o planejamento tributário lícito.",
     "Dispensa o devido processo."
@@ -4346,7 +4346,7 @@
    "difficulty": 3,
    "stem": "Contrato de compra e venda celebrado para encobrir uma doação real é:",
    "options": [
-    "Elisão legítima.",
+    "Elisão legítima, pois o contribuinte pode escolher a forma do negócio.",
     "Erro de fato sem efeito.",
     "Imunidade.",
     "Negócio válido que vincula o Fisco.",
@@ -4371,7 +4371,7 @@
    "stem": "O art. 110 do CTN impede que a lei tributária:",
    "options": [
     "Use qualquer conceito de direito privado.",
-    "Defina efeitos tributários próprios.",
+    "Defina os efeitos tributários próprios dos institutos de direito privado.",
     "Altere conceitos de direito privado usados pela Constituição para definir competências.",
     "Institua tributo sobre atividade econômica.",
     "Seja interpretada."

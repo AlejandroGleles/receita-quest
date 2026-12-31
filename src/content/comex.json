@@ -486,7 +486,7 @@
     "o aumento da alíquota do imposto.",
     "a tarifa específica.",
     "a limitação da quantidade importável por cota.",
-    "a redução da tarifa externa.",
+    "a redução negociada da tarifa externa aplicada pelo bloco.",
     "o acordo de livre comércio."
    ],
    "answer": 2,
@@ -558,7 +558,7 @@
     "fixar a taxa de câmbio.",
     "definir quais produtos têm direito à preferência tarifária.",
     "calcular o imposto de renda.",
-    "extinguir a aduana.",
+    "extinguir o controle aduaneiro nas fronteiras entre os membros.",
     "classificar contribuintes."
    ],
    "answer": 1,
@@ -580,7 +580,7 @@
    "stem": "Para chegar a um mercado comum, a união aduaneira precisa acrescentar",
    "options": [
     "moeda única.",
-    "tarifa externa comum.",
+    "tarifa externa comum aplicada às importações de terceiros países.",
     "cotas internas.",
     "banco central único.",
     "livre circulação de capital e trabalho."
@@ -751,7 +751,7 @@
     "a taxa é fixada em lei.",
     "não há reservas.",
     "o mercado de câmbio é proibido.",
-    "a taxa acompanha rigidamente outra moeda."
+    "a taxa acompanha rigidamente a variação de outra moeda escolhida."
    ],
    "answer": 0,
    "explanation": "Meio-termo.",

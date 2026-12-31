@@ -25,7 +25,7 @@ cont-q8|3|nenhum efeito no patrimônio até que o cliente efetue o pagamento da 
 cont-q12|0|é integralmente pago ao fornecedor, com a quitação de todas as parcelas.
 cont-q24|0|registro no ativo circulante, por representar direito realizável no curto prazo.
 cont-q30|1|são despesa operacional e reduzem o resultado do exercício.
-cont-q32|2|o ganho obtido na venda de um bem do imobilizado.
+cont-q32|2|a depreciação dos bens do imobilizado reconhecida no período.
 cont-q40|1|reconhecer desde já o ativo e a receita correspondente no resultado.
 cont-q48|1|Valor justo com todas as variações reconhecidas por meio do resultado.
 cont-q59|1|Reconhecer passivo pelo total do patrimônio líquido negativo, ainda que sem obrigação assumida.
@@ -111,7 +111,7 @@ dtri-q55|1|Apenas comprovar que o pagamento indevido foi efetivamente realizado.
 dtri-q61|1|Da citação do devedor na ação de execução fiscal proposta.
 dtri-q63|0|Apenas a inscrição do débito em dívida ativa, sem outras providências.
 dtri-q64|0|A União continua preferindo a Estados e Municípios, como prevê o CTN.
-dtri-q65|2|Ajuizar execução fiscal para cobrar o crédito inscrito em dívida ativa.
+dtri-q65|2|Protestar em cartório a certidão de dívida ativa para cobrar o crédito.
 dtri-q69|0|É crédito quirografário, pago depois dos créditos tributários.
 dtri-q71|1|300 salários mínimos por credor, sem distinção de natureza.
 dtri-q73|0|Absoluta, não podendo ser afastada depois da inscrição do débito.
@@ -123,7 +123,7 @@ dtri-q81|0|Depende de autorização judicial em todos os casos, sem exceção al
 dtri-q86|0|Interrompe os prazos e reinicia a contagem por inteiro após o recesso.
 dtri-q87|0|Suspende o prazo de decadência enquanto durar a ação fiscal.
 dtri-q94|1|Suspende a punibilidade, do mesmo modo que o parcelamento do débito.
-dtri-q95|0|Aplica-se normalmente a todos os devedores, sem qualquer exceção.
+dtri-q95|1|Aplica-se normalmente a todos os devedores, sem qualquer exceção.
 dtri-q96|0|Sonegação de contribuição previdenciária, do art. 337-A do CP.
 dtri-q98|0|A expropriação imediata dos bens do devedor para quitar o crédito.
 dtri-q99|1|50% do faturamento anual declarado pelo devedor no exercício.
@@ -154,7 +154,7 @@ adua-q4|0|está fora da jurisdição aduaneira, salvo nos portos secos ali insta
 adua-q9|3|do embarque da mercadoria no porto de origem, no exterior.
 adua-q12|0|a conversão automática da suspensão em isenção definitiva.
 adua-q14|0|age como simples mandatária, usando dinheiro antecipado pelo cliente.
-adua-q22|2|um cadastro obrigatório para todo importador que pretenda operar.
+adua-q22|3|um cadastro obrigatório para todo importador que pretenda operar.
 """
 docs = {}
 for line in DADOS.strip().split("\n"):

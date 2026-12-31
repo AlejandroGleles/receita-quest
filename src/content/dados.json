@@ -515,7 +515,7 @@
    "stem": "Um servidor cola dados de declaração identificada em ferramenta pública de IA para resumir. O principal risco é",
    "options": [
     "aumento do custo de armazenamento.",
-    "perda de formatação.",
+    "perda da formatação original do arquivo, com prejuízo para a leitura do resumo gerado.",
     "indisponibilidade da rede.",
     "exposição de informação protegida por sigilo e de dado pessoal.",
     "redundância no banco de dados."
@@ -540,7 +540,7 @@
    "options": [
     "disponibilidade.",
     "viés nos dados, a ser mitigado e supervisionado.",
-    "integridade referencial.",
+    "integridade referencial, por falta de chaves estrangeiras entre as tabelas.",
     "criptografia fraca.",
     "latência."
    ],

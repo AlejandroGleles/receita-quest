@@ -1684,7 +1684,7 @@
    "difficulty": 2,
    "stem": "Para detectar receitas omitidas, o auditor deve",
    "options": [
-    "partir do razão de receitas até o documento.",
+    "partir do razão de receitas e localizar o documento que sustenta cada lançamento.",
     "partir dos documentos de saída e verificar o registro contábil.",
     "conferir apenas as somas do razão.",
     "perguntar à administração e encerrar.",
@@ -1708,7 +1708,7 @@
    "difficulty": 2,
    "stem": "Diante de risco de distorção relevante avaliado como alto, o auditor deve",
    "options": [
-    "aumentar o risco de detecção aceitável.",
+    "aumentar o risco de detecção aceitável, reduzindo a extensão dos testes.",
     "diminuir a evidência obtida.",
     "transferir a opinião à administração.",
     "garantir segurança absoluta.",
@@ -1732,7 +1732,7 @@
    "difficulty": 3,
    "stem": "A responsabilidade primária pela prevenção e detecção de fraudes na entidade é",
    "options": [
-    "do auditor independente.",
+    "do auditor independente, que responde pela elaboração do que examinou.",
     "do fisco.",
     "da administração e dos responsáveis pela governança.",
     "do sistema contábil.",
@@ -1900,7 +1900,7 @@
    "difficulty": 2,
    "stem": "Sócio entrega recursos ao caixa sem documentos que mostrem origem e entrega. O auditor deve tratar o fato como",
    "options": [
-    "receita já tributada.",
+    "receita já tributada no sócio, dispensando qualquer comprovação adicional.",
     "fato irrelevante por vir do sócio.",
     "redução de capital.",
     "indício de suprimento fictício, a ser comprovado.",
@@ -1997,7 +1997,7 @@
    "stem": "Sobre a documentação de auditoria, é correto afirmar que",
    "options": [
     "deve permitir que auditor experiente sem envolvimento prévio compreenda o trabalho.",
-    "pertence ao auditado.",
+    "pertence à entidade auditada, que decide o que nela deve ser registrado.",
     "pode ser descartada após o relatório.",
     "dispensa registrar conclusões.",
     "é montada em até um ano."
@@ -2047,7 +2047,7 @@
     "sempre.",
     "apenas se discordar da informação.",
     "nunca.",
-    "apenas se concordar.",
+    "apenas se concordar com a informação apresentada na carta.",
     "só ao auditado."
    ],
    "answer": 1,
@@ -2117,7 +2117,7 @@
    "stem": "Aumentado o risco de distorção relevante, para o mesmo risco de auditoria o auditor deve:",
    "options": [
     "Reduzir o risco de detecção, ampliando os testes.",
-    "Aumentar o risco de detecção.",
+    "Aumentar o risco de detecção aceitável, concentrando os testes no fim.",
     "Reduzir os testes.",
     "Eliminar o risco inerente.",
     "Abster-se."
@@ -2164,7 +2164,7 @@
    "difficulty": 2,
    "stem": "A auditoria fiscal distingue-se da independente porque:",
    "options": [
-    "Emite opinião aos investidores.",
+    "Emite opinião aos investidores sobre as demonstrações contábeis.",
     "Verifica obrigações tributárias e pode resultar em lançamento.",
     "É facultativa ao fisco e depende de contrato.",
     "Não usa evidências.",
@@ -2237,7 +2237,7 @@
    "stem": "Para descobrir vendas não registradas, parte-se:",
    "options": [
     "Dos documentos de saída para o razão de receitas.",
-    "Do razão de receitas para as notas.",
+    "Do razão de receitas para as notas fiscais que sustentam cada registro.",
     "Do balanço para o razão.",
     "Da despesa para o caixa.",
     "Do capital social."
@@ -2308,7 +2308,7 @@
    "difficulty": 2,
    "stem": "Controles avaliados como efetivos permitem:",
    "options": [
-    "Dispensar toda evidência.",
+    "Dispensar os procedimentos substantivos para todos os saldos relevantes.",
     "Emitir opinião sem testes.",
     "Aumentar o risco de controle.",
     "Trocar opinião por abstenção.",
@@ -2359,7 +2359,7 @@
     "Resposta escrita enviada por terceiro diretamente ao auditor.",
     "Explicação verbal do gerente.",
     "Planilha interna sem revisão.",
-    "Cópia fornecida pela diretoria.",
+    "Cópia de documento do terceiro fornecida ao auditor pela diretoria.",
     "E-mail interno."
    ],
    "answer": 0,
@@ -2428,7 +2428,7 @@
    "difficulty": 1,
    "stem": "O parágrafo de ênfase serve para:",
    "options": [
-    "Substituir a ressalva.",
+    "Substituir a opinião com ressalva quando a administração discordar dela.",
     "Corrigir distorção.",
     "Declarar abstenção.",
     "Listar honorários.",
@@ -2452,7 +2452,7 @@
    "difficulty": 1,
    "stem": "A escrituração indica caixa com saldo negativo. Isso autoriza:",
    "options": [
-    "Presunção absoluta.",
+    "Presumir de forma absoluta a omissão, sem admitir prova do contribuinte.",
     "Glosar todo o ativo.",
     "Presumir omissão de receita, salvo prova em contrário.",
     "Nada, é normal.",
@@ -2549,7 +2549,7 @@
    "stem": "Para afastar a presunção, o contribuinte deve:",
    "options": [
     "Apenas alegar boa-fé.",
-    "Aguardar o fisco provar a venda.",
+    "Aguardar que o fisco comprove cada venda omitida, mercadoria por mercadoria.",
     "Refazer o balanço sem documentos.",
     "Pagar a multa acessória.",
     "Provar, com documentos, a origem e a data dos recursos ou o erro de escrituração."
@@ -2572,7 +2572,7 @@
    "difficulty": 1,
    "stem": "Para aceitar aumento de capital em dinheiro, o auditor exige:",
    "options": [
-    "Só a ata.",
+    "Somente a ata da assembleia que aprovou o aumento, devidamente arquivada.",
     "Só o lançamento.",
     "Comprovação da origem e da efetiva entrega.",
     "Só a renda do sócio.",
@@ -2597,7 +2597,7 @@
    "stem": "Compra paga e não registrada indica:",
    "options": [
     "Uso de recursos à margem, presumindo omissão de receita.",
-    "Superavaliação de receita.",
+    "Superavaliação da receita do período, a ser estornada pela fiscalização.",
     "Despesa antecipada.",
     "Passivo fictício.",
     "Mero erro sem efeito."
@@ -2620,7 +2620,7 @@
    "difficulty": 2,
    "stem": "Na presunção por depósitos bancários:",
    "options": [
-    "Tributa-se o saldo final.",
+    "Tributa-se o saldo existente na conta ao final do ano-calendário.",
     "Dispensa intimação.",
     "Transferências próprias somam.",
     "Exige-se intimação e analisam-se os créditos individualmente.",
@@ -2644,7 +2644,7 @@
    "difficulty": 3,
    "stem": "Pessoa física: créditos sem origem, todos de até R$ 12.000, somando R$ 95.000 no ano:",
    "options": [
-    "São todos excluídos por serem pequenos.",
+    "São todos excluídos, porque nenhum deles supera individualmente R$ 12.000.",
     "Podem ser considerados, pois a soma supera R$ 80.000.",
     "Só se excluem R$ 80.000 sempre.",
     "Nunca se consideram créditos de PF.",
@@ -2668,7 +2668,7 @@
    "difficulty": 2,
    "stem": "Venda de imobilizado sem comprador identificado e com o bem ainda em uso sugere:",
    "options": [
-    "Ganho de capital regular.",
+    "Ganho de capital regular, já que houve entrada de dinheiro na empresa.",
     "Depreciação acelerada.",
     "Impairment.",
     "Subvenção.",
@@ -2837,7 +2837,7 @@
    "stem": "Gastos de pesquisa ativados no intangível geram:",
    "options": [
     "Superavaliação de ativo e de lucro.",
-    "Subavaliação de ativo.",
+    "Subavaliação do ativo intangível e antecipação de despesas do período.",
     "Passivo fictício.",
     "Omissão de receita.",
     "Nenhum efeito."
@@ -2884,7 +2884,7 @@
    "difficulty": 2,
    "stem": "Intangível com vida útil indefinida:",
    "options": [
-    "É amortizado em 10 anos.",
+    "É amortizado em dez anos e testado somente se houver indício de perda.",
     "Não é amortizado e é testado ao menos anualmente.",
     "É baixado de imediato.",
     "Nunca é testado.",
@@ -2909,7 +2909,7 @@
    "stem": "O procedimento mais adequado para a existência de imóvel registrado como PPI:",
    "options": [
     "Indagar o contador.",
-    "Recalcular a depreciação.",
+    "Recalcular a depreciação acumulada e conferi-la com o saldo do razão.",
     "Ver o organograma.",
     "Somar o razão.",
     "Examinar a matrícula e inspecionar o imóvel."
@@ -2932,7 +2932,7 @@
    "difficulty": 2,
    "stem": "Para descobrir bens não contabilizados, o auditor:",
    "options": [
-    "Parte do razão para o bem.",
+    "Parte do razão contábil e procura fisicamente cada bem registrado.",
     "Recalcula a depreciação.",
     "Parte da inspeção física e procura o registro.",
     "Circulariza clientes.",
@@ -3055,7 +3055,7 @@
     "É reserva.",
     "É provisão dedutível.",
     "Caracteriza omissão de receita, salvo prova.",
-    "É mero erro de classificação.",
+    "É mero erro de classificação, sem repercussão sobre a receita.",
     "Só afeta o caixa."
    ],
    "answer": 2,
@@ -3077,7 +3077,7 @@
    "stem": "Por que não baixar uma dívida já paga?",
    "options": [
     "Para ocultar que o dinheiro saiu de recursos não escriturados.",
-    "Para aumentar o lucro legalmente.",
+    "Para aumentar legalmente o lucro e distribuir dividendos maiores aos sócios.",
     "Para reduzir o ativo.",
     "Para antecipar receita.",
     "Por exigência fiscal."
@@ -3244,7 +3244,7 @@
    "difficulty": 2,
    "stem": "Aumento de capital com bens requer conferir:",
    "options": [
-    "Só o extrato.",
+    "Somente o extrato bancário com a data da entrada dos recursos.",
     "Avaliação (laudo) e efetiva transferência dos bens.",
     "Só a intenção do sócio.",
     "Nada, por não envolver caixa.",
@@ -3340,7 +3340,7 @@
    "difficulty": 2,
    "stem": "Viagem de férias do sócio paga pela empresa e lançada como despesa:",
    "options": [
-    "Dedutível se houver nota.",
+    "Dedutível, desde que exista nota fiscal emitida em nome da empresa.",
     "É ativo intangível.",
     "É receita.",
     "É despesa não necessária, a adicionar.",
@@ -3388,7 +3388,7 @@
    "difficulty": 3,
    "stem": "Nota de fornecedor declarado inapto: o adquirente preserva o efeito se:",
    "options": [
-    "Guardar só a nota.",
+    "Guardar a nota fiscal emitida, mesmo sem prova de pagamento.",
     "Alegar desconhecimento.",
     "Lançar como investimento.",
     "Pagar em espécie.",
@@ -3437,7 +3437,7 @@
    "stem": "Compra de bem de administrador por 700, mercado 500. Efeito:",
    "options": [
     "O excesso de 200 não é dedutível.",
-    "Adição de 700.",
+    "Todo o preço de 700 deve ser adicionado ao lucro real do período.",
     "Nenhum.",
     "Dedução extra de 200.",
     "Receita de 500."
@@ -3460,7 +3460,7 @@
    "difficulty": 1,
    "stem": "A presunção de DDL:",
    "options": [
-    "É absoluta.",
+    "É absoluta, não admitindo prova contrária da pessoa jurídica.",
     "Só vale com confissão.",
     "Vale para qualquer terceiro.",
     "Admite prova de que o negócio foi comutativo e no interesse da empresa.",
@@ -3508,7 +3508,7 @@
    "difficulty": 3,
    "stem": "Dividendo lançado para quitar suposto empréstimo ao sócio, sem contrato nem trânsito financeiro. O auditor deve:",
    "options": [
-    "Aceitar a compensação.",
+    "Aceitar a compensação, pois o lançamento contábil faz prova suficiente.",
     "Tratar como receita da empresa sem apurar.",
     "Ignorar por não haver caixa.",
     "Registrar como capital.",
@@ -3557,7 +3557,7 @@
    "stem": "Importador sem comprovar a origem dos recursos usados:",
    "options": [
     "Sujeita-se à presunção de interposição fraudulenta.",
-    "Tem a importação homologada.",
+    "Tem a importação homologada após o recolhimento de multa cambial.",
     "Só paga multa de câmbio.",
     "Fica isento.",
     "Recolhe apenas o ICMS."
@@ -3652,7 +3652,7 @@
    "difficulty": 2,
    "stem": "O exame de registros bancários pela fiscalização exige:",
    "options": [
-    "Sempre ordem judicial.",
+    "Sempre ordem judicial prévia, com indicação das contas examinadas.",
     "Consentimento do contribuinte.",
     "Procedimento fiscal em curso e indispensabilidade do exame.",
     "Autorização do Congresso.",
@@ -3677,7 +3677,7 @@
    "stem": "Os informes periódicos do art. 5º contêm:",
    "options": [
     "Identificação dos titulares e montantes globais mensais.",
-    "Cada compra detalhada.",
+    "Cada compra detalhada, com data, valor e estabelecimento favorecido.",
     "A origem e natureza dos gastos.",
     "Apenas saldos anuais de PJ.",
     "Senhas."
@@ -3700,7 +3700,7 @@
    "difficulty": 1,
    "stem": "Não constitui violação do sigilo:",
    "options": [
-    "Vender dados a anunciantes.",
+    "Ceder os dados a anunciantes para o envio de ofertas personalizadas.",
     "Publicar extrato de cliente.",
     "Informar a um vizinho.",
     "Revelar com o consentimento expresso do interessado.",
@@ -3751,7 +3751,7 @@
     "Pode publicá-los.",
     "Pode usá-los para fim privado.",
     "Entrega a concorrentes.",
-    "Fica livre do sigilo.",
+    "Fica desobrigado do sigilo, pois os dados passaram a ser do Estado.",
     "Deve conservá-los em sigilo, observada a legislação tributária."
    ],
    "answer": 4,
