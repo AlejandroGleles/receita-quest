@@ -42,6 +42,30 @@
    "title": "Lei nº 11.101/2005 — Recuperação judicial e falência",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
    "type": "norma"
+  },
+  {
+   "id": "dtri-l8137",
+   "title": "Lei nº 8.137/1990 — Crimes contra a ordem tributária",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dtri-l4729",
+   "title": "Lei nº 4.729/1965 — Crime de sonegação fiscal",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l4729.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dtri-l8397",
+   "title": "Lei nº 8.397/1992 — Medida cautelar fiscal",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8397.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dtri-stjcrimes",
+   "title": "STJ — Jurisprudência em Teses nº 174 (crimes contra a ordem tributária)",
+   "url": "https://www.stj.jus.br/docs_internet/jurisprudencia/jurisprudenciaemteses/Jurisprudencia%20em%20Teses%20174%20-%20Dos%20Crimes%20Contra%20a%20Ordem.pdf",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -986,6 +1010,195 @@
    "reviewedAt": "2026-12-30",
    "verification": "parcial",
    "checked": "Conferidos em 30/12/2026, por resumos de fontes oficiais (Receita Federal e Câmara) e publicações sobre a LC 227/2026, os prazos e a suspensão de 20/12 a 20/1. Demais artigos do Decreto e súmulas não foram conferidos no texto integral."
+  },
+  {
+   "id": "dtri-l18",
+   "topicCode": "20",
+   "covers": [
+    "20"
+   ],
+   "title": "Ilícito tributário e crimes contra a ordem tributária",
+   "objectives": [
+    "Separar ilícito administrativo de ilícito penal",
+    "Distinguir crimes materiais e formais",
+    "Aplicar a extinção e a suspensão da punibilidade"
+   ],
+   "sections": [
+    {
+     "heading": "Dois planos de ilícito",
+     "body": "Ilícito ADMINISTRATIVO é o descumprimento da legislação tributária (não pagar, não declarar, não emitir nota). A consequência é multa e a responsabilidade, em regra, independe de intenção (CTN, art. 136). Ilícito PENAL é conduta que a lei define como crime: exige, em regra, DOLO e é julgado pelo Judiciário. Um mesmo fato pode gerar os dois. Mera falta de pagamento de tributo corretamente declarado, sem fraude, não é o crime do art. 1º."
+    },
+    {
+     "heading": "Lei 8.137/1990, art. 1º: crimes materiais",
+     "body": "Suprimir ou reduzir tributo, contribuição social ou acessório mediante:\nI - omitir informação ou prestar declaração falsa;\nII - fraudar a fiscalização, inserindo elementos inexatos ou omitindo operação em documento ou livro fiscal;\nIII - falsificar ou alterar nota fiscal, fatura, duplicata ou documento de operação tributável;\nIV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;\nV - negar ou deixar de fornecer nota fiscal obrigatória, ou fornecê-la em desacordo com a lei.\nPena: reclusão de 2 a 5 anos e multa. Exige RESULTADO (tributo suprimido ou reduzido)."
+    },
+    {
+     "heading": "Art. 2º: crimes formais",
+     "body": "Não exigem o resultado. Exemplos: fazer declaração falsa ou empregar fraude para eximir-se do pagamento; deixar de recolher, no prazo, tributo descontado ou cobrado na qualidade de sujeito passivo; exigir ou receber percentual sobre incentivo fiscal; aplicar incentivo em desacordo; usar programa que permita contabilidade paralela. Pena: detenção de 6 meses a 2 anos e multa.\nO STF decidiu que o não recolhimento de ICMS próprio, declarado e cobrado do adquirente, de forma contumaz e com dolo de apropriação, enquadra-se no art. 2º, II (RHC 163.334)."
+    },
+    {
+     "heading": "Crimes de funcionários e da Lei 4.729",
+     "body": "O art. 3º trata de crimes funcionais contra a ordem tributária, como extraviar documento fiscal ou exigir vantagem para deixar de lançar. O art. 3º, III, é a advocacia administrativa perante a administração fazendária.\nA Lei 4.729/1965 definiu a sonegação fiscal (declaração falsa, inserção de elementos inexatos, alteração de documentos etc.). Está no edital, mas suas condutas foram absorvidas pelos arts. 1º e 2º da Lei 8.137, lei posterior e mais ampla."
+    },
+    {
+     "heading": "Súmula Vinculante 24",
+     "body": "Não se tipifica crime MATERIAL do art. 1º, incisos I a IV, antes do lançamento definitivo do tributo. Enquanto há discussão administrativa, não há crime consumado nem começa a prescrição penal. Os crimes formais (art. 2º) dispensam a constituição definitiva. A representação fiscal para fins penais é enviada ao Ministério Público depois da decisão final administrativa (Lei 9.430/1996, art. 83)."
+    },
+    {
+     "heading": "Pagamento e parcelamento",
+     "body": "O pagamento integral do tributo e acessórios extingue a punibilidade (Lei 10.684/2003, art. 9º, § 2º). O parcelamento formalizado antes do recebimento da denúncia suspende a pretensão punitiva (Lei 9.430, art. 83, §§ 2º e 3º). Garantia aceita na execução fiscal NÃO equivale a pagamento (STJ).\nA LC 225/2026 retirou o benefício da extinção pelo pagamento do agente declarado DEVEDOR CONTUMAZ em decisão administrativa definitiva e inscrito no Cadin."
+    },
+    {
+     "heading": "Crimes do Código Penal próximos",
+     "body": "Apropriação indébita previdenciária (art. 168-A); sonegação de contribuição previdenciária (art. 337-A); excesso de exação (art. 316, § 1º); facilitação de contrabando ou descaminho (art. 318); descaminho (art. 334); contrabando (art. 334-A)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa emite nota com valor menor que o real para pagar menos ICMS. É conduta do art. 1º (crime material): a ação penal só pode tipificar o crime depois do lançamento definitivo. Se a empresa declara corretamente e apenas não paga o tributo próprio não cobrado de terceiros, há ilícito administrativo, não o crime do art. 1º. Se desconta IR do empregado e não recolhe, há a conduta do art. 2º, II, que não depende de lançamento definitivo."
+   },
+   "pitfalls": [
+    "Art. 1º é material; art. 2º é formal.",
+    "SV 24 cobre só os incisos I a IV do art. 1º.",
+    "Parcelamento suspende; pagamento integral extingue.",
+    "Devedor contumaz não se beneficia da extinção pelo pagamento."
+   ],
+   "summary": [
+    "Ilícito administrativo: multa. Penal: exige dolo.",
+    "Art. 1º: reclusão de 2 a 5 anos.",
+    "Art. 2º: detenção de 6 meses a 2 anos.",
+    "SV 24: lançamento definitivo."
+   ],
+   "sourceIds": [
+    "dtri-l8137",
+    "dtri-l4729",
+    "dtri-stjcrimes"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferidos em 31/12/2026, por trechos de fontes oficiais (Planalto, STF, STJ), o art. 1º da Lei 8.137, a Súmula Vinculante 24, teses do STJ sobre art. 2º e garantia, e a regra da LC 225 sobre o devedor contumaz. Penas, Lei 4.729 e demais dispositivos não foram conferidos no texto integral."
+  },
+  {
+   "id": "dtri-l19",
+   "topicCode": "21",
+   "covers": [
+    "21"
+   ],
+   "title": "Medida cautelar fiscal (Lei 8.397/1992)",
+   "objectives": [
+    "Saber quando cabe",
+    "Conhecer requisitos e efeitos",
+    "Distinguir da execução fiscal"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve",
+     "body": "É ação para tornar INDISPONÍVEIS os bens do devedor antes que ele os dilapide e frustre a cobrança. Pode ser proposta antes (preparatória) ou durante a execução fiscal (incidental). Em regra, exige crédito já constituído."
+    },
+    {
+     "heading": "Hipóteses (art. 2º)",
+     "body": "Cabe contra o sujeito passivo que, entre outras situações:\n- sem domicílio certo, tenta ausentar-se ou alienar bens, ou não paga no prazo;\n- tendo domicílio, ausenta-se ou tenta ausentar-se para frustrar o pagamento;\n- caindo em insolvência, aliena ou tenta alienar bens;\n- contrai dívidas que comprometem a liquidez do patrimônio;\n- notificado a pagar, não paga, salvo se a exigibilidade estiver suspensa, ou põe ou tenta pôr bens em nome de terceiros;\n- tem débitos, inscritos ou não, que somados ultrapassam 30% do patrimônio conhecido;\n- aliena bens sem comunicar, quando a lei exige;\n- tem a inscrição no cadastro declarada inapta;\n- pratica outros atos que dificultem a satisfação do crédito."
+    },
+    {
+     "heading": "Exceções à constituição prévia",
+     "body": "A cautelar independe da prévia constituição do crédito quando o devedor, notificado, põe ou tenta pôr bens em nome de terceiros, e quando aliena bens sem a comunicação exigida por lei."
+    },
+    {
+     "heading": "Requisitos e competência",
+     "body": "São essenciais: prova literal da constituição do crédito (salvo as exceções) e prova documental de uma das hipóteses (art. 3º). O juiz competente é o da execução fiscal. A liminar pode ser concedida sem ouvir o réu e sem exigir justificação prévia ou caução da Fazenda. O réu é citado para contestar em 15 dias."
+    },
+    {
+     "heading": "Efeitos (art. 4º)",
+     "body": "Indisponibilidade dos bens até o limite da obrigação. Na pessoa jurídica, recai em regra sobre o ativo permanente, podendo estender-se ao acionista controlador e aos administradores do tempo dos fatos geradores. O juiz comunica aos registros (imóveis, bancos, Bolsa). O devedor pode pedir a substituição por garantia idônea."
+    },
+    {
+     "heading": "Prazo e eficácia",
+     "body": "Sendo preparatória, a Fazenda deve propor a execução fiscal em 60 dias contados de quando a exigência se torna irrecorrível na esfera administrativa (art. 11). A medida perde a eficácia se a execução não for proposta no prazo, não for executada em 30 dias, for julgada extinta a execução ou quitado o débito. O indeferimento da cautelar não impede a execução fiscal nem influi nela, salvo se o juiz reconhecer pagamento, compensação, decadência, prescrição, transação, remissão ou conversão do depósito em renda (art. 15)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A Fazenda lança R$ 4 milhões contra empresa cujo patrimônio conhecido é de R$ 10 milhões: as dívidas passam de 30% do patrimônio. Com o auto de infração e os documentos do patrimônio, a Fazenda pede a cautelar, mesmo enquanto o contribuinte discute o lançamento administrativamente. Concedida, o ativo permanente fica indisponível até o limite da dívida; a execução deve ser proposta em 60 dias depois que a decisão administrativa se tornar irrecorrível."
+   },
+   "pitfalls": [
+    "Cautelar não cobra: apenas preserva bens.",
+    "O percentual é 30% do patrimônio conhecido.",
+    "Alienar sem comunicar ou pôr bens em nome de terceiros dispensa a constituição prévia.",
+    "Prazo para ajuizar a execução: 60 dias da irrecorribilidade."
+   ],
+   "summary": [
+    "Objetivo: indisponibilidade.",
+    "Requisitos: crédito constituído (regra) e uma hipótese do art. 2º.",
+    "Pessoa jurídica: ativo permanente.",
+    "Execução em 60 dias."
+   ],
+   "sourceIds": [
+    "dtri-l8397"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dtri-l20",
+   "topicCode": "23",
+   "covers": [
+    "23",
+    "23.1",
+    "23.2",
+    "23.3"
+   ],
+   "title": "Planejamento tributário: elisão, evasão, abuso de formas e interpretação econômica",
+   "objectives": [
+    "Distinguir elisão, evasão e elusão",
+    "Conhecer a norma antidissimulação",
+    "Entender o limite da interpretação econômica"
+   ],
+   "sections": [
+    {
+     "heading": "Planejamento tributário",
+     "body": "É organizar os negócios para pagar menos tributo. É legítimo quando usa escolhas que a própria lei oferece e negócios reais. Deixa de ser quando há mentira, fraude ou simulação."
+    },
+    {
+     "heading": "Elisão, evasão e elusão",
+     "body": "ELISÃO: conduta lícita, em regra ANTES do fato gerador, que evita, reduz ou adia o tributo. Ex.: escolher o lucro presumido quando for mais vantajoso.\nEVASÃO: conduta ilícita, em regra durante ou depois do fato gerador, para ocultá-lo ou não pagar. Ex.: vender sem nota.\nELUSÃO (ou elisão abusiva): aparência lícita com artifício para escapar da norma, como fracionar artificialmente uma operação sem propósito real.\nO momento ajuda, mas o critério decisivo é a licitude e a realidade dos atos."
+    },
+    {
+     "heading": "Simulação, fraude à lei e abuso de formas",
+     "body": "Simulação (Código Civil, art. 167): declarar um negócio que não corresponde à vontade real. É nula; subsiste o dissimulado, se válido. Ex.: compra e venda que encobre doação.\nFraude à lei (art. 166, VI): negócio que contorna norma imperativa.\nAbuso de direito ou de formas (art. 187): usar uma forma jurídica de modo anormal, só para obter o efeito fiscal. No direito tributário brasileiro não há lei geral que autorize requalificar atos apenas por falta de propósito negocial; o tema é controvertido na doutrina e no CARF."
+    },
+    {
+     "heading": "Norma do art. 116, parágrafo único, do CTN",
+     "body": "Incluída pela LC 104/2001: a autoridade pode desconsiderar atos ou negócios praticados com a finalidade de DISSIMULAR a ocorrência do fato gerador ou a natureza dos elementos da obrigação, observados os procedimentos a serem estabelecidos em lei ordinária (que ainda não foi editada em caráter geral).\nO STF, na ADI 2.446 (2022), declarou a norma constitucional: ela combate a evasão dissimulada e não proíbe o planejamento lícito."
+    },
+    {
+     "heading": "Interpretação econômica",
+     "body": "Tese de que se deveria tributar pela realidade econômica, ignorando a forma jurídica. O CTN não a adota como método geral, mas tem pontos de contato:\n- art. 109: os princípios de direito privado servem para definir os institutos, não os efeitos tributários;\n- art. 110: a lei tributária não altera conceitos de direito privado usados pela Constituição para definir competências;\n- art. 118: o fato gerador se define abstraindo a validade dos atos e a natureza do objeto (o dinheiro sem cheiro);\n- art. 108, § 1º: analogia não pode gerar tributo não previsto em lei."
+    },
+    {
+     "heading": "Planejamento e consequências",
+     "body": "Se o ato é elisivo, não há tributo adicional. Se é simulado ou fraudulento, o Fisco lança de ofício (art. 149, VII), a decadência segue o art. 173, I, a multa pode ser qualificada e pode haver crime."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Duas empresas do mesmo grupo: (a) uma muda de fato sua sede para município com alíquota menor de ISS, levando equipe e estrutura: elisão. (b) Outra apenas registra um endereço de fachada e continua operando no local antigo: simulação, o ISS é devido onde o serviço é prestado. (c) Vender sem emitir nota: evasão."
+   },
+   "pitfalls": [
+    "Elisão é lícita; o momento é indício, não critério absoluto.",
+    "Art. 116, parágrafo único, fala em dissimulação.",
+    "O STF validou a norma sem proibir planejamento.",
+    "Art. 118: atividade ilícita também paga tributo."
+   ],
+   "summary": [
+    "Elisão lícita; evasão ilícita; elusão abusiva.",
+    "Art. 116, parágrafo único: contra dissimulação.",
+    "Interpretação econômica não é método geral."
+   ],
+   "sourceIds": [
+    "dtri-ctn"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1426,6 +1639,114 @@
    "lessonId": "dtri-l17",
    "front": "Efeito da ação judicial com o mesmo objeto",
    "back": "Renúncia à via administrativa."
+  },
+  {
+   "id": "dtri-c74",
+   "lessonId": "dtri-l18",
+   "front": "O art. 1º da Lei 8.137 é crime material ou formal?",
+   "back": "Material: exige supressão ou redução do tributo."
+  },
+  {
+   "id": "dtri-c75",
+   "lessonId": "dtri-l18",
+   "front": "Súmula Vinculante 24",
+   "back": "Não há crime material do art. 1º, I a IV, antes do lançamento definitivo."
+  },
+  {
+   "id": "dtri-c76",
+   "lessonId": "dtri-l18",
+   "front": "Pena do art. 1º",
+   "back": "Reclusão de 2 a 5 anos e multa."
+  },
+  {
+   "id": "dtri-c77",
+   "lessonId": "dtri-l18",
+   "front": "Efeito do pagamento integral",
+   "back": "Extingue a punibilidade, salvo devedor contumaz."
+  },
+  {
+   "id": "dtri-c78",
+   "lessonId": "dtri-l18",
+   "front": "Efeito do parcelamento antes da denúncia",
+   "back": "Suspende a pretensão punitiva."
+  },
+  {
+   "id": "dtri-c79",
+   "lessonId": "dtri-l18",
+   "front": "Deixar de recolher tributo descontado é qual crime?",
+   "back": "Art. 2º, II, da Lei 8.137 (contribuição previdenciária: art. 168-A do CP)."
+  },
+  {
+   "id": "dtri-c80",
+   "lessonId": "dtri-l19",
+   "front": "Finalidade da cautelar fiscal",
+   "back": "Tornar indisponíveis bens do devedor para garantir a cobrança."
+  },
+  {
+   "id": "dtri-c81",
+   "lessonId": "dtri-l19",
+   "front": "Percentual de endividamento que a autoriza",
+   "back": "Débitos acima de 30% do patrimônio conhecido."
+  },
+  {
+   "id": "dtri-c82",
+   "lessonId": "dtri-l19",
+   "front": "Prazo para propor a execução, na preparatória",
+   "back": "60 dias da irrecorribilidade administrativa."
+  },
+  {
+   "id": "dtri-c83",
+   "lessonId": "dtri-l19",
+   "front": "Na pessoa jurídica, o que fica indisponível?",
+   "back": "Em regra, o ativo permanente."
+  },
+  {
+   "id": "dtri-c84",
+   "lessonId": "dtri-l19",
+   "front": "Prazo de contestação",
+   "back": "15 dias."
+  },
+  {
+   "id": "dtri-c85",
+   "lessonId": "dtri-l19",
+   "front": "O indeferimento impede a execução fiscal?",
+   "back": "Não, salvo reconhecimento de pagamento, decadência, prescrição e afins."
+  },
+  {
+   "id": "dtri-c86",
+   "lessonId": "dtri-l20",
+   "front": "Diferença entre elisão e evasão",
+   "back": "Elisão é lícita (em regra antes do fato gerador); evasão é ilícita."
+  },
+  {
+   "id": "dtri-c87",
+   "lessonId": "dtri-l20",
+   "front": "O que é elusão?",
+   "back": "Planejamento abusivo, de aparência lícita, com artifício."
+  },
+  {
+   "id": "dtri-c88",
+   "lessonId": "dtri-l20",
+   "front": "Art. 116, parágrafo único",
+   "back": "Permite desconsiderar atos que dissimulem o fato gerador ou elementos da obrigação."
+  },
+  {
+   "id": "dtri-c89",
+   "lessonId": "dtri-l20",
+   "front": "ADI 2.446",
+   "back": "STF declarou a norma constitucional; não proíbe planejamento lícito."
+  },
+  {
+   "id": "dtri-c90",
+   "lessonId": "dtri-l20",
+   "front": "Simulação no Código Civil",
+   "back": "Negócio aparente que não corresponde à vontade real; é nulo."
+  },
+  {
+   "id": "dtri-c91",
+   "lessonId": "dtri-l20",
+   "front": "Art. 118 CTN",
+   "back": "O fato gerador independe da validade jurídica dos atos."
   }
  ],
  "questions": [
@@ -3588,6 +3909,462 @@
     "Há exceções na própria via administrativa."
    ],
    "trap": "Deixar prova para o recurso."
+  },
+  {
+   "id": "dtri-q91",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Omitir informação às autoridades fazendárias, reduzindo tributo devido, é:",
+   "options": [
+    "Mera infração sem reflexo penal.",
+    "Crime formal que dispensa redução do tributo.",
+    "Crime de excesso de exação.",
+    "Crime material contra a ordem tributária.",
+    "Contrabando."
+   ],
+   "answer": 3,
+   "explanation": "Resultado caracteriza o art. 1º.",
+   "optionNotes": [
+    "Há crime previsto.",
+    "No art. 1º o resultado é exigido.",
+    "É crime de servidor que cobra indevidamente.",
+    "Art. 1º, I.",
+    "Refere-se a mercadoria proibida."
+   ],
+   "trap": "Confundir com o art. 2º."
+  },
+  {
+   "id": "dtri-q92",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Há recurso administrativo pendente contra auto que apura redução de tributo por declaração falsa (art. 1º, I). Quanto ao crime:",
+   "options": [
+    "Já está consumado.",
+    "Não se tipifica antes do lançamento definitivo.",
+    "Extinguiu-se a punibilidade.",
+    "A ação penal pode condenar e o crédito é discutido depois.",
+    "Só se tipifica após a execução fiscal."
+   ],
+   "answer": 1,
+   "explanation": "Materialidade depende do crédito constituído.",
+   "optionNotes": [
+    "A súmula impede.",
+    "Súmula Vinculante 24.",
+    "O recurso não extingue.",
+    "Sem lançamento definitivo não há tipicidade.",
+    "Basta o lançamento definitivo."
+   ],
+   "trap": "Exigir trânsito judicial."
+  },
+  {
+   "id": "dtri-q93",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contribuinte paga integralmente tributo, juros e multa. Em regra, a punibilidade:",
+   "options": [
+    "Apenas se suspende.",
+    "Não se altera.",
+    "Só se reduz a pena em um terço.",
+    "Depende de o pagamento ocorrer antes da fiscalização.",
+    "Extingue-se."
+   ],
+   "answer": 4,
+   "explanation": "Pagamento extingue.",
+   "optionNotes": [
+    "Suspensão é o efeito do parcelamento.",
+    "A lei dá efeito extintivo.",
+    "Há extinção.",
+    "A lei de 2003 não exige.",
+    "Lei 10.684, art. 9º, § 2º."
+   ],
+   "trap": "Trocar extinção por suspensão."
+  },
+  {
+   "id": "dtri-q94",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Fiança bancária aceita em execução fiscal, quanto ao crime tributário:",
+   "options": [
+    "Extingue a punibilidade.",
+    "Suspende a punibilidade como o parcelamento.",
+    "Não equivale a pagamento e não extingue nem suspende a ação penal.",
+    "Torna o fato atípico.",
+    "Anula o lançamento."
+   ],
+   "answer": 2,
+   "explanation": "Garantia não é pagamento.",
+   "optionNotes": [
+    "Só o pagamento extingue.",
+    "Não há previsão.",
+    "Tese do STJ.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com a suspensão da exigibilidade do art. 151, X."
+  },
+  {
+   "id": "dtri-q95",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o devedor contumaz e a extinção da punibilidade pelo pagamento, após a LC 225/2026:",
+   "options": [
+    "Não se aplica ao declarado contumaz por decisão definitiva e inscrito no Cadin.",
+    "Aplica-se normalmente a todos.",
+    "Aplica-se em dobro.",
+    "Depende de parcelamento prévio.",
+    "Vale apenas para crimes aduaneiros."
+   ],
+   "answer": 0,
+   "explanation": "Benefício retirado do contumaz.",
+   "optionNotes": [
+    "Alteração da LC 225.",
+    "A LC criou a restrição.",
+    "Não há isso.",
+    "Não é a regra.",
+    "Não."
+   ],
+   "trap": "Ignorar a novidade de 2026."
+  },
+  {
+   "id": "dtri-q96",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Deixar de recolher ao INSS a contribuição descontada do empregado configura:",
+   "options": [
+    "Sonegação previdenciária do art. 337-A.",
+    "Peculato.",
+    "Descaminho.",
+    "Apropriação indébita previdenciária (art. 168-A do CP).",
+    "Excesso de exação."
+   ],
+   "answer": 3,
+   "explanation": "Reteve e não repassou.",
+   "optionNotes": [
+    "Essa é suprimir ou reduzir a contribuição omitindo dados.",
+    "É crime de funcionário público.",
+    "É aduaneiro.",
+    "Tipo específico.",
+    "É de servidor."
+   ],
+   "trap": "Confundir 168-A com 337-A."
+  },
+  {
+   "id": "dtri-q97",
+   "lessonId": "dtri-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A infração administrativa tributária:",
+   "options": [
+    "Exige sempre dolo.",
+    "Em regra independe da intenção do agente.",
+    "É julgada somente pelo Judiciário.",
+    "Gera sempre pena de reclusão.",
+    "Exclui a cobrança do tributo."
+   ],
+   "answer": 1,
+   "explanation": "Responsabilidade objetiva como regra.",
+   "optionNotes": [
+    "Dolo é próprio do crime.",
+    "CTN, art. 136.",
+    "Há julgamento administrativo.",
+    "Gera multa.",
+    "O tributo continua devido."
+   ],
+   "trap": "Importar o dolo do direito penal."
+  },
+  {
+   "id": "dtri-q98",
+   "lessonId": "dtri-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A medida cautelar fiscal produz, de imediato:",
+   "options": [
+    "A expropriação dos bens.",
+    "A extinção do crédito.",
+    "A prisão do devedor.",
+    "A inscrição em dívida ativa.",
+    "A indisponibilidade de bens do devedor até o limite da obrigação."
+   ],
+   "answer": 4,
+   "explanation": "Preserva, não cobra.",
+   "optionNotes": [
+    "Expropriar é da execução.",
+    "Não.",
+    "Não há.",
+    "É ato administrativo.",
+    "Art. 4º."
+   ],
+   "trap": "Confundir com penhora e leilão."
+  },
+  {
+   "id": "dtri-q99",
+   "lessonId": "dtri-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Autoriza a cautelar fiscal a existência de débitos que ultrapassem:",
+   "options": [
+    "10% do patrimônio.",
+    "50% do faturamento.",
+    "30% do patrimônio conhecido do devedor.",
+    "100% do capital social.",
+    "R$ 15 milhões."
+   ],
+   "answer": 2,
+   "explanation": "Trinta por cento.",
+   "optionNotes": [
+    "Abaixo do percentual legal.",
+    "O critério é o patrimônio.",
+    "Art. 2º, VI.",
+    "Não é o critério.",
+    "É um critério do devedor contumaz federal, outra figura."
+   ],
+   "trap": "Misturar com o devedor contumaz."
+  },
+  {
+   "id": "dtri-q100",
+   "lessonId": "dtri-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Dispensa a prévia constituição do crédito a conduta de:",
+   "options": [
+    "Alienar bens sem a comunicação ao Fisco exigida em lei.",
+    "Contrair dívidas que comprometam a liquidez.",
+    "Cair em insolvência.",
+    "Ausentar-se do domicílio.",
+    "Ter dívidas acima de 30% do patrimônio."
+   ],
+   "answer": 0,
+   "explanation": "Duas exceções legais.",
+   "optionNotes": [
+    "Art. 1º, parágrafo único.",
+    "Exige crédito constituído.",
+    "Exige crédito constituído.",
+    "Exige crédito constituído.",
+    "Exige crédito constituído."
+   ],
+   "trap": "Achar que toda hipótese dispensa."
+  },
+  {
+   "id": "dtri-q101",
+   "lessonId": "dtri-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na cautelar preparatória, a execução fiscal deve ser proposta em:",
+   "options": [
+    "30 dias da liminar.",
+    "5 anos.",
+    "15 dias da citação.",
+    "60 dias da data em que a exigência se tornar irrecorrível administrativamente.",
+    "90 dias do auto."
+   ],
+   "answer": 3,
+   "explanation": "Sessenta dias.",
+   "optionNotes": [
+    "O marco é a irrecorribilidade.",
+    "É a prescrição geral.",
+    "É prazo de contestação.",
+    "Art. 11.",
+    "Não há."
+   ],
+   "trap": "Contar da liminar."
+  },
+  {
+   "id": "dtri-q102",
+   "lessonId": "dtri-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Indeferida a cautelar porque o juiz reconheceu a prescrição:",
+   "options": [
+    "A execução prossegue sem qualquer efeito.",
+    "A decisão influi na execução fiscal.",
+    "A Fazenda pode renovar indefinidamente.",
+    "O crédito é apenas suspenso.",
+    "Há condenação penal."
+   ],
+   "answer": 1,
+   "explanation": "Matéria de mérito reconhecida.",
+   "optionNotes": [
+    "Essa é a regra, mas há ressalvas.",
+    "Art. 15, ressalva.",
+    "Não.",
+    "Prescrição extingue.",
+    "Não."
+   ],
+   "trap": "Ignorar a ressalva."
+  },
+  {
+   "id": "dtri-q103",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Escolher, antes do início do ano, o regime de tributação mais vantajoso permitido em lei é:",
+   "options": [
+    "Evasão fiscal.",
+    "Simulação.",
+    "Sonegação.",
+    "Fraude.",
+    "Elisão fiscal."
+   ],
+   "answer": 4,
+   "explanation": "Opção dada pela lei.",
+   "optionNotes": [
+    "Não há ilícito.",
+    "O ato é real.",
+    "Não há ocultação.",
+    "Não há artifício ilícito.",
+    "Escolha lícita prévia."
+   ],
+   "trap": "Ver todo planejamento como ilícito."
+  },
+  {
+   "id": "dtri-q104",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Vender mercadoria sem nota para não pagar o tributo é:",
+   "options": [
+    "Elisão.",
+    "Planejamento legítimo.",
+    "Evasão fiscal.",
+    "Imunidade.",
+    "Isenção."
+   ],
+   "answer": 2,
+   "explanation": "Ocultar é evadir.",
+   "optionNotes": [
+    "É lícita.",
+    "Não.",
+    "Ocultação ilícita do fato gerador.",
+    "Não há.",
+    "Depende de lei."
+   ],
+   "trap": "Confundir economia com licitude."
+  },
+  {
+   "id": "dtri-q105",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O art. 116, parágrafo único, do CTN autoriza desconsiderar atos:",
+   "options": [
+    "Praticados para dissimular a ocorrência do fato gerador.",
+    "Que apenas resultem em menos tributo.",
+    "Celebrados entre parentes.",
+    "Sem registro em cartório.",
+    "Anteriores ao fato gerador, sempre."
+   ],
+   "answer": 0,
+   "explanation": "Alvo: dissimulação.",
+   "optionNotes": [
+    "Texto da LC 104/2001.",
+    "Planejamento lícito não se desconsidera.",
+    "Não é critério.",
+    "Não é critério.",
+    "O momento não basta."
+   ],
+   "trap": "Ler como proibição geral de planejar."
+  },
+  {
+   "id": "dtri-q106",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre o julgamento da ADI 2.446 pelo STF:",
+   "options": [
+    "A norma é inconstitucional.",
+    "Proíbe qualquer elisão.",
+    "Permite tributar por analogia.",
+    "A norma é constitucional e não impede o planejamento tributário lícito.",
+    "Dispensa o devido processo."
+   ],
+   "answer": 3,
+   "explanation": "Combate só a dissimulação.",
+   "optionNotes": [
+    "Foi mantida.",
+    "Não.",
+    "O art. 108, § 1º, veda.",
+    "Decisão de 2022.",
+    "Não."
+   ],
+   "trap": "Inverter o resultado."
+  },
+  {
+   "id": "dtri-q107",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A renda obtida em atividade ilícita:",
+   "options": [
+    "Não é tributável, porque o Estado não pode lucrar com o ilícito.",
+    "É tributável, pois o fato gerador abstrai a validade dos atos.",
+    "Gera apenas multa penal.",
+    "Só é tributável após condenação.",
+    "É isenta."
+   ],
+   "answer": 1,
+   "explanation": "O dinheiro não tem cheiro.",
+   "optionNotes": [
+    "O CTN adota o contrário.",
+    "Art. 118.",
+    "Há tributo.",
+    "Não se exige.",
+    "Não há isenção."
+   ],
+   "trap": "Confundir tributo com sanção."
+  },
+  {
+   "id": "dtri-q108",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Contrato de compra e venda celebrado para encobrir uma doação real é:",
+   "options": [
+    "Elisão legítima.",
+    "Erro de fato sem efeito.",
+    "Imunidade.",
+    "Negócio válido que vincula o Fisco.",
+    "Simulação, e o Fisco pode tributar o negócio dissimulado."
+   ],
+   "answer": 4,
+   "explanation": "Vale o que é real.",
+   "optionNotes": [
+    "Há declaração falsa.",
+    "É intencional.",
+    "Não.",
+    "Simulação é nula.",
+    "CC, art. 167, e CTN, art. 149, VII."
+   ],
+   "trap": "Aceitar a forma aparente."
+  },
+  {
+   "id": "dtri-q109",
+   "lessonId": "dtri-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O art. 110 do CTN impede que a lei tributária:",
+   "options": [
+    "Use qualquer conceito de direito privado.",
+    "Defina efeitos tributários próprios.",
+    "Altere conceitos de direito privado usados pela Constituição para definir competências.",
+    "Institua tributo sobre atividade econômica.",
+    "Seja interpretada."
+   ],
+   "answer": 2,
+   "explanation": "Protege a repartição de competências.",
+   "optionNotes": [
+    "Pode usar.",
+    "Pode (art. 109).",
+    "Literalidade do artigo.",
+    "Pode.",
+    "Toda lei é."
+   ],
+   "trap": "Confundir com o art. 109."
   }
  ]
 }
