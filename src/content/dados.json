@@ -12,6 +12,12 @@
    "title": "PostgreSQL — Tutorial de SQL",
    "url": "https://www.postgresql.org/docs/current/tutorial.html",
    "type": "documentação"
+  },
+  {
+   "id": "dados-ref",
+   "title": "Referência de estudo: documentação oficial das tecnologias (PostgreSQL)",
+   "url": "https://www.postgresql.org/docs/current/",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -172,6 +178,189 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "dados-l4",
+   "topicCode": "5",
+   "covers": [
+    "1",
+    "1.1",
+    "1.2",
+    "1.3",
+    "4",
+    "4.1",
+    "4.2",
+    "4.3",
+    "5.1",
+    "5.2",
+    "5"
+   ],
+   "title": "Dados, métricas, qualidade e governança",
+   "objectives": [
+    "Diferenciar dado, informação, atributo e métrica",
+    "Reconhecer as dimensões de qualidade",
+    "Atribuir papéis de governança"
+   ],
+   "sections": [
+    {
+     "heading": "Do dado à decisão",
+     "body": "Dado é o registro bruto; informação é dado com contexto; conhecimento é a interpretação que orienta a ação.\nATRIBUTO descreve algo (porto, CNPJ); MÉTRICA mede (valor importado, número de declarações). Métricas podem ser somadas por atributos."
+    },
+    {
+     "heading": "Transformação (ETL e ELT)",
+     "body": "ETL: extrai, transforma e carrega. ELT: extrai, carrega no destino e transforma lá, comum em nuvem. Transformações: limpar, padronizar formatos, deduplicar, juntar, agregar e criar variáveis."
+    },
+    {
+     "heading": "Dimensões de qualidade",
+     "body": "Completude (não falta), acurácia (corresponde à realidade), consistência (sem contradição entre bases), validade (obedece formato e regra), unicidade (sem duplicatas) e tempestividade (atual quando necessário). Um dado pode ser válido e errado: CPF bem formado de outra pessoa."
+    },
+    {
+     "heading": "Governança e papéis",
+     "body": "Define quem decide e responde sobre dados. Dono (data owner): responsabilidade e decisão sobre um domínio. Curador ou steward: cuida da qualidade e das definições no dia a dia. Custodiante: guarda e opera a infraestrutura. Consumidor: usa. Na LGPD há ainda titular, controlador, operador e encarregado."
+    },
+    {
+     "heading": "Modelos de governança",
+     "body": "Centralizada: um núcleo define e executa. Federada: padrões comuns centrais, execução pelas áreas. Compartilhada: decisões divididas entre o centro e as áreas em instâncias conjuntas. A nomenclatura varia entre autores: siga a do enunciado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A mesma empresa aparece com dois CNPJs grafados de formas diferentes e é contada duas vezes: falha de unicidade e de padronização. Data de nascimento 31/02: validade."
+   },
+   "pitfalls": [
+    "Válido não é o mesmo que acurado.",
+    "Custodiante não é o dono do dado.",
+    "Métrica se mede; atributo se descreve."
+   ],
+   "summary": [
+    "ETL x ELT: onde se transforma.",
+    "Seis dimensões de qualidade.",
+    "Dono decide; steward cuida; custodiante guarda."
+   ],
+   "sourceIds": [
+    "dados-ref",
+    "dados-lgpd"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l5",
+   "topicCode": "8",
+   "covers": [
+    "8",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5"
+   ],
+   "title": "Bancos de dados: relacional, NoSQL, modelagem e normalização",
+   "objectives": [
+    "Modelar entidades e relacionamentos",
+    "Normalizar até a 3ª forma",
+    "Escolher entre SQL e NoSQL"
+   ],
+   "sections": [
+    {
+     "heading": "Modelos em três níveis",
+     "body": "Conceitual (entidades e relacionamentos, independente de tecnologia), lógico (tabelas, chaves) e físico (tipos, índices, armazenamento)."
+    },
+    {
+     "heading": "Cardinalidade e chaves",
+     "body": "1:1, 1:N e N:N. O N:N exige tabela associativa. Chave primária identifica a linha e não é nula; estrangeira garante integridade referencial; candidata é qualquer uma que poderia ser primária."
+    },
+    {
+     "heading": "Normalização",
+     "body": "1FN: valores atômicos, sem grupos repetidos. 2FN: 1FN e nenhum atributo dependendo de PARTE de uma chave composta. 3FN: 2FN e sem dependência transitiva (atributo não chave dependendo de outro não chave). Desnormalizar melhora leitura ao custo de redundância (comum em data warehouse, esquema estrela)."
+    },
+    {
+     "heading": "ACID",
+     "body": "Atomicidade (tudo ou nada), Consistência, Isolamento e Durabilidade."
+    },
+    {
+     "heading": "NoSQL",
+     "body": "Chave-valor (Redis), documentos (MongoDB), colunar (Cassandra) e grafos (Neo4j). Esquema flexível e escala horizontal. Teorema CAP: diante de partição de rede, escolhe-se entre consistência e disponibilidade.\nSGBDs relacionais comuns: PostgreSQL, MySQL, Oracle, SQL Server."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Tabela (id_declaração, id_item, data_declaração, descrição): data depende só de id_declaração, parte da chave: viola a 2FN. Separe em Declaração e Item.\nTabela (id_empresa, id_município, nome_município): nome depende do município: viola a 3FN."
+   },
+   "pitfalls": [
+    "2FN só importa com chave composta.",
+    "NoSQL não significa sem consultas.",
+    "Chave estrangeira pode se repetir."
+   ],
+   "summary": [
+    "Conceitual, lógico, físico.",
+    "1FN atômico; 2FN chave inteira; 3FN sem transitiva.",
+    "Quatro famílias NoSQL."
+   ],
+   "sourceIds": [
+    "dados-ref"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l6",
+   "topicCode": "12",
+   "covers": [
+    "12",
+    "12.1",
+    "14",
+    "14.1",
+    "14.2",
+    "14.3"
+   ],
+   "title": "Aprendizado de máquina, ética da IA e supervisão humana",
+   "objectives": [
+    "Classificar tipos de aprendizado",
+    "Avaliar um classificador",
+    "Aplicar princípios de uso responsável"
+   ],
+   "sections": [
+    {
+     "heading": "IA, ML e deep learning",
+     "body": "IA é o campo amplo; aprendizado de máquina aprende padrões de dados; aprendizado profundo usa redes neurais com muitas camadas."
+    },
+    {
+     "heading": "Tipos",
+     "body": "Supervisionado (dados rotulados): classificação (categoria) e regressão (número). Não supervisionado: agrupamento e redução de dimensionalidade. Por reforço: tentativa e recompensa."
+    },
+    {
+     "heading": "Treino, validação e teste",
+     "body": "Treino ajusta; validação escolhe configurações; teste, nunca usado antes, estima o desempenho. OVERFITTING: ótimo no treino, ruim em dados novos. Vazamento de dados: informação do teste ou do futuro entra no treino e infla o resultado."
+    },
+    {
+     "heading": "Métricas",
+     "body": "Precisão = VP/(VP+FP): dos alertados, quantos eram. Sensibilidade ou recall = VP/(VP+FN): dos casos reais, quantos achou. Com classes raras, acurácia engana: dizer 'nunca há fraude' acerta 99% se a fraude for 1%."
+    },
+    {
+     "heading": "Ética e governança",
+     "body": "Transparência (saber que há IA e como é usada), explicabilidade (entender por que saiu o resultado), mitigação de vieses (dados representativos, testes por grupo, monitoramento) e supervisão humana: o agente público decide e responde. A LGPD assegura revisão de decisões tomadas unicamente por tratamento automatizado (art. 20). A política de IA da RFB (Portaria RFB nº 647/2026) está no edital: leia o texto oficial, pois seu conteúdo não foi conferido aqui."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "De 1.000 declarações, 50 irregulares. O modelo alerta 80, das quais 40 irregulares. Precisão 40/80 = 50%; recall 40/50 = 80%."
+   },
+   "pitfalls": [
+    "Correlação aprendida não é causa.",
+    "Precisão e recall medem coisas diferentes.",
+    "Modelo não assume a responsabilidade do agente."
+   ],
+   "summary": [
+    "Supervisionado, não supervisionado, reforço.",
+    "Treino, validação, teste.",
+    "Decisão é humana."
+   ],
+   "sourceIds": [
+    "dados-lgpd"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -264,6 +453,114 @@
    "lessonId": "dados-l3",
    "front": "Few-shot?",
    "back": "Prompt com alguns exemplos."
+  },
+  {
+   "id": "dados-c16",
+   "lessonId": "dados-l4",
+   "front": "Acurácia",
+   "back": "O dado corresponde à realidade."
+  },
+  {
+   "id": "dados-c17",
+   "lessonId": "dados-l4",
+   "front": "Validade",
+   "back": "O dado obedece formato e regras."
+  },
+  {
+   "id": "dados-c18",
+   "lessonId": "dados-l4",
+   "front": "Unicidade",
+   "back": "Sem duplicidade."
+  },
+  {
+   "id": "dados-c19",
+   "lessonId": "dados-l4",
+   "front": "ELT difere de ETL por",
+   "back": "Transformar depois de carregar."
+  },
+  {
+   "id": "dados-c20",
+   "lessonId": "dados-l4",
+   "front": "Data steward",
+   "back": "Cuida da qualidade e das definições."
+  },
+  {
+   "id": "dados-c21",
+   "lessonId": "dados-l4",
+   "front": "Métrica",
+   "back": "Medida numérica agregável."
+  },
+  {
+   "id": "dados-c22",
+   "lessonId": "dados-l5",
+   "front": "N:N se implementa com",
+   "back": "Tabela associativa."
+  },
+  {
+   "id": "dados-c23",
+   "lessonId": "dados-l5",
+   "front": "2FN elimina",
+   "back": "Dependência parcial da chave."
+  },
+  {
+   "id": "dados-c24",
+   "lessonId": "dados-l5",
+   "front": "3FN elimina",
+   "back": "Dependência transitiva."
+  },
+  {
+   "id": "dados-c25",
+   "lessonId": "dados-l5",
+   "front": "A de ACID",
+   "back": "Atomicidade: tudo ou nada."
+  },
+  {
+   "id": "dados-c26",
+   "lessonId": "dados-l5",
+   "front": "Banco de grafos serve para",
+   "back": "Relações complexas, como redes de sócios."
+  },
+  {
+   "id": "dados-c27",
+   "lessonId": "dados-l5",
+   "front": "Modelo conceitual",
+   "back": "Entidades e relacionamentos, sem tecnologia."
+  },
+  {
+   "id": "dados-c28",
+   "lessonId": "dados-l6",
+   "front": "Precisão",
+   "back": "VP/(VP+FP)."
+  },
+  {
+   "id": "dados-c29",
+   "lessonId": "dados-l6",
+   "front": "Recall",
+   "back": "VP/(VP+FN)."
+  },
+  {
+   "id": "dados-c30",
+   "lessonId": "dados-l6",
+   "front": "Overfitting",
+   "back": "Vai bem no treino e mal em dados novos."
+  },
+  {
+   "id": "dados-c31",
+   "lessonId": "dados-l6",
+   "front": "Agrupar sem rótulos é",
+   "back": "Aprendizado não supervisionado."
+  },
+  {
+   "id": "dados-c32",
+   "lessonId": "dados-l6",
+   "front": "Art. 20 da LGPD",
+   "back": "Revisão de decisões só automatizadas."
+  },
+  {
+   "id": "dados-c33",
+   "lessonId": "dados-l6",
+   "front": "Explicabilidade",
+   "back": "Entender por que o sistema chegou ao resultado."
   }
  ],
  "questions": [
@@ -554,6 +851,366 @@
     "É desempenho."
    ],
    "trap": "Achar que algoritmo é neutro."
+  },
+  {
+   "id": "dados-q13",
+   "lessonId": "dados-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Registros de um mesmo contribuinte repetidos violam a dimensão de:",
+   "options": [
+    "validade.",
+    "tempestividade.",
+    "completude.",
+    "disponibilidade.",
+    "unicidade."
+   ],
+   "answer": 4,
+   "explanation": "Um por entidade.",
+   "optionNotes": [
+    "Formato pode estar certo.",
+    "É atualidade.",
+    "Nada falta.",
+    "É de segurança.",
+    "Duplicidade."
+   ],
+   "trap": "Chamar de consistência."
+  },
+  {
+   "id": "dados-q14",
+   "lessonId": "dados-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "CEP no formato correto, mas de outro endereço, é problema de:",
+   "options": [
+    "validade.",
+    "unicidade.",
+    "acurácia.",
+    "completude.",
+    "integridade referencial."
+   ],
+   "answer": 2,
+   "explanation": "Válido e errado.",
+   "optionNotes": [
+    "O formato é válido.",
+    "Não há repetição.",
+    "Não corresponde à realidade.",
+    "Está preenchido.",
+    "Não se trata de chave."
+   ],
+   "trap": "Confundir com validade."
+  },
+  {
+   "id": "dados-q15",
+   "lessonId": "dados-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Quem guarda e opera tecnicamente os dados é o:",
+   "options": [
+    "custodiante.",
+    "titular dos dados pessoais.",
+    "dono do domínio de dados.",
+    "consumidor do relatório.",
+    "encarregado da LGPD."
+   ],
+   "answer": 0,
+   "explanation": "Guarda técnica.",
+   "optionNotes": [
+    "Infraestrutura.",
+    "É a pessoa a quem se referem.",
+    "Decide.",
+    "Usa.",
+    "Canal com titulares e ANPD."
+   ],
+   "trap": "Confundir com o dono."
+  },
+  {
+   "id": "dados-q16",
+   "lessonId": "dados-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Padrões definidos centralmente e executados pelas áreas caracterizam o modelo:",
+   "options": [
+    "centralizado.",
+    "sem governança.",
+    "transacional.",
+    "federado.",
+    "relacional."
+   ],
+   "answer": 3,
+   "explanation": "Federação.",
+   "optionNotes": [
+    "Execução também central.",
+    "Há padrões.",
+    "Outro conceito.",
+    "Centro define, áreas executam.",
+    "É de banco."
+   ],
+   "trap": "Confundir com centralizado."
+  },
+  {
+   "id": "dados-q17",
+   "lessonId": "dados-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No ELT, a transformação ocorre:",
+   "options": [
+    "na origem, antes da extração.",
+    "no destino, depois da carga.",
+    "em área intermediária, antes da carga.",
+    "apenas na visualização final.",
+    "nunca, pois os dados ficam brutos."
+   ],
+   "answer": 1,
+   "explanation": "L antes do T.",
+   "optionNotes": [
+    "Não.",
+    "Ordem das letras.",
+    "É o ETL.",
+    "Não define.",
+    "Há transformação."
+   ],
+   "trap": "Igualar a ETL."
+  },
+  {
+   "id": "dados-q18",
+   "lessonId": "dados-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Atributo não chave que depende de outro atributo não chave viola a:",
+   "options": [
+    "1ª forma normal.",
+    "2ª forma normal.",
+    "atomicidade do ACID.",
+    "integridade de entidade.",
+    "3ª forma normal."
+   ],
+   "answer": 4,
+   "explanation": "Só a chave determina.",
+   "optionNotes": [
+    "É atomicidade.",
+    "É parcial.",
+    "É de transação.",
+    "É da chave.",
+    "Transitiva."
+   ],
+   "trap": "Confundir com 2FN."
+  },
+  {
+   "id": "dados-q19",
+   "lessonId": "dados-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para rastrear cadeias de sócios entre empresas, é especialmente adequado um banco:",
+   "options": [
+    "chave-valor.",
+    "colunar.",
+    "de grafos.",
+    "de planilha.",
+    "sequencial."
+   ],
+   "answer": 2,
+   "explanation": "Relações.",
+   "optionNotes": [
+    "Busca direta.",
+    "Agregação massiva.",
+    "Nós e arestas.",
+    "Não é SGBD.",
+    "Inadequado."
+   ],
+   "trap": "Escolher colunar."
+  },
+  {
+   "id": "dados-q20",
+   "lessonId": "dados-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em uma transferência, débito e crédito ocorrerem ambos ou nenhum é:",
+   "options": [
+    "atomicidade.",
+    "isolamento.",
+    "durabilidade.",
+    "normalização.",
+    "disponibilidade."
+   ],
+   "answer": 0,
+   "explanation": "Átomo.",
+   "optionNotes": [
+    "Tudo ou nada.",
+    "Entre transações concorrentes.",
+    "Persistência.",
+    "Modelagem.",
+    "CAP."
+   ],
+   "trap": "Trocar por consistência."
+  },
+  {
+   "id": "dados-q21",
+   "lessonId": "dados-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Relacionamento N:N entre auditores e fiscalizações é implementado por:",
+   "options": [
+    "chave estrangeira apenas em auditores.",
+    "lista de nomes em um só campo.",
+    "duas tabelas sem qualquer ligação.",
+    "tabela associativa com as duas chaves.",
+    "índice único na fiscalização."
+   ],
+   "answer": 3,
+   "explanation": "Terceira tabela.",
+   "optionNotes": [
+    "Daria 1:N.",
+    "Viola 1FN.",
+    "Perde a relação.",
+    "Padrão.",
+    "Não relaciona."
+   ],
+   "trap": "Guardar lista."
+  },
+  {
+   "id": "dados-q22",
+   "lessonId": "dados-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pelo teorema CAP, havendo partição de rede, um sistema distribuído precisa escolher entre:",
+   "options": [
+    "atomicidade e durabilidade.",
+    "consistência e disponibilidade.",
+    "normalização e índice.",
+    "custo e criptografia.",
+    "SQL e NoSQL."
+   ],
+   "answer": 1,
+   "explanation": "C ou A.",
+   "optionNotes": [
+    "São do ACID.",
+    "Trade-off.",
+    "Modelagem.",
+    "Não.",
+    "Não é o teorema."
+   ],
+   "trap": "Achar que há os três."
+  },
+  {
+   "id": "dados-q23",
+   "lessonId": "dados-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Agrupar contribuintes por semelhança, sem categorias prévias, é aprendizado:",
+   "options": [
+    "supervisionado por classificação.",
+    "supervisionado por regressão.",
+    "por reforço com recompensas.",
+    "por transferência de regras fixas.",
+    "não supervisionado."
+   ],
+   "answer": 4,
+   "explanation": "Sem gabarito.",
+   "optionNotes": [
+    "Exige rótulos.",
+    "Prevê número.",
+    "Outro paradigma.",
+    "Não descreve.",
+    "Sem rótulos."
+   ],
+   "trap": "Chamar de classificação."
+  },
+  {
+   "id": "dados-q24",
+   "lessonId": "dados-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um modelo gera 80 alertas, 40 corretos, e há 50 casos reais. O recall é:",
+   "options": [
+    "50%",
+    "62,5%",
+    "80%",
+    "4%",
+    "20%"
+   ],
+   "answer": 2,
+   "explanation": "Dos reais.",
+   "optionNotes": [
+    "É a precisão.",
+    "50/80.",
+    "40/50.",
+    "Sobre o total.",
+    "Os perdidos."
+   ],
+   "trap": "Dar a precisão."
+  },
+  {
+   "id": "dados-q25",
+   "lessonId": "dados-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Desempenho excelente no treino e fraco em dados novos indica:",
+   "options": [
+    "sobreajuste (overfitting).",
+    "subajuste do modelo.",
+    "alucinação generativa.",
+    "falta de criptografia.",
+    "normalização excessiva."
+   ],
+   "answer": 0,
+   "explanation": "Não generaliza.",
+   "optionNotes": [
+    "Memorizou.",
+    "Seria ruim nos dois.",
+    "Outro fenômeno.",
+    "Irrelevante.",
+    "De banco."
+   ],
+   "trap": "Trocar com subajuste."
+  },
+  {
+   "id": "dados-q26",
+   "lessonId": "dados-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Se 1% são fraudes, um modelo que nunca alerta tem:",
+   "options": [
+    "acurácia de 1% e recall total.",
+    "precisão de 100% garantida.",
+    "desempenho excelente para o fim.",
+    "acurácia de 99% e recall zero.",
+    "recall de 99% das fraudes."
+   ],
+   "answer": 3,
+   "explanation": "Classe rara.",
+   "optionNotes": [
+    "Invertido.",
+    "Não há alertas.",
+    "Não acha nada.",
+    "Acurácia engana.",
+    "Não acha nenhuma."
+   ],
+   "trap": "Olhar só acurácia."
+  },
+  {
+   "id": "dados-q27",
+   "lessonId": "dados-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um sistema de IA sugere selecionar uma declaração. A conduta adequada do auditor é:",
+   "options": [
+    "autuar automaticamente com base no alerta.",
+    "analisar os fundamentos e decidir, assumindo a responsabilidade.",
+    "ignorar sempre sugestões automatizadas.",
+    "transferir a decisão ao fornecedor do sistema.",
+    "omitir do processo que houve apoio."
+   ],
+   "answer": 1,
+   "explanation": "IA apoia; agente decide.",
+   "optionNotes": [
+    "Falta análise.",
+    "Supervisão humana.",
+    "Perde apoio útil.",
+    "Indelegável.",
+    "Fere transparência."
+   ],
+   "trap": "Automatizar a decisão."
   }
  ]
 }
