@@ -48,6 +48,30 @@
    "title": "CPC 06 (R2) / NBC TG 06 (R3) — Arrendamentos (IFRS 16)",
    "url": "https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/menu/regulados/normascontabeis/cpc/CPC_06_R2_rev_18.pdf",
    "type": "norma"
+  },
+  {
+   "id": "cont-cpc00",
+   "title": "CPC 00 (R2) / NBC TG Estrutura Conceitual",
+   "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos",
+   "type": "norma"
+  },
+  {
+   "id": "cont-l6404b",
+   "title": "Lei nº 6.404/1976 (Sociedades por Ações)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm",
+   "type": "norma"
+  },
+  {
+   "id": "cont-l9249",
+   "title": "Lei nº 9.249/1995, art. 9º (juros sobre capital próprio, redação da LC 224/2025)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm",
+   "type": "norma"
+  },
+  {
+   "id": "cont-itg2000",
+   "title": "ITG 2000 (R1) — Escrituração Contábil; SPED/ECD",
+   "url": "https://cfc.org.br/",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -804,6 +828,311 @@
    "reviewedAt": "2026-12-30",
    "verification": "parcial",
    "checked": "Conferidas em 30/12/2026, por trechos de busca, as isenções de curto prazo e baixo valor, o modelo de direito de uso e passivo e as taxas de desconto. Demais detalhes não foram conferidos no texto integral."
+  },
+  {
+   "id": "cont-l16",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "1.2",
+    "1.3"
+   ],
+   "title": "Estrutura conceitual: objetivo, características qualitativas e entidade que reporta",
+   "objectives": [
+    "Dizer para que serve a informação contábil",
+    "Separar características fundamentais e de melhoria",
+    "Distinguir entidade que reporta de pessoa jurídica"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve a Estrutura Conceitual",
+     "body": "Ela explica os conceitos que sustentam os pronunciamentos. Orienta quem faz normas, quem precisa escolher uma política quando não há norma específica e quem interpreta. NÃO é um pronunciamento e não prevalece sobre nenhum deles."
+    },
+    {
+     "heading": "Objetivo do relatório financeiro",
+     "body": "Fornecer informação útil a investidores, credores por empréstimos e outros credores, atuais e potenciais, para decidirem sobre fornecer recursos à entidade. Informa sobre recursos econômicos, reivindicações contra a entidade e como mudaram, além de como a administração cuidou deles. O regime de competência é essencial: os efeitos aparecem quando ocorrem, mesmo que o caixa venha depois. A premissa é a continuidade operacional."
+    },
+    {
+     "heading": "Características fundamentais",
+     "body": "Sem elas a informação não é útil.\n1) RELEVÂNCIA: capaz de mudar decisões, por ter valor preditivo, valor confirmatório ou ambos. A materialidade é o aspecto da relevância específico de cada entidade: omitir ou distorcer mudaria decisões.\n2) REPRESENTAÇÃO FIDEDIGNA: completa, neutra e livre de erro. Livre de erro não significa exata (uma estimativa bem feita e bem explicada serve). A prudência, como cautela no julgamento, apoia a neutralidade; não autoriza subavaliar ativos. A essência prevalece sobre a forma."
+    },
+    {
+     "heading": "Características de melhoria",
+     "body": "Aumentam a utilidade, mas não salvam informação irrelevante ou infiel:\n- comparabilidade (entre períodos e entidades; consistência ajuda, uniformidade não é comparabilidade);\n- verificabilidade (observadores independentes chegam a conclusão semelhante);\n- tempestividade;\n- compreensibilidade (clareza, sem omitir o que é complexo).\nO custo de produzir a informação é uma restrição geral."
+    },
+    {
+     "heading": "Entidade que reporta x pessoa jurídica",
+     "body": "Entidade que reporta é quem é obrigada ou escolhe elaborar demonstrações. NÃO precisa ser pessoa jurídica. Pode ser uma única entidade, parte de uma entidade ou mais de uma.\n- Demonstrações consolidadas: controladora e controladas como uma única entidade.\n- Demonstrações combinadas: entidades sem relação de controladora e controlada entre si.\n- Demonstrações não consolidadas: apenas a controladora.\nO princípio da entidade separa o patrimônio dela do dos sócios."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma empresa avalia se registra uma provisão: os advogados estimam perda provável. A informação é relevante (afeta decisões) e deve ser representada fielmente (valor estimado sem viés, com explicação). Aumentar a provisão 'por prudência' além da melhor estimativa fere a neutralidade. Publicar o número seis meses atrasado reduz a utilidade (tempestividade), mas não a torna falsa."
+   },
+   "pitfalls": [
+    "Fundamentais: relevância e representação fidedigna. O resto é melhoria.",
+    "Materialidade é da relevância, não uma característica separada.",
+    "Entidade que reporta não é sinônimo de pessoa jurídica.",
+    "A Estrutura Conceitual não se sobrepõe a pronunciamento específico."
+   ],
+   "summary": [
+    "Fundamentais: relevância (preditivo, confirmatório, materialidade) e fidedignidade (completa, neutra, sem erro).",
+    "Melhoria: comparabilidade, verificabilidade, tempestividade, compreensibilidade.",
+    "Custo é restrição."
+   ],
+   "sourceIds": [
+    "cont-cpc00"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l17",
+   "topicCode": "1.4",
+   "covers": [
+    "1.4",
+    "1.5"
+   ],
+   "title": "Ativos e passivos: conceito, reconhecimento, classificação e avaliação",
+   "objectives": [
+    "Aplicar as definições de ativo e passivo",
+    "Classificar em circulante e não circulante",
+    "Conhecer as bases de avaliação"
+   ],
+   "sections": [
+    {
+     "heading": "Definições atuais",
+     "body": "ATIVO: recurso econômico presente controlado pela entidade como resultado de eventos passados. Recurso econômico é um direito com potencial de produzir benefícios. Não é preciso ter propriedade jurídica, e sim CONTROLE.\nPASSIVO: obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados. A obrigação pode ser legal ou não formalizada (práticas e promessas que a entidade não tem como evitar).\nPATRIMÔNIO LÍQUIDO: participação residual = ativos - passivos.\nContratar no futuro não gera ativo nem passivo: falta o evento passado."
+    },
+    {
+     "heading": "Reconhecer",
+     "body": "Reconhece-se o item que atende à definição quando isso der informação relevante e representação fidedigna. Baixa (desreconhecimento) quando se perde o controle do ativo ou deixa de existir a obrigação."
+    },
+    {
+     "heading": "Estrutura na Lei 6.404 (art. 178)",
+     "body": "Ativo, em ordem decrescente de liquidez:\n- Circulante: disponibilidades, direitos realizáveis até o fim do exercício seguinte e despesas do exercício seguinte.\n- Não circulante: realizável a longo prazo, investimentos, imobilizado e intangível.\nPassivo, em ordem decrescente de exigibilidade: circulante e não circulante; depois o patrimônio líquido.\nSe o ciclo operacional for maior que o exercício, ele serve de base (art. 179, parágrafo único)."
+    },
+    {
+     "heading": "Pegadinha do realizável a longo prazo (art. 179, II)",
+     "body": "Vendas, adiantamentos ou empréstimos a coligadas, controladas, diretores, acionistas ou participantes do lucro que NÃO sejam negócios usuais vão sempre ao realizável a longo prazo, mesmo que vençam em 30 dias."
+    },
+    {
+     "heading": "Contas retificadoras",
+     "body": "Reduzem o grupo a que pertencem, com saldo contrário: depreciação, amortização e exaustão acumuladas; perdas estimadas em créditos (PECLD) e em estoques; ajuste a valor presente de recebíveis (no ativo) e juros a transcorrer (no passivo)."
+    },
+    {
+     "heading": "Bases de avaliação",
+     "body": "- Custo histórico: valor pago ou recebido na transação, atualizado por juros, depreciação e perdas.\n- Valor atual: valor justo; valor em uso (ativos) ou de cumprimento (passivos); custo corrente.\nNa prática: estoques pelo menor entre custo e valor realizável líquido; imobilizado e intangível pelo custo menos depreciação e perdas; instrumentos financeiros conforme a NBC TG 48; passivos de longo prazo ajustados a valor presente (arts. 183 e 184)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Balanço em 31/12/2026: duplicata de cliente vencendo em março de 2027: ativo circulante. Empréstimo concedido a um diretor, vencendo em março de 2027: realizável a longo prazo. Financiamento de R$ 120.000 pago em 24 parcelas mensais: R$ 60.000 no circulante e R$ 60.000 no não circulante. Máquina alugada com direito de uso: ativo, mesmo sem propriedade."
+   },
+   "pitfalls": [
+    "Ativo exige controle, não propriedade.",
+    "Empréstimo não usual a ligadas e diretores: sempre longo prazo.",
+    "Intenção de comprar no futuro não é passivo.",
+    "Retificadora não muda de grupo: fica subtraindo o item."
+   ],
+   "summary": [
+    "Ativo: recurso presente controlado; passivo: obrigação presente; PL: residual.",
+    "Circulante: até o exercício seguinte ou ciclo operacional.",
+    "Ativo não circulante: RLP, investimentos, imobilizado, intangível."
+   ],
+   "sourceIds": [
+    "cont-cpc00",
+    "cont-l6404b"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l18",
+   "topicCode": "1.6",
+   "covers": [
+    "1.6"
+   ],
+   "title": "Patrimônio líquido: capital, reservas, ajustes e ações em tesouraria",
+   "objectives": [
+    "Identificar cada conta do PL",
+    "Saber constituir e usar as reservas",
+    "Reconhecer as contas redutoras"
+   ],
+   "sections": [
+    {
+     "heading": "Composição (art. 178, § 2º, III)",
+     "body": "Capital social; reservas de capital; ajustes de avaliação patrimonial; reservas de lucros; ações em tesouraria (redutora); prejuízos acumulados (redutora). Na sociedade por ações o saldo de lucros acumulados não pode ficar no balanço: o lucro deve ter destinação."
+    },
+    {
+     "heading": "Capital social",
+     "body": "Valor subscrito pelos sócios, deduzida a parcela ainda não integralizada (capital a integralizar, redutora). Aumenta por novos aportes ou pela incorporação de reservas (que não muda o total do PL)."
+    },
+    {
+     "heading": "AFAC",
+     "body": "Adiantamento para futuro aumento de capital fica no PL apenas se for irrevogável e a conversão for em quantidade fixa de ações ou quotas. Se puder ser devolvido ou a quantidade depender do valor da ação, é passivo."
+    },
+    {
+     "heading": "Reservas de capital (arts. 182, § 1º, e 200)",
+     "body": "Vêm dos sócios ou de investidores, SEM passar pelo resultado: ágio na emissão de ações (o que exceder o valor nominal ou a parte destinada a capital) e produto da alienação de partes beneficiárias e bônus de subscrição.\nSó podem ser usadas para: absorver prejuízos que ultrapassem os lucros acumulados e as reservas de lucros; resgate, reembolso ou compra de ações; resgate de partes beneficiárias; incorporação ao capital; e dividendo a ações preferenciais quando essa vantagem for assegurada."
+    },
+    {
+     "heading": "Ajustes de avaliação patrimonial",
+     "body": "Variações a valor justo (ou outras) de ativos e passivos ainda não computadas no resultado: instrumentos a VJORA, conversão de investimentos no exterior, ganhos e perdas atuariais. Podem ser positivos ou negativos. Não são reserva."
+    },
+    {
+     "heading": "Reservas de lucros",
+     "body": "Nascem do lucro: legal, estatutárias, para contingências, de incentivos fiscais, de retenção de lucros (orçamento de capital) e de lucros a realizar. O saldo delas, exceto as de contingências, incentivos fiscais e lucros a realizar, não pode ultrapassar o capital social (art. 199); o excesso é capitalizado ou distribuído."
+    },
+    {
+     "heading": "Ações em tesouraria e prejuízos",
+     "body": "Ações próprias recompradas reduzem o PL, deduzidas da conta que deu origem aos recursos. O ganho ou a perda na revenda NÃO passa pelo resultado: ajusta reserva. O prejuízo do exercício é absorvido obrigatoriamente pelos lucros acumulados, pelas reservas de lucros e pela reserva legal, nesta ordem (art. 189, parágrafo único)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "PL: capital subscrito 1.000; a integralizar 200; reserva de capital 50; ajuste de avaliação negativo 30; reservas de lucros 300; ações em tesouraria 40. Total = 800 + 50 - 30 + 300 - 40 = 1.080.\nEmissão de 100 ações de valor nominal 10 por 13: capital +1.000 e reserva de capital (ágio) +300. O resultado não é afetado."
+   },
+   "pitfalls": [
+    "Ágio na emissão não é receita.",
+    "Incorporar reserva ao capital não altera o total do PL.",
+    "Ganho com ações próprias não vai à DRE.",
+    "Ajuste de avaliação patrimonial não é reserva."
+   ],
+   "summary": [
+    "PL: capital, reservas de capital, AAP, reservas de lucros, (-) tesouraria, (-) prejuízos.",
+    "Reserva de capital vem de aportes; de lucros vem do resultado.",
+    "Teto das reservas de lucros: capital social, com exceções."
+   ],
+   "sourceIds": [
+    "cont-l6404b"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
+  },
+  {
+   "id": "cont-l19",
+   "topicCode": "22",
+   "covers": [
+    "22"
+   ],
+   "title": "Apuração e destinação do resultado: reservas, dividendos e juros sobre capital próprio",
+   "objectives": [
+    "Seguir a ordem da destinação",
+    "Calcular reserva legal e dividendo obrigatório",
+    "Calcular os limites do JCP"
+   ],
+   "sections": [
+    {
+     "heading": "Apuração",
+     "body": "No fim do exercício, receitas e despesas são zeradas contra a conta de apuração do resultado. Do resultado deduzem-se primeiro os prejuízos acumulados e a provisão do imposto de renda (art. 189). Depois vêm as participações, calculadas nesta ordem: empregados, administradores e partes beneficiárias (art. 190). Chega-se ao lucro líquido."
+    },
+    {
+     "heading": "Reserva legal (art. 193)",
+     "body": "5% do lucro líquido, antes de qualquer outra destinação, até 20% do capital social. Pode deixar de ser constituída no exercício em que ela, somada às reservas de capital, ultrapassar 30% do capital. Só serve para compensar prejuízos ou aumentar o capital."
+    },
+    {
+     "heading": "Outras reservas",
+     "body": "- Estatutárias (194): o estatuto indica finalidade, cálculo e limite.\n- Contingências (195): compensar perda futura julgada provável; revertida quando cessar o motivo ou ocorrer a perda.\n- Incentivos fiscais (195-A): parcela de subvenções e doações para investimento.\n- Retenção de lucros (196): orçamento de capital aprovado em assembleia.\n- Lucros a realizar (197): quando o dividendo obrigatório supera o lucro realizado em caixa.\nReservas estatutárias e de retenção não podem prejudicar o dividendo obrigatório (art. 198)."
+    },
+    {
+     "heading": "Dividendo obrigatório (art. 202)",
+     "body": "É o que o estatuto disser. Se o estatuto for omisso: METADE do lucro líquido ajustado (menos a reserva legal e a reserva para contingências formada, mais a reversão desta). Se o estatuto for omisso e a assembleia resolver regulá-lo, não pode fixar menos de 25% do lucro ajustado. Se a situação financeira não permitir, o valor vira reserva especial, paga quando possível. O restante do lucro, sem destinação específica, é distribuído."
+    },
+    {
+     "heading": "Registro do dividendo",
+     "body": "No balanço, só o dividendo mínimo obrigatório é reconhecido como passivo; o que exceder e depender de aprovação da assembleia fica em conta do PL até ser aprovado."
+    },
+    {
+     "heading": "Juros sobre capital próprio",
+     "body": "Remuneração aos sócios dedutível do IRPJ e da CSLL (Lei 9.249, art. 9º): contas do patrimônio líquido previstas em lei x TJLP, pro rata. Limite: 50% do MAIOR entre o lucro do período antes dos JCP e a soma de lucros acumulados e reservas de lucros. O IRRF passou a 17,5% desde 1º/1/2026 (LC 224/2025). Pode ser imputado ao dividendo obrigatório, pelo valor líquido do imposto. Fiscalmente é tratado como juros; societariamente, como destinação do resultado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Capital 1.000.000; reserva legal 190.000; lucro líquido 400.000; sem contingências. Estatuto omisso.\nReserva legal: 5% = 20.000, mas o teto é 200.000: só 10.000.\nLucro ajustado = 400.000 - 10.000 = 390.000.\nDividendo obrigatório = 50% = 195.000.\nJCP: contas do PL 1.500.000 x TJLP hipotética de 8% = 120.000. Limite por lucro: 50% x 400.000 = 200.000: dedutível 120.000. IRRF 17,5% = 21.000; líquido 99.000, que pode abater o dividendo obrigatório."
+   },
+   "pitfalls": [
+    "Reserva legal para no teto de 20% do capital.",
+    "Estatuto omisso: 50%; assembleia que o altera: mínimo de 25%.",
+    "Limite do JCP usa o MAIOR dos dois valores.",
+    "IRRF do JCP é 17,5% desde 2026, não 15%."
+   ],
+   "summary": [
+    "Ordem: prejuízos e IR, participações, lucro líquido, reservas, dividendos.",
+    "Reserva legal 5% até 20%.",
+    "Dividendo: estatuto; omisso, 50% do ajustado.",
+    "JCP: PL x TJLP, com limite de 50%."
+   ],
+   "sourceIds": [
+    "cont-l6404b",
+    "cont-l9249"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "parcial",
+   "checked": "Conferida em 31/12/2026, em fontes oficiais, a alíquota de 17,5% do IRRF sobre JCP (Lei 9.249, redação da LC 224/2025). Os artigos da Lei 6.404 e os limites do JCP não foram conferidos no texto integral."
+  },
+  {
+   "id": "cont-l20",
+   "topicCode": "3",
+   "covers": [
+    "3",
+    "4.1",
+    "5"
+   ],
+   "title": "Plano de contas, livros contábeis, SPED e balancete",
+   "objectives": [
+    "Ler a lógica de um plano de contas",
+    "Saber os livros obrigatórios e a ECD",
+    "Montar e criticar um balancete"
+   ],
+   "sections": [
+    {
+     "heading": "Plano de contas",
+     "body": "Lista organizada das contas, com código, função (para que serve) e funcionamento (quando se debita e credita). Grupos: ativo, passivo, patrimônio líquido (contas patrimoniais, saldo passa de um exercício ao outro); receitas e despesas (contas de resultado, zeradas no encerramento).\nConta sintética soma outras; analítica recebe lançamentos. Retificadora tem saldo contrário ao do grupo. Contas de compensação registram atos que podem vir a afetar o patrimônio.\nNatureza: ativo e despesa são devedores; passivo, PL e receita são credores."
+    },
+    {
+     "heading": "Livros",
+     "body": "DIÁRIO: obrigatório (Código Civil, art. 1.180); registra todos os fatos em ordem cronológica.\nRAZÃO: organiza por conta; é exigido pela legislação fiscal para o lucro real e pela ITG 2000 compõe a escrituração com o Diário.\nOutros: auxiliares (caixa, contas a receber), fiscais (entradas, saídas, apuração, inventário) e sociais das S.A. (registro de ações, atas), que não são contábeis."
+    },
+    {
+     "heading": "Formalidades",
+     "body": "Idioma e moeda nacionais; forma contábil; ordem cronológica; sem rasuras, entrelinhas, borrões, emendas ou espaços em branco. Cada lançamento traz data, contas, histórico, valor e documento de suporte. Erro se corrige por novo lançamento: estorno, transferência ou complementação."
+    },
+    {
+     "heading": "SPED e ECD",
+     "body": "O SPED (Decreto 6.022/2007) unifica a recepção e validação de documentos e livros em formato digital. A Escrituração Contábil Digital (ECD) substitui em papel o Diário, o Razão e auxiliares, com assinatura digital. A Escrituração Contábil Fiscal (ECF) informa a apuração do IRPJ e da CSLL, incluindo o antigo LALUR."
+    },
+    {
+     "heading": "Balancete de verificação",
+     "body": "Relação das contas com saldos (e, às vezes, movimentos) em uma data. Finalidade: conferir se total de débitos = total de créditos e servir de base às demonstrações. Pode ter 2, 4, 6 ou 8 colunas (saldo anterior, débitos, créditos, saldo atual). Não é demonstração obrigatória publicada."
+    },
+    {
+     "heading": "O que o balancete NÃO detecta",
+     "body": "Fecha mesmo com: lançamento omitido por inteiro; lançamento em duplicidade; inversão de contas (debitar o que se creditaria); uso de conta errada; valor errado igual no débito e no crédito. Detecta: valor lançado só de um lado ou diferente entre os lados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Saldos: Caixa 30; Estoques 50; Fornecedores 20; Capital 60; Receita 40; CMV 25; Despesas 15.\nDevedores: 30 + 50 + 25 + 15 = 120. Credores: 20 + 60 + 40 = 120. Fecha.\nSe uma compra a prazo de 10 tiver sido esquecida, o balancete continua fechando: passa a faltar 10 no estoque e em fornecedores."
+   },
+   "pitfalls": [
+    "Balancete fechado não prova escrituração correta.",
+    "Diário é o obrigatório pela lei civil.",
+    "Não se rasura: corrige-se por lançamento.",
+    "ECD é contábil; ECF é fiscal."
+   ],
+   "summary": [
+    "Plano: contas com função e funcionamento.",
+    "Diário obrigatório; Razão por conta.",
+    "SPED: ECD e ECF.",
+    "Balancete confere partidas, não a verdade dos fatos."
+   ],
+   "sourceIds": [
+    "cont-itg2000"
+   ],
+   "reviewedAt": "2026-12-30",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1166,6 +1495,186 @@
    "lessonId": "cont-l15",
    "front": "Despesas do arrendatário no resultado",
    "back": "Depreciação do direito de uso e juros sobre o passivo."
+  },
+  {
+   "id": "cont-c61",
+   "lessonId": "cont-l16",
+   "front": "Duas características fundamentais",
+   "back": "Relevância e representação fidedigna."
+  },
+  {
+   "id": "cont-c62",
+   "lessonId": "cont-l16",
+   "front": "Quatro características de melhoria",
+   "back": "Comparabilidade, verificabilidade, tempestividade, compreensibilidade."
+  },
+  {
+   "id": "cont-c63",
+   "lessonId": "cont-l16",
+   "front": "Três atributos da representação fidedigna",
+   "back": "Completa, neutra e livre de erro."
+  },
+  {
+   "id": "cont-c64",
+   "lessonId": "cont-l16",
+   "front": "O que é materialidade?",
+   "back": "Aspecto da relevância específico da entidade: omissão ou distorção influenciaria decisões."
+  },
+  {
+   "id": "cont-c65",
+   "lessonId": "cont-l16",
+   "front": "Entidade que reporta precisa ser pessoa jurídica?",
+   "back": "Não."
+  },
+  {
+   "id": "cont-c66",
+   "lessonId": "cont-l16",
+   "front": "Premissa subjacente",
+   "back": "Continuidade operacional."
+  },
+  {
+   "id": "cont-c67",
+   "lessonId": "cont-l17",
+   "front": "Definição de ativo",
+   "back": "Recurso econômico presente controlado pela entidade, resultado de eventos passados."
+  },
+  {
+   "id": "cont-c68",
+   "lessonId": "cont-l17",
+   "front": "Definição de passivo",
+   "back": "Obrigação presente de transferir recurso econômico, resultado de eventos passados."
+  },
+  {
+   "id": "cont-c69",
+   "lessonId": "cont-l17",
+   "front": "Quatro subgrupos do ativo não circulante",
+   "back": "Realizável a longo prazo, investimentos, imobilizado, intangível."
+  },
+  {
+   "id": "cont-c70",
+   "lessonId": "cont-l17",
+   "front": "Empréstimo a diretor vencendo em 2 meses",
+   "back": "Realizável a longo prazo."
+  },
+  {
+   "id": "cont-c71",
+   "lessonId": "cont-l17",
+   "front": "Ordem das contas no ativo",
+   "back": "Grau decrescente de liquidez."
+  },
+  {
+   "id": "cont-c72",
+   "lessonId": "cont-l17",
+   "front": "PECLD é o quê?",
+   "back": "Conta retificadora do ativo."
+  },
+  {
+   "id": "cont-c73",
+   "lessonId": "cont-l18",
+   "front": "Contas redutoras do PL",
+   "back": "Capital a integralizar, ações em tesouraria e prejuízos acumulados."
+  },
+  {
+   "id": "cont-c74",
+   "lessonId": "cont-l18",
+   "front": "Ágio na emissão de ações vai para",
+   "back": "Reserva de capital."
+  },
+  {
+   "id": "cont-c75",
+   "lessonId": "cont-l18",
+   "front": "Quando o AFAC é PL?",
+   "back": "Quando irrevogável e com quantidade fixa de ações."
+  },
+  {
+   "id": "cont-c76",
+   "lessonId": "cont-l18",
+   "front": "Ordem de absorção do prejuízo",
+   "back": "Lucros acumulados, reservas de lucros, reserva legal."
+  },
+  {
+   "id": "cont-c77",
+   "lessonId": "cont-l18",
+   "front": "Limite das reservas de lucros",
+   "back": "Capital social, excluídas contingências, incentivos fiscais e lucros a realizar."
+  },
+  {
+   "id": "cont-c78",
+   "lessonId": "cont-l18",
+   "front": "Resultado na revenda de ações em tesouraria",
+   "back": "Vai a reserva, não à DRE."
+  },
+  {
+   "id": "cont-c79",
+   "lessonId": "cont-l19",
+   "front": "Percentual e teto da reserva legal",
+   "back": "5% do lucro líquido, até 20% do capital social."
+  },
+  {
+   "id": "cont-c80",
+   "lessonId": "cont-l19",
+   "front": "Dividendo com estatuto omisso",
+   "back": "Metade do lucro líquido ajustado."
+  },
+  {
+   "id": "cont-c81",
+   "lessonId": "cont-l19",
+   "front": "Mínimo se a assembleia alterar estatuto omisso",
+   "back": "25% do lucro ajustado."
+  },
+  {
+   "id": "cont-c82",
+   "lessonId": "cont-l19",
+   "front": "Ordem das participações",
+   "back": "Empregados, administradores, partes beneficiárias."
+  },
+  {
+   "id": "cont-c83",
+   "lessonId": "cont-l19",
+   "front": "IRRF sobre JCP em 2026",
+   "back": "17,5%."
+  },
+  {
+   "id": "cont-c84",
+   "lessonId": "cont-l19",
+   "front": "Limite dedutível do JCP",
+   "back": "50% do maior entre o lucro do período e lucros acumulados mais reservas de lucros."
+  },
+  {
+   "id": "cont-c85",
+   "lessonId": "cont-l20",
+   "front": "Contas de resultado são zeradas quando?",
+   "back": "No encerramento do exercício."
+  },
+  {
+   "id": "cont-c86",
+   "lessonId": "cont-l20",
+   "front": "Natureza do saldo de passivo e receita",
+   "back": "Credora."
+  },
+  {
+   "id": "cont-c87",
+   "lessonId": "cont-l20",
+   "front": "Livro contábil obrigatório pela lei civil",
+   "back": "Diário."
+  },
+  {
+   "id": "cont-c88",
+   "lessonId": "cont-l20",
+   "front": "Três formas de corrigir lançamento",
+   "back": "Estorno, transferência e complementação."
+  },
+  {
+   "id": "cont-c89",
+   "lessonId": "cont-l20",
+   "front": "ECD x ECF",
+   "back": "ECD: escrituração contábil digital. ECF: apuração do IRPJ e CSLL."
+  },
+  {
+   "id": "cont-c90",
+   "lessonId": "cont-l20",
+   "front": "Um erro que o balancete não revela",
+   "back": "Omissão integral de um lançamento."
   }
  ],
  "questions": [
@@ -3064,6 +3573,726 @@
     "Há registro nas duas formas."
    ],
    "trap": "Estender o modelo único ao arrendador."
+  },
+  {
+   "id": "cont-q80",
+   "lessonId": "cont-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É característica qualitativa fundamental:",
+   "options": [
+    "Relevância.",
+    "Comparabilidade.",
+    "Tempestividade.",
+    "Verificabilidade.",
+    "Compreensibilidade."
+   ],
+   "answer": 0,
+   "explanation": "Só duas são fundamentais.",
+   "optionNotes": [
+    "Junto com a representação fidedigna.",
+    "É de melhoria.",
+    "É de melhoria.",
+    "É de melhoria.",
+    "É de melhoria."
+   ],
+   "trap": "Trocar fundamental por melhoria."
+  },
+  {
+   "id": "cont-q81",
+   "lessonId": "cont-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Informação relevante é a que:",
+   "options": [
+    "É sempre exata.",
+    "Foi auditada.",
+    "Ocupa mais notas explicativas.",
+    "Tem valor preditivo, confirmatório ou ambos.",
+    "Favorece a entidade."
+   ],
+   "answer": 3,
+   "explanation": "Capacidade de fazer diferença.",
+   "optionNotes": [
+    "Estimativas podem ser relevantes.",
+    "Auditoria não define relevância.",
+    "Quantidade não é relevância.",
+    "Pode mudar decisões.",
+    "Seria viés."
+   ],
+   "trap": "Ligar relevância a exatidão."
+  },
+  {
+   "id": "cont-q82",
+   "lessonId": "cont-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Constituir provisão acima da melhor estimativa para ser cauteloso:",
+   "options": [
+    "É exigido pela prudência.",
+    "Fere a neutralidade da representação fidedigna.",
+    "Aumenta a comparabilidade.",
+    "É irrelevante, pois só afeta o passivo.",
+    "Melhora a verificabilidade."
+   ],
+   "answer": 1,
+   "explanation": "Sem subavaliar nem superavaliar.",
+   "optionNotes": [
+    "A prudência apoia a neutralidade.",
+    "Prudência não permite viés.",
+    "Prejudica.",
+    "Afeta o resultado.",
+    "Não."
+   ],
+   "trap": "Entender prudência como pessimismo."
+  },
+  {
+   "id": "cont-q83",
+   "lessonId": "cont-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a entidade que reporta:",
+   "options": [
+    "Deve ser uma pessoa jurídica.",
+    "É sempre a controladora isolada.",
+    "Só existe nas companhias abertas.",
+    "É o sócio majoritário.",
+    "Pode ser uma parte de uma entidade ou um grupo de entidades."
+   ],
+   "answer": 4,
+   "explanation": "Conceito contábil, não jurídico.",
+   "optionNotes": [
+    "Não precisa.",
+    "Pode ser o grupo.",
+    "Não.",
+    "Não.",
+    "Não depende de personalidade jurídica."
+   ],
+   "trap": "Igualar a CNPJ."
+  },
+  {
+   "id": "cont-q84",
+   "lessonId": "cont-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Demonstrações de duas empresas sob controle do mesmo acionista pessoa física, sem relação entre si, apresentadas em conjunto, são:",
+   "options": [
+    "Consolidadas.",
+    "Separadas.",
+    "Combinadas.",
+    "Não consolidadas.",
+    "Intermediárias."
+   ],
+   "answer": 2,
+   "explanation": "Combinação não é consolidação.",
+   "optionNotes": [
+    "Exigem controladora e controlada.",
+    "São de uma entidade investidora.",
+    "Sem controladora e controlada entre elas.",
+    "Só a controladora.",
+    "Refere-se ao período."
+   ],
+   "trap": "Chamar tudo de consolidado."
+  },
+  {
+   "id": "cont-q85",
+   "lessonId": "cont-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Informação apresentada fora do prazo útil, porém correta:",
+   "options": [
+    "Perde utilidade por falta de tempestividade, sem deixar de ser fidedigna.",
+    "Passa a ser infiel.",
+    "Deixa de ser material em qualquer caso.",
+    "Ganha verificabilidade.",
+    "Torna-se incompreensível."
+   ],
+   "answer": 0,
+   "explanation": "Tempestividade melhora, não fundamenta.",
+   "optionNotes": [
+    "Melhoria não se confunde com fundamental.",
+    "O atraso não a falseia.",
+    "Não necessariamente.",
+    "Não decorre.",
+    "Não."
+   ],
+   "trap": "Misturar os atributos."
+  },
+  {
+   "id": "cont-q86",
+   "lessonId": "cont-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Patrimônio líquido é:",
+   "options": [
+    "A soma do ativo e do passivo.",
+    "O dinheiro em caixa.",
+    "O lucro do exercício.",
+    "O valor residual dos ativos depois de deduzidos os passivos.",
+    "O capital registrado na junta."
+   ],
+   "answer": 3,
+   "explanation": "Residual.",
+   "optionNotes": [
+    "É diferença.",
+    "Caixa é ativo.",
+    "É só parte das mutações.",
+    "Definição.",
+    "É um componente."
+   ],
+   "trap": "Confundir PL com caixa."
+  },
+  {
+   "id": "cont-q87",
+   "lessonId": "cont-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Adiantamento não usual a uma controlada, com devolução em 90 dias, classifica-se em:",
+   "options": [
+    "Ativo circulante.",
+    "Realizável a longo prazo.",
+    "Investimentos.",
+    "Disponibilidades.",
+    "Patrimônio líquido."
+   ],
+   "answer": 1,
+   "explanation": "Regra independe do vencimento.",
+   "optionNotes": [
+    "A regra especial afasta o prazo.",
+    "Art. 179, II.",
+    "Não é participação permanente.",
+    "Não é caixa.",
+    "É direito."
+   ],
+   "trap": "Olhar só o prazo."
+  },
+  {
+   "id": "cont-q88",
+   "lessonId": "cont-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa anuncia que pretende comprar máquinas no ano que vem, sem contrato. Há:",
+   "options": [
+    "Passivo circulante.",
+    "Ativo imobilizado.",
+    "Provisão.",
+    "Reserva de capital.",
+    "Nenhum ativo ou passivo a reconhecer."
+   ],
+   "answer": 4,
+   "explanation": "Planos não são obrigações.",
+   "optionNotes": [
+    "Intenção não obriga.",
+    "Nada é controlado.",
+    "Não há obrigação presente.",
+    "Não há aporte.",
+    "Não há evento passado obrigando."
+   ],
+   "trap": "Provisionar intenção."
+  },
+  {
+   "id": "cont-q89",
+   "lessonId": "cont-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Está no ativo não circulante, subgrupo investimentos:",
+   "options": [
+    "Estoque de mercadorias.",
+    "Máquina em uso.",
+    "Participação permanente em outra sociedade.",
+    "Marca adquirida.",
+    "Duplicata de cliente."
+   ],
+   "answer": 2,
+   "explanation": "Investimento não serve à atividade e é permanente.",
+   "optionNotes": [
+    "Circulante.",
+    "Imobilizado.",
+    "Art. 179, III.",
+    "Intangível.",
+    "Circulante ou RLP."
+   ],
+   "trap": "Pôr máquina em investimentos."
+  },
+  {
+   "id": "cont-q90",
+   "lessonId": "cont-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Dívida de R$ 90.000 paga em 18 parcelas mensais iguais, iniciando em janeiro. No balanço de 31/12 anterior:",
+   "options": [
+    "R$ 60.000 no circulante e R$ 30.000 no não circulante.",
+    "R$ 90.000 no circulante.",
+    "R$ 90.000 no não circulante.",
+    "R$ 45.000 em cada.",
+    "R$ 5.000 no circulante."
+   ],
+   "answer": 0,
+   "explanation": "Separe por vencimento.",
+   "optionNotes": [
+    "12 parcelas de 5.000 no curto prazo.",
+    "Parte passa do exercício seguinte.",
+    "12 vencem em um ano.",
+    "A divisão segue o vencimento.",
+    "São 12 parcelas."
+   ],
+   "trap": "Classificar a dívida inteira."
+  },
+  {
+   "id": "cont-q91",
+   "lessonId": "cont-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o ativo segundo a Estrutura Conceitual:",
+   "options": [
+    "Exige propriedade registrada.",
+    "Exige benefício certo.",
+    "Precisa ter forma física.",
+    "Pode existir sem propriedade legal, se houver controle do recurso.",
+    "Só existe se foi pago à vista."
+   ],
+   "answer": 3,
+   "explanation": "Controle é o centro.",
+   "optionNotes": [
+    "Não.",
+    "Basta potencial.",
+    "Há intangíveis.",
+    "Essência sobre forma.",
+    "Pagamento não define."
+   ],
+   "trap": "Exigir propriedade."
+  },
+  {
+   "id": "cont-q92",
+   "lessonId": "cont-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O ágio recebido na emissão de ações é registrado em:",
+   "options": [
+    "Receita operacional.",
+    "Reserva de capital.",
+    "Reserva legal.",
+    "Passivo.",
+    "Ajuste de avaliação patrimonial."
+   ],
+   "answer": 1,
+   "explanation": "Aporte de sócio não é receita.",
+   "optionNotes": [
+    "Vem de sócio, não do resultado.",
+    "Art. 182, § 1º.",
+    "Sai do lucro.",
+    "Não há obrigação de devolver.",
+    "Não é variação de valor justo."
+   ],
+   "trap": "Levar à DRE."
+  },
+  {
+   "id": "cont-q93",
+   "lessonId": "cont-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A incorporação de reserva de lucros ao capital social:",
+   "options": [
+    "Aumenta o PL.",
+    "Reduz o PL.",
+    "Gera receita.",
+    "Cria passivo.",
+    "Não altera o total do patrimônio líquido."
+   ],
+   "answer": 4,
+   "explanation": "Fato permutativo.",
+   "optionNotes": [
+    "Só muda a composição.",
+    "Não sai recurso.",
+    "Não.",
+    "Não.",
+    "Troca entre contas do PL."
+   ],
+   "trap": "Contar como aporte."
+  },
+  {
+   "id": "cont-q94",
+   "lessonId": "cont-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A compra de ações da própria companhia:",
+   "options": [
+    "É investimento no ativo.",
+    "É despesa.",
+    "Reduz o patrimônio líquido.",
+    "Aumenta o passivo.",
+    "Não altera o PL."
+   ],
+   "answer": 2,
+   "explanation": "Devolução de capital ao mercado.",
+   "optionNotes": [
+    "A empresa não investe em si mesma.",
+    "Não passa pelo resultado.",
+    "Ações em tesouraria são redutoras.",
+    "Paga-se o sócio.",
+    "Saem recursos para sócios."
+   ],
+   "trap": "Ativar ações próprias."
+  },
+  {
+   "id": "cont-q95",
+   "lessonId": "cont-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Capital 500, reserva legal 90, reserva estatutária 120, prejuízo do exercício 150, sem lucros acumulados. Absorção:",
+   "options": [
+    "Estatutária 120 e reserva legal 30.",
+    "Reserva legal 90 e estatutária 60.",
+    "Capital 150.",
+    "Fica como prejuízo com as reservas intactas.",
+    "Metade de cada."
+   ],
+   "answer": 0,
+   "explanation": "Legal é a última linha de defesa.",
+   "optionNotes": [
+    "Reservas de lucros antes da legal.",
+    "A legal é a última.",
+    "Há reservas.",
+    "A absorção é obrigatória.",
+    "A lei dá ordem."
+   ],
+   "trap": "Começar pela legal."
+  },
+  {
+   "id": "cont-q96",
+   "lessonId": "cont-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "AFAC devolúvel caso a assembleia não aprove o aumento deve ser classificado em:",
+   "options": [
+    "Capital social.",
+    "Reserva de capital.",
+    "Receita.",
+    "Passivo.",
+    "Ajuste de avaliação."
+   ],
+   "answer": 3,
+   "explanation": "Irrevogabilidade define.",
+   "optionNotes": [
+    "O aumento não ocorreu.",
+    "Não é ágio.",
+    "Não.",
+    "Há possibilidade de devolução.",
+    "Não."
+   ],
+   "trap": "Pôr sempre no PL."
+  },
+  {
+   "id": "cont-q97",
+   "lessonId": "cont-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não se submete ao limite das reservas de lucros em relação ao capital a reserva:",
+   "options": [
+    "Legal.",
+    "De incentivos fiscais.",
+    "Estatutária.",
+    "De retenção de lucros.",
+    "De expansão."
+   ],
+   "answer": 1,
+   "explanation": "Três exceções.",
+   "optionNotes": [
+    "Entra no limite.",
+    "Art. 199 exclui contingências, incentivos fiscais e lucros a realizar.",
+    "Entra.",
+    "Entra.",
+    "É retenção e entra."
+   ],
+   "trap": "Excluir a legal."
+  },
+  {
+   "id": "cont-q98",
+   "lessonId": "cont-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A reserva legal é formada com:",
+   "options": [
+    "20% do lucro, até 5% do capital.",
+    "25% do lucro líquido.",
+    "5% da receita bruta.",
+    "10% do capital a cada ano.",
+    "5% do lucro líquido, até 20% do capital social."
+   ],
+   "answer": 4,
+   "explanation": "5 e 20.",
+   "optionNotes": [
+    "Percentuais invertidos.",
+    "Refere-se ao mínimo de dividendo.",
+    "A base é o lucro.",
+    "Não.",
+    "Art. 193."
+   ],
+   "trap": "Inverter os percentuais."
+  },
+  {
+   "id": "cont-q99",
+   "lessonId": "cont-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Capital 500, reserva legal 96, lucro líquido 200. A reserva legal do exercício é:",
+   "options": [
+    "10.",
+    "40.",
+    "4.",
+    "100.",
+    "Zero."
+   ],
+   "answer": 2,
+   "explanation": "Respeite o teto.",
+   "optionNotes": [
+    "Ultrapassaria o teto.",
+    "Usou 20% do lucro.",
+    "Teto de 100; faltam 4.",
+    "É o teto total.",
+    "O teto ainda não foi atingido."
+   ],
+   "trap": "Aplicar 5% sem olhar o limite."
+  },
+  {
+   "id": "cont-q100",
+   "lessonId": "cont-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Estatuto omisso, lucro líquido 1.000, reserva legal do ano 50, reversão de contingências 30. Dividendo obrigatório:",
+   "options": [
+    "490.",
+    "500.",
+    "475.",
+    "245.",
+    "980."
+   ],
+   "answer": 0,
+   "explanation": "Ajuste antes de calcular.",
+   "optionNotes": [
+    "(1.000 - 50 + 30) x 50%.",
+    "Não ajustou o lucro.",
+    "Ignorou a reversão.",
+    "Aplicou 25%.",
+    "Não aplicou o percentual."
+   ],
+   "trap": "Calcular sobre o lucro bruto de ajustes."
+  },
+  {
+   "id": "cont-q101",
+   "lessonId": "cont-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Lucro do período antes dos JCP 300; lucros acumulados e reservas de lucros 900; PL x TJLP = 500. Valor dedutível de JCP:",
+   "options": [
+    "150.",
+    "500.",
+    "600.",
+    "450.",
+    "300."
+   ],
+   "answer": 3,
+   "explanation": "Maior dos dois, metade.",
+   "optionNotes": [
+    "Usou o menor dos valores.",
+    "Ignorou o limite.",
+    "Somou os dois limites.",
+    "50% do maior (900) = 450, menor que 500.",
+    "Limitou ao lucro."
+   ],
+   "trap": "Usar o menor."
+  },
+  {
+   "id": "cont-q102",
+   "lessonId": "cont-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "JCP creditado de 1.000 em 2026 tem IRRF de:",
+   "options": [
+    "150.",
+    "175.",
+    "200.",
+    "275.",
+    "Zero."
+   ],
+   "answer": 1,
+   "explanation": "LC 224/2025.",
+   "optionNotes": [
+    "Alíquota anterior.",
+    "Alíquota de 17,5%.",
+    "Não é a alíquota.",
+    "Não.",
+    "Há retenção."
+   ],
+   "trap": "Manter 15%."
+  },
+  {
+   "id": "cont-q103",
+   "lessonId": "cont-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A parcela de dividendo proposta acima do mínimo obrigatório, antes da assembleia:",
+   "options": [
+    "É passivo circulante.",
+    "É despesa do exercício.",
+    "Reduz o ativo.",
+    "É reserva de capital.",
+    "Permanece no patrimônio líquido."
+   ],
+   "answer": 4,
+   "explanation": "Sem obrigação, sem passivo.",
+   "optionNotes": [
+    "Só o mínimo.",
+    "Dividendo não é despesa.",
+    "Não houve pagamento.",
+    "Vem do lucro.",
+    "Ainda não há obrigação presente."
+   ],
+   "trap": "Passivar tudo que foi proposto."
+  },
+  {
+   "id": "cont-q104",
+   "lessonId": "cont-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O livro que registra os fatos em ordem cronológica e é exigido pela lei civil é o:",
+   "options": [
+    "Razão.",
+    "Registro de inventário.",
+    "Diário.",
+    "Atas de assembleia.",
+    "Caixa."
+   ],
+   "answer": 2,
+   "explanation": "Cronologia = Diário.",
+   "optionNotes": [
+    "Organiza por conta.",
+    "É fiscal.",
+    "Código Civil, art. 1.180.",
+    "É social.",
+    "É auxiliar."
+   ],
+   "trap": "Trocar com o Razão."
+  },
+  {
+   "id": "cont-q105",
+   "lessonId": "cont-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um lançamento inteiro deixou de ser registrado. O balancete:",
+   "options": [
+    "Continua fechando.",
+    "Acusa diferença nos totais.",
+    "Mostra saldo invertido obrigatoriamente.",
+    "Não pode ser levantado.",
+    "Fica com o débito maior."
+   ],
+   "answer": 0,
+   "explanation": "Partidas ausentes não desequilibram.",
+   "optionNotes": [
+    "Faltam débito e crédito iguais.",
+    "Os dois lados faltam.",
+    "Não.",
+    "Pode.",
+    "Não."
+   ],
+   "trap": "Achar que o balancete acha tudo."
+  },
+  {
+   "id": "cont-q106",
+   "lessonId": "cont-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Qual erro o balancete revela?",
+   "options": [
+    "Compra lançada duas vezes.",
+    "Despesa registrada como ativo pelo mesmo valor.",
+    "Contas invertidas.",
+    "Débito de 500 com crédito de 50.",
+    "Lançamento omitido."
+   ],
+   "answer": 3,
+   "explanation": "Só desigualdade aparece.",
+   "optionNotes": [
+    "Duplica os dois lados.",
+    "Fecha.",
+    "Fecha.",
+    "Os totais divergem.",
+    "Fecha."
+   ],
+   "trap": "Confundir erro de conta com de valor."
+  },
+  {
+   "id": "cont-q107",
+   "lessonId": "cont-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Tem saldo de natureza devedora:",
+   "options": [
+    "Capital social.",
+    "Despesa de salários.",
+    "Receita de vendas.",
+    "Fornecedores.",
+    "Depreciação acumulada."
+   ],
+   "answer": 1,
+   "explanation": "Ativo e despesa: devedores.",
+   "optionNotes": [
+    "Credor.",
+    "Despesas são devedoras.",
+    "Credora.",
+    "Credor.",
+    "Retificadora do ativo, credora."
+   ],
+   "trap": "Esquecer as retificadoras."
+  },
+  {
+   "id": "cont-q108",
+   "lessonId": "cont-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lançamento com valor a maior deve ser corrigido por:",
+   "options": [
+    "Apagar o registro original.",
+    "Rasurar e anotar o valor certo.",
+    "Escrever nas entrelinhas.",
+    "Ignorar, se o balancete fechar.",
+    "Lançamento de estorno parcial."
+   ],
+   "answer": 4,
+   "explanation": "Correção é novo fato escrito.",
+   "optionNotes": [
+    "Vedado.",
+    "Vedado.",
+    "Vedado.",
+    "O erro permanece.",
+    "Sem rasura."
+   ],
+   "trap": "Alterar o original."
+  },
+  {
+   "id": "cont-q109",
+   "lessonId": "cont-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o SPED:",
+   "options": [
+    "Dispensa a escrituração contábil.",
+    "A ECF substitui o balanço.",
+    "A ECD transmite em meio digital o Diário, o Razão e auxiliares.",
+    "Só alcança o ICMS.",
+    "Não exige assinatura digital."
+   ],
+   "answer": 2,
+   "explanation": "ECD é a contabilidade digital.",
+   "optionNotes": [
+    "Apenas muda o meio.",
+    "Trata da apuração fiscal.",
+    "Substitui o papel.",
+    "É amplo.",
+    "Exige."
+   ],
+   "trap": "Trocar ECD e ECF."
   }
  ]
 }
