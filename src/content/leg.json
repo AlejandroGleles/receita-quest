@@ -168,6 +168,12 @@
    "title": "PEC 26/2026: IPI até o início do IS — notícia",
    "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/congresso-aprova-pec-ipi-imposto-seletivo-2027/",
    "type": "referencia"
+  },
+  {
+   "id": "leg-lc238",
+   "title": "Lei Complementar nº 238/2026 (MEI) — notícia",
+   "url": "https://noticias.iob.com.br/novo-limite-mei/",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -683,7 +689,8 @@
    },
    "pitfalls": [
     "A alíquota nominal não é a paga.",
-    "Nem tudo entra no DAS: IOF, II, IE e ITR, por exemplo, ficam fora."
+    "Nem tudo entra no DAS: IOF, II, IE e ITR, por exemplo, ficam fora.",
+    "MEI: o teto passa a R$ 110 mil em 2027 e R$ 140 mil em 2028 (LC 238/2026)."
    ],
    "summary": [
     "ME até 360 mil; EPP até 4,8 milhões.",
@@ -1880,6 +1887,178 @@
    "reviewedAt": "2027-01-01",
    "verification": "parcial",
    "checked": "início em 2/2/2027 e minerais a zero (fontes jornalísticas; conferir texto oficial da Lei 15.588/2026)"
+  },
+  {
+   "id": "leg-l32",
+   "topicCode": "10.2",
+   "covers": [
+    "10.2",
+    "10.3.1",
+    "10.3.2"
+   ],
+   "title": "Simples: inscrição, baixa, abrangência e vedações",
+   "objectives": [
+    "Saber como abrir e baixar a ME/EPP",
+    "Identificar o que o regime abrange e quem não pode optar"
+   ],
+   "sections": [
+    {
+     "heading": "Inscrição e baixa",
+     "body": "A LC 123 manda simplificar o registro: entrada única de dados, integração entre os órgãos e licenciamento proporcional ao risco. A baixa pode ser feita mesmo com débitos ou obrigações pendentes; nesse caso, a responsabilidade pelos tributos e penalidades passa solidariamente aos titulares, sócios e administradores (art. 9º)."
+    },
+    {
+     "heading": "O que é o regime",
+     "body": "O Simples Nacional é um regime unificado e opcional, com recolhimento mensal em guia única de vários tributos federais, estaduais e municipais. É gerido pelo Comitê Gestor (CGSN). ME tem receita de até R$ 360 mil no ano; EPP, acima disso até R$ 4,8 milhões. O MEI tem teto próprio: R$ 110 mil em 2027 e R$ 140 mil em 2028 (LC 238/2026)."
+    },
+    {
+     "heading": "Abrangência (art. 13)",
+     "body": "Estão na guia IRPJ, CSLL, PIS, Cofins, IPI, contribuição patronal previdenciária, ICMS e ISS, além de IBS e CBS na transição da reforma. Ficam fora, entre outros: IOF, II, IE, ITR, IR sobre ganho de capital e aplicações, FGTS, contribuição do empregado, ICMS por substituição tributária, na importação e no diferencial de alíquotas, e ISS retido."
+    },
+    {
+     "heading": "Vedações ligadas à empresa e aos sócios",
+     "body": "Não podem: sociedade por ações; banco e atividades financeiras; empresa com pessoa jurídica no capital ou que participe de outra; filial de empresa estrangeira; empresa com sócio que ultrapasse o limite global somando outras empresas, nas hipóteses do art. 3º, § 4º; e quem tenha relação de pessoalidade e subordinação com o contratante."
+    },
+    {
+     "heading": "Vedações ligadas à atividade e à regularidade (art. 17)",
+     "body": "Também não podem: factoring; quem tem sócio domiciliado no exterior; quem tem débito com o INSS ou as Fazendas sem exigibilidade suspensa; transporte intermunicipal e interestadual de passageiros (com exceções); energia elétrica; fabricação de cigarros, armas e bebidas alcoólicas (com exceção de pequenos produtores); cessão de mão de obra, em regra; loteamento e incorporação; locação de imóveis próprios, em regra."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa de consultoria com receita de R$ 900 mil, cujo sócio é uma sociedade limitada. Apesar da receita caber no limite de EPP, a presença de pessoa jurídica no capital impede o enquadramento e a opção."
+   },
+   "pitfalls": [
+    "Baixa não apaga a dívida: ela passa aos sócios.",
+    "Débito suspenso não impede a opção.",
+    "Limite de receita não basta: há vedações."
+   ],
+   "summary": [
+    "ME até 360 mil; EPP até 4,8 milhões.",
+    "Guia única, com exclusões relevantes.",
+    "Vedações do art. 3º, § 4º, e do art. 17."
+   ],
+   "sourceIds": [
+    "leg-lc123",
+    "leg-lc238"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "novo teto do MEI (LC 238/2026); demais regras de memória"
+  },
+  {
+   "id": "leg-l33",
+   "topicCode": "10.3.4",
+   "covers": [
+    "10.3.4",
+    "10.3.5",
+    "10.3.6",
+    "10.3.7"
+   ],
+   "title": "Simples: recolhimento, repasse, créditos e obrigações acessórias",
+   "objectives": [
+    "Saber quando e como pagar",
+    "Entender os créditos e as declarações"
+   ],
+   "sections": [
+    {
+     "heading": "Cálculo e guia",
+     "body": "A alíquota efetiva é (RBT12 × alíquota nominal − parcela a deduzir) ÷ RBT12, conforme o anexo. O sistema PGDAS-D calcula e gera o DAS, que vence em regra no dia 20 do mês seguinte. A informação prestada no PGDAS-D é confissão de dívida e permite cobrança."
+    },
+    {
+     "heading": "Repasse da arrecadação",
+     "body": "O contribuinte paga uma guia só; o sistema bancário e o CGSN separam a parcela de cada ente e repassam à União, aos Estados, aos Municípios e, com a reforma, ao Comitê Gestor do IBS. O optante não precisa pagar nada em separado pelo que está na guia."
+    },
+    {
+     "heading": "Créditos",
+     "body": "Como regra, o optante não aproveita nem transfere créditos. Exceção clássica: a empresa não optante que compra mercadoria de optante para revender ou industrializar credita o ICMS correspondente ao percentual informado na nota. No IBS e na CBS, o comprador se credita do valor efetivamente pago no regime; o optante pode preferir apurar esses dois tributos pelo regime regular para transferir crédito cheio."
+    },
+    {
+     "heading": "Obrigações acessórias",
+     "body": "Emitir documento fiscal; manter livro-caixa; entregar a declaração anual de informações socioeconômicas e fiscais (DEFIS) até 31 de março; guardar documentos. O MEI tem obrigações ainda mais simples, com declaração anual própria até 31 de maio."
+    },
+    {
+     "heading": "Calendário da reforma",
+     "body": "Para 2027, a opção pelo Simples e a escolha de apurar IBS e CBS por fora foram antecipadas para setembro de 2026, com prazos fixados em resoluções do CGSN. Regras de calendário mudam: confira a resolução vigente no ano da prova."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Comércio no anexo I com RBT12 de R$ 300.000, na segunda faixa (alíquota 7,3%, dedução R$ 5.940). Efetiva = (300.000 × 7,3% − 5.940) ÷ 300.000 = 5,32%. Com receita de R$ 30.000 no mês, o DAS é R$ 1.596."
+   },
+   "pitfalls": [
+    "Alíquota nominal não é a efetiva.",
+    "Declarar e não pagar já permite cobrar.",
+    "Optante não se credita das próprias compras."
+   ],
+   "summary": [
+    "DAS até o dia 20.",
+    "Repasse automático aos entes.",
+    "DEFIS até 31/3."
+   ],
+   "sourceIds": [
+    "leg-lc123"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "calendário de opção de 2026 (resoluções CGSN 186 e 194/2026); demais regras de memória"
+  },
+  {
+   "id": "leg-l34",
+   "topicCode": "10.3.8",
+   "covers": [
+    "10.3.8",
+    "10.3.9",
+    "10.3.10",
+    "10.3.11",
+    "10.3.12",
+    "10.3.13"
+   ],
+   "title": "Simples: exclusão, fiscalização, omissão e processo",
+   "objectives": [
+    "Aplicar as hipóteses e efeitos da exclusão",
+    "Saber quem fiscaliza, julga e representa"
+   ],
+   "sections": [
+    {
+     "heading": "Exclusão",
+     "body": "Pode ser por opção, por comunicação obrigatória (vedação ou excesso de receita) ou de ofício. Excesso acima de 20% do limite produz efeito já no mês seguinte; até 20%, só no ano seguinte. Por débito, a empresa tem 30 dias da ciência para regularizar e permanecer. De ofício: embaraço à fiscalização, interposta pessoa, prática reiterada de infração, contrabando, falta de livro-caixa, despesas acima de 120% da receita, compras acima de 80% dela. Em casos graves, impede nova opção por 3 anos, ou 10 se houver fraude."
+    },
+    {
+     "heading": "Fiscalização (art. 33)",
+     "body": "Competem a Receita Federal, as Secretarias de Fazenda dos Estados e do DF e as dos Municípios. A fiscalização de um ente pode abranger todos os tributos do Simples, e não só os seus, o que evita auditorias repetidas."
+    },
+    {
+     "heading": "Omissão de receita e acréscimos",
+     "body": "Aplicam-se ao optante todas as presunções de omissão de receita dos tributos incluídos, como saldo credor de caixa, passivo fictício ou depósitos sem origem (art. 34). Juros e multas de mora e de ofício seguem as regras do imposto de renda (art. 35). Atraso na declaração gera multa de 2% ao mês, limitada a 20%, com mínimo previsto em lei."
+    },
+    {
+     "heading": "Processo administrativo (art. 39)",
+     "body": "O contencioso é julgado pelo órgão do ente que fez o lançamento, indeferiu a opção ou excluiu, seguindo o processo desse ente. As comunicações chegam pelo Domicílio Tributário Eletrônico do Simples Nacional."
+    },
+    {
+     "heading": "Processo judicial (art. 41)",
+     "body": "As ações sobre tributos do Simples são propostas contra a União, representada pela PGFN. Há exceções: mandado de segurança contra autoridade estadual ou municipal e ações sobre lançamentos e obrigações acessórias dos Estados e Municípios. Por convênio, a PGFN pode delegar a eles a inscrição e a cobrança do ICMS e do ISS."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Em agosto, a receita acumulada de uma EPP chega a R$ 6 milhões (25% acima de R$ 4,8 milhões). Como o excesso supera 20%, a exclusão produz efeitos já no mês seguinte. Se tivesse chegado a R$ 5,2 milhões, o efeito seria em janeiro do ano seguinte."
+   },
+   "pitfalls": [
+    "Excesso: a fronteira é 20%.",
+    "Fiscal municipal pode autuar todos os tributos do regime.",
+    "Ações judiciais: em regra contra a União."
+   ],
+   "summary": [
+    "Exclusão por comunicação ou de ofício.",
+    "Fiscalização compartilhada.",
+    "Julgamento no ente; ação contra a União."
+   ],
+   "sourceIds": [
+    "leg-lc123"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -2896,6 +3075,114 @@
    "lessonId": "leg-l31",
    "front": "Alíquota dos minerais em 2027?",
    "back": "Zero (regra transitória)."
+  },
+  {
+   "id": "leg-c170",
+   "lessonId": "leg-l32",
+   "front": "A baixa exige quitação de débitos?",
+   "back": "Não; os titulares e sócios respondem solidariamente."
+  },
+  {
+   "id": "leg-c171",
+   "lessonId": "leg-l32",
+   "front": "Teto da EPP?",
+   "back": "R$ 4,8 milhões de receita anual."
+  },
+  {
+   "id": "leg-c172",
+   "lessonId": "leg-l32",
+   "front": "Teto do MEI em 2027?",
+   "back": "R$ 110 mil."
+  },
+  {
+   "id": "leg-c173",
+   "lessonId": "leg-l32",
+   "front": "O IOF está no Simples?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c174",
+   "lessonId": "leg-l32",
+   "front": "S.A. pode optar?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c175",
+   "lessonId": "leg-l32",
+   "front": "Débito com exigibilidade suspensa impede a opção?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c176",
+   "lessonId": "leg-l33",
+   "front": "Vencimento do DAS?",
+   "back": "Dia 20 do mês seguinte, em regra."
+  },
+  {
+   "id": "leg-c177",
+   "lessonId": "leg-l33",
+   "front": "O PGDAS-D tem que efeito?",
+   "back": "É confissão de dívida."
+  },
+  {
+   "id": "leg-c178",
+   "lessonId": "leg-l33",
+   "front": "O optante aproveita créditos?",
+   "back": "Em regra, não."
+  },
+  {
+   "id": "leg-c179",
+   "lessonId": "leg-l33",
+   "front": "Quem compra de optante pode creditar ICMS?",
+   "back": "Sim, na revenda ou industrialização, no percentual informado na nota."
+  },
+  {
+   "id": "leg-c180",
+   "lessonId": "leg-l33",
+   "front": "Prazo da DEFIS?",
+   "back": "31 de março."
+  },
+  {
+   "id": "leg-c181",
+   "lessonId": "leg-l33",
+   "front": "Quem separa a parcela de cada ente?",
+   "back": "O sistema de arrecadação gerido pelo CGSN."
+  },
+  {
+   "id": "leg-c182",
+   "lessonId": "leg-l34",
+   "front": "Excesso acima de 20% produz efeito quando?",
+   "back": "No mês seguinte."
+  },
+  {
+   "id": "leg-c183",
+   "lessonId": "leg-l34",
+   "front": "Prazo para regularizar débito e evitar exclusão?",
+   "back": "30 dias da ciência."
+  },
+  {
+   "id": "leg-c184",
+   "lessonId": "leg-l34",
+   "front": "Impedimento por fraude?",
+   "back": "Dez anos."
+  },
+  {
+   "id": "leg-c185",
+   "lessonId": "leg-l34",
+   "front": "Quem fiscaliza o Simples?",
+   "back": "União, Estados/DF e Municípios."
+  },
+  {
+   "id": "leg-c186",
+   "lessonId": "leg-l34",
+   "front": "Quem julga o contencioso administrativo?",
+   "back": "O órgão do ente que lançou ou excluiu."
+  },
+  {
+   "id": "leg-c187",
+   "lessonId": "leg-l34",
+   "front": "Quem representa o polo passivo nas ações, em regra?",
+   "back": "A União, pela PGFN."
   }
  ],
  "questions": [
@@ -6354,6 +6641,366 @@
     "É federal."
    ],
    "trap": "Estender a imunidade."
+  },
+  {
+   "id": "leg-q145",
+   "lessonId": "leg-l32",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A baixa de microempresa com tributos em aberto",
+   "options": [
+    "é admitida, com responsabilidade dos sócios.",
+    "é proibida até a quitação integral.",
+    "extingue definitivamente os débitos.",
+    "depende de autorização judicial.",
+    "transfere a dívida ao contador."
+   ],
+   "answer": 0,
+   "explanation": "Art. 9º.",
+   "optionNotes": [
+    "Correta.",
+    "A lei permite.",
+    "Não há remissão.",
+    "Não há exigência.",
+    "Não há."
+   ],
+   "trap": "Achar que extingue a dívida."
+  },
+  {
+   "id": "leg-q146",
+   "lessonId": "leg-l32",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não está abrangido pela guia única do Simples o",
+   "options": [
+    "IRPJ sobre o faturamento.",
+    "ISS sobre serviços próprios.",
+    "IPI sobre produção própria.",
+    "IOF sobre empréstimos.",
+    "PIS sobre a receita bruta."
+   ],
+   "answer": 3,
+   "explanation": "Art. 13, § 1º.",
+   "optionNotes": [
+    "Está incluído.",
+    "Está incluído.",
+    "Está incluído.",
+    "Correta.",
+    "Está incluído."
+   ],
+   "trap": "Incluir tudo."
+  },
+  {
+   "id": "leg-q147",
+   "lessonId": "leg-l32",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sociedade por ações com receita de R$ 300 mil",
+   "options": [
+    "pode optar como microempresa.",
+    "não pode optar pelo regime.",
+    "pode optar como MEI.",
+    "pode optar após um ano.",
+    "pode optar só no ISS."
+   ],
+   "answer": 1,
+   "explanation": "Art. 3º, § 4º, X.",
+   "optionNotes": [
+    "S.A. é vedada.",
+    "Correta.",
+    "MEI é empresário individual.",
+    "Não há prazo.",
+    "Não há opção parcial."
+   ],
+   "trap": "Olhar só a receita."
+  },
+  {
+   "id": "leg-q148",
+   "lessonId": "leg-l32",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Débito tributário parcelado, com exigibilidade suspensa,",
+   "options": [
+    "impede a opção definitivamente.",
+    "impede por três anos.",
+    "exige quitação à vista.",
+    "converte a empresa em EPP.",
+    "não impede a opção."
+   ],
+   "answer": 4,
+   "explanation": "Art. 17, V.",
+   "optionNotes": [
+    "Só o exigível.",
+    "Não é o caso.",
+    "Parcelamento basta.",
+    "Sem relação.",
+    "Correta."
+   ],
+   "trap": "Exigir quitação."
+  },
+  {
+   "id": "leg-q149",
+   "lessonId": "leg-l32",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O ICMS devido por substituição tributária pelo optante",
+   "options": [
+    "está incluído na guia única.",
+    "é dispensado para a ME.",
+    "é recolhido fora da guia.",
+    "é pago pelo Comitê Gestor.",
+    "compõe o fator r da folha."
+   ],
+   "answer": 2,
+   "explanation": "Art. 13, § 1º, XIII.",
+   "optionNotes": [
+    "Excluído.",
+    "Não há dispensa.",
+    "Correta.",
+    "Não há.",
+    "Sem relação."
+   ],
+   "trap": "Achar que a guia cobre tudo."
+  },
+  {
+   "id": "leg-q150",
+   "lessonId": "leg-l33",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O valor declarado no PGDAS-D e não pago",
+   "options": [
+    "constitui confissão de dívida.",
+    "depende de lançamento de ofício.",
+    "é perdoado após um ano.",
+    "gera apenas advertência formal.",
+    "transfere-se ao mês seguinte."
+   ],
+   "answer": 0,
+   "explanation": "Art. 18, § 15-A.",
+   "optionNotes": [
+    "Correta.",
+    "Já está constituído.",
+    "Não há perdão.",
+    "Há cobrança.",
+    "Não se transfere."
+   ],
+   "trap": "Exigir auto de infração."
+  },
+  {
+   "id": "leg-q151",
+   "lessonId": "leg-l33",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com RBT12 de R$ 300.000, alíquota de 7,3% e dedução de R$ 5.940, a efetiva é",
+   "options": [
+    "7,30% sobre a receita.",
+    "1,98% sobre a receita.",
+    "9,28% sobre a receita.",
+    "5,32% sobre a receita.",
+    "4,00% sobre a receita."
+   ],
+   "answer": 3,
+   "explanation": "(21.900 − 5.940) ÷ 300.000.",
+   "optionNotes": [
+    "É a nominal.",
+    "É só a dedução.",
+    "Somou em vez de subtrair.",
+    "Correta.",
+    "É a primeira faixa."
+   ],
+   "trap": "Usar a nominal."
+  },
+  {
+   "id": "leg-q152",
+   "lessonId": "leg-l33",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A indústria não optante que compra insumo de optante pode, quanto ao ICMS,",
+   "options": [
+    "creditar a alíquota interna cheia.",
+    "creditar o percentual da nota.",
+    "creditar o dobro do pago.",
+    "nunca aproveitar crédito algum.",
+    "creditar apenas se exportar."
+   ],
+   "answer": 1,
+   "explanation": "Art. 23, §§ 1º e 2º.",
+   "optionNotes": [
+    "Limitado ao efetivo.",
+    "Correta.",
+    "Não existe.",
+    "Há exceção.",
+    "Não é condição."
+   ],
+   "trap": "Crédito cheio."
+  },
+  {
+   "id": "leg-q153",
+   "lessonId": "leg-l33",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A divisão do valor pago no DAS entre os entes é feita",
+   "options": [
+    "pelo contribuinte, em guias.",
+    "pelo contador, no livro-caixa.",
+    "pelo Senado, por resolução.",
+    "pela prefeitura, que repassa.",
+    "pelo sistema de arrecadação."
+   ],
+   "answer": 4,
+   "explanation": "Art. 22.",
+   "optionNotes": [
+    "A guia é única.",
+    "Não é função dele.",
+    "Não é o meio.",
+    "O repasse é centralizado.",
+    "Correta."
+   ],
+   "trap": "Achar que se pagam várias guias."
+  },
+  {
+   "id": "leg-q154",
+   "lessonId": "leg-l33",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A declaração anual de informações da ME optante (DEFIS) vence em",
+   "options": [
+    "31 de maio do ano seguinte.",
+    "20 de janeiro de cada ano.",
+    "31 de março do ano seguinte.",
+    "31 de julho do mesmo ano.",
+    "último dia de dezembro."
+   ],
+   "answer": 2,
+   "explanation": "Art. 25.",
+   "optionNotes": [
+    "É a do MEI.",
+    "Não é.",
+    "Correta.",
+    "É a ECF.",
+    "O ano não acabou."
+   ],
+   "trap": "Trocar com o MEI."
+  },
+  {
+   "id": "leg-q155",
+   "lessonId": "leg-l34",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "EPP cuja receita supera em 10% o limite anual terá a exclusão com efeitos",
+   "options": [
+    "no ano-calendário seguinte.",
+    "no próprio mês do excesso.",
+    "no mês seguinte ao excesso.",
+    "após três anos corridos.",
+    "somente se houver fraude."
+   ],
+   "answer": 0,
+   "explanation": "Art. 3º, § 9º-A.",
+   "optionNotes": [
+    "Correta.",
+    "Não retroage assim.",
+    "Acima de 20%.",
+    "Não é o prazo.",
+    "O excesso basta."
+   ],
+   "trap": "Ignorar os 20%."
+  },
+  {
+   "id": "leg-q156",
+   "lessonId": "leg-l34",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Auditor municipal fiscalizando optante do Simples",
+   "options": [
+    "só pode verificar o ISS.",
+    "precisa de ordem judicial.",
+    "depende de convênio com o Estado.",
+    "pode abranger todo o regime.",
+    "atua apenas junto ao MEI."
+   ],
+   "answer": 3,
+   "explanation": "Art. 33, § 1º-C.",
+   "optionNotes": [
+    "Pode abranger todos.",
+    "Não há exigência.",
+    "Competência legal.",
+    "Correta.",
+    "Alcança ME e EPP."
+   ],
+   "trap": "Limitar ao tributo próprio."
+  },
+  {
+   "id": "leg-q157",
+   "lessonId": "leg-l34",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "As presunções de omissão de receita dos tributos incluídos",
+   "options": [
+    "não alcançam a microempresa.",
+    "aplicam-se ao optante.",
+    "valem apenas para o IRPJ.",
+    "dependem de decreto municipal.",
+    "só valem após a exclusão."
+   ],
+   "answer": 1,
+   "explanation": "Art. 34.",
+   "optionNotes": [
+    "Alcançam.",
+    "Correta.",
+    "Todas as dos incluídos.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Supor proteção."
+  },
+  {
+   "id": "leg-q158",
+   "lessonId": "leg-l34",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ação judicial para anular tributo federal cobrado no Simples é proposta contra",
+   "options": [
+    "o Comitê Gestor do Simples.",
+    "o Município do contribuinte.",
+    "o banco que recebeu a guia.",
+    "o Sebrae da unidade local.",
+    "a União, via PGFN."
+   ],
+   "answer": 4,
+   "explanation": "Art. 41.",
+   "optionNotes": [
+    "Não tem essa representação.",
+    "Regra é a União.",
+    "Só arrecada.",
+    "Sem relação.",
+    "Correta."
+   ],
+   "trap": "Demandar o CGSN."
+  },
+  {
+   "id": "leg-q159",
+   "lessonId": "leg-l34",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O contencioso sobre a exclusão feita por um Estado é julgado",
+   "options": [
+    "no processo federal do PAF.",
+    "pelo Comitê Gestor apenas.",
+    "no processo desse Estado.",
+    "diretamente pelo Judiciário.",
+    "pela Câmara do Município."
+   ],
+   "answer": 2,
+   "explanation": "Art. 39.",
+   "optionNotes": [
+    "É o do ente que excluiu.",
+    "Ele não julga.",
+    "Correta.",
+    "Há fase administrativa.",
+    "Sem sentido."
+   ],
+   "trap": "Levar tudo ao Carf."
   }
  ]
 }
