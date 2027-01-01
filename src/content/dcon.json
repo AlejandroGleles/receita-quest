@@ -592,6 +592,457 @@
    ],
    "reviewedAt": "2026-12-31",
    "verification": "memoria"
+  },
+  {
+   "id": "dcon-l12",
+   "topicCode": "13",
+   "covers": [
+    "13",
+    "13.1"
+   ],
+   "title": "Organização político-administrativa e repartição de competências",
+   "objectives": [
+    "Conhecer os entes e suas alterações",
+    "Separar competências exclusiva, privativa, comum e concorrente",
+    "Resolver conflitos na concorrente"
+   ],
+   "sections": [
+    {
+     "heading": "Os entes",
+     "body": "União, estados, DF e municípios, todos autônomos (art. 18). Estados podem incorporar-se, subdividir-se ou desmembrar-se com plebiscito e lei complementar federal. Municípios: lei estadual, no período fixado por LC federal, plebiscito e estudo de viabilidade. Vedado aos entes criar distinções entre brasileiros e manter cultos (art. 19). O DF não se divide em municípios."
+    },
+    {
+     "heading": "Lógica",
+     "body": "Predominância do interesse: nacional (União), regional (estados, com competência REMANESCENTE, art. 25, §1º), local (municípios, art. 30). O DF acumula estados e municípios."
+    },
+    {
+     "heading": "Quatro competências da União e dos entes",
+     "body": "EXCLUSIVA (art. 21): material, indelegável (emitir moeda, manter relações exteriores).\nPRIVATIVA (art. 22): legislativa; LC pode autorizar os estados a legislar sobre questões específicas (ex.: direito civil, trabalho, comércio exterior, trânsito).\nCOMUM (art. 23): material, de todos os entes (saúde, meio ambiente).\nCONCORRENTE (art. 24): legislativa, União, estados e DF (direito tributário, financeiro, econômico, previdência social)."
+    },
+    {
+     "heading": "Regras da concorrente",
+     "body": "União: normas GERAIS. Estados: suplementam. Sem norma geral federal, o estado exerce competência PLENA; se a lei federal vier depois, SUSPENDE a eficácia da estadual no que for contrário (não revoga)."
+    },
+    {
+     "heading": "Intervenção",
+     "body": "Excepcional. União nos estados e DF (art. 34) e estados nos municípios (art. 35): p. ex. dívida fundada sem pagamento por dois anos, não aplicação do mínimo em ensino e saúde."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Comércio exterior é privativa da União (art. 22, VIII). Direito tributário é concorrente (art. 24, I). Estado legisla sobre tributo sem norma geral federal: exerce competência plena; lei federal posterior suspende a parte conflitante."
+   },
+   "pitfalls": [
+    "Privativa delega por LC; exclusiva não.",
+    "Município não está no art. 24 (mas suplementa pelo art. 30, II).",
+    "Lei federal superveniente suspende, não revoga."
+   ],
+   "summary": [
+    "21 e 23 materiais; 22 e 24 legislativas.",
+    "Remanescente: estados.",
+    "Norma geral: União."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l13",
+   "topicCode": "13.2",
+   "covers": [
+    "13.2",
+    "13.3"
+   ],
+   "title": "Administração Pública e servidores na Constituição",
+   "objectives": [
+    "Aplicar os princípios do art. 37",
+    "Conhecer concurso, acumulação, teto e responsabilidade",
+    "Distinguir estabilidade e perda do cargo"
+   ],
+   "sections": [
+    {
+     "heading": "LIMPE",
+     "body": "Legalidade (a Administração só faz o que a lei permite), Impessoalidade (finalidade pública e vedação de promoção pessoal), Moralidade, Publicidade, Eficiência (EC 19/1998)."
+    },
+    {
+     "heading": "Acesso",
+     "body": "Concurso de provas ou provas e títulos para cargo e emprego; validade de até dois anos, prorrogável uma vez por igual período. Comissão: livre nomeação para direção, chefia e assessoramento. Função de confiança: só servidor efetivo. Súmula Vinculante 13 veda nepotismo."
+    },
+    {
+     "heading": "Acumulação",
+     "body": "Vedada, salvo com compatibilidade de horários: dois de professor; um de professor com outro técnico ou científico; dois privativos de profissional de saúde. Alcança empregos e entidades da administração indireta."
+    },
+    {
+     "heading": "Teto e responsabilidade",
+     "body": "Teto geral: subsídio dos ministros do STF, com subtetos locais. Pessoas jurídicas de direito público e privadas prestadoras de serviço público respondem OBJETIVAMENTE por danos de seus agentes (§6º), com regresso em caso de dolo ou culpa."
+    },
+    {
+     "heading": "Servidores",
+     "body": "Estabilidade após TRÊS anos de efetivo exercício, com avaliação especial. Perde o cargo o estável: sentença transitada em julgado; processo administrativo com ampla defesa; avaliação periódica (na forma de LC); excesso de despesa com pessoal (art. 169, §4º). Mandato eletivo: regras do art. 38."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Auditor estável quer lecionar em universidade pública: a acumulação cargo técnico + professor é possível se houver compatibilidade de horários (atenção a vedações específicas da carreira)."
+   },
+   "pitfalls": [
+    "Estabilidade é só para cargo efetivo, não para empregado público.",
+    "Prazo é de até dois anos, não necessariamente dois.",
+    "Responsabilidade do agente é subjetiva (regresso)."
+   ],
+   "summary": [
+    "LIMPE.",
+    "Acumulação: três hipóteses gerais.",
+    "Estabilidade: três anos."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l14",
+   "topicCode": "14.1",
+   "covers": [
+    "14",
+    "14.1",
+    "14.1.4"
+   ],
+   "title": "Poder Legislativo e processo legislativo",
+   "objectives": [
+    "Descrever o Congresso e as comissões",
+    "Distinguir as espécies normativas",
+    "Seguir o caminho de uma lei"
+   ],
+   "sections": [
+    {
+     "heading": "Estrutura",
+     "body": "Congresso bicameral: Câmara (povo, proporcional, de 8 a 70 deputados por unidade, mandato de 4 anos) e Senado (estados e DF, majoritário, 3 por unidade, 8 anos). Legislatura: 4 anos. Comissões permanentes, temporárias e CPI (1/3 dos membros, fato determinado, prazo certo, poderes de investigação próprios das autoridades judiciais; não julga nem determina interceptação telefônica)."
+    },
+    {
+     "heading": "Competências",
+     "body": "Art. 48 (com sanção presidencial) e art. 49 (exclusivas, por decreto legislativo, sem sanção: resolver sobre tratados, sustar atos do Executivo). Art. 51 (privativas da Câmara) e 52 (do Senado)."
+    },
+    {
+     "heading": "Espécies (art. 59)",
+     "body": "Emendas, leis complementares (maioria absoluta), leis ordinárias (maioria simples), leis delegadas (Presidente, com delegação por resolução), medidas provisórias, decretos legislativos, resoluções."
+    },
+    {
+     "heading": "Lei ordinária",
+     "body": "Iniciativa, discussão e votação na Casa iniciadora, revisão (um turno): aprova, rejeita (arquiva) ou emenda (volta só para apreciar as emendas). Sanção ou veto em 15 dias ÚTEIS (silêncio: sanção tácita). Veto jurídico ou político, total ou parcial (nunca de palavras isoladas); derrubado por maioria ABSOLUTA de deputados e senadores, em sessão conjunta. Promulgação e publicação."
+    },
+    {
+     "heading": "Medida provisória",
+     "body": "Relevância e urgência; força de lei; 60 dias, prorrogável por mais 60; tranca a pauta após 45 dias. Vedada em direitos políticos, penal, processual, matéria de lei complementar, entre outras. Majoração de impostos (salvo II, IE, IPI, IOF e extraordinários de guerra) só produz efeito no exercício seguinte se convertida até o último dia do ano."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Projeto de lei rejeitado só volta na mesma sessão legislativa por proposta da maioria absoluta de qualquer Casa (art. 67). PEC rejeitada e MP rejeitada não voltam na mesma sessão."
+   },
+   "pitfalls": [
+    "Veto não pode suprimir só uma palavra.",
+    "Decreto legislativo não vai à sanção.",
+    "MP não trata de matéria de lei complementar."
+   ],
+   "summary": [
+    "LC: maioria absoluta.",
+    "Veto: 15 dias úteis; derrubada por maioria absoluta.",
+    "MP: 60 + 60."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l15",
+   "topicCode": "14.1.1",
+   "covers": [
+    "14.1.1",
+    "14.1.2",
+    "14.1.3"
+   ],
+   "title": "Fiscalização contábil, financeira e orçamentária: controle externo e TCU",
+   "objectives": [
+    "Separar controle externo e interno",
+    "Distinguir apreciar e julgar contas",
+    "Conhecer a composição do TCU"
+   ],
+   "sections": [
+    {
+     "heading": "Dois controles",
+     "body": "EXTERNO: Congresso Nacional, com auxílio do TCU (arts. 70 e 71). INTERNO: cada Poder, de forma integrada (art. 74). Critérios: legalidade, legitimidade e economicidade, além das subvenções e renúncias de receitas."
+    },
+    {
+     "heading": "Quem presta contas",
+     "body": "Qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros e bens públicos."
+    },
+    {
+     "heading": "Contas do Presidente x dos administradores",
+     "body": "TCU APRECIA as contas do Presidente com parecer prévio em 60 dias; quem JULGA é o Congresso. O TCU JULGA as contas dos demais administradores e responsáveis."
+    },
+    {
+     "heading": "Outras competências do TCU",
+     "body": "Apreciar legalidade de admissões e aposentadorias (registro), exceto comissionados; realizar auditorias; aplicar multas e imputar débito (decisão é título executivo); fixar prazo para correção e SUSTAR ATO não corrigido, comunicando às Casas. Contrato: quem susta é o Congresso; se não decidir em 90 dias, o TCU decide. Súmula Vinculante 3: contraditório nos processos do TCU, exceto na apreciação inicial de aposentadoria."
+    },
+    {
+     "heading": "Composição",
+     "body": "Nove ministros: um terço indicado pelo Presidente com aprovação do Senado (dois alternadamente entre auditores e membros do MP junto ao TCU); dois terços pelo Congresso. Controle interno que ignora irregularidade e não comunica ao TCU gera responsabilidade solidária. Qualquer cidadão, partido, associação ou sindicato pode denunciar."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Auditoria do TCU encontra ato administrativo ilegal: fixa prazo; não atendido, susta o ato. Se fosse contrato, comunicaria ao Congresso para sustar."
+   },
+   "pitfalls": [
+    "TCU não é órgão do Judiciário.",
+    "Parecer prévio não é julgamento.",
+    "Sustação de contrato é do Congresso."
+   ],
+   "summary": [
+    "Externo: Congresso + TCU.",
+    "Aprecia (Presidente) x julga (demais).",
+    "9 ministros: 1/3 e 2/3."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l16",
+   "topicCode": "14.2",
+   "covers": [
+    "14.2",
+    "14.2.1",
+    "14.2.2",
+    "14.2.3",
+    "14.2.4"
+   ],
+   "title": "Poder Executivo",
+   "objectives": [
+    "Conhecer eleição, mandato e substituição",
+    "Separar atribuições e delegação",
+    "Entender a responsabilização do Presidente"
+   ],
+   "sections": [
+    {
+     "heading": "Eleição e mandato",
+     "body": "Maioria absoluta dos votos válidos (dois turnos). Mandato de quatro anos, com uma reeleição consecutiva; posse em 5 de janeiro (EC 111/2021, a partir de 2027). Vice substitui nos impedimentos e sucede na vaga."
+    },
+    {
+     "heading": "Linha de substituição",
+     "body": "Vice, Presidente da Câmara, do Senado, do STF. Vagando os dois cargos: nos dois primeiros anos, eleição DIRETA em 90 dias; nos dois últimos, INDIRETA pelo Congresso em 30 dias; o eleito completa o mandato."
+    },
+    {
+     "heading": "Atribuições (art. 84)",
+     "body": "Nomear ministros, sancionar, vetar, expedir decretos, manter relações exteriores, celebrar tratados (sujeitos a referendo do Congresso), prover cargos. DECRETO AUTÔNOMO: organização da administração federal sem aumento de despesa nem criação ou extinção de órgãos; extinção de cargos vagos. Delegáveis a ministros, PGR e AGU: decreto autônomo, indulto e comutação, provimento de cargos."
+    },
+    {
+     "heading": "Responsabilidade",
+     "body": "Crime de responsabilidade: Câmara autoriza por 2/3; Senado processa e julga, presidido pelo Presidente do STF; condenação por 2/3: perda do cargo e inabilitação por 8 anos. Crime comum: STF, após autorização da Câmara. Afastamento de até 180 dias. Na vigência do mandato não responde por atos estranhos às funções (art. 86, §4º)."
+    },
+    {
+     "heading": "Ministros de Estado",
+     "body": "Brasileiros maiores de 21 anos; orientam a pasta, referendam atos e decretos, apresentam relatório anual. Podem ser convocados pelo Congresso."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Vagância dupla no terceiro ano do mandato: o Congresso elege indiretamente em 30 dias, e o escolhido governa apenas o período restante."
+   },
+   "pitfalls": [
+    "Vice é sucessor; os demais só substituem.",
+    "Crime comum é julgado no STF, responsabilidade no Senado.",
+    "Decreto autônomo não cria órgão."
+   ],
+   "summary": [
+    "Dupla vacância: 90 dias direta / 30 dias indireta.",
+    "Câmara autoriza, Senado julga (2/3)."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l17",
+   "topicCode": "14.3",
+   "covers": [
+    "14.3",
+    "14.3.1",
+    "14.3.2",
+    "14.3.3",
+    "14.3.4"
+   ],
+   "title": "Poder Judiciário: garantias, STF, STJ e Justiça Federal",
+   "objectives": [
+    "Conhecer garantias e vedações",
+    "Comparar composições",
+    "Separar competências do STF, STJ e TRFs"
+   ],
+   "sections": [
+    {
+     "heading": "Garantias e vedações",
+     "body": "Vitaliciedade (após 2 anos no primeiro grau), inamovibilidade (salvo interesse público) e irredutibilidade de subsídio. Vedações: outro cargo (salvo um de magistério), custas, atividade político-partidária, advogar no juízo em que atuou antes de 3 anos."
+    },
+    {
+     "heading": "Disposições gerais",
+     "body": "Quinto constitucional (advogados e MP) em TRFs e TJs. Motivação e publicidade das decisões. CNJ: controle administrativo e financeiro, 15 membros, sem função jurisdicional."
+    },
+    {
+     "heading": "STF",
+     "body": "11 ministros, mais de 35 e menos de 70 anos, notável saber e reputação; nomeados após aprovação da maioria absoluta do Senado; presidência entre eles. Julga ADI e ADC, Presidente nos crimes comuns, extradição, HC e MS específicos; recurso extraordinário (com repercussão geral, recusada só por 2/3). Súmula vinculante: 2/3, após reiteradas decisões."
+    },
+    {
+     "heading": "STJ",
+     "body": "Mínimo 33 ministros: 1/3 de juízes dos TRFs, 1/3 de desembargadores de TJ, 1/3 de advogados e membros do MP. Uniformiza a lei federal pelo recurso especial; julga governadores nos crimes comuns; homologa sentença estrangeira."
+    },
+    {
+     "heading": "TRFs e juízes federais",
+     "body": "TRF: ao menos 7 juízes. Juízes federais julgam causas em que União, autarquias ou empresas públicas federais sejam partes (exceto falência, acidente de trabalho, Eleitoral e Trabalhista). Sociedade de economia mista federal (ex.: Banco do Brasil) vai à Justiça Estadual."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ação de contribuinte contra a União sobre imposto de renda: juiz federal; recurso ao TRF; recurso especial ao STJ (lei federal) ou extraordinário ao STF (Constituição)."
+   },
+   "pitfalls": [
+    "Sociedade de economia mista não atrai Justiça Federal.",
+    "CNJ não julga processos judiciais.",
+    "STJ: 33 é o mínimo."
+   ],
+   "summary": [
+    "STF guarda a CF; STJ a lei federal.",
+    "Vitaliciedade: 2 anos."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l18",
+   "topicCode": "15",
+   "covers": [
+    "15",
+    "16"
+   ],
+   "title": "Funções essenciais à Justiça e defesa do Estado",
+   "objectives": [
+    "Distinguir MP, advocacia pública, advocacia e defensoria",
+    "Comparar estado de defesa e de sítio",
+    "Identificar órgãos de segurança"
+   ],
+   "sections": [
+    {
+     "heading": "Ministério Público",
+     "body": "Permanente; defende ordem jurídica, regime democrático e interesses sociais e individuais indisponíveis. Princípios: unidade, indivisibilidade, independência funcional. PGR: mandato de 2 anos, permitida recondução, aprovado por maioria absoluta do Senado. Ação penal pública é privativa; inquérito civil e ação civil pública."
+    },
+    {
+     "heading": "Advocacia Pública e outras",
+     "body": "AGU representa a União judicial e extrajudicialmente e presta consultoria ao Executivo; na execução da dívida ativa TRIBUTÁRIA, a representação cabe à PGFN. Procuradores dos estados e DF fazem o mesmo nos estados. Advogado é indispensável à Justiça. Defensoria Pública: orientação e defesa dos necessitados, autônoma."
+    },
+    {
+     "heading": "Estado de defesa (art. 136)",
+     "body": "Preservar ou restabelecer a ordem em locais restritos (instabilidade institucional, calamidades de grandes proporções). Decretado pelo Presidente, ouvidos os Conselhos; depois submetido ao Congresso em 24 horas, que decide em 10 dias por maioria absoluta. Até 30 dias, prorrogável uma vez."
+    },
+    {
+     "heading": "Estado de sítio (art. 137)",
+     "body": "Comoção grave de repercussão nacional, ineficácia do estado de defesa ou guerra. AUTORIZAÇÃO PRÉVIA do Congresso, por maioria absoluta."
+    },
+    {
+     "heading": "Forças e segurança",
+     "body": "Forças Armadas: defesa da Pátria, garantia dos poderes e da lei e da ordem. Segurança pública (art. 144): polícias federal, rodoviária federal, ferroviária federal, civis, militares, bombeiros militares e penais. A PF apura contrabando e descaminho, sem prejuízo da ação fazendária e de outros órgãos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Calamidade restrita a uma região: estado de defesa (controle do Congresso depois). Guerra: estado de sítio (autorização antes)."
+   },
+   "pitfalls": [
+    "Defesa: aprova depois; sítio: autoriza antes.",
+    "PGFN, e não AGU diretamente, cobra dívida ativa tributária.",
+    "Guarda municipal não está no rol dos incisos do art. 144."
+   ],
+   "summary": [
+    "MP: unidade, indivisibilidade, independência.",
+    "Defesa x sítio."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l19",
+   "topicCode": "17",
+   "covers": [
+    "17",
+    "17.1",
+    "17.1.1",
+    "17.1.2",
+    "17.2",
+    "17.2.1",
+    "18",
+    "19",
+    "20"
+   ],
+   "title": "Sistema Tributário, orçamento, ordem econômica, ordem social e ADCT",
+   "objectives": [
+    "Reconhecer limitações ao poder de tributar",
+    "Conhecer repartição e leis orçamentárias",
+    "Situar ordem econômica, social e ADCT"
+   ],
+   "sections": [
+    {
+     "heading": "Tributação (arts. 145 a 156)",
+     "body": "Espécies: impostos, taxas, contribuições de melhoria, empréstimos compulsórios e contribuições. LC: conflitos de competência, limitações e normas gerais. Limitações (art. 150): legalidade, isonomia, irretroatividade, anterioridade anual e noventena, não confisco, liberdade de tráfego e imunidades (recíproca; templos; partidos, sindicatos, entidades de educação e assistência sem fins lucrativos; livros, jornais e papel; fonogramas e videofonogramas musicais brasileiros). A EC 132/2023 criou IBS, CBS e Imposto Seletivo, com transição."
+    },
+    {
+     "heading": "Repartição de receitas",
+     "body": "Exemplos: 50% do ITR ao município (100% se ele fiscalizar e cobrar, por opção); 50% do IPVA ao município; IR retido na fonte sobre rendimentos pagos por estados e municípios fica com eles; parte da arrecadação federal de IR e IPI forma os fundos de participação (FPE e FPM)."
+    },
+    {
+     "heading": "Orçamento (arts. 163 a 169)",
+     "body": "PPA (diretrizes, objetivos e metas, 4 anos), LDO (metas e prioridades do exercício, orienta a LOA) e LOA (orçamento fiscal, de investimento das estatais e da seguridade social). LOA não contém matéria estranha, salvo crédito suplementar e operação de crédito. Regra de ouro: operações de crédito não podem superar as despesas de capital, ressalvadas autorizações por maioria absoluta."
+    },
+    {
+     "heading": "Ordem econômica e social",
+     "body": "Art. 170: valorização do trabalho e livre iniciativa; soberania, propriedade, função social, livre concorrência, consumidor, meio ambiente, redução das desigualdades, pleno emprego, tratamento favorecido às pequenas empresas. Art. 173: Estado explora atividade só por segurança nacional ou relevante interesse coletivo. Art. 174: planejamento determinante para o setor público e indicativo para o privado. Ordem social: base no trabalho, objetivo de bem-estar e justiça; seguridade = saúde (todos), previdência (contributiva) e assistência (a quem precisar). Educação: União no mínimo 18%, estados e municípios 25% dos impostos."
+    },
+    {
+     "heading": "ADCT e disposições gerais",
+     "body": "ADCT são normas de transição com hierarquia constitucional, muitas já exauridas; pode ser emendado. Disposições gerais (arts. 234 a 250) tratam de temas diversos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Isonomia de imunidade: autarquia federal não paga IPVA sobre seus veículos vinculados às finalidades (imunidade recíproca estendida), mas taxa pode ser cobrada: imunidade do art. 150, VI, é só de impostos."
+   },
+   "pitfalls": [
+    "Imunidade do art. 150, VI, alcança apenas impostos.",
+    "Planejamento para o setor privado é indicativo.",
+    "LDO não é o orçamento."
+   ],
+   "summary": [
+    "PPA, LDO, LOA.",
+    "Seguridade: saúde, previdência, assistência."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -936,6 +1387,294 @@
    "lessonId": "dcon-l11",
    "front": "Legitimado com representação partidária",
    "back": "Partido com parlamentar no Congresso."
+  },
+  {
+   "id": "dcon-c58",
+   "lessonId": "dcon-l12",
+   "front": "Competência remanescente",
+   "back": "Dos estados (art. 25, §1º)."
+  },
+  {
+   "id": "dcon-c59",
+   "lessonId": "dcon-l12",
+   "front": "Direito tributário: qual competência?",
+   "back": "Concorrente."
+  },
+  {
+   "id": "dcon-c60",
+   "lessonId": "dcon-l12",
+   "front": "Comércio exterior: legislar",
+   "back": "Privativa da União."
+  },
+  {
+   "id": "dcon-c61",
+   "lessonId": "dcon-l12",
+   "front": "Delegação da privativa",
+   "back": "Por lei complementar, sobre questões específicas."
+  },
+  {
+   "id": "dcon-c62",
+   "lessonId": "dcon-l12",
+   "front": "Lei federal posterior na concorrente",
+   "back": "Suspende a eficácia da estadual no que contrariar."
+  },
+  {
+   "id": "dcon-c63",
+   "lessonId": "dcon-l12",
+   "front": "DF se divide em municípios?",
+   "back": "Não."
+  },
+  {
+   "id": "dcon-c64",
+   "lessonId": "dcon-l13",
+   "front": "Validade máxima do concurso",
+   "back": "Dois anos, prorrogáveis uma vez."
+  },
+  {
+   "id": "dcon-c65",
+   "lessonId": "dcon-l13",
+   "front": "Função de confiança",
+   "back": "Exclusiva de servidor efetivo."
+  },
+  {
+   "id": "dcon-c66",
+   "lessonId": "dcon-l13",
+   "front": "Prazo para estabilidade",
+   "back": "Três anos."
+  },
+  {
+   "id": "dcon-c67",
+   "lessonId": "dcon-l13",
+   "front": "Responsabilidade do Estado",
+   "back": "Objetiva; regresso por dolo ou culpa."
+  },
+  {
+   "id": "dcon-c68",
+   "lessonId": "dcon-l13",
+   "front": "Acumulações permitidas",
+   "back": "2 professor; professor + técnico; 2 de saúde."
+  },
+  {
+   "id": "dcon-c69",
+   "lessonId": "dcon-l13",
+   "front": "Teto geral",
+   "back": "Subsídio de ministro do STF."
+  },
+  {
+   "id": "dcon-c70",
+   "lessonId": "dcon-l14",
+   "front": "Requisitos da CPI",
+   "back": "1/3 dos membros, fato determinado, prazo certo."
+  },
+  {
+   "id": "dcon-c71",
+   "lessonId": "dcon-l14",
+   "front": "Prazo para sanção ou veto",
+   "back": "15 dias úteis."
+  },
+  {
+   "id": "dcon-c72",
+   "lessonId": "dcon-l14",
+   "front": "Derrubada do veto",
+   "back": "Maioria absoluta de deputados e senadores."
+  },
+  {
+   "id": "dcon-c73",
+   "lessonId": "dcon-l14",
+   "front": "Vigência da MP",
+   "back": "60 dias + 60."
+  },
+  {
+   "id": "dcon-c74",
+   "lessonId": "dcon-l14",
+   "front": "Quórum de lei delegada",
+   "back": "Delegação por resolução do Congresso."
+  },
+  {
+   "id": "dcon-c75",
+   "lessonId": "dcon-l14",
+   "front": "Quem julga autoridades por crime de responsabilidade",
+   "back": "Senado (art. 52)."
+  },
+  {
+   "id": "dcon-c76",
+   "lessonId": "dcon-l15",
+   "front": "Quem julga as contas do Presidente",
+   "back": "O Congresso Nacional."
+  },
+  {
+   "id": "dcon-c77",
+   "lessonId": "dcon-l15",
+   "front": "Prazo do parecer prévio",
+   "back": "60 dias."
+  },
+  {
+   "id": "dcon-c78",
+   "lessonId": "dcon-l15",
+   "front": "Sustação de contrato",
+   "back": "Congresso Nacional."
+  },
+  {
+   "id": "dcon-c79",
+   "lessonId": "dcon-l15",
+   "front": "Composição do TCU",
+   "back": "9 ministros: 3 do Presidente, 6 do Congresso."
+  },
+  {
+   "id": "dcon-c80",
+   "lessonId": "dcon-l15",
+   "front": "Decisão do TCU com multa",
+   "back": "Título executivo."
+  },
+  {
+   "id": "dcon-c81",
+   "lessonId": "dcon-l15",
+   "front": "Omissão do controle interno",
+   "back": "Responsabilidade solidária."
+  },
+  {
+   "id": "dcon-c82",
+   "lessonId": "dcon-l16",
+   "front": "Quórum de autorização da Câmara",
+   "back": "2/3."
+  },
+  {
+   "id": "dcon-c83",
+   "lessonId": "dcon-l16",
+   "front": "Suspensão do Presidente",
+   "back": "Até 180 dias."
+  },
+  {
+   "id": "dcon-c84",
+   "lessonId": "dcon-l16",
+   "front": "Vacância nos dois últimos anos",
+   "back": "Eleição indireta em 30 dias."
+  },
+  {
+   "id": "dcon-c85",
+   "lessonId": "dcon-l16",
+   "front": "Delegáveis do art. 84",
+   "back": "Decreto autônomo, indulto, provimento de cargos."
+  },
+  {
+   "id": "dcon-c86",
+   "lessonId": "dcon-l16",
+   "front": "Irresponsabilidade relativa",
+   "back": "Atos estranhos às funções."
+  },
+  {
+   "id": "dcon-c87",
+   "lessonId": "dcon-l16",
+   "front": "Idade mínima do Ministro",
+   "back": "21 anos."
+  },
+  {
+   "id": "dcon-c88",
+   "lessonId": "dcon-l17",
+   "front": "Ministros do STF",
+   "back": "11."
+  },
+  {
+   "id": "dcon-c89",
+   "lessonId": "dcon-l17",
+   "front": "Mínimo do STJ",
+   "back": "33."
+  },
+  {
+   "id": "dcon-c90",
+   "lessonId": "dcon-l17",
+   "front": "Recurso para violação de lei federal",
+   "back": "Recurso especial, no STJ."
+  },
+  {
+   "id": "dcon-c91",
+   "lessonId": "dcon-l17",
+   "front": "Banco do Brasil é julgado em",
+   "back": "Justiça Estadual."
+  },
+  {
+   "id": "dcon-c92",
+   "lessonId": "dcon-l17",
+   "front": "Súmula vinculante: quórum",
+   "back": "2/3."
+  },
+  {
+   "id": "dcon-c93",
+   "lessonId": "dcon-l17",
+   "front": "Vitaliciedade no 1º grau",
+   "back": "Após 2 anos."
+  },
+  {
+   "id": "dcon-c94",
+   "lessonId": "dcon-l18",
+   "front": "Princípios do MP",
+   "back": "Unidade, indivisibilidade, independência funcional."
+  },
+  {
+   "id": "dcon-c95",
+   "lessonId": "dcon-l18",
+   "front": "Dívida ativa tributária da União",
+   "back": "PGFN."
+  },
+  {
+   "id": "dcon-c96",
+   "lessonId": "dcon-l18",
+   "front": "Prazo do estado de defesa",
+   "back": "30 dias, uma prorrogação."
+  },
+  {
+   "id": "dcon-c97",
+   "lessonId": "dcon-l18",
+   "front": "Estado de sítio exige",
+   "back": "Autorização prévia do Congresso."
+  },
+  {
+   "id": "dcon-c98",
+   "lessonId": "dcon-l18",
+   "front": "Mandato do PGR",
+   "back": "2 anos, permitida recondução."
+  },
+  {
+   "id": "dcon-c99",
+   "lessonId": "dcon-l18",
+   "front": "Quem apura descaminho na polícia",
+   "back": "Polícia Federal."
+  },
+  {
+   "id": "dcon-c100",
+   "lessonId": "dcon-l19",
+   "front": "Imunidades do art. 150, VI, alcançam",
+   "back": "Impostos."
+  },
+  {
+   "id": "dcon-c101",
+   "lessonId": "dcon-l19",
+   "front": "Lei que orienta a elaboração da LOA",
+   "back": "LDO."
+  },
+  {
+   "id": "dcon-c102",
+   "lessonId": "dcon-l19",
+   "front": "Planejamento para o setor privado",
+   "back": "Indicativo."
+  },
+  {
+   "id": "dcon-c103",
+   "lessonId": "dcon-l19",
+   "front": "Seguridade social abrange",
+   "back": "Saúde, previdência e assistência."
+  },
+  {
+   "id": "dcon-c104",
+   "lessonId": "dcon-l19",
+   "front": "Regra de ouro",
+   "back": "Crédito não supera despesa de capital, salvo autorização por maioria absoluta."
+  },
+  {
+   "id": "dcon-c105",
+   "lessonId": "dcon-l19",
+   "front": "Mínimo da União em educação",
+   "back": "18% da receita de impostos."
   }
  ],
  "questions": [
@@ -2186,6 +2925,966 @@
     "Alcança."
    ],
    "trap": "Achar que proíbe nova lei."
+  },
+  {
+   "id": "dcon-q53",
+   "lessonId": "dcon-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Inexistindo lei federal de normas gerais em matéria concorrente, o estado:",
+   "options": [
+    "fica impedido de legislar até a União agir.",
+    "depende de autorização por lei complementar.",
+    "só pode editar decretos regulamentares.",
+    "deve obter aprovação do Senado Federal.",
+    "exerce competência legislativa plena."
+   ],
+   "answer": 4,
+   "explanation": "Competência plena.",
+   "optionNotes": [
+    "Pode legislar.",
+    "É regra da privativa.",
+    "Pode legislar.",
+    "Não.",
+    "Art. 24, §3º."
+   ],
+   "trap": "Achar que há vácuo."
+  },
+  {
+   "id": "dcon-q54",
+   "lessonId": "dcon-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A superveniência de lei federal sobre normas gerais:",
+   "options": [
+    "revoga integralmente a lei estadual anterior.",
+    "torna inconstitucional a lei estadual desde a origem.",
+    "suspende a eficácia da lei estadual no que lhe for contrário.",
+    "não afeta a lei estadual já publicada.",
+    "transfere ao município a competência suplementar."
+   ],
+   "answer": 2,
+   "explanation": "Suspensão.",
+   "optionNotes": [
+    "Suspende.",
+    "Era válida.",
+    "Art. 24, §4º.",
+    "Afeta o conflito.",
+    "Não."
+   ],
+   "trap": "Trocar por revogação."
+  },
+  {
+   "id": "dcon-q55",
+   "lessonId": "dcon-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Compete privativamente à União legislar sobre:",
+   "options": [
+    "comércio exterior e interestadual.",
+    "direito tributário e direito financeiro.",
+    "previdência social e proteção da saúde.",
+    "assuntos de interesse eminentemente local.",
+    "direito urbanístico e direito econômico."
+   ],
+   "answer": 0,
+   "explanation": "Rol do art. 22.",
+   "optionNotes": [
+    "Art. 22, VIII.",
+    "Concorrente.",
+    "Concorrente.",
+    "Município.",
+    "Concorrente."
+   ],
+   "trap": "Confundir com concorrente."
+  },
+  {
+   "id": "dcon-q56",
+   "lessonId": "dcon-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Autorização para estados legislarem sobre questões específicas de matéria privativa exige:",
+   "options": [
+    "lei ordinária federal de iniciativa do Presidente.",
+    "resolução do Senado aprovada por maioria.",
+    "emenda à Constituição do respectivo estado.",
+    "lei complementar federal.",
+    "convênio celebrado entre os estados."
+   ],
+   "answer": 3,
+   "explanation": "Delegação.",
+   "optionNotes": [
+    "Exige LC.",
+    "Não.",
+    "Não.",
+    "Art. 22, parágrafo único.",
+    "Não."
+   ],
+   "trap": "Lei ordinária."
+  },
+  {
+   "id": "dcon-q57",
+   "lessonId": "dcon-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A criação de município depende, entre outros requisitos, de:",
+   "options": [
+    "lei federal ordinária e referendo nacional.",
+    "lei estadual e plebiscito, após estudo de viabilidade.",
+    "decreto do governador ouvida a Assembleia.",
+    "lei orgânica do município de origem, apenas.",
+    "emenda constitucional e aprovação do Senado."
+   ],
+   "answer": 1,
+   "explanation": "Período definido por LC federal.",
+   "optionNotes": [
+    "É lei estadual.",
+    "Art. 18, §4º.",
+    "Exige lei.",
+    "Não basta.",
+    "Não."
+   ],
+   "trap": "Esquecer plebiscito."
+  },
+  {
+   "id": "dcon-q58",
+   "lessonId": "dcon-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "As funções de confiança são exercidas:",
+   "options": [
+    "por qualquer pessoa de livre nomeação da autoridade.",
+    "por empregados de empresas contratadas.",
+    "por aprovados em concurso ainda não nomeados.",
+    "apenas por servidores ainda em estágio probatório.",
+    "exclusivamente por servidores de cargo efetivo."
+   ],
+   "answer": 4,
+   "explanation": "Efetivos.",
+   "optionNotes": [
+    "Isso é comissão.",
+    "Não.",
+    "Não são servidores.",
+    "Não há essa regra.",
+    "Art. 37, V."
+   ],
+   "trap": "Confundir com comissão."
+  },
+  {
+   "id": "dcon-q59",
+   "lessonId": "dcon-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É acumulação admitida, havendo compatibilidade de horários:",
+   "options": [
+    "dois cargos técnicos de nível superior em entes diversos.",
+    "dois cargos administrativos em municípios distintos.",
+    "um cargo de professor com outro técnico ou científico.",
+    "três cargos de professor na rede pública.",
+    "um cargo de auditor com um emprego em estatal."
+   ],
+   "answer": 2,
+   "explanation": "Rol taxativo.",
+   "optionNotes": [
+    "Não admitido.",
+    "Não.",
+    "Art. 37, XVI.",
+    "Máximo dois.",
+    "Não se enquadra."
+   ],
+   "trap": "Ampliar o rol."
+  },
+  {
+   "id": "dcon-q60",
+   "lessonId": "dcon-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa privada concessionária de transporte causa dano a usuário. A responsabilidade é:",
+   "options": [
+    "objetiva, com regresso contra o agente culpado.",
+    "subjetiva, exigindo prova de culpa da empresa.",
+    "exclusiva do poder concedente em qualquer caso.",
+    "inexistente, por se tratar de pessoa privada.",
+    "objetiva, sem possibilidade de ação regressiva."
+   ],
+   "answer": 0,
+   "explanation": "Prestadora de serviço público.",
+   "optionNotes": [
+    "§6º.",
+    "É objetiva.",
+    "Responde a empresa.",
+    "Presta serviço público.",
+    "Há regresso."
+   ],
+   "trap": "Exigir culpa."
+  },
+  {
+   "id": "dcon-q61",
+   "lessonId": "dcon-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O servidor efetivo adquire estabilidade após:",
+   "options": [
+    "dois anos de exercício, independentemente de avaliação.",
+    "cinco anos de contribuição ao regime próprio.",
+    "a posse, desde que aprovado em concurso.",
+    "três anos de efetivo exercício e avaliação.",
+    "um ano, com homologação pela chefia."
+   ],
+   "answer": 3,
+   "explanation": "EC 19.",
+   "optionNotes": [
+    "Regra antiga.",
+    "Outro tema.",
+    "Não.",
+    "Art. 41.",
+    "Não."
+   ],
+   "trap": "Dois anos."
+  },
+  {
+   "id": "dcon-q62",
+   "lessonId": "dcon-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Não é hipótese constitucional de perda do cargo do servidor estável:",
+   "options": [
+    "a sentença judicial transitada em julgado.",
+    "a exoneração livre por decisão da chefia.",
+    "o processo administrativo com ampla defesa.",
+    "a avaliação periódica de desempenho, na forma da lei.",
+    "o corte para cumprir limite de despesa com pessoal."
+   ],
+   "answer": 1,
+   "explanation": "Quatro hipóteses.",
+   "optionNotes": [
+    "Prevista.",
+    "Violaria a estabilidade.",
+    "Prevista.",
+    "Prevista.",
+    "Prevista."
+   ],
+   "trap": "Confundir com comissionado."
+  },
+  {
+   "id": "dcon-q63",
+   "lessonId": "dcon-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O silêncio do Presidente após quinze dias úteis do recebimento do projeto importa:",
+   "options": [
+    "veto total presumido do projeto.",
+    "devolução do projeto à Casa iniciadora.",
+    "arquivamento definitivo da proposição.",
+    "prorrogação do prazo por igual período.",
+    "sanção tácita."
+   ],
+   "answer": 4,
+   "explanation": "Silêncio = sim.",
+   "optionNotes": [
+    "É sanção.",
+    "Não.",
+    "Não.",
+    "Não.",
+    "Art. 66, §3º."
+   ],
+   "trap": "Ler como veto."
+  },
+  {
+   "id": "dcon-q64",
+   "lessonId": "dcon-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A derrubada do veto exige:",
+   "options": [
+    "três quintos de cada Casa, em dois turnos.",
+    "maioria simples em sessão de cada Casa.",
+    "maioria absoluta de deputados e senadores.",
+    "dois terços apenas da Casa iniciadora.",
+    "unanimidade das lideranças partidárias."
+   ],
+   "answer": 2,
+   "explanation": "Sessão conjunta.",
+   "optionNotes": [
+    "É de emenda.",
+    "Insuficiente.",
+    "Art. 66, §4º.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "3/5."
+  },
+  {
+   "id": "dcon-q65",
+   "lessonId": "dcon-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre as comissões parlamentares de inquérito, é correto:",
+   "options": [
+    "são criadas por um terço dos membros, para fato determinado.",
+    "exigem maioria absoluta e aprovação em plenário.",
+    "podem condenar e aplicar penas aos investigados.",
+    "têm prazo indeterminado até concluir a apuração.",
+    "podem determinar interceptação telefônica."
+   ],
+   "answer": 0,
+   "explanation": "Minoria.",
+   "optionNotes": [
+    "Art. 58, §3º.",
+    "Direito das minorias.",
+    "Não julgam.",
+    "Prazo certo.",
+    "Reserva de jurisdição."
+   ],
+   "trap": "Achar que julgam."
+  },
+  {
+   "id": "dcon-q66",
+   "lessonId": "dcon-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É vedada a edição de medida provisória sobre:",
+   "options": [
+    "instituição ou majoração de impostos, em qualquer caso.",
+    "organização de ministérios do Poder Executivo.",
+    "abertura de crédito extraordinário para calamidade.",
+    "matéria reservada a lei complementar.",
+    "alteração de alíquota do imposto de renda."
+   ],
+   "answer": 3,
+   "explanation": "Vedações.",
+   "optionNotes": [
+    "Admite, com regra de anterioridade.",
+    "Admite.",
+    "Admite.",
+    "Art. 62, §1º, III.",
+    "Admite."
+   ],
+   "trap": "Achar que tributo é vedado."
+  },
+  {
+   "id": "dcon-q67",
+   "lessonId": "dcon-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A Casa revisora emenda o projeto. Em seguida:",
+   "options": [
+    "segue direto à sanção com o texto emendado.",
+    "ele volta à Casa iniciadora para apreciar as emendas.",
+    "é arquivado por falta de consenso entre as Casas.",
+    "recomeça do início nas comissões das duas Casas.",
+    "é decidido por comissão mista permanente."
+   ],
+   "answer": 1,
+   "explanation": "Prevalece a iniciadora.",
+   "optionNotes": [
+    "Precisa voltar.",
+    "Art. 65.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Ir à sanção."
+  },
+  {
+   "id": "dcon-q68",
+   "lessonId": "dcon-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quanto às contas anuais do Presidente da República, o TCU:",
+   "options": [
+    "as julga em caráter definitivo.",
+    "as registra sem emitir opinião técnica.",
+    "as julga, cabendo recurso ao Senado.",
+    "não atua, por ser matéria política.",
+    "as aprecia mediante parecer prévio."
+   ],
+   "answer": 4,
+   "explanation": "Aprecia x julga.",
+   "optionNotes": [
+    "Julga o Congresso.",
+    "Há parecer.",
+    "Não julga.",
+    "Atua.",
+    "Art. 71, I."
+   ],
+   "trap": "Marcar julga."
+  },
+  {
+   "id": "dcon-q69",
+   "lessonId": "dcon-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Constatada ilegalidade em contrato, a sustação compete, em regra:",
+   "options": [
+    "ao Tribunal de Contas da União, de imediato.",
+    "ao órgão de controle interno do Poder.",
+    "ao Congresso Nacional.",
+    "ao Presidente da República, por decreto.",
+    "ao Supremo Tribunal Federal, de ofício."
+   ],
+   "answer": 2,
+   "explanation": "Ato x contrato.",
+   "optionNotes": [
+    "Só após 90 dias sem decisão.",
+    "Não.",
+    "Art. 71, §1º.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Dar ao TCU."
+  },
+  {
+   "id": "dcon-q70",
+   "lessonId": "dcon-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Dos nove ministros do TCU, são escolhidos pelo Congresso Nacional:",
+   "options": [
+    "seis ministros.",
+    "três ministros.",
+    "cinco ministros.",
+    "quatro ministros.",
+    "os nove ministros."
+   ],
+   "answer": 0,
+   "explanation": "1/3 e 2/3.",
+   "optionNotes": [
+    "Dois terços.",
+    "É a cota do Presidente.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "dcon-q71",
+   "lessonId": "dcon-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O controle externo, na União, é exercido:",
+   "options": [
+    "pelo TCU, como órgão do Poder Judiciário.",
+    "pela Controladoria-Geral da União.",
+    "pelo sistema de controle interno de cada Poder.",
+    "pelo Congresso Nacional com auxílio do TCU.",
+    "pelo Ministério Público Federal."
+   ],
+   "answer": 3,
+   "explanation": "Titularidade.",
+   "optionNotes": [
+    "Não é Judiciário.",
+    "Controle interno.",
+    "É o interno.",
+    "Art. 71.",
+    "Não."
+   ],
+   "trap": "Dar a titularidade ao TCU."
+  },
+  {
+   "id": "dcon-q72",
+   "lessonId": "dcon-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Os responsáveis pelo controle interno que, cientes de irregularidade, não a comunicam ao TCU:",
+   "options": [
+    "respondem apenas disciplinarmente perante a chefia.",
+    "respondem solidariamente.",
+    "ficam isentos se registrarem em relatório interno.",
+    "respondem de forma subsidiária após o gestor.",
+    "não respondem, por falta de poder decisório."
+   ],
+   "answer": 1,
+   "explanation": "Solidariedade.",
+   "optionNotes": [
+    "Há solidariedade.",
+    "Art. 74, §1º.",
+    "Deve comunicar.",
+    "Solidária.",
+    "Respondem."
+   ],
+   "trap": "Subsidiária."
+  },
+  {
+   "id": "dcon-q73",
+   "lessonId": "dcon-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Vagando os cargos de Presidente e Vice no último ano do mandato, haverá eleição:",
+   "options": [
+    "direta, em noventa dias após a última vaga.",
+    "indireta pelo Senado, em noventa dias.",
+    "nenhuma, assumindo o Presidente do STF até o fim.",
+    "direta, em trinta dias, pela Justiça Eleitoral.",
+    "indireta pelo Congresso, em trinta dias."
+   ],
+   "answer": 4,
+   "explanation": "Dois últimos anos.",
+   "optionNotes": [
+    "Regra dos primeiros anos.",
+    "É o Congresso.",
+    "Há eleição.",
+    "Indireta.",
+    "Art. 81, §1º."
+   ],
+   "trap": "Inverter prazos."
+  },
+  {
+   "id": "dcon-q74",
+   "lessonId": "dcon-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Nos crimes de responsabilidade, o Presidente é julgado:",
+   "options": [
+    "pelo STF, após autorização do Senado.",
+    "pela Câmara, por maioria absoluta dos membros.",
+    "pelo Senado, após autorização de dois terços da Câmara.",
+    "pelo Congresso em sessão conjunta e unicameral.",
+    "pelo Superior Tribunal de Justiça."
+   ],
+   "answer": 2,
+   "explanation": "Câmara admite.",
+   "optionNotes": [
+    "É o Senado que julga.",
+    "Só autoriza.",
+    "Arts. 51, I, e 52, I.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Trocar com crime comum."
+  },
+  {
+   "id": "dcon-q75",
+   "lessonId": "dcon-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pode ser objeto de decreto autônomo do Presidente:",
+   "options": [
+    "a extinção de cargos públicos quando vagos.",
+    "a criação de novo ministério com despesa.",
+    "a extinção de órgão público federal.",
+    "o aumento da remuneração de servidores.",
+    "a criação de cargos efetivos na Receita."
+   ],
+   "answer": 0,
+   "explanation": "Hipóteses restritas.",
+   "optionNotes": [
+    "Art. 84, VI, b.",
+    "Exige lei.",
+    "Exige lei.",
+    "Lei.",
+    "Lei."
+   ],
+   "trap": "Criar órgãos."
+  },
+  {
+   "id": "dcon-q76",
+   "lessonId": "dcon-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Substitui o Presidente, na ausência do Vice:",
+   "options": [
+    "o Presidente do Senado Federal.",
+    "o Presidente do Supremo Tribunal Federal.",
+    "o Ministro-Chefe da Casa Civil.",
+    "o Presidente da Câmara dos Deputados.",
+    "o Procurador-Geral da República."
+   ],
+   "answer": 3,
+   "explanation": "Câmara, Senado, STF.",
+   "optionNotes": [
+    "Vem depois.",
+    "É o último.",
+    "Não integra.",
+    "Art. 80.",
+    "Não."
+   ],
+   "trap": "Ordem."
+  },
+  {
+   "id": "dcon-q77",
+   "lessonId": "dcon-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Durante o mandato, o Presidente não pode ser responsabilizado por:",
+   "options": [
+    "crimes comuns ligados ao exercício do cargo.",
+    "atos estranhos ao exercício de suas funções.",
+    "crimes de responsabilidade praticados no cargo.",
+    "atos de gestão que atentem contra o orçamento.",
+    "ofensa ao livre exercício dos outros Poderes."
+   ],
+   "answer": 1,
+   "explanation": "Art. 86, §4º.",
+   "optionNotes": [
+    "Pode.",
+    "Imunidade temporária.",
+    "Pode.",
+    "Responsabilidade.",
+    "Responsabilidade."
+   ],
+   "trap": "Imunidade total."
+  },
+  {
+   "id": "dcon-q78",
+   "lessonId": "dcon-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compete à Justiça Federal julgar causa em que for parte:",
+   "options": [
+    "sociedade de economia mista federal.",
+    "concessionária privada de serviço federal.",
+    "autarquia estadual de previdência.",
+    "fundação privada que receba verba federal.",
+    "empresa pública federal."
+   ],
+   "answer": 4,
+   "explanation": "Rol.",
+   "optionNotes": [
+    "Justiça Estadual.",
+    "Não.",
+    "Justiça Estadual.",
+    "Não.",
+    "Art. 109, I."
+   ],
+   "trap": "Incluir economia mista."
+  },
+  {
+   "id": "dcon-q79",
+   "lessonId": "dcon-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A uniformização da interpretação de lei federal cabe ao:",
+   "options": [
+    "Supremo Tribunal Federal, por recurso extraordinário.",
+    "Conselho Nacional de Justiça.",
+    "Superior Tribunal de Justiça.",
+    "Tribunal Regional Federal da região.",
+    "Tribunal de Contas da União."
+   ],
+   "answer": 2,
+   "explanation": "REsp.",
+   "optionNotes": [
+    "Matéria constitucional.",
+    "Administrativo.",
+    "Recurso especial.",
+    "Não uniformiza o país.",
+    "Não é Judiciário."
+   ],
+   "trap": "STF."
+  },
+  {
+   "id": "dcon-q80",
+   "lessonId": "dcon-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A aprovação de súmula vinculante pelo STF exige:",
+   "options": [
+    "dois terços dos seus membros.",
+    "maioria absoluta dos seus membros.",
+    "três quintos dos ministros presentes.",
+    "unanimidade em sessão administrativa.",
+    "maioria simples e parecer do PGR."
+   ],
+   "answer": 0,
+   "explanation": "2/3.",
+   "optionNotes": [
+    "Art. 103-A.",
+    "Insuficiente.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Maioria absoluta."
+  },
+  {
+   "id": "dcon-q81",
+   "lessonId": "dcon-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o Conselho Nacional de Justiça:",
+   "options": [
+    "revisa sentenças judiciais em grau de recurso.",
+    "julga os ministros do STF por infrações disciplinares.",
+    "integra o Poder Legislativo como órgão auxiliar.",
+    "exerce controle administrativo e financeiro, sem julgar ações.",
+    "é composto apenas por magistrados de carreira."
+   ],
+   "answer": 3,
+   "explanation": "Órgão do Judiciário.",
+   "optionNotes": [
+    "Sem jurisdição.",
+    "Não alcança o STF.",
+    "Judiciário.",
+    "Art. 103-B.",
+    "Há outros."
+   ],
+   "trap": "Dar jurisdição."
+  },
+  {
+   "id": "dcon-q82",
+   "lessonId": "dcon-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O quinto constitucional reserva vagas a:",
+   "options": [
+    "servidores efetivos do próprio tribunal.",
+    "advogados e membros do Ministério Público.",
+    "defensores e delegados de carreira.",
+    "professores de direito e parlamentares.",
+    "juízes eleitorais e trabalhistas."
+   ],
+   "answer": 1,
+   "explanation": "OAB e MP.",
+   "optionNotes": [
+    "Não.",
+    "Art. 94.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Outros cargos."
+  },
+  {
+   "id": "dcon-q83",
+   "lessonId": "dcon-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A decretação do estado de sítio depende de:",
+   "options": [
+    "aprovação posterior do Senado em dez dias.",
+    "referendo popular convocado pela Câmara.",
+    "autorização do Supremo Tribunal Federal.",
+    "simples oitiva dos Conselhos pelo Presidente.",
+    "autorização prévia do Congresso Nacional."
+   ],
+   "answer": 4,
+   "explanation": "Antes.",
+   "optionNotes": [
+    "É antes e do Congresso.",
+    "Não.",
+    "Não.",
+    "Insuficiente.",
+    "Art. 137."
+   ],
+   "trap": "Confundir com defesa."
+  },
+  {
+   "id": "dcon-q84",
+   "lessonId": "dcon-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na execução da dívida ativa de natureza tributária, a União é representada:",
+   "options": [
+    "pelo Ministério Público Federal.",
+    "pela Defensoria Pública da União.",
+    "pela Procuradoria-Geral da Fazenda Nacional.",
+    "pela Procuradoria-Geral da União, em todos os casos.",
+    "pela Secretaria da Receita Federal."
+   ],
+   "answer": 2,
+   "explanation": "PGFN.",
+   "optionNotes": [
+    "Não representa a União.",
+    "Defende necessitados.",
+    "Art. 131, §3º.",
+    "Tributária é PGFN.",
+    "Não representa em juízo."
+   ],
+   "trap": "MPF."
+  },
+  {
+   "id": "dcon-q85",
+   "lessonId": "dcon-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "São princípios institucionais do Ministério Público:",
+   "options": [
+    "unidade, indivisibilidade e independência funcional.",
+    "hierarquia, subordinação e obediência funcional.",
+    "legalidade, sigilo e oralidade dos atos.",
+    "unidade, inamovibilidade e autonomia sindical.",
+    "indivisibilidade, gratuidade e representação."
+   ],
+   "answer": 0,
+   "explanation": "Rol.",
+   "optionNotes": [
+    "Art. 127, §1º.",
+    "Há independência.",
+    "Não são estes.",
+    "Mistura garantias.",
+    "Não."
+   ],
+   "trap": "Misturar com garantias."
+  },
+  {
+   "id": "dcon-q86",
+   "lessonId": "dcon-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O estado de defesa, decretado pelo Presidente:",
+   "options": [
+    "exige autorização anterior por três quintos.",
+    "pode durar indefinidamente enquanto houver crise.",
+    "abrange necessariamente todo o território.",
+    "é submetido ao Congresso, que decide por maioria absoluta.",
+    "dispensa oitiva do Conselho da República."
+   ],
+   "answer": 3,
+   "explanation": "Controle posterior.",
+   "optionNotes": [
+    "É posterior.",
+    "Há prazo.",
+    "Locais restritos.",
+    "Art. 136, §4º.",
+    "Ouvem-se os Conselhos."
+   ],
+   "trap": "Prévio."
+  },
+  {
+   "id": "dcon-q87",
+   "lessonId": "dcon-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A garantia da lei e da ordem, por iniciativa de um dos Poderes, é missão:",
+   "options": [
+    "exclusiva das polícias militares estaduais.",
+    "das Forças Armadas.",
+    "da Polícia Federal, em todo o território.",
+    "das guardas municipais em conjunto.",
+    "da Força-Tarefa do Ministério Público."
+   ],
+   "answer": 1,
+   "explanation": "Art. 142.",
+   "optionNotes": [
+    "São segurança pública.",
+    "Art. 142.",
+    "Outras atribuições.",
+    "Não.",
+    "Não existe."
+   ],
+   "trap": "Polícias."
+  },
+  {
+   "id": "dcon-q88",
+   "lessonId": "dcon-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "As imunidades do art. 150, VI, da Constituição alcançam:",
+   "options": [
+    "todos os tributos, inclusive as taxas.",
+    "impostos e contribuições de melhoria.",
+    "somente as contribuições sociais.",
+    "impostos e empréstimos compulsórios.",
+    "apenas os impostos."
+   ],
+   "answer": 4,
+   "explanation": "Literal.",
+   "optionNotes": [
+    "Só impostos.",
+    "Só impostos.",
+    "Não.",
+    "Só impostos.",
+    "Texto expresso."
+   ],
+   "trap": "Estender a taxas."
+  },
+  {
+   "id": "dcon-q89",
+   "lessonId": "dcon-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A lei que compreende metas e prioridades e orienta a elaboração do orçamento anual é:",
+   "options": [
+    "a lei do plano plurianual do governo.",
+    "a própria lei orçamentária anual.",
+    "a lei de diretrizes orçamentárias.",
+    "a lei de responsabilidade fiscal.",
+    "o decreto de programação financeira."
+   ],
+   "answer": 2,
+   "explanation": "LDO.",
+   "optionNotes": [
+    "4 anos.",
+    "É orientada.",
+    "Art. 165, §2º.",
+    "LC geral.",
+    "Infralegal."
+   ],
+   "trap": "PPA."
+  },
+  {
+   "id": "dcon-q90",
+   "lessonId": "dcon-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na ordem econômica, o planejamento estatal é:",
+   "options": [
+    "determinante para o público e indicativo para o privado.",
+    "determinante tanto para o público quanto para o privado.",
+    "indicativo para ambos os setores da economia.",
+    "facultativo para a União e vedado aos estados.",
+    "determinante somente para as empresas privadas."
+   ],
+   "answer": 0,
+   "explanation": "Dois regimes.",
+   "optionNotes": [
+    "Art. 174.",
+    "Privado é indicativo.",
+    "Público é determinante.",
+    "Não.",
+    "Inverte."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "dcon-q91",
+   "lessonId": "dcon-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Integra a seguridade social, independentemente de contribuição, a:",
+   "options": [
+    "previdência social do regime geral.",
+    "previdência complementar privada.",
+    "proteção ao emprego por seguro privado.",
+    "assistência social a quem dela necessitar.",
+    "aposentadoria dos servidores efetivos."
+   ],
+   "answer": 3,
+   "explanation": "Assistência.",
+   "optionNotes": [
+    "Contributiva.",
+    "Não integra.",
+    "Não.",
+    "Art. 203.",
+    "Contributiva."
+   ],
+   "trap": "Previdência."
+  },
+  {
+   "id": "dcon-q92",
+   "lessonId": "dcon-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A exploração direta de atividade econômica pelo Estado é permitida quando necessária:",
+   "options": [
+    "ao equilíbrio fiscal ou à geração de receita.",
+    "à segurança nacional ou a relevante interesse coletivo.",
+    "a qualquer interesse público declarado em decreto.",
+    "à concorrência com empresas estrangeiras.",
+    "apenas em caso de guerra ou calamidade."
+   ],
+   "answer": 1,
+   "explanation": "Subsidiariedade.",
+   "optionNotes": [
+    "Não é fundamento.",
+    "Art. 173.",
+    "Exige lei e requisitos.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Arrecadação."
   }
  ]
 }
