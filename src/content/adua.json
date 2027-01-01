@@ -36,6 +36,42 @@
    "title": "Lei Complementar nº 225/2026 (conformidade e OEA)",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp225.htm",
    "type": "norma"
+  },
+  {
+   "id": "adua-cf",
+   "title": "Constituição Federal, art. 237",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l10833",
+   "title": "Lei nº 10.833/2003",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l12715",
+   "title": "Lei nº 12.715/2012, art. 46",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12715.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-lc214",
+   "title": "Lei Complementar nº 214/2025 (IBS, CBS e IS)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l11508",
+   "title": "Lei nº 11.508/2007 (ZPE)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11508.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-dl288",
+   "title": "Decreto-Lei nº 288/1967 (Zona Franca de Manaus)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0288.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -371,6 +407,532 @@
    "reviewedAt": "2026-12-30",
    "verification": "parcial",
    "checked": "alíquotas das remessas, dedução de US$ 30, datas e Lei 15.502/2026, em fontes públicas; a portaria não foi lida na íntegra"
+  },
+  {
+   "id": "adua-l8",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "1.3.1",
+    "1.3.2",
+    "1.3.3",
+    "1.3.4"
+   ],
+   "title": "Jurisdição e sujeitos do comércio exterior",
+   "objectives": [
+    "Entender o que é jurisdição aduaneira",
+    "Distinguir órgãos e pessoas que intervêm na importação e na exportação",
+    "Ver como eles se coordenam"
+   ],
+   "sections": [
+    {
+     "heading": "Aduana: o que é e por que existe",
+     "body": "Aduana (ou alfândega) é a parte do Estado que controla tudo o que entra e sai do país: mercadorias, veículos, pessoas e seus bens. Ela arrecada tributos, mas também protege: impede drogas, armas, contrabando, produtos perigosos e concorrência desleal. A Constituição (art. 237) entrega a fiscalização e o controle do comércio exterior, essenciais aos interesses fazendários nacionais, ao Ministério da Fazenda."
+    },
+    {
+     "heading": "Jurisdição aduaneira",
+     "body": "Jurisdição é o alcance do poder de fiscalizar. A jurisdição dos serviços aduaneiros estende-se por todo o território aduaneiro, que abrange todo o território nacional, inclusive mar territorial e espaço aéreo. Ele se divide em zona primária (portos, aeroportos e pontos de fronteira alfandegados) e zona secundária (o restante). Também há zonas de vigilância aduaneira, que podem ser demarcadas para reforçar o controle perto da fronteira ou da costa."
+    },
+    {
+     "heading": "Administração Aduaneira",
+     "body": "Na União, quem administra a aduana é a Secretaria Especial da Receita Federal do Brasil, por meio de unidades (alfândegas, inspetorias, delegacias) e coordenações centrais. O Auditor-Fiscal é a autoridade aduaneira que fiscaliza, lança o crédito, aplica pena de perdimento e decide o despacho, com apoio do Analista-Tributário."
+    },
+    {
+     "heading": "Órgãos intervenientes",
+     "body": "Vários órgãos autorizam ou acompanham operações: Secex (política de comércio exterior, licenças, drawback), Gecex/Camex (alíquotas e defesa comercial), Banco Central (câmbio), Anvisa (saúde), Ministério da Agricultura (animais e vegetais), Ibama (meio ambiente), Exército (produtos controlados), Polícia Federal (pessoas e repressão a drogas). Quando um órgão precisa autorizar a mercadoria, ele é chamado órgão anuente."
+    },
+    {
+     "heading": "Pessoas intervenientes e cooperação",
+     "body": "Intervenientes são os particulares que atuam: importador, exportador, adquirente por conta e ordem, encomendante, transportador, agente de carga, depositário (quem guarda a mercadoria), operador portuário, despachante aduaneiro e perito. A coordenação entre órgãos e pessoas se faz principalmente pelo Portal Único de Comércio Exterior, que concentra dados e licenças num só lugar, e por acordos internacionais como o de Facilitação do Comércio da OMC."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma empresa importa um medicamento por Santos. A Anvisa precisa autorizar (órgão anuente), o depositário guarda a carga no terminal, o despachante registra a declaração em nome do importador e a Receita Federal, como autoridade aduaneira, faz a conferência e libera. Santos é zona primária; o depósito do importador em Campinas está em zona secundária."
+   },
+   "pitfalls": [
+    "Território aduaneiro é todo o território nacional, não apenas os portos e aeroportos.",
+    "Órgão anuente autoriza a operação, mas quem desembaraça é a aduana.",
+    "Secex trata de política e licenças; quem cobra o imposto na importação é a Receita Federal."
+   ],
+   "summary": [
+    "Aduana controla e arrecada; CF art. 237 a põe no Ministério da Fazenda.",
+    "Território aduaneiro = zona primária + zona secundária.",
+    "Órgãos autorizam; intervenientes privados operam; Portal Único integra."
+   ],
+   "sourceIds": [
+    "adua-cf",
+    "adua-ra",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l9",
+   "topicCode": "3",
+   "covers": [
+    "3",
+    "3.1",
+    "3.1.3"
+   ],
+   "title": "Controle aduaneiro, despacho e Portal Único",
+   "objectives": [
+    "Entender controle aduaneiro e despacho",
+    "Conhecer DU-E, Duimp e o Portal Único"
+   ],
+   "sections": [
+    {
+     "heading": "Controle aduaneiro",
+     "body": "É o conjunto de medidas que a aduana aplica para garantir o cumprimento da lei: antes (informação antecipada de carga e gestão de risco), durante (conferência no despacho) e depois da liberação (revisão e auditoria). Não se fiscaliza tudo: seleciona-se por risco, para liberar rápido o que é regular."
+    },
+    {
+     "heading": "Despacho aduaneiro",
+     "body": "É o procedimento pelo qual se verifica a exatidão dos dados declarados em relação à mercadoria, aos documentos e à legislação, com vista ao desembaraço. Desembaraço é o ato que encerra a conferência e libera a mercadoria. Há despacho de importação e de exportação, e regra: toda mercadoria que entre ou saia passa por despacho, salvo exceções previstas."
+    },
+    {
+     "heading": "Portal Único de Comércio Exterior",
+     "body": "É o sistema que reúne, em um só lugar, o que antes era feito em vários: a DU-E (Declaração Única de Exportação) e a Duimp (Declaração Única de Importação), o LPCO (licenças, permissões, certificados e outros documentos dos órgãos anuentes) e o Catálogo de Produtos, onde o importador descreve previamente os produtos com atributos."
+    },
+    {
+     "heading": "O que muda na prática",
+     "body": "A informação é prestada uma vez e compartilhada entre os órgãos; a análise de licença pode ser paralela ao despacho; o controle é por produto cadastrado. A Duimp substitui gradualmente a antiga DI, em cronograma por tipo de operação. Por isso você ainda verá DI e Duimp citadas."
+    },
+    {
+     "heading": "Gestão de risco e canais",
+     "body": "O sistema distribui as declarações em canais de conferência conforme o risco. Na importação: verde (liberação automática), amarelo (exame documental), vermelho (documental e verificação da mercadoria) e cinza (procedimento especial, por indício de fraude no valor). A seleção não impede revisão posterior."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma importação cai no canal amarelo: o Auditor confere a fatura, o conhecimento de embarque e o pagamento. Se encontra descrição que não bate, pode determinar a verificação física. Depois da liberação, a mesma operação ainda pode ser revista."
+   },
+   "pitfalls": [
+    "Canal verde dispensa a conferência, mas não impede revisão nem lançamento posterior.",
+    "Desembaraço não é homologação definitiva dos tributos.",
+    "Duimp e DU-E são declarações; LPCO é o documento de licenciamento."
+   ],
+   "summary": [
+    "Controle: antes, durante e depois.",
+    "Despacho termina no desembaraço.",
+    "Portal Único: DU-E, Duimp, LPCO e Catálogo de Produtos."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l10",
+   "topicCode": "3.1.2",
+   "covers": [
+    "3.1.2"
+   ],
+   "title": "Despacho aduaneiro de exportação",
+   "objectives": [
+    "Seguir as etapas do despacho de exportação",
+    "Saber quando a exportação se comprova"
+   ],
+   "sections": [
+    {
+     "heading": "Finalidade",
+     "body": "O despacho de exportação verifica os dados declarados pelo exportador para autorizar a saída da mercadoria do país (ou sua entrega a regime que a equipare a exportada). Como o país quer exportar, o procedimento é mais simples que o de importação."
+    },
+    {
+     "heading": "DU-E e nota fiscal",
+     "body": "O exportador registra a DU-E, em regra a partir das notas fiscais eletrônicas. A DU-E integra os dados fiscais e logísticos e dispensa o preenchimento repetido. A declaração pode ser registrada antes ou, em situações previstas, depois do embarque."
+    },
+    {
+     "heading": "Presença de carga e conferência",
+     "body": "O recinto confirma a recepção da mercadoria (presença de carga). Só então a declaração é parametrizada em canal: verde (liberação automática), laranja (exame documental) ou vermelho (documental e verificação física)."
+    },
+    {
+     "heading": "Desembaraço, embarque e averbação",
+     "body": "Concluída a conferência, há o desembaraço e a autorização de embarque ou de transposição de fronteira. O transportador informa o embarque (manifestação). A averbação é o ato que confirma o efetivo embarque ou a saída do país, e marca a conclusão do despacho."
+    },
+    {
+     "heading": "Por que a averbação importa",
+     "body": "Ela comprova a exportação para efeitos fiscais e cambiais, como a manutenção de créditos e a não incidência de tributos. Sem a saída efetiva, benefícios ligados à exportação podem ser exigidos de volta."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma fábrica emite nota fiscal, registra a DU-E e envia a carga ao porto. O terminal informa a recepção; a DU-E sai no canal laranja; o fiscal examina os documentos e desembaraça; o navio parte, o transportador manifesta o embarque e o sistema averba a exportação."
+   },
+   "pitfalls": [
+    "O despacho de exportação usa verde, laranja e vermelho; não há canal amarelo.",
+    "Desembaraço autoriza embarque; averbação confirma que a mercadoria saiu.",
+    "Sem presença de carga, em regra, não há parametrização."
+   ],
+   "summary": [
+    "DU-E, presença de carga, canal, desembaraço, embarque, averbação.",
+    "Laranja é documental; vermelho inclui verificação física.",
+    "Averbação comprova a exportação."
+   ],
+   "sourceIds": [
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l11",
+   "topicCode": "3.1.4",
+   "covers": [
+    "3.1.4",
+    "3.1.5"
+   ],
+   "title": "Casos especiais e auditoria posterior",
+   "objectives": [
+    "Reconhecer despachos diferenciados",
+    "Distinguir revisão aduaneira e auditoria posterior"
+   ],
+   "sections": [
+    {
+     "heading": "Casos especiais de despacho",
+     "body": "A legislação admite variações para casos específicos: despacho antecipado (registrar antes da chegada, para cargas como granéis ou perecíveis), entrega antecipada (liberar a mercadoria antes de concluir a conferência, em hipóteses previstas), despacho fracionado (lotes de uma mesma compra), declaração simplificada e remessas postais ou expressas, e devolução da mercadoria ao exterior."
+    },
+    {
+     "heading": "Por que permitir",
+     "body": "Nem toda carga pode esperar: perecíveis estragam, insumos paralisam fábricas e produtos perigosos não podem ficar armazenados. A antecipação dá agilidade, mas não dispensa o controle, que é feito depois, se necessário."
+    },
+    {
+     "heading": "Revisão aduaneira",
+     "body": "É o ato de reexaminar, depois do desembaraço, a regularidade do pagamento dos tributos e a exatidão das informações prestadas. Deve ser concluída em até 5 anos contados da data do registro da declaração correspondente. Dela pode resultar lançamento de diferenças e penalidades."
+    },
+    {
+     "heading": "Auditoria posterior à liberação",
+     "body": "Além de revisar uma declaração, a aduana audita a empresa: registros contábeis, sistemas, documentos e operações por período. É a auditoria pós-liberação, que permite liberar rápido na fronteira e conferir com calma depois. Programas como o OEA se apoiam nesse modelo."
+    },
+    {
+     "heading": "Limites",
+     "body": "A revisão respeita a decadência e não pode mudar, sem motivo, um critério jurídico que o Fisco já adotou para fatos anteriores (art. 146 do CTN). Erro de fato e fraude comprovada permitem corrigir."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Em 2025, uma empresa importou um equipamento liberado no canal verde. Em 2027, uma auditoria descobre que o código NCM estava errado e havia imposto a menor. Como não se passaram 5 anos do registro, pode haver lançamento da diferença."
+   },
+   "pitfalls": [
+    "O prazo da revisão conta do registro da declaração, não do desembaraço.",
+    "Liberação rápida não significa que o tributo está certo.",
+    "Mudança de critério jurídico não retroage (art. 146 do CTN)."
+   ],
+   "summary": [
+    "Antecipação e fracionamento são exceções justificadas.",
+    "Revisão: 5 anos do registro.",
+    "Auditoria posterior examina a empresa e as operações."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l12",
+   "topicCode": "3.2",
+   "covers": [
+    "3.2",
+    "3.2.1",
+    "3.2.2",
+    "3.2.3",
+    "3.2.4"
+   ],
+   "title": "Normas especiais: abandono, idênticas, postal e não autorizada",
+   "objectives": [
+    "Saber quando há abandono",
+    "Aplicar a presunção de mercadorias idênticas",
+    "Tratar remessas e mercadoria sem autorização"
+   ],
+   "sections": [
+    {
+     "heading": "Abandono",
+     "body": "Mercadoria parada em recinto alfandegado sem providência é considerada abandonada após prazos como: 90 dias da descarga sem início do despacho (regra geral), 60 dias de interrupção do despacho por ação ou omissão do importador, e 45 dias após o fim do prazo de permanência em recinto de zona secundária. Abandono é uma hipótese de dano ao erário e leva à pena de perdimento."
+    },
+    {
+     "heading": "Como evitar o perdimento",
+     "body": "Antes de aplicada a pena, o importador pode, em regra, iniciar ou retomar o despacho pagando os tributos com os acréscimos legais e as despesas de armazenagem e de movimentação."
+    },
+    {
+     "heading": "Mercadorias presumidas idênticas",
+     "body": "Para fins de tratamento tributário ou aduaneiro, mercadorias descritas de forma semelhante em declarações diferentes do mesmo contribuinte são presumidas idênticas, salvo prova em contrário (Lei 10.833, art. 68). Assim, um laudo sobre um lote pode fundamentar a exigência sobre importações anteriores com a mesma descrição."
+    },
+    {
+     "heading": "Tráfego postal",
+     "body": "Bens que chegam pelo correio ou por empresas de courier têm tratamento próprio, com fiscalização das remessas, cobrança simplificada e possibilidade de o destinatário receber a encomenda após o pagamento. Pode haver apreensão de itens proibidos ou sujeitos a controle."
+    },
+    {
+     "heading": "Importação não autorizada",
+     "body": "Mercadoria cuja importação não seja autorizada por órgão anuente (por motivo sanitário, ambiental, de segurança etc.) deve ser destruída ou devolvida ao exterior pelo importador, às suas expensas, no prazo fixado após a intimação (Lei 12.715/2012, art. 46). O transportador também pode responder."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um importador não começa o despacho e a carga fica 100 dias no porto. Passaram-se os 90 dias: há abandono. Se ele ainda não foi declarado perdido, pode regularizar pagando tributos, acréscimos e armazenagem."
+   },
+   "pitfalls": [
+    "Abandono não é o mesmo que desistência voluntária; é efeito da inércia.",
+    "Presunção de identidade admite prova em contrário.",
+    "Mercadoria sem anuência: destruir ou devolver, por conta do importador."
+   ],
+   "summary": [
+    "Prazos usuais de abandono: 90, 60 e 45 dias.",
+    "Descrição semelhante gera presunção de identidade.",
+    "Não autorizada: destruição ou devolução."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-l10833",
+    "adua-l12715"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l13",
+   "topicCode": "4.1.1",
+   "covers": [
+    "4.1.1",
+    "4.1.2",
+    "4.1.2.1",
+    "4.1.2.2"
+   ],
+   "title": "Trânsito, admissão e exportação temporária",
+   "objectives": [
+    "Entender o trânsito aduaneiro",
+    "Diferenciar as duas modalidades de permanência temporária"
+   ],
+   "sections": [
+    {
+     "heading": "Regime especial: a ideia",
+     "body": "Nos regimes aduaneiros especiais, o tributo fica suspenso porque a mercadoria ainda não se destina definitivamente ao consumo. O beneficiário assume um compromisso (termo de responsabilidade, às vezes com garantia) e tem prazo para cumprir a finalidade. Se não cumprir, o tributo é exigido com acréscimos."
+    },
+    {
+     "heading": "Trânsito aduaneiro",
+     "body": "Permite transportar mercadoria, sob controle aduaneiro, de um ponto a outro do território, com suspensão dos tributos. Exemplo: do porto ao porto seco no interior, onde será feito o despacho. O transportador responde pelo percurso, e há controle na origem e no destino."
+    },
+    {
+     "heading": "Admissão temporária",
+     "body": "Permite a um bem estrangeiro permanecer no país por prazo certo com suspensão total dos tributos (ex.: feiras, competições, equipamentos em teste) ou, quando o bem for usado economicamente (prestação de serviços, produção), com pagamento proporcional ao tempo de permanência. Ao fim, o bem é reexportado ou recebe outro destino legal."
+    },
+    {
+     "heading": "Exportação temporária",
+     "body": "É o espelho: o bem nacional ou nacionalizado sai por prazo certo e pode voltar sem pagar o Imposto de Importação no retorno (ex.: ferramentas para uma feira no exterior, animal para competição, equipamento para reparo)."
+    },
+    {
+     "heading": "Reforma tributária",
+     "body": "Para IBS e CBS, a LC 214/2025 mantém a suspensão nos regimes de permanência temporária. No uso econômico, há cobrança proporcional, calculada a 0,033% ao dia sobre o tributo que seria devido (art. 89, § 1º), com regras de transição e exceções."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um guindaste estrangeiro vem para uma obra por 300 dias, em uso econômico. A parcela proporcional de IBS/CBS, na regra da LC 214, é 0,033% ao dia × 300 = 9,9% do tributo que seria cobrado numa importação definitiva."
+   },
+   "pitfalls": [
+    "Trânsito não é despacho para consumo.",
+    "Admissão temporária para uso econômico não é suspensão total.",
+    "Exportação temporária evita tributar de novo o que já era nacional."
+   ],
+   "summary": [
+    "Suspensão com compromisso e prazo.",
+    "Trânsito: transporte sob controle.",
+    "Temporária: total para eventos; proporcional para uso econômico."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-dl37",
+    "adua-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "suspensão de IBS/CBS por tipo de regime na LC 214/2025, arts. 84 a 105, em trecho do texto compilado"
+  },
+  {
+   "id": "adua-l14",
+   "topicCode": "4.1.3",
+   "covers": [
+    "4.1.3",
+    "4.1.3.1",
+    "4.1.3.2",
+    "4.1.3.3",
+    "4.1.3.4",
+    "4.1.3.5",
+    "4.1.3.6",
+    "4.1.3.7"
+   ],
+   "title": "Regimes de depósito",
+   "objectives": [
+    "Distinguir os depósitos aduaneiros",
+    "Saber quando cada um é usado"
+   ],
+   "sections": [
+    {
+     "heading": "Entreposto aduaneiro",
+     "body": "Armazena mercadoria em recinto alfandegado com suspensão dos tributos, na importação ou na exportação, até que se defina o destino: consumo no país, reexportação ou exportação. Há prazo de permanência (em regra um ano, prorrogável). Serve para quem não quer pagar tudo de uma vez."
+    },
+    {
+     "heading": "Depósito especial e afiançado",
+     "body": "Depósito especial: permite estocar, com suspensão, peças e materiais de reposição ou manutenção de equipamentos, veículos, aeronaves e similares, para atender clientes no país. Depósito afiançado: estoca provisões e materiais de manutenção usados por empresa de transporte internacional (aérea ou marítima) em suas próprias aeronaves e embarcações."
+    },
+    {
+     "heading": "Depósito franco",
+     "body": "É recinto em porto brasileiro para mercadorias estrangeiras em trânsito para país que tem direito de usar o porto por acordo (como países sem litoral, ex.: Paraguai e Bolívia), sem tributos, sob controle."
+    },
+    {
+     "heading": "Depósito alfandegado certificado",
+     "body": "Permite considerar exportada a mercadoria nacional vendida a pessoa no exterior mas ainda depositada no Brasil, sob certificado. A LC 214 trata os bens nesse regime como exportados (art. 86, parágrafo único)."
+    },
+    {
+     "heading": "Loja franca e entreposto na ZFM",
+     "body": "Loja franca (free shop) vende com suspensão/isenção a viajantes em viagem internacional, em portos e aeroportos e em cidades gêmeas de fronteira. Há também regime de entreposto voltado à Zona Franca de Manaus, que permite armazenar mercadorias estrangeiras ou nacionais com suspensão para abastecer a região e o exterior."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma fabricante estrangeira de peças quer estoque no Brasil para atender companhias aéreas brasileiras: depósito especial. A própria companhia aérea estrangeira que guarda sobressalentes para seus aviões usa depósito afiançado."
+   },
+   "pitfalls": [
+    "Especial atende clientes; afiançado atende a própria frota.",
+    "Depósito franco é para carga de país terceiro, não para o consumo no Brasil.",
+    "No DAC, a mercadoria é nacional e considerada exportada sem sair."
+   ],
+   "summary": [
+    "Entreposto: armazenar sem pagar até definir destino.",
+    "Depósito especial, afiançado e franco têm públicos distintos.",
+    "DAC: exportada sem sair fisicamente."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l15",
+   "topicCode": "4.1.4",
+   "covers": [
+    "4.1.4",
+    "4.1.4.1",
+    "4.1.4.2",
+    "4.1.4.3",
+    "4.1.4.4",
+    "4.1.5"
+   ],
+   "title": "Aperfeiçoamento: drawback, Recof, ativo, passivo e Repetro",
+   "objectives": [
+    "Entender a lógica de industrializar com suspensão",
+    "Comparar drawback e Recof",
+    "Identificar o Repetro"
+   ],
+   "sections": [
+    {
+     "heading": "Aperfeiçoamento",
+     "body": "São regimes em que a mercadoria é transformada, montada, reparada ou beneficiada. A ideia é não tributar o insumo que voltará ao exterior incorporado a um produto, o que tornaria a exportação cara."
+    },
+    {
+     "heading": "Drawback suspensão",
+     "body": "Suspende tributos na aquisição (importada e, em várias hipóteses, também nacional) de insumos usados para produzir bem a exportar. O beneficiário recebe um ato concessório com compromisso de exportar em prazo definido. Exportou: a suspensão se converte em benefício. Não exportou: paga com acréscimos. A LC 214 mantém a suspensão de IBS/CBS no drawback suspensão, mas não os antigos modelos de isenção e restituição para esses tributos."
+    },
+    {
+     "heading": "Recof",
+     "body": "Entreposto industrial sob controle informatizado: a empresa habilitada importa ou compra insumos com suspensão, industrializa e destina ao exterior ou ao mercado interno. Exige controle informatizado integrado à Receita. A diferença para o drawback: o Recof pode destinar parte ao mercado interno, pagando o tributo, e não depende de ato concessório por operação."
+    },
+    {
+     "heading": "Aperfeiçoamento ativo e passivo",
+     "body": "Admissão temporária para aperfeiçoamento ativo: bem estrangeiro entra para ser industrializado ou reparado e volta ao exterior. Exportação temporária para aperfeiçoamento passivo: bem nacional sai para ser industrializado ou reparado fora e, ao retornar, o imposto incide sobre o valor agregado no exterior."
+    },
+    {
+     "heading": "Repetro",
+     "body": "Regime aduaneiro especial para bens destinados à exploração e à produção de petróleo e gás natural. Permite importar (e em certos casos adquirir no mercado interno) com suspensão, em modalidades como admissão temporária e permanente. A LC 214 preserva a suspensão, com prazo até 31/12/2040 e conversão em alíquota zero após 5 anos na modalidade permanente."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Calçadista compra couro importado com drawback suspensão, comprometendo-se a exportar sapatos. Se exporta no prazo, o tributo não é cobrado; se vende parte no Brasil sem exportar, paga o tributo correspondente com acréscimos."
+   },
+   "pitfalls": [
+    "Drawback é ligado a exportar; Recof admite destinar ao mercado interno.",
+    "Passivo: a mercadoria sai do Brasil; ativo: entra no Brasil.",
+    "No aperfeiçoamento passivo, o II incide sobre o valor agregado lá fora."
+   ],
+   "summary": [
+    "Aperfeiçoamento: industrialização com suspensão.",
+    "Drawback: compromisso de exportar.",
+    "Repetro: óleo e gás."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-lc214",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "suspensão de IBS/CBS por tipo de regime na LC 214/2025, arts. 84 a 105, em trecho do texto compilado"
+  },
+  {
+   "id": "adua-l16",
+   "topicCode": "4.2",
+   "covers": [
+    "4.2",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3"
+   ],
+   "title": "Áreas especiais: Zona Franca de Manaus, ALC e ZPE",
+   "objectives": [
+    "Conhecer as finalidades de cada área",
+    "Saber o que acontece quando o produto vai ao mercado nacional"
+   ],
+   "sections": [
+    {
+     "heading": "Por que áreas especiais",
+     "body": "São regiões onde a tributação é diferenciada para atrair indústria, comércio e desenvolvimento, ou para favorecer a exportação. O benefício vale para dentro da área e, quando a mercadoria segue para o restante do país, em regra há cobrança."
+    },
+    {
+     "heading": "Zona Franca de Manaus",
+     "body": "Criada pelo Decreto-Lei 288/1967 para desenvolver a Amazônia. Mercadorias estrangeiras para consumo ou industrialização na ZFM entram com isenção de II e IPI, salvo exceções (como armas, fumo, bebidas alcoólicas e automóveis de passageiros). Produtos industrializados ali que saem para o resto do país podem ter II reduzido sobre os insumos importados, conforme regras de cada processo produtivo. A Constituição (ADCT, art. 92-A) mantém os benefícios até 2073."
+    },
+    {
+     "heading": "Áreas de Livre Comércio",
+     "body": "São cidades de fronteira ou isoladas da Amazônia (como Tabatinga, Guajará-Mirim, Boa Vista, Bonfim, Macapá-Santana, Brasiléia-Epitaciolândia e Cruzeiro do Sul) com benefícios fiscais próprios, semelhantes em parte aos da ZFM, voltados ao desenvolvimento local."
+    },
+    {
+     "heading": "Zonas de Processamento de Exportação",
+     "body": "Áreas de livre comércio com o exterior, onde se instalam empresas voltadas à exportação (Lei 11.508/2007). Os tributos sobre máquinas, insumos e outros bens ficam suspensos, sob condição. A exigência antiga de exportar percentual mínimo foi revista em 2021; vendas ao mercado interno pagam os tributos."
+    },
+    {
+     "heading": "Reforma tributária",
+     "body": "A LC 214 suspende IBS e CBS nas importações e aquisições de máquinas, matérias-primas e embalagens por empresas em ZPE (arts. 99 a 104); a suspensão vira alíquota zero com a exportação, ou após dois anos no caso de bens do ativo, e é exigida com acréscimos se houver desvio ou revenda."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma indústria em ZPE importa máquina (suspensão) e matéria-prima. Exporta o produto: a suspensão dos insumos vira zero. Se vender parte no mercado interno, paga os tributos correspondentes."
+   },
+   "pitfalls": [
+    "ZFM não isenta tudo: há exceções importantes.",
+    "ZPE é voltada a exportação, não é free shop.",
+    "Venda para o restante do país costuma atrair tributação."
+   ],
+   "summary": [
+    "ZFM: desenvolvimento da Amazônia.",
+    "ALC: municípios da fronteira amazônica.",
+    "ZPE: exportação com suspensão."
+   ],
+   "sourceIds": [
+    "adua-dl288",
+    "adua-l11508",
+    "adua-lc214",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 99 a 104 da LC 214/2025 (ZPE); demais pontos redigidos de memória"
   }
  ],
  "cards": [
@@ -529,6 +1091,330 @@
    "lessonId": "adua-l5",
    "front": "Conserto no exterior de bem nacional?",
    "back": "Exportação temporária para aperfeiçoamento passivo."
+  },
+  {
+   "id": "adua-c27",
+   "lessonId": "adua-l8",
+   "front": "Qual artigo da CF trata do controle do comércio exterior?",
+   "back": "Art. 237: fiscalização e controle pelo Ministério da Fazenda."
+  },
+  {
+   "id": "adua-c28",
+   "lessonId": "adua-l8",
+   "front": "O território aduaneiro abrange o quê?",
+   "back": "Todo o território nacional, com zona primária e zona secundária."
+  },
+  {
+   "id": "adua-c29",
+   "lessonId": "adua-l8",
+   "front": "O que é órgão anuente?",
+   "back": "Órgão que precisa autorizar a importação ou exportação de certa mercadoria (ex.: Anvisa)."
+  },
+  {
+   "id": "adua-c30",
+   "lessonId": "adua-l8",
+   "front": "Quem é o depositário?",
+   "back": "Quem guarda a mercadoria sob controle aduaneiro, como o administrador de um recinto alfandegado."
+  },
+  {
+   "id": "adua-c31",
+   "lessonId": "adua-l8",
+   "front": "Qual é a autoridade aduaneira que lança e aplica perdimento?",
+   "back": "O Auditor-Fiscal da Receita Federal."
+  },
+  {
+   "id": "adua-c32",
+   "lessonId": "adua-l8",
+   "front": "O que o Portal Único integra?",
+   "back": "Dados, licenças e declarações de órgãos e intervenientes em um só sistema."
+  },
+  {
+   "id": "adua-c33",
+   "lessonId": "adua-l9",
+   "front": "O que é desembaraço aduaneiro?",
+   "back": "Ato que encerra a conferência e libera a mercadoria."
+  },
+  {
+   "id": "adua-c34",
+   "lessonId": "adua-l9",
+   "front": "Sigla DU-E significa?",
+   "back": "Declaração Única de Exportação."
+  },
+  {
+   "id": "adua-c35",
+   "lessonId": "adua-l9",
+   "front": "O que é LPCO?",
+   "back": "Licenças, permissões, certificados e outros documentos dos órgãos anuentes."
+  },
+  {
+   "id": "adua-c36",
+   "lessonId": "adua-l9",
+   "front": "Canal vermelho inclui o quê?",
+   "back": "Exame documental e verificação física da mercadoria."
+  },
+  {
+   "id": "adua-c37",
+   "lessonId": "adua-l9",
+   "front": "Canal cinza serve para quê?",
+   "back": "Apurar indícios de fraude, inclusive no valor, em procedimento especial."
+  },
+  {
+   "id": "adua-c38",
+   "lessonId": "adua-l9",
+   "front": "Canal verde impede revisão futura?",
+   "back": "Não. A revisão aduaneira continua possível no prazo legal."
+  },
+  {
+   "id": "adua-c39",
+   "lessonId": "adua-l10",
+   "front": "Qual declaração inicia o despacho de exportação?",
+   "back": "A DU-E."
+  },
+  {
+   "id": "adua-c40",
+   "lessonId": "adua-l10",
+   "front": "Quais os canais da exportação?",
+   "back": "Verde, laranja e vermelho."
+  },
+  {
+   "id": "adua-c41",
+   "lessonId": "adua-l10",
+   "front": "O que é presença de carga?",
+   "back": "Confirmação pelo recinto de que recebeu a mercadoria."
+  },
+  {
+   "id": "adua-c42",
+   "lessonId": "adua-l10",
+   "front": "Quem informa o embarque?",
+   "back": "O transportador."
+  },
+  {
+   "id": "adua-c43",
+   "lessonId": "adua-l10",
+   "front": "O que é averbação?",
+   "back": "Confirmação do efetivo embarque ou saída do país."
+  },
+  {
+   "id": "adua-c44",
+   "lessonId": "adua-l10",
+   "front": "O canal laranja significa?",
+   "back": "Exame documental, sem verificação física em regra."
+  },
+  {
+   "id": "adua-c45",
+   "lessonId": "adua-l11",
+   "front": "O que é despacho antecipado?",
+   "back": "Registro da declaração antes da chegada da carga, em hipóteses previstas."
+  },
+  {
+   "id": "adua-c46",
+   "lessonId": "adua-l11",
+   "front": "O que é revisão aduaneira?",
+   "back": "Reexame, após o desembaraço, dos tributos e informações da declaração."
+  },
+  {
+   "id": "adua-c47",
+   "lessonId": "adua-l11",
+   "front": "Prazo para concluir a revisão?",
+   "back": "5 anos do registro da declaração."
+  },
+  {
+   "id": "adua-c48",
+   "lessonId": "adua-l11",
+   "front": "O que a auditoria posterior examina?",
+   "back": "Registros, sistemas, documentos e operações da empresa."
+  },
+  {
+   "id": "adua-c49",
+   "lessonId": "adua-l11",
+   "front": "Art. 146 do CTN trata de quê?",
+   "back": "Mudança de critério jurídico vale só para fatos posteriores."
+  },
+  {
+   "id": "adua-c50",
+   "lessonId": "adua-l11",
+   "front": "Entrega antecipada dispensa a conferência?",
+   "back": "Não. Ela pode ser concluída depois."
+  },
+  {
+   "id": "adua-c51",
+   "lessonId": "adua-l12",
+   "front": "Abandono após a descarga sem despacho?",
+   "back": "90 dias."
+  },
+  {
+   "id": "adua-c52",
+   "lessonId": "adua-l12",
+   "front": "Abandono por despacho interrompido por culpa do importador?",
+   "back": "60 dias."
+  },
+  {
+   "id": "adua-c53",
+   "lessonId": "adua-l12",
+   "front": "O que é presunção de mercadorias idênticas?",
+   "back": "Mesma descrição do mesmo contribuinte presume-se a mesma mercadoria, salvo prova em contrário."
+  },
+  {
+   "id": "adua-c54",
+   "lessonId": "adua-l12",
+   "front": "Lei que trata dessa presunção?",
+   "back": "Lei 10.833/2003, art. 68."
+  },
+  {
+   "id": "adua-c55",
+   "lessonId": "adua-l12",
+   "front": "Mercadoria sem autorização do anuente, o que acontece?",
+   "back": "Destruição ou devolução ao exterior, às custas do importador."
+  },
+  {
+   "id": "adua-c56",
+   "lessonId": "adua-l12",
+   "front": "Como evitar perdimento por abandono?",
+   "back": "Iniciar o despacho pagando tributos, acréscimos e despesas, antes da aplicação da pena."
+  },
+  {
+   "id": "adua-c57",
+   "lessonId": "adua-l13",
+   "front": "O que fica suspenso nos regimes especiais?",
+   "back": "O pagamento dos tributos, sob condição."
+  },
+  {
+   "id": "adua-c58",
+   "lessonId": "adua-l13",
+   "front": "Trânsito aduaneiro serve para?",
+   "back": "Transportar mercadoria sob controle de um ponto a outro."
+  },
+  {
+   "id": "adua-c59",
+   "lessonId": "adua-l13",
+   "front": "Uso econômico em admissão temporária: como paga?",
+   "back": "Proporcionalmente ao tempo de permanência."
+  },
+  {
+   "id": "adua-c60",
+   "lessonId": "adua-l13",
+   "front": "Taxa diária do IBS/CBS no uso econômico (LC 214)?",
+   "back": "0,033% ao dia sobre o tributo devido."
+  },
+  {
+   "id": "adua-c61",
+   "lessonId": "adua-l13",
+   "front": "Exportação temporária permite o quê?",
+   "back": "Saída por prazo e retorno sem II."
+  },
+  {
+   "id": "adua-c62",
+   "lessonId": "adua-l13",
+   "front": "Descumprido o prazo, o que acontece?",
+   "back": "Exige-se o tributo suspenso, com acréscimos."
+  },
+  {
+   "id": "adua-c63",
+   "lessonId": "adua-l14",
+   "front": "Finalidade do entreposto aduaneiro?",
+   "back": "Armazenar com suspensão até definir o destino."
+  },
+  {
+   "id": "adua-c64",
+   "lessonId": "adua-l14",
+   "front": "Quem usa o depósito afiançado?",
+   "back": "Empresa de transporte internacional, para sua própria frota."
+  },
+  {
+   "id": "adua-c65",
+   "lessonId": "adua-l14",
+   "front": "Para que serve o depósito franco?",
+   "back": "Mercadoria em trânsito de país que usa porto brasileiro por acordo."
+  },
+  {
+   "id": "adua-c66",
+   "lessonId": "adua-l14",
+   "front": "No DAC, a mercadoria é considerada?",
+   "back": "Exportada, mesmo permanecendo no Brasil."
+  },
+  {
+   "id": "adua-c67",
+   "lessonId": "adua-l14",
+   "front": "O que é loja franca?",
+   "back": "Estabelecimento que vende a viajantes internacionais com tributos suspensos/isentos."
+  },
+  {
+   "id": "adua-c68",
+   "lessonId": "adua-l14",
+   "front": "Depósito especial guarda o quê?",
+   "back": "Peças e materiais de reposição/manutenção."
+  },
+  {
+   "id": "adua-c69",
+   "lessonId": "adua-l15",
+   "front": "O que o drawback suspensão exige?",
+   "back": "Ato concessório e compromisso de exportar no prazo."
+  },
+  {
+   "id": "adua-c70",
+   "lessonId": "adua-l15",
+   "front": "Recof diferencia-se do drawback por?",
+   "back": "Controle informatizado e possibilidade de destinar ao mercado interno pagando tributo."
+  },
+  {
+   "id": "adua-c71",
+   "lessonId": "adua-l15",
+   "front": "Admissão temporária para aperfeiçoamento ativo?",
+   "back": "Bem estrangeiro entra, é industrializado e retorna ao exterior."
+  },
+  {
+   "id": "adua-c72",
+   "lessonId": "adua-l15",
+   "front": "Base no aperfeiçoamento passivo?",
+   "back": "Valor agregado no exterior."
+  },
+  {
+   "id": "adua-c73",
+   "lessonId": "adua-l15",
+   "front": "Repetro atende qual setor?",
+   "back": "Petróleo e gás natural."
+  },
+  {
+   "id": "adua-c74",
+   "lessonId": "adua-l15",
+   "front": "Prazo do Repetro na LC 214?",
+   "back": "Suspensão até 31/12/2040."
+  },
+  {
+   "id": "adua-c75",
+   "lessonId": "adua-l16",
+   "front": "Norma que criou a ZFM?",
+   "back": "Decreto-Lei 288/1967."
+  },
+  {
+   "id": "adua-c76",
+   "lessonId": "adua-l16",
+   "front": "Até quando a CF mantém os benefícios da ZFM?",
+   "back": "2073 (ADCT, art. 92-A)."
+  },
+  {
+   "id": "adua-c77",
+   "lessonId": "adua-l16",
+   "front": "Cite exceções à isenção na ZFM.",
+   "back": "Armas, fumo, bebidas alcoólicas e automóveis de passageiros."
+  },
+  {
+   "id": "adua-c78",
+   "lessonId": "adua-l16",
+   "front": "Lei das ZPE?",
+   "back": "Lei 11.508/2007."
+  },
+  {
+   "id": "adua-c79",
+   "lessonId": "adua-l16",
+   "front": "Conversão da suspensão em ZPE com exportação?",
+   "back": "Em alíquota zero."
+  },
+  {
+   "id": "adua-c80",
+   "lessonId": "adua-l16",
+   "front": "ALC ficam principalmente onde?",
+   "back": "Na região amazônica, perto de fronteiras."
   }
  ],
  "questions": [
@@ -1107,6 +1993,1086 @@
     "Só até 50."
    ],
    "trap": "Deduzir os 30 da base."
+  },
+  {
+   "id": "adua-q25",
+   "lessonId": "adua-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Segundo a Constituição, a fiscalização e o controle do comércio exterior, essenciais à defesa dos interesses fazendários nacionais, cabem ao",
+   "options": [
+    "Ministério da Fazenda.",
+    "Ministério das Relações Exteriores.",
+    "Banco Central do Brasil.",
+    "Senado Federal.",
+    "Ministério da Defesa."
+   ],
+   "answer": 0,
+   "explanation": "O art. 237 da CF é o fundamento constitucional da aduana.",
+   "optionNotes": [
+    "Correta: art. 237.",
+    "Conduz a diplomacia, não a fiscalização aduaneira.",
+    "Cuida da política monetária e do câmbio.",
+    "É Legislativo.",
+    "Não tem essa atribuição."
+   ],
+   "trap": "Confundir política de comércio (Secex, Camex) com fiscalização."
+  },
+  {
+   "id": "adua-q26",
+   "lessonId": "adua-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Sobre o território aduaneiro, assinale a afirmação correta.",
+   "options": [
+    "Limita-se a portos e aeroportos.",
+    "Exclui o mar territorial do país.",
+    "Corresponde à zona secundária.",
+    "Abrange todo o território nacional.",
+    "Termina na zona de vigilância."
+   ],
+   "answer": 3,
+   "explanation": "O território aduaneiro é todo o território nacional; as zonas apenas organizam o controle.",
+   "optionNotes": [
+    "Isso é parte da zona primária.",
+    "O mar territorial integra o território.",
+    "Inclui também a primária.",
+    "Correta.",
+    "Vigilância é área de reforço, não o limite."
+   ],
+   "trap": "Reduzir a aduana aos locais de entrada."
+  },
+  {
+   "id": "adua-q27",
+   "lessonId": "adua-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um importador precisa de autorização sanitária antes de desembaraçar um produto. O órgão que autoriza é chamado de",
+   "options": [
+    "depositário da carga.",
+    "anuente da operação.",
+    "operador econômico.",
+    "autoridade aduaneira.",
+    "agente de carga."
+   ],
+   "answer": 1,
+   "explanation": "Anuência é a autorização do órgão competente para a mercadoria.",
+   "optionNotes": [
+    "Depositário guarda a mercadoria.",
+    "Correta.",
+    "OEA é certificação de intervenientes.",
+    "É a Receita Federal.",
+    "É interveniente privado do transporte."
+   ],
+   "trap": "Achar que a anuência substitui o desembaraço."
+  },
+  {
+   "id": "adua-q28",
+   "lessonId": "adua-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É interveniente privado no comércio exterior, e não órgão público,",
+   "options": [
+    "a Secretaria de Comércio Exterior.",
+    "o Banco Central.",
+    "a Polícia Federal.",
+    "a Anvisa.",
+    "o agente de carga."
+   ],
+   "answer": 4,
+   "explanation": "Agente de carga atua por conta de transportadores e embarcadores.",
+   "optionNotes": [
+    "É órgão público.",
+    "É autarquia.",
+    "É órgão público.",
+    "É agência pública.",
+    "Correta."
+   ],
+   "trap": "Confundir anuente com operador."
+  },
+  {
+   "id": "adua-q29",
+   "lessonId": "adua-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Uma mercadoria é retida em um porto seco, no interior do país. Considerando a jurisdição aduaneira, o porto seco",
+   "options": [
+    "está na zona primária.",
+    "fica fora do território aduaneiro.",
+    "está na zona secundária.",
+    "está sujeito só à polícia.",
+    "integra o mar territorial."
+   ],
+   "answer": 2,
+   "explanation": "Porto seco é recinto alfandegado de zona secundária e continua sob controle aduaneiro.",
+   "optionNotes": [
+    "Primária é a área de entrada e saída.",
+    "Todo o território nacional é aduaneiro.",
+    "Correta.",
+    "A aduana atua em todo o território.",
+    "É área terrestre interior."
+   ],
+   "trap": "Pensar que recinto alfandegado é sempre zona primária."
+  },
+  {
+   "id": "adua-q30",
+   "lessonId": "adua-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O ato que encerra a conferência e autoriza a entrega da mercadoria é o",
+   "options": [
+    "desembaraço aduaneiro.",
+    "registro da declaração.",
+    "licenciamento prévio.",
+    "lançamento de ofício.",
+    "alfandegamento do local."
+   ],
+   "answer": 0,
+   "explanation": "Desembaraço é o ato final da conferência.",
+   "optionNotes": [
+    "Correta.",
+    "É o início do despacho.",
+    "Ocorre antes, no órgão anuente.",
+    "É constituição de crédito pelo Fisco.",
+    "É ato que habilita o recinto."
+   ],
+   "trap": "Trocar registro por desembaraço."
+  },
+  {
+   "id": "adua-q31",
+   "lessonId": "adua-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No Portal Único, a declaração usada para exportação é a",
+   "options": [
+    "Duimp.",
+    "DI.",
+    "LPCO.",
+    "DU-E.",
+    "DSE."
+   ],
+   "answer": 3,
+   "explanation": "DU-E: Declaração Única de Exportação.",
+   "optionNotes": [
+    "É de importação.",
+    "Antiga declaração de importação.",
+    "É documento de licenciamento.",
+    "Correta.",
+    "Era a declaração simplificada, não a declaração única."
+   ],
+   "trap": "Confundir Duimp com DU-E."
+  },
+  {
+   "id": "adua-q32",
+   "lessonId": "adua-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na conferência de importação, o canal que exige exame documental sem verificação física, em regra, é o",
+   "options": [
+    "verde.",
+    "amarelo.",
+    "vermelho.",
+    "cinza.",
+    "laranja."
+   ],
+   "answer": 1,
+   "explanation": "Amarelo: documentos. Vermelho: documentos e mercadoria.",
+   "optionNotes": [
+    "Há liberação sem conferência.",
+    "Correta.",
+    "Inclui verificação física.",
+    "Procedimento especial por indícios de fraude.",
+    "É canal da exportação."
+   ],
+   "trap": "Trocar amarelo por laranja, que é do despacho de exportação."
+  },
+  {
+   "id": "adua-q33",
+   "lessonId": "adua-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a liberação no canal verde, é correto afirmar que",
+   "options": [
+    "homologa os tributos em definitivo.",
+    "exige verificação da mercadoria.",
+    "dispensa o pagamento dos tributos.",
+    "é exclusiva de empresas OEA.",
+    "não impede revisão posterior."
+   ],
+   "answer": 4,
+   "explanation": "A revisão aduaneira alcança operações já desembaraçadas.",
+   "optionNotes": [
+    "Não há homologação definitiva.",
+    "É o vermelho.",
+    "O pagamento ocorre.",
+    "OEA facilita, mas não é exclusividade.",
+    "Correta."
+   ],
+   "trap": "Achar que canal verde é imunidade a fiscalização."
+  },
+  {
+   "id": "adua-q34",
+   "lessonId": "adua-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o controle aduaneiro, assinale a opção correta.",
+   "options": [
+    "É integral em todas as declarações.",
+    "Encerra-se com o desembaraço.",
+    "É seletivo e pode ocorrer após a liberação.",
+    "Cabe só aos órgãos anuentes.",
+    "É restrito à importação."
+   ],
+   "answer": 2,
+   "explanation": "Gestão de risco e fiscalização posterior caracterizam o controle moderno.",
+   "optionNotes": [
+    "A seleção é por risco.",
+    "Há controle posterior.",
+    "Correta.",
+    "A aduana é a principal.",
+    "Alcança a exportação."
+   ],
+   "trap": "Pensar que o controle acaba na liberação."
+  },
+  {
+   "id": "adua-q35",
+   "lessonId": "adua-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No despacho de exportação, o ato que confirma a efetiva saída da mercadoria é a",
+   "options": [
+    "averbação.",
+    "presença de carga.",
+    "parametrização.",
+    "habilitação.",
+    "anuência."
+   ],
+   "answer": 0,
+   "explanation": "Averbação confirma o embarque ou a saída.",
+   "optionNotes": [
+    "Correta.",
+    "Só informa o recebimento no recinto.",
+    "É a seleção do canal.",
+    "É o cadastro do interveniente.",
+    "É autorização de órgão."
+   ],
+   "trap": "Confundir desembaraço com averbação."
+  },
+  {
+   "id": "adua-q36",
+   "lessonId": "adua-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Canal do despacho de exportação que exige apenas exame dos documentos:",
+   "options": [
+    "amarelo.",
+    "verde.",
+    "vermelho.",
+    "laranja.",
+    "cinza."
+   ],
+   "answer": 3,
+   "explanation": "Na exportação, o exame documental é o laranja.",
+   "optionNotes": [
+    "É da importação.",
+    "Não há exame.",
+    "Há verificação física.",
+    "Correta.",
+    "É da importação, em procedimento especial."
+   ],
+   "trap": "Transportar os canais da importação."
+  },
+  {
+   "id": "adua-q37",
+   "lessonId": "adua-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em regra, a DU-E é parametrizada depois de",
+   "options": [
+    "o navio partir do porto.",
+    "a carga ser recepcionada no recinto.",
+    "a averbação do embarque.",
+    "o pagamento do câmbio.",
+    "a emissão do certificado de origem."
+   ],
+   "answer": 1,
+   "explanation": "A presença de carga antecede a seleção de canal.",
+   "optionNotes": [
+    "A partida vem depois do desembaraço.",
+    "Correta.",
+    "É a etapa final.",
+    "Não condiciona a parametrização.",
+    "Não é etapa obrigatória."
+   ],
+   "trap": "Inverter a ordem das etapas."
+  },
+  {
+   "id": "adua-q38",
+   "lessonId": "adua-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na exportação, o responsável por informar o embarque da mercadoria é o",
+   "options": [
+    "importador estrangeiro.",
+    "órgão anuente.",
+    "despachante do comprador.",
+    "perito aduaneiro.",
+    "transportador."
+   ],
+   "answer": 4,
+   "explanation": "O transportador manifesta o embarque.",
+   "optionNotes": [
+    "Não presta informação à aduana brasileira.",
+    "Só autoriza.",
+    "Não atua nisso.",
+    "Emite laudos técnicos.",
+    "Correta."
+   ],
+   "trap": "Atribuir ao exportador toda informação."
+  },
+  {
+   "id": "adua-q39",
+   "lessonId": "adua-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Mercadoria foi desembaraçada para exportação, mas não embarcou. Considerando o despacho, a exportação",
+   "options": [
+    "está comprovada pelo desembaraço.",
+    "converte-se em importação.",
+    "ainda não está averbada.",
+    "gera automaticamente perdimento.",
+    "dispensa a DU-E para novo embarque."
+   ],
+   "answer": 2,
+   "explanation": "Só a averbação confirma a saída efetiva.",
+   "optionNotes": [
+    "Desembaraço não prova a saída.",
+    "Não há esse efeito.",
+    "Correta.",
+    "Não é consequência automática.",
+    "A declaração continua necessária."
+   ],
+   "trap": "Tomar autorização de embarque por exportação consumada."
+  },
+  {
+   "id": "adua-q40",
+   "lessonId": "adua-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A revisão aduaneira deve ser concluída em até cinco anos contados",
+   "options": [
+    "do registro da declaração.",
+    "da chegada do veículo.",
+    "do desembaraço da mercadoria.",
+    "do pagamento do câmbio.",
+    "do início da auditoria."
+   ],
+   "answer": 0,
+   "explanation": "O prazo conta do registro da DI/Duimp.",
+   "optionNotes": [
+    "Correta.",
+    "O marco é o registro.",
+    "Não é o marco legal.",
+    "Não importa.",
+    "O prazo não reinicia assim."
+   ],
+   "trap": "Contar do desembaraço."
+  },
+  {
+   "id": "adua-q41",
+   "lessonId": "adua-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Autorizar a liberação da mercadoria antes de concluir a conferência é",
+   "options": [
+    "despacho antecipado.",
+    "despacho fracionado.",
+    "revisão aduaneira.",
+    "entrega antecipada.",
+    "devolução ao exterior."
+   ],
+   "answer": 3,
+   "explanation": "São institutos diferentes: antecipar o registro x antecipar a entrega.",
+   "optionNotes": [
+    "Antecipa o registro, não a entrega.",
+    "Divide a carga em lotes.",
+    "É posterior ao desembaraço.",
+    "Correta.",
+    "A carga retorna."
+   ],
+   "trap": "Confundir os dois antecipados."
+  },
+  {
+   "id": "adua-q42",
+   "lessonId": "adua-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A auditoria posterior à liberação permite à aduana",
+   "options": [
+    "cancelar qualquer desembaraço.",
+    "examinar registros e operações da empresa.",
+    "dispensar a decadência.",
+    "substituir o despacho de todos.",
+    "aplicar tributo sem lançamento."
+   ],
+   "answer": 1,
+   "explanation": "A auditoria alcança a empresa e suas operações.",
+   "optionNotes": [
+    "Não há esse poder genérico.",
+    "Correta.",
+    "Prazos se aplicam.",
+    "Complementa, não substitui.",
+    "Exige lançamento."
+   ],
+   "trap": "Achar que a fiscalização termina no despacho."
+  },
+  {
+   "id": "adua-q43",
+   "lessonId": "adua-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Fisco muda, em 2026, a interpretação que adotava sobre a classificação de um produto. A nova interpretação, para a mesma empresa,",
+   "options": [
+    "retroage até cinco anos.",
+    "retroage se houver imposto a pagar.",
+    "é nula em qualquer caso.",
+    "exige lei complementar.",
+    "vale para fatos posteriores."
+   ],
+   "answer": 4,
+   "explanation": "Proteção da confiança: o novo critério só alcança o futuro.",
+   "optionNotes": [
+    "Critério novo não retroage.",
+    "O interesse do Fisco não muda a regra.",
+    "Pode valer para o futuro.",
+    "Mudança de critério não depende de lei.",
+    "Correta: CTN art. 146."
+   ],
+   "trap": "Supor que revisão permite reinterpretar o passado."
+  },
+  {
+   "id": "adua-q44",
+   "lessonId": "adua-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Perecíveis podem ter a declaração registrada antes de chegar ao país. Trata-se de",
+   "options": [
+    "desembaraço provisório.",
+    "entrega antecipada.",
+    "despacho antecipado.",
+    "despacho simplificado.",
+    "admissão temporária."
+   ],
+   "answer": 2,
+   "explanation": "O antecipado adianta o registro.",
+   "optionNotes": [
+    "Não é o nome do instituto.",
+    "Refere-se à liberação.",
+    "Correta.",
+    "É declaração reduzida.",
+    "É regime especial."
+   ],
+   "trap": "Chamar toda agilidade de entrega antecipada."
+  },
+  {
+   "id": "adua-q45",
+   "lessonId": "adua-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A mercadoria permanece em recinto alfandegado sem início do despacho. O prazo geral para caracterizar abandono, contado da descarga, é de",
+   "options": [
+    "90 dias.",
+    "30 dias.",
+    "45 dias.",
+    "60 dias.",
+    "120 dias."
+   ],
+   "answer": 0,
+   "explanation": "Regra geral: 90 dias da descarga.",
+   "optionNotes": [
+    "Correta.",
+    "Prazo inferior ao legal.",
+    "Refere-se à permanência em zona secundária.",
+    "Refere-se à interrupção do despacho.",
+    "Acima do previsto."
+   ],
+   "trap": "Misturar os três prazos."
+  },
+  {
+   "id": "adua-q46",
+   "lessonId": "adua-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Há mercadorias descritas de forma semelhante em duas declarações do mesmo importador. Para o tratamento tributário, elas são",
+   "options": [
+    "sempre distintas, em qualquer caso.",
+    "idênticas sem admitir prova.",
+    "idênticas se tiverem o mesmo frete.",
+    "presumidas idênticas, salvo prova em contrário.",
+    "examinadas só no canal vermelho."
+   ],
+   "answer": 3,
+   "explanation": "Presunção relativa do art. 68.",
+   "optionNotes": [
+    "Há presunção em sentido oposto.",
+    "A presunção é relativa.",
+    "O critério é a descrição.",
+    "Correta.",
+    "Não há essa limitação."
+   ],
+   "trap": "Achar que a presunção é absoluta."
+  },
+  {
+   "id": "adua-q47",
+   "lessonId": "adua-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mercadoria com importação não autorizada por órgão competente deve, em regra, ser",
+   "options": [
+    "liberada mediante multa.",
+    "destruída ou devolvida ao exterior.",
+    "doada a órgãos públicos.",
+    "entregue sob termo ao importador.",
+    "registrada em regime especial."
+   ],
+   "answer": 1,
+   "explanation": "Destino: destruição ou devolução, às expensas do importador.",
+   "optionNotes": [
+    "Falta autorização não se resolve com multa.",
+    "Correta.",
+    "Não é o previsto.",
+    "Seria contrariar a proibição.",
+    "Regime não supre autorização."
+   ],
+   "trap": "Pensar que o pagamento resolve."
+  },
+  {
+   "id": "adua-q48",
+   "lessonId": "adua-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Antes de aplicada a pena de perdimento por abandono, o importador pode",
+   "options": [
+    "obter isenção dos tributos.",
+    "reexportar sem qualquer despesa.",
+    "anular os prazos vencidos.",
+    "exigir a entrega sem conferência.",
+    "iniciar o despacho pagando o devido."
+   ],
+   "answer": 4,
+   "explanation": "A regularização exige tributos, acréscimos e despesas.",
+   "optionNotes": [
+    "Não há isenção.",
+    "Há custos e condições.",
+    "Não se anulam prazos.",
+    "A conferência continua.",
+    "Correta."
+   ],
+   "trap": "Considerar o abandono irreversível."
+  },
+  {
+   "id": "adua-q49",
+   "lessonId": "adua-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um laudo demonstra que a mercadoria de uma importação tem composição diferente da declarada. Outras importações do mesmo contribuinte com descrição igual",
+   "options": [
+    "ficam imunes à revisão.",
+    "só se analisam com nova amostra.",
+    "podem ser alcançadas pela presunção.",
+    "prescrevem imediatamente.",
+    "dependem de autorização judicial."
+   ],
+   "answer": 2,
+   "explanation": "A presunção permite estender o resultado, respeitados os prazos.",
+   "optionNotes": [
+    "Não há imunidade.",
+    "A presunção dispensa, salvo prova contrária.",
+    "Correta.",
+    "Não há essa regra.",
+    "A aduana aplica a presunção."
+   ],
+   "trap": "Limitar o laudo à única operação."
+  },
+  {
+   "id": "adua-q50",
+   "lessonId": "adua-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Mercadoria segue do porto para um porto seco, sob controle, com tributos suspensos, para lá ser despachada. O regime é o de",
+   "options": [
+    "trânsito aduaneiro.",
+    "entreposto aduaneiro.",
+    "admissão temporária.",
+    "exportação temporária.",
+    "depósito franco."
+   ],
+   "answer": 0,
+   "explanation": "Trânsito é o transporte sob controle.",
+   "optionNotes": [
+    "Correta.",
+    "É regime de armazenagem.",
+    "É permanência de bem para uso.",
+    "A mercadoria não sai do país.",
+    "É para cargas de país sem litoral."
+   ],
+   "trap": "Chamar de entreposto a simples movimentação."
+  },
+  {
+   "id": "adua-q51",
+   "lessonId": "adua-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Equipamentos estrangeiros expostos em feira e depois reexportados têm, em regra,",
+   "options": [
+    "pagamento integral na entrada.",
+    "pagamento proporcional ao tempo.",
+    "isenção definitiva sem prazo.",
+    "suspensão total dos tributos.",
+    "drawback de restituição."
+   ],
+   "answer": 3,
+   "explanation": "Evento, sem uso econômico: suspensão total.",
+   "optionNotes": [
+    "Não há consumo definitivo.",
+    "É para uso econômico.",
+    "Há prazo e reexportação.",
+    "Correta.",
+    "É incentivo à exportação."
+   ],
+   "trap": "Aplicar a proporcionalidade a toda admissão temporária."
+  },
+  {
+   "id": "adua-q52",
+   "lessonId": "adua-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Máquina nacional enviada ao exterior por prazo certo para demonstração e trazida de volta utiliza a",
+   "options": [
+    "admissão temporária.",
+    "exportação temporária.",
+    "importação definitiva.",
+    "reimportação com drawback.",
+    "entrega antecipada."
+   ],
+   "answer": 1,
+   "explanation": "Bem nacional que sai e volta: exportação temporária.",
+   "optionNotes": [
+    "É para bem estrangeiro no Brasil.",
+    "Correta.",
+    "Pagaria II sobre bem nacional.",
+    "Não há vínculo com drawback.",
+    "É etapa do despacho."
+   ],
+   "trap": "Inverter os nomes admissão e exportação."
+  },
+  {
+   "id": "adua-q53",
+   "lessonId": "adua-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um bem em admissão temporária para uso econômico fica 100 dias no país. Pela regra da LC 214, a fração do IBS/CBS devida é de",
+   "options": [
+    "0,33% do tributo cheio.",
+    "33% do tributo cheio.",
+    "100% do tributo cheio.",
+    "1% por dia de permanência.",
+    "3,3% do tributo cheio."
+   ],
+   "answer": 4,
+   "explanation": "0,033% ao dia × 100 dias = 3,3%.",
+   "optionNotes": [
+    "Erro de uma casa decimal.",
+    "Erro em sentido oposto.",
+    "Seria importação definitiva.",
+    "Não é a taxa da LC.",
+    "Correta: 0,033% × 100."
+   ],
+   "trap": "Errar a conversão de percentual."
+  },
+  {
+   "id": "adua-q54",
+   "lessonId": "adua-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Descumprido o prazo de um regime suspensivo, o tributo",
+   "options": [
+    "é automaticamente perdoado.",
+    "continua suspenso sem limite.",
+    "torna-se exigível com acréscimos.",
+    "é substituído por isenção.",
+    "é devido apenas sem juros."
+   ],
+   "answer": 2,
+   "explanation": "Suspensão depende do cumprimento da condição.",
+   "optionNotes": [
+    "Não há remissão.",
+    "A suspensão é condicionada.",
+    "Correta.",
+    "Não se converte em isenção.",
+    "Há acréscimos legais."
+   ],
+   "trap": "Confundir suspensão com isenção."
+  },
+  {
+   "id": "adua-q55",
+   "lessonId": "adua-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Regime que considera exportada a mercadoria nacional vendida a pessoa no exterior e ainda depositada no país:",
+   "options": [
+    "depósito alfandegado certificado.",
+    "entreposto aduaneiro de importação.",
+    "depósito franco internacional.",
+    "depósito afiançado marítimo.",
+    "loja franca de fronteira."
+   ],
+   "answer": 0,
+   "explanation": "No DAC a venda produz efeitos de exportação.",
+   "optionNotes": [
+    "Correta.",
+    "É para mercadoria estrangeira.",
+    "Serve a carga de país terceiro.",
+    "Atende à frota própria.",
+    "Vende a viajantes."
+   ],
+   "trap": "Confundir depósito franco com DAC."
+  },
+  {
+   "id": "adua-q56",
+   "lessonId": "adua-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Carga boliviana em trânsito por porto brasileiro fica armazenada sem tributos. O regime é o",
+   "options": [
+    "depósito especial.",
+    "depósito afiançado.",
+    "entreposto industrial.",
+    "depósito franco.",
+    "drawback de suspensão."
+   ],
+   "answer": 3,
+   "explanation": "Depósito franco atende países com direito de usar o porto.",
+   "optionNotes": [
+    "É para peças de reposição.",
+    "É de transportadores.",
+    "É para industrialização.",
+    "Correta.",
+    "Liga-se à exportação."
+   ],
+   "trap": "Usar o especial por ser 'estoque'."
+  },
+  {
+   "id": "adua-q57",
+   "lessonId": "adua-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma companhia aérea internacional mantém no Brasil peças para manutenção de suas próprias aeronaves. Usa o",
+   "options": [
+    "depósito especial.",
+    "depósito afiançado.",
+    "depósito franco.",
+    "depósito certificado.",
+    "entreposto comum."
+   ],
+   "answer": 1,
+   "explanation": "Afiançado: empresa de transporte, para sua própria frota.",
+   "optionNotes": [
+    "Atende clientes com peças.",
+    "Correta.",
+    "É de trânsito de país terceiro.",
+    "É de exportação ficta.",
+    "Há regime específico."
+   ],
+   "trap": "Trocar especial e afiançado."
+  },
+  {
+   "id": "adua-q58",
+   "lessonId": "adua-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Importador quer armazenar mercadoria e pagar tributos apenas quando vendê-la no país. O regime indicado é o",
+   "options": [
+    "trânsito aduaneiro.",
+    "drawback isenção.",
+    "exportação temporária.",
+    "admissão temporária.",
+    "entreposto aduaneiro."
+   ],
+   "answer": 4,
+   "explanation": "O entreposto adia o pagamento até o destino final.",
+   "optionNotes": [
+    "É transporte.",
+    "Reposição de insumos.",
+    "Bem nacional que sai.",
+    "Uso por prazo, sem venda.",
+    "Correta."
+   ],
+   "trap": "Confundir admissão com armazenagem."
+  },
+  {
+   "id": "adua-q59",
+   "lessonId": "adua-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre os regimes de depósito, assinale a correta.",
+   "options": [
+    "Extinguem os tributos na entrada da mercadoria.",
+    "Dispensam o controle aduaneiro no recinto.",
+    "Suspendem tributos enquanto a condição é cumprida.",
+    "Só admitem mercadoria nacional em estoque.",
+    "Não admitem prazo de permanência."
+   ],
+   "answer": 2,
+   "explanation": "A suspensão é condicional e temporária.",
+   "optionNotes": [
+    "Não há extinção na entrada.",
+    "O controle permanece.",
+    "Correta.",
+    "Há regimes para estrangeira.",
+    "Há prazos."
+   ],
+   "trap": "Tratar depósito como área livre."
+  },
+  {
+   "id": "adua-q60",
+   "lessonId": "adua-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Regime que suspende tributos sobre insumos condicionando à exportação do produto final:",
+   "options": [
+    "drawback suspensão.",
+    "trânsito aduaneiro.",
+    "depósito franco.",
+    "loja franca.",
+    "admissão para feira."
+   ],
+   "answer": 0,
+   "explanation": "Drawback: insumo hoje, exportação no prazo.",
+   "optionNotes": [
+    "Correta.",
+    "É transporte.",
+    "É armazenagem de trânsito.",
+    "É varejo a viajante.",
+    "É permanência."
+   ],
+   "trap": "Achar que é incentivo à importação para consumo."
+  },
+  {
+   "id": "adua-q61",
+   "lessonId": "adua-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa envia motor ao exterior para conserto e o traz de volta. O regime adequado é a exportação temporária para",
+   "options": [
+    "aperfeiçoamento ativo.",
+    "feira internacional.",
+    "depósito certificado.",
+    "aperfeiçoamento passivo.",
+    "consumo definitivo."
+   ],
+   "answer": 3,
+   "explanation": "Sai para ser trabalhado: passivo.",
+   "optionNotes": [
+    "É bem estrangeiro no Brasil.",
+    "Não é o caso.",
+    "Não há venda ao exterior.",
+    "Correta.",
+    "O bem retorna."
+   ],
+   "trap": "Inverter ativo e passivo."
+  },
+  {
+   "id": "adua-q62",
+   "lessonId": "adua-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No retorno de bem que saiu para aperfeiçoamento passivo, o Imposto de Importação recai sobre",
+   "options": [
+    "o valor total do bem retornado.",
+    "o valor agregado no exterior.",
+    "o frete de ida e de volta somente.",
+    "o lucro da empresa beneficiária.",
+    "o valor original da exportação."
+   ],
+   "answer": 1,
+   "explanation": "Só se tributa o que foi acrescido lá fora.",
+   "optionNotes": [
+    "Tributaria o que já era nacional.",
+    "Correta.",
+    "Não é só o frete.",
+    "Não é imposto sobre lucro.",
+    "O bem já era do país."
+   ],
+   "trap": "Cobrar de novo o bem inteiro."
+  },
+  {
+   "id": "adua-q63",
+   "lessonId": "adua-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o Recof, é correto afirmar que",
+   "options": [
+    "veda destinação ao mercado interno.",
+    "restringe-se ao petróleo e gás.",
+    "é isenção sem condições.",
+    "depende de cota anual de importação.",
+    "exige controle informatizado integrado."
+   ],
+   "answer": 4,
+   "explanation": "Recof é entreposto industrial sob controle informatizado.",
+   "optionNotes": [
+    "Pode destinar, pagando o tributo.",
+    "Isso é o Repetro.",
+    "É suspensão condicionada.",
+    "Não é o critério.",
+    "Correta."
+   ],
+   "trap": "Confundir Recof com Repetro."
+  },
+  {
+   "id": "adua-q64",
+   "lessonId": "adua-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pela LC 214, sobre o drawback e o IBS/CBS, é correto que",
+   "options": [
+    "há restituição em dinheiro após exportar.",
+    "há isenção de reposição de estoque.",
+    "há suspensão, sem modalidade de restituição.",
+    "o regime foi extinto para esses tributos.",
+    "a suspensão depende de cota de exportação."
+   ],
+   "answer": 2,
+   "explanation": "A LC 214 manteve a suspensão e afastou isenção e restituição para IBS/CBS.",
+   "optionNotes": [
+    "A restituição não se aplica.",
+    "A isenção não se aplica.",
+    "Correta.",
+    "A suspensão permanece.",
+    "Não há essa cota."
+   ],
+   "trap": "Aplicar as três modalidades aos novos tributos."
+  },
+  {
+   "id": "adua-q65",
+   "lessonId": "adua-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A Zona Franca de Manaus foi instituída com o objetivo principal de",
+   "options": [
+    "desenvolver a região amazônica.",
+    "arrecadar mais II na Amazônia.",
+    "abrigar só empresas exportadoras.",
+    "armazenar carga em trânsito.",
+    "controlar o câmbio regional."
+   ],
+   "answer": 0,
+   "explanation": "Objetivo de desenvolvimento regional.",
+   "optionNotes": [
+    "Correta.",
+    "Há desoneração.",
+    "Essa é a ZPE.",
+    "Isso é depósito.",
+    "Não é a finalidade."
+   ],
+   "trap": "Confundir ZFM com ZPE."
+  },
+  {
+   "id": "adua-q66",
+   "lessonId": "adua-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O ADCT mantém os incentivos da ZFM até",
+   "options": [
+    "2033.",
+    "2040.",
+    "2050.",
+    "2073.",
+    "2023."
+   ],
+   "answer": 3,
+   "explanation": "Art. 92-A do ADCT.",
+   "optionNotes": [
+    "Fim da transição do IBS.",
+    "Prazo do Repetro.",
+    "Prazo das ALC.",
+    "Correta.",
+    "Data anterior já superada."
+   ],
+   "trap": "Misturar prazos."
+  },
+  {
+   "id": "adua-q67",
+   "lessonId": "adua-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Área destinada a empresas voltadas à exportação, com suspensão de tributos:",
+   "options": [
+    "Área de Livre Comércio de fronteira.",
+    "Zona de Processamento de Exportação.",
+    "Zona primária alfandegada comum.",
+    "Loja franca de fronteira terrestre.",
+    "Depósito franco de porto."
+   ],
+   "answer": 1,
+   "explanation": "ZPE: foco em exportar.",
+   "optionNotes": [
+    "Voltada ao desenvolvimento local.",
+    "Correta.",
+    "É área de entrada e saída.",
+    "É varejo.",
+    "É para carga de trânsito."
+   ],
+   "trap": "Confundir ALC e ZPE."
+  },
+  {
+   "id": "adua-q68",
+   "lessonId": "adua-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Empresa em ZPE revende no mercado interno mercadoria importada com suspensão, sem cumprir a finalidade. O IBS/CBS suspenso",
+   "options": [
+    "vira alíquota zero por prazo.",
+    "é perdoado pela destinação.",
+    "fica suspenso indefinidamente.",
+    "converte-se em crédito do contribuinte.",
+    "é exigido com multa e juros."
+   ],
+   "answer": 4,
+   "explanation": "LC 214: desvio gera cobrança com acréscimos.",
+   "optionNotes": [
+    "Conversão pressupõe finalidade.",
+    "Não há perdão.",
+    "A condição foi descumprida.",
+    "Não há crédito.",
+    "Correta."
+   ],
+   "trap": "Crer que suspensão não volta."
+  },
+  {
+   "id": "adua-q69",
+   "lessonId": "adua-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um produto estrangeiro entra na ZFM para consumo. Sobre a isenção de II e IPI, é correto que",
+   "options": [
+    "vale para todos os bens sem exceção.",
+    "exige exportação em seguida.",
+    "há exceções, como armas e fumo.",
+    "só alcança bens de capital usados.",
+    "não existe desde a reforma."
+   ],
+   "answer": 2,
+   "explanation": "Há produtos excluídos do benefício.",
+   "optionNotes": [
+    "Há exceções.",
+    "Pode ser consumo local.",
+    "Correta.",
+    "Não há essa limitação.",
+    "Os incentivos persistem."
+   ],
+   "trap": "Achar que a ZFM é totalmente livre."
   }
  ]
 }
