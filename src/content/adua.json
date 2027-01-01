@@ -114,6 +114,30 @@
    "title": "Lei nº 11.898/2009 (RTU)",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11898.htm",
    "type": "norma"
+  },
+  {
+   "id": "adua-d70235",
+   "title": "Decreto nº 70.235/1972 (processo administrativo fiscal)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l9019",
+   "title": "Lei nº 9.019/1995 (direitos antidumping e compensatórios)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9019.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l12546",
+   "title": "Lei nº 12.546/2011 (origem não preferencial)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12546.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l9430",
+   "title": "Lei nº 9.430/1996",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -1459,6 +1483,403 @@
    ],
    "reviewedAt": "2027-01-01",
    "verification": "memoria"
+  },
+  {
+   "id": "adua-l25",
+   "topicCode": "6.2",
+   "covers": [
+    "6.2"
+   ],
+   "title": "Denúncia espontânea e autorregularização",
+   "objectives": [
+    "Saber quando a denúncia exclui a multa",
+    "Reconhecer seus limites no direito aduaneiro"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia",
+     "body": "Denúncia espontânea é o infrator avisar a própria falta antes de o Fisco agir, corrigindo-a e pagando o que for devido. Em troca, a lei afasta a penalidade. No CTN, é o art. 138; na aduana, o art. 102 do DL 37/1966."
+    },
+    {
+     "heading": "Quando não é espontânea",
+     "body": "No direito aduaneiro, não há espontaneidade se a denúncia é apresentada durante o despacho, até o desembaraço, ou depois do início de outro procedimento fiscal por ato escrito de ofício para apurar a infração."
+    },
+    {
+     "heading": "Alcance",
+     "body": "A exclusão aduaneira atinge penalidades tributárias ou administrativas, mas não as aplicáveis a mercadoria sujeita a perdimento. O CARF entende (Súmula 126) que não alcança multas por descumprimento de prazo para prestar informações à aduana: o atraso já se consumou."
+    },
+    {
+     "heading": "Novidades de 2026",
+     "body": "A LC 227/2026 fez o primeiro ato escrito de fiscalização (ou a apreensão) afastar a espontaneidade por 90 dias, prorrogáveis, em vez de 60 (Decreto 70.235, art. 7º, § 2º). A LC 236/2026 explicitou no art. 138 do CTN que a denúncia espontânea exclui também a multa de mora."
+    },
+    {
+     "heading": "Autorregularização",
+     "body": "Além da denúncia, há programas de conformidade em que a Receita avisa indícios (malha aduaneira) para o contribuinte corrigir antes da autuação. É a fiscalização que orienta antes de punir, valorizada pelas leis de conformidade."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Importador percebe, meses depois do desembaraço, que classificou errado e pagou menos. Antes de qualquer fiscalização, retifica a declaração e paga tributo e juros: a multa é excluída. Se a Receita já tivesse iniciado a apuração, não seria mais espontâneo."
+   },
+   "pitfalls": [
+    "Durante o despacho, não há denúncia espontânea.",
+    "Atraso em informar não é afastado (Súmula CARF 126).",
+    "Pagamento dos tributos e juros acompanha a denúncia quando houver tributo."
+   ],
+   "summary": [
+    "Avisar antes do Fisco, pagando o devido.",
+    "Não alcança penalidade de perdimento.",
+    "2026: espontaneidade afastada por 90 dias."
+   ],
+   "sourceIds": [
+    "adua-dl37",
+    "adua-ctn",
+    "adua-d70235"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "art. 102 do DL 37, prazo de 90 dias e LC 236 em fontes secundárias de 2026"
+  },
+  {
+   "id": "adua-l26",
+   "topicCode": "6.4",
+   "covers": [
+    "6.4",
+    "6.5",
+    "6.6"
+   ],
+   "title": "Multas e sanções administrativas aduaneiras",
+   "objectives": [
+    "Distinguir multa, perdimento e sanção ao interveniente",
+    "Conhecer exemplos de multas",
+    "Saber quando cabe relevação"
+   ],
+   "sections": [
+    {
+     "heading": "Três tipos de resposta",
+     "body": "A legislação aduaneira reage a infrações de três formas: multas (pecuniárias), pena de perdimento (da mercadoria, veículo ou moeda) e sanções administrativas a intervenientes (advertência, suspensão e cancelamento ou cassação do registro ou habilitação)."
+    },
+    {
+     "heading": "Exemplos de multas",
+     "body": "Multa de ofício sobre o tributo lançado a menor (regra de 75%, qualificada quando houver dolo ou fraude; a LC 236/2026 fixou tetos no CTN); multa de 100% da diferença entre o preço declarado e o efetivamente praticado no subfaturamento; multas por descumprir obrigações de informar no prazo; e multa por extravio, em percentual do II. A antiga multa de 1% do valor aduaneiro por classificação errada foi revogada pela LC 227/2026."
+    },
+    {
+     "heading": "Sanções administrativas",
+     "body": "A Lei 10.833, art. 76, sujeita o interveniente a: advertência (infrações menores), suspensão por prazo (reincidência ou faltas mais graves) e cancelamento ou cassação do registro, habilitação ou autorização (as mais graves). Há processo próprio com intimação, defesa e recurso, sem prejuízo de outras penalidades."
+    },
+    {
+     "heading": "Relevação de penalidades",
+     "body": "O Ministro da Fazenda pode relevar penalidades relativas a infrações que não resultem em falta ou insuficiência de tributo, considerando erro ou ignorância escusável, equidade ou características do caso. A competência pode ser delegada."
+    },
+    {
+     "heading": "Como não confundir",
+     "body": "Multa: paga-se. Perdimento: perde-se o bem. Sanção: perde-se ou suspende-se o direito de atuar. Relevação: perdoa-se a penalidade, sob condições."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Despachante reincide em prestar informações falsas: a autoridade pode abrir processo e aplicar suspensão do registro. Além disso, o importador pode receber multa e, se houver ocultação do real comprador, perdimento."
+   },
+   "pitfalls": [
+    "Multa de 1% está revogada desde 2026.",
+    "Sanção ao interveniente não substitui multa ou perdimento.",
+    "Relevação não se aplica quando há falta de tributo."
+   ],
+   "summary": [
+    "Multa, perdimento, sanção: naturezas diferentes.",
+    "Art. 76: advertência, suspensão, cancelamento.",
+    "Relevação: sem falta de recolhimento."
+   ],
+   "sourceIds": [
+    "adua-l10833",
+    "adua-ra",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l27",
+   "topicCode": "6.7",
+   "covers": [
+    "6.7"
+   ],
+   "title": "Representação fiscal para fins penais",
+   "objectives": [
+    "Saber quando o Auditor comunica ao Ministério Público",
+    "Distinguir contrabando e descaminho"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Ao constatar fatos que podem ser crime, o Auditor-Fiscal prepara a representação fiscal para fins penais e a encaminha ao Ministério Público, que decide se denuncia. A Receita não julga o crime."
+    },
+    {
+     "heading": "Contrabando e descaminho",
+     "body": "Contrabando (CP, art. 334-A) é importar ou exportar mercadoria proibida. Descaminho (art. 334) é iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, saída ou consumo de mercadoria. O contrabando ofende a proibição; o descaminho ofende a arrecadação."
+    },
+    {
+     "heading": "Momento do envio",
+     "body": "Para os crimes contra a ordem tributária (Lei 8.137), a representação segue em regra depois da decisão administrativa final sobre o crédito (Lei 9.430, art. 83). Para contrabando e descaminho, considerados crimes formais, não se precisa aguardar o encerramento do processo."
+    },
+    {
+     "heading": "Conteúdo e cuidados",
+     "body": "A representação reúne descrição dos fatos, provas, identificação dos envolvidos e valor. Servidor que, no exercício da função, toma conhecimento de crime deve comunicá-lo; omitir pode ter consequências funcionais."
+    },
+    {
+     "heading": "Insignificância",
+     "body": "No descaminho, os tribunais admitem o princípio da insignificância quando o tributo iludido não supera R$ 20.000 (STJ, Tema 157), observada a análise de reiteração. No contrabando, em regra, não se aplica."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Passageiro é flagrado com cigarros proibidos para importação: contrabando. Outro traz eletrônicos permitidos sem declarar, para iludir o II: descaminho."
+   },
+   "pitfalls": [
+    "Descaminho é de tributo; contrabando é de mercadoria proibida.",
+    "Descaminho não depende de constituição definitiva.",
+    "Quem julga o crime é o Judiciário."
+   ],
+   "summary": [
+    "Auditor representa ao MP.",
+    "Contrabando x descaminho.",
+    "Crimes tributários: após decisão final."
+   ],
+   "sourceIds": [
+    "adua-l9430",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l28",
+   "topicCode": "7",
+   "covers": [
+    "7"
+   ],
+   "title": "Decadência e prescrição em matéria aduaneira",
+   "objectives": [
+    "Distinguir decadência e prescrição",
+    "Aplicar os prazos do DL 37",
+    "Saber o que é prescrição intercorrente"
+   ],
+   "sections": [
+    {
+     "heading": "A diferença",
+     "body": "Decadência é o prazo para o Fisco constituir o crédito (lançar) ou aplicar a penalidade. Prescrição é o prazo para cobrar o crédito já constituído. Passado o prazo, o direito se extingue."
+    },
+    {
+     "heading": "Decadência no II",
+     "body": "O direito de lançar decai em 5 anos contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido feito (DL 37, art. 138). Se for exigência de diferença de tributo pago, conta-se da data do pagamento efetuado (parágrafo único)."
+    },
+    {
+     "heading": "Decadência da penalidade",
+     "body": "O direito de impor penalidade extingue-se em 5 anos contados da data da infração (DL 37, art. 139)."
+    },
+    {
+     "heading": "Prescrição",
+     "body": "A cobrança do crédito tributário prescreve em 5 anos da constituição definitiva (CTN, art. 174), com hipóteses de suspensão e interrupção."
+    },
+    {
+     "heading": "Prescrição intercorrente (Tema 1.293/STJ)",
+     "body": "Em 2025, o STJ decidiu que, em processos administrativos de multas aduaneiras de natureza não tributária, incide a prescrição intercorrente (processo parado por mais de 3 anos, Lei 9.873/1999). Se a multa tiver natureza tributária, não se aplica."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Imposto pago em 10/02/2025 a menor: a diferença pode ser lançada até 10/02/2030. Uma infração praticada em 05/03/2026 admite penalidade até 05/03/2031."
+   },
+   "pitfalls": [
+    "Diferença de tributo pago conta do pagamento.",
+    "Penalidade conta da infração, não do exercício seguinte.",
+    "Intercorrente vale para multas não tributárias."
+   ],
+   "summary": [
+    "Decadência: lançar/punir. Prescrição: cobrar.",
+    "Prazos de 5 anos.",
+    "STJ: intercorrente de 3 anos em multas não tributárias."
+   ],
+   "sourceIds": [
+    "adua-dl37",
+    "adua-ctn"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l29",
+   "topicCode": "8.2",
+   "covers": [
+    "8",
+    "8.2",
+    "8.3"
+   ],
+   "title": "Processos de perdimento e de multa ao transportador",
+   "objectives": [
+    "Seguir o rito do perdimento",
+    "Conhecer a multa pelo transporte de mercadoria sujeita a perdimento"
+   ],
+   "sections": [
+    {
+     "heading": "Por que um processo próprio",
+     "body": "Perdimento é pena grave; exige contraditório. O rito é separado do processo fiscal comum (Decreto 70.235), e foi reformado pela Lei 14.651/2023, que criou a segunda instância."
+    },
+    {
+     "heading": "Passos do perdimento",
+     "body": "Lavra-se o auto de infração com a apreensão; intima-se o autuado; cabe impugnação em 20 dias da ciência. Sem impugnação, há revelia. Há decisão de primeira instância e, se desfavorável, recurso ao segundo grau em 20 dias, julgado pelo Centro de Julgamento de Penalidades Aduaneiras (Cejul)."
+    },
+    {
+     "heading": "Destinação",
+     "body": "A mercadoria perdida (ou apreendida, em hipóteses previstas) pode ser destinada: leilão, doação, incorporação a órgãos ou destruição. Se não for localizada ou tiver sido consumida, o perdimento converte-se em multa equivalente ao valor aduaneiro."
+    },
+    {
+     "heading": "Multa ao transportador (Lei 10.833, art. 75)",
+     "body": "Aplica-se ao transportador, em viagem doméstica ou internacional, que transporte mercadoria sujeita a perdimento nas situações previstas (como passageiros sem identificação do dono ou mercadoria com indício de destinação comercial). A multa é de R$ 15.000 e pode chegar ao dobro em reincidência; no transporte rodoviário, o veículo fica retido até o recolhimento ou o deferimento da impugnação ou do recurso."
+    },
+    {
+     "heading": "Rito da multa do transportador",
+     "body": "Intimado, o transportador impugna em 20 dias; decisão desfavorável admite recurso em 20 dias à segunda instância. As decisões se tornam definitivas pelo decurso do prazo ou pelo julgamento em segunda instância."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ônibus é parado com volumes de mercadoria estrangeira sem dono identificado. A Receita apreende a mercadoria, abre processo de perdimento e aplica a multa ao transportador, retendo o veículo."
+   },
+   "pitfalls": [
+    "Perdimento: 20 dias para impugnar e 20 para recorrer.",
+    "O segundo grau não é o CARF, é o Cejul.",
+    "Veículo retido até pagamento ou deferimento."
+   ],
+   "summary": [
+    "Auto, intimação, impugnação, julgamento, recurso.",
+    "Não localizada: multa do valor aduaneiro.",
+    "Transportador: multa e retenção."
+   ],
+   "sourceIds": [
+    "adua-l14651",
+    "adua-l10833",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "prazos de 20 dias e instâncias em material da Receita e na Lei 14.651/2023; valor da multa do art. 75 de memória"
+  },
+  {
+   "id": "adua-l30",
+   "topicCode": "8.4",
+   "covers": [
+    "8.1",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7"
+   ],
+   "title": "Sanções, direitos de defesa comercial, consulta e origem",
+   "objectives": [
+    "Saber o rito das sanções a intervenientes",
+    "Entender a exigência de antidumping, compensatórios e salvaguardas",
+    "Conhecer consulta e verificação de origem não preferencial"
+   ],
+   "sections": [
+    {
+     "heading": "Processo de sanções a intervenientes",
+     "body": "Para advertir, suspender ou cancelar um interveniente, a autoridade intima o interessado, abre prazo para impugnar e decide; cabe recurso. A sanção registrada conta para reincidência."
+    },
+    {
+     "heading": "Antidumping e compensatórios",
+     "body": "A investigação (Departamento de Defesa Comercial) apura dumping ou subsídio e dano; o Gecex decide a medida. A cobrança é feita pela Receita na data do registro da declaração (Lei 9.019/1995). Exigências e litígios sobre o crédito seguem o processo fiscal."
+    },
+    {
+     "heading": "Salvaguardas",
+     "body": "Protegem a indústria diante de surto de importações, mesmo sem prática desleal. Após investigação e decisão do Gecex, aplicam-se como elevação de alíquota do II ou como restrição quantitativa (cotas). A determinação e a exigência seguem a legislação própria e, quanto ao tributo, o lançamento."
+    },
+    {
+     "heading": "Consulta",
+     "body": "O contribuinte pergunta à Receita como aplicar a norma a um caso concreto (Decreto 70.235, arts. 46 a 58, e Lei 9.430, arts. 48 a 50). Sobre classificação de mercadorias, é decidida em instância única. Consulta válida, em regra, impede procedimento fiscal contra o consulente sobre a matéria até 30 dias após a ciência da solução, mas não suspende o prazo para recolher tributo retido ou autolançado."
+    },
+    {
+     "heading": "Origem não preferencial",
+     "body": "Serve para aplicar medidas como antidumping, não para dar desconto. Pela Lei 12.546/2011, a origem é a do país onde a mercadoria foi obtida ou sofreu transformação substancial; mera montagem ou embalagem não muda a origem. Há procedimento de verificação quando há suspeita de circunvenção, podendo levar à cobrança da medida."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Há antidumping contra um produto da China. O importador declara origem em um país terceiro, mas lá só houve reembalagem. A verificação conclui que a origem é chinesa, e a medida é exigida."
+   },
+   "pitfalls": [
+    "Salvaguarda não exige prática desleal.",
+    "Consulta não adia o recolhimento de tributo devido.",
+    "Reembalagem não confere origem."
+   ],
+   "summary": [
+    "Sanção: intimação, defesa, decisão, recurso.",
+    "Defesa comercial: investigação, decisão do Gecex, cobrança pela Receita.",
+    "Consulta protege, origem condiciona a medida."
+   ],
+   "sourceIds": [
+    "adua-l10833",
+    "adua-l9019",
+    "adua-d70235",
+    "adua-l9430",
+    "adua-l12546"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l31",
+   "topicCode": "9",
+   "covers": [
+    "9"
+   ],
+   "title": "Serviços aduaneiros: despachante, perícia e destinação",
+   "objectives": [
+    "Conhecer o despachante aduaneiro e o perito",
+    "Saber o destino de mercadorias apreendidas"
+   ],
+   "sections": [
+    {
+     "heading": "Despachante aduaneiro",
+     "body": "É o profissional que representa o importador, o exportador ou o viajante nas atividades do despacho: preparar documentos, registrar declarações, acompanhar a conferência e pagar tributos em nome do representado. É habilitado e inscrito em registro próprio da Receita, precedido de atuação como ajudante e de exame. O próprio interessado também pode atuar, por representante legal ou empregado."
+    },
+    {
+     "heading": "Limites e deveres",
+     "body": "O despachante não substitui o contribuinte: o crédito continua sendo do importador. Ele responde por suas próprias infrações e pode sofrer sanções administrativas, e há vedações, como atuar em operação própria em conflito com o cargo."
+    },
+    {
+     "heading": "Perícia e assistência técnica",
+     "body": "Quando é preciso identificar a mercadoria (composição, qualidade, quantidade), a Receita designa perito ou laboratório, que emite laudo. O importador pode acompanhar e apresentar quesitos. O laudo apoia a classificação e a valoração, e pode ser usado para outros despachos com descrição idêntica."
+    },
+    {
+     "heading": "Destinação de mercadorias",
+     "body": "Mercadorias abandonadas ou perdidas não ficam paradas: podem ser leiloadas, doadas a entidades, incorporadas a órgãos públicos ou destruídas (inclusive falsificadas e impróprias). O leilão é eletrônico e o produto segue a destinação legal."
+    },
+    {
+     "heading": "Por que cai na prova",
+     "body": "Perguntas costumam distinguir representação (despachante) de responsabilidade tributária (importador) e cobrar a função do laudo na classificação."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um importador contrata despachante para registrar a Duimp. O canal vermelho exige laudo sobre a composição de um polímero; o perito analisa e o resultado muda a classificação. O tributo complementar é exigido do importador."
+   },
+   "pitfalls": [
+    "Despachante representa; não é o contribuinte.",
+    "Laudo técnico não substitui a decisão de classificação.",
+    "Mercadoria perdida tem destinação regulada."
+   ],
+   "summary": [
+    "Despachante: representação habilitada.",
+    "Perito: identifica a mercadoria.",
+    "Destinação: leilão, doação, incorporação ou destruição."
+   ],
+   "sourceIds": [
+    "adua-dl37",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -2229,6 +2650,258 @@
    "lessonId": "adua-l24",
    "front": "Multa usual no extravio?",
    "back": "50% do II."
+  },
+  {
+   "id": "adua-c129",
+   "lessonId": "adua-l25",
+   "front": "Artigo do DL 37 sobre denúncia espontânea?",
+   "back": "Art. 102."
+  },
+  {
+   "id": "adua-c130",
+   "lessonId": "adua-l25",
+   "front": "Há denúncia espontânea durante o despacho?",
+   "back": "Não, até o desembaraço."
+  },
+  {
+   "id": "adua-c131",
+   "lessonId": "adua-l25",
+   "front": "Ela alcança penas ligadas a perdimento?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c132",
+   "lessonId": "adua-l25",
+   "front": "O que diz a Súmula CARF 126?",
+   "back": "Não afasta multa por descumprir prazo de informar à aduana."
+  },
+  {
+   "id": "adua-c133",
+   "lessonId": "adua-l25",
+   "front": "Prazo de afastamento da espontaneidade após ato fiscal (LC 227)?",
+   "back": "90 dias, prorrogáveis."
+  },
+  {
+   "id": "adua-c134",
+   "lessonId": "adua-l25",
+   "front": "LC 236/2026 e multa de mora?",
+   "back": "A denúncia espontânea também a exclui."
+  },
+  {
+   "id": "adua-c135",
+   "lessonId": "adua-l26",
+   "front": "Quais as sanções administrativas do art. 76?",
+   "back": "Advertência, suspensão e cancelamento ou cassação."
+  },
+  {
+   "id": "adua-c136",
+   "lessonId": "adua-l26",
+   "front": "Multa no subfaturamento?",
+   "back": "100% da diferença entre o preço declarado e o efetivo."
+  },
+  {
+   "id": "adua-c137",
+   "lessonId": "adua-l26",
+   "front": "Multa de 1% por classificação errada?",
+   "back": "Revogada pela LC 227/2026."
+  },
+  {
+   "id": "adua-c138",
+   "lessonId": "adua-l26",
+   "front": "Quando pode haver relevação?",
+   "back": "Quando não houver falta ou insuficiência de tributo."
+  },
+  {
+   "id": "adua-c139",
+   "lessonId": "adua-l26",
+   "front": "Quem pode relevar?",
+   "back": "Ministro da Fazenda, com possibilidade de delegação."
+  },
+  {
+   "id": "adua-c140",
+   "lessonId": "adua-l26",
+   "front": "Sanção ao interveniente afasta a multa?",
+   "back": "Não, podem cumular."
+  },
+  {
+   "id": "adua-c141",
+   "lessonId": "adua-l27",
+   "front": "Importar mercadoria proibida é que crime?",
+   "back": "Contrabando."
+  },
+  {
+   "id": "adua-c142",
+   "lessonId": "adua-l27",
+   "front": "Iludir o imposto de mercadoria permitida é?",
+   "back": "Descaminho."
+  },
+  {
+   "id": "adua-c143",
+   "lessonId": "adua-l27",
+   "front": "Quem recebe a representação fiscal?",
+   "back": "O Ministério Público."
+  },
+  {
+   "id": "adua-c144",
+   "lessonId": "adua-l27",
+   "front": "Nos crimes tributários da Lei 8.137, quando se representa?",
+   "back": "Após a decisão administrativa final (art. 83 da Lei 9.430)."
+  },
+  {
+   "id": "adua-c145",
+   "lessonId": "adua-l27",
+   "front": "Limite da insignificância no descaminho (STJ)?",
+   "back": "R$ 20.000."
+  },
+  {
+   "id": "adua-c146",
+   "lessonId": "adua-l27",
+   "front": "Descaminho exige crédito constituído?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c147",
+   "lessonId": "adua-l28",
+   "front": "O que é decadência?",
+   "back": "Perda do direito de lançar ou punir pelo decurso do prazo."
+  },
+  {
+   "id": "adua-c148",
+   "lessonId": "adua-l28",
+   "front": "O que é prescrição?",
+   "back": "Perda do direito de cobrar."
+  },
+  {
+   "id": "adua-c149",
+   "lessonId": "adua-l28",
+   "front": "Marco da diferença de II paga a menor?",
+   "back": "A data do pagamento."
+  },
+  {
+   "id": "adua-c150",
+   "lessonId": "adua-l28",
+   "front": "Marco da penalidade aduaneira?",
+   "back": "A data da infração."
+  },
+  {
+   "id": "adua-c151",
+   "lessonId": "adua-l28",
+   "front": "Prazo geral da cobrança após constituição?",
+   "back": "5 anos."
+  },
+  {
+   "id": "adua-c152",
+   "lessonId": "adua-l28",
+   "front": "Tema 1.293/STJ: prazo intercorrente?",
+   "back": "3 anos em multas não tributárias."
+  },
+  {
+   "id": "adua-c153",
+   "lessonId": "adua-l29",
+   "front": "Prazo de impugnação no perdimento?",
+   "back": "20 dias da ciência."
+  },
+  {
+   "id": "adua-c154",
+   "lessonId": "adua-l29",
+   "front": "Quem julga o recurso?",
+   "back": "O Cejul."
+  },
+  {
+   "id": "adua-c155",
+   "lessonId": "adua-l29",
+   "front": "Sem impugnação, o que ocorre?",
+   "back": "Revelia."
+  },
+  {
+   "id": "adua-c156",
+   "lessonId": "adua-l29",
+   "front": "Lei que reformou o rito?",
+   "back": "Lei 14.651/2023."
+  },
+  {
+   "id": "adua-c157",
+   "lessonId": "adua-l29",
+   "front": "Artigo da multa ao transportador?",
+   "back": "Art. 75 da Lei 10.833."
+  },
+  {
+   "id": "adua-c158",
+   "lessonId": "adua-l29",
+   "front": "Veículo rodoviário na multa do transportador?",
+   "back": "Fica retido até pagar ou até o deferimento."
+  },
+  {
+   "id": "adua-c159",
+   "lessonId": "adua-l30",
+   "front": "Quando é cobrado o antidumping?",
+   "back": "Na data do registro da declaração."
+  },
+  {
+   "id": "adua-c160",
+   "lessonId": "adua-l30",
+   "front": "Salvaguarda pode assumir que formas?",
+   "back": "Elevação do II ou cotas."
+  },
+  {
+   "id": "adua-c161",
+   "lessonId": "adua-l30",
+   "front": "Quem decide a medida de defesa comercial?",
+   "back": "O Gecex."
+  },
+  {
+   "id": "adua-c162",
+   "lessonId": "adua-l30",
+   "front": "Consulta sobre classificação tem quantas instâncias?",
+   "back": "Uma."
+  },
+  {
+   "id": "adua-c163",
+   "lessonId": "adua-l30",
+   "front": "Reembalagem muda a origem?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c164",
+   "lessonId": "adua-l30",
+   "front": "Origem não preferencial serve para quê?",
+   "back": "Aplicar medidas comerciais, como antidumping."
+  },
+  {
+   "id": "adua-c165",
+   "lessonId": "adua-l31",
+   "front": "Quem o despachante representa?",
+   "back": "Importador, exportador ou viajante."
+  },
+  {
+   "id": "adua-c166",
+   "lessonId": "adua-l31",
+   "front": "O despachante é o contribuinte do II?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c167",
+   "lessonId": "adua-l31",
+   "front": "Para que serve o laudo pericial?",
+   "back": "Identificar a mercadoria e apoiar classificação e valor."
+  },
+  {
+   "id": "adua-c168",
+   "lessonId": "adua-l31",
+   "front": "Destinos possíveis de mercadoria perdida?",
+   "back": "Leilão, doação, incorporação ou destruição."
+  },
+  {
+   "id": "adua-c169",
+   "lessonId": "adua-l31",
+   "front": "Como se ingressa como despachante?",
+   "back": "Registro na Receita, após atuar como ajudante e passar em exame."
+  },
+  {
+   "id": "adua-c170",
+   "lessonId": "adua-l31",
+   "front": "O importador pode acompanhar a perícia?",
+   "back": "Sim, e apresentar quesitos."
   }
  ],
  "questions": [
@@ -4847,6 +5520,846 @@
     "A lei não prevê assim."
    ],
    "trap": "Pensar em 'abater' no despacho."
+  },
+  {
+   "id": "adua-q110",
+   "lessonId": "adua-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não é espontânea, no direito aduaneiro, a denúncia apresentada",
+   "options": [
+    "durante o despacho, até o desembaraço.",
+    "dois meses após o desembaraço.",
+    "junto do pagamento de juros.",
+    "por escrito pelo próprio infrator.",
+    "antes de qualquer ato do Fisco."
+   ],
+   "answer": 0,
+   "explanation": "Art. 102, §1º, do DL 37.",
+   "optionNotes": [
+    "Correta.",
+    "Sem ato fiscal, pode ser espontânea.",
+    "O pagamento é requisito, não impede.",
+    "É a forma esperada.",
+    "É exatamente o caso espontâneo."
+   ],
+   "trap": "Achar que qualquer aviso serve."
+  },
+  {
+   "id": "adua-q111",
+   "lessonId": "adua-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A denúncia espontânea aduaneira não alcança as penalidades aplicáveis a",
+   "options": [
+    "tributo declarado a menor.",
+    "erro formal de preenchimento.",
+    "infração administrativa comum.",
+    "mercadoria sujeita a perdimento.",
+    "falha na classificação fiscal."
+   ],
+   "answer": 3,
+   "explanation": "Art. 102, §2º.",
+   "optionNotes": [
+    "Pode alcançar a multa.",
+    "Depende, mas não é exceção legal.",
+    "A lei a inclui.",
+    "Correta.",
+    "Pode ser regularizada."
+   ],
+   "trap": "Estender a exclusão ao perdimento."
+  },
+  {
+   "id": "adua-q112",
+   "lessonId": "adua-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Transportador informa a carga fora do prazo e, antes de fiscalização, comunica o atraso. A multa",
+   "options": [
+    "é excluída pela denúncia.",
+    "continua devida.",
+    "é reduzida pela metade.",
+    "converte-se em advertência.",
+    "depende de perdimento."
+   ],
+   "answer": 1,
+   "explanation": "O atraso é infração autônoma já consumada.",
+   "optionNotes": [
+    "A súmula afasta esse efeito.",
+    "Correta: Súmula CARF 126.",
+    "Não é a regra.",
+    "Não há conversão.",
+    "Não se relaciona."
+   ],
+   "trap": "Aplicar o art. 102 sem ressalvas."
+  },
+  {
+   "id": "adua-q113",
+   "lessonId": "adua-l25",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pela LC 227/2026, o primeiro ato escrito de fiscalização afasta a espontaneidade por",
+   "options": [
+    "60 dias, sem prorrogação.",
+    "30 dias, improrrogáveis.",
+    "180 dias, automáticos.",
+    "um ano-calendário inteiro.",
+    "90 dias, prorrogáveis."
+   ],
+   "answer": 4,
+   "explanation": "Decreto 70.235, art. 7º, §2º, nova redação.",
+   "optionNotes": [
+    "Regra anterior.",
+    "Não corresponde.",
+    "Não corresponde.",
+    "Não corresponde.",
+    "Correta."
+   ],
+   "trap": "Usar o prazo antigo."
+  },
+  {
+   "id": "adua-q114",
+   "lessonId": "adua-l25",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Iniciado ato fiscal e passados os prazos sem prorrogação, o contribuinte",
+   "options": [
+    "perde-a definitivamente.",
+    "passa a depender de juiz.",
+    "recupera a espontaneidade.",
+    "é considerado revel.",
+    "fica isento do tributo."
+   ],
+   "answer": 2,
+   "explanation": "A inércia do Fisco devolve a espontaneidade.",
+   "optionNotes": [
+    "A lei prevê o retorno.",
+    "Não há essa exigência.",
+    "Correta.",
+    "Revelia é de processo.",
+    "Não há isenção."
+   ],
+   "trap": "Supor perda perpétua."
+  },
+  {
+   "id": "adua-q115",
+   "lessonId": "adua-l26",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não é sanção administrativa a interveniente prevista na Lei 10.833, art. 76, o(a)",
+   "options": [
+    "perdimento da mercadoria.",
+    "advertência ao interveniente.",
+    "suspensão do registro.",
+    "cancelamento do registro.",
+    "cassação da habilitação."
+   ],
+   "answer": 0,
+   "explanation": "Art. 76: sanções ligadas ao direito de atuar.",
+   "optionNotes": [
+    "Correta: é pena sobre o bem.",
+    "Está no art. 76.",
+    "Está no art. 76.",
+    "Está no art. 76.",
+    "Está no art. 76."
+   ],
+   "trap": "Misturar perdimento e sanção."
+  },
+  {
+   "id": "adua-q116",
+   "lessonId": "adua-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No subfaturamento, a multa corresponde a",
+   "options": [
+    "50% do valor do II devido.",
+    "1% do valor aduaneiro.",
+    "10% do preço declarado.",
+    "100% da diferença de preços.",
+    "200% do valor do tributo."
+   ],
+   "answer": 3,
+   "explanation": "Diferença entre declarado e praticado.",
+   "optionNotes": [
+    "É a referência de extravio.",
+    "Revogada.",
+    "Não é a regra.",
+    "Correta.",
+    "Não é a regra."
+   ],
+   "trap": "Usar a multa de 1%."
+  },
+  {
+   "id": "adua-q117",
+   "lessonId": "adua-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A relevação de penalidades pressupõe que a infração",
+   "options": [
+    "seja punida com perdimento.",
+    "não tenha gerado falta de tributo.",
+    "tenha sido cometida com dolo.",
+    "envolva valor acima de mil UPF.",
+    "tenha reincidência comprovada."
+   ],
+   "answer": 1,
+   "explanation": "Sem falta ou insuficiência de recolhimento.",
+   "optionNotes": [
+    "Não é o critério.",
+    "Correta.",
+    "Dolo afasta a relevação.",
+    "Não há esse corte.",
+    "Não favorece."
+   ],
+   "trap": "Relevar tributo não pago."
+  },
+  {
+   "id": "adua-q118",
+   "lessonId": "adua-l26",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um operador aduaneiro sofre multa por uma infração. A sanção administrativa cabível no mesmo fato",
+   "options": [
+    "fica excluída pela multa paga.",
+    "depende de perdimento prévio.",
+    "só vale se houver crime.",
+    "substitui o lançamento tributário.",
+    "pode ser aplicada sem prejuízo da multa."
+   ],
+   "answer": 4,
+   "explanation": "Cumulação admitida.",
+   "optionNotes": [
+    "Não exclui.",
+    "Não depende.",
+    "Não exige.",
+    "Não substitui.",
+    "Correta."
+   ],
+   "trap": "Achar que pagar encerra tudo."
+  },
+  {
+   "id": "adua-q119",
+   "lessonId": "adua-l26",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o descumprimento de prazo para informar a carga, é correto que",
+   "options": [
+    "é mero erro sem consequência.",
+    "gera sempre perdimento.",
+    "enseja multa autônoma.",
+    "se resolve com denúncia espontânea.",
+    "depende de falta de tributo."
+   ],
+   "answer": 2,
+   "explanation": "Deveres instrumentais têm multas próprias.",
+   "optionNotes": [
+    "Há penalidade.",
+    "Não é automático.",
+    "Correta.",
+    "Súmula CARF 126 afasta.",
+    "É obrigação acessória."
+   ],
+   "trap": "Ligar toda multa a tributo."
+  },
+  {
+   "id": "adua-q120",
+   "lessonId": "adua-l27",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Importar mercadoria cuja entrada é proibida configura, em tese,",
+   "options": [
+    "contrabando.",
+    "descaminho.",
+    "sonegação.",
+    "apropriação indébita.",
+    "evasão de divisas."
+   ],
+   "answer": 0,
+   "explanation": "Proibição: contrabando.",
+   "optionNotes": [
+    "Correta.",
+    "É iludir tributo de mercadoria permitida.",
+    "É crime tributário de outra natureza.",
+    "Não se aplica.",
+    "É crime cambial."
+   ],
+   "trap": "Trocar os dois."
+  },
+  {
+   "id": "adua-q121",
+   "lessonId": "adua-l27",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O órgão que recebe a representação fiscal para fins penais é o",
+   "options": [
+    "Tribunal de Contas.",
+    "Conselho de Recursos Fiscais.",
+    "Poder Legislativo.",
+    "Ministério Público.",
+    "Banco Central."
+   ],
+   "answer": 3,
+   "explanation": "O MP é o titular da ação penal.",
+   "optionNotes": [
+    "Controle externo.",
+    "Julga o crédito.",
+    "Não atua.",
+    "Correta.",
+    "Cuida do câmbio."
+   ],
+   "trap": "Enviar ao CARF."
+  },
+  {
+   "id": "adua-q122",
+   "lessonId": "adua-l27",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Nos crimes contra a ordem tributária, a representação segue, em regra,",
+   "options": [
+    "no primeiro indício de erro.",
+    "após a decisão final sobre o crédito.",
+    "antes do auto de infração.",
+    "somente após condenação penal.",
+    "depois da prescrição do crédito."
+   ],
+   "answer": 1,
+   "explanation": "Lei 9.430, art. 83.",
+   "optionNotes": [
+    "Aguarda-se o crédito.",
+    "Correta.",
+    "Não é a regra.",
+    "A representação precede o processo.",
+    "Seria inútil."
+   ],
+   "trap": "Aplicar essa regra ao descaminho."
+  },
+  {
+   "id": "adua-q123",
+   "lessonId": "adua-l27",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o descaminho, é correto afirmar que",
+   "options": [
+    "exige decisão final no processo fiscal.",
+    "só se configura com mercadoria proibida.",
+    "não admite insignificância em valor algum.",
+    "é julgado pela própria Receita.",
+    "é crime formal, dispensando o lançamento definitivo."
+   ],
+   "answer": 4,
+   "explanation": "Jurisprudência consolidada.",
+   "optionNotes": [
+    "Não exige.",
+    "É o contrabando.",
+    "Admite até R$ 20.000.",
+    "É o Judiciário.",
+    "Correta."
+   ],
+   "trap": "Estender a regra da Lei 8.137."
+  },
+  {
+   "id": "adua-q124",
+   "lessonId": "adua-l27",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Descaminho com tributo iludido de R$ 8.000, sem reiteração. Pela jurisprudência,",
+   "options": [
+    "é obrigatória a prisão imediata.",
+    "há contrabando por causa do valor.",
+    "pode aplicar-se a insignificância.",
+    "extingue-se o crédito tributário.",
+    "a representação é vedada por lei."
+   ],
+   "answer": 2,
+   "explanation": "Abaixo de R$ 20.000.",
+   "optionNotes": [
+    "Não é.",
+    "Natureza não muda.",
+    "Correta.",
+    "O crédito permanece.",
+    "Não há vedação."
+   ],
+   "trap": "Achar que a insignificância perdoa o tributo."
+  },
+  {
+   "id": "adua-q125",
+   "lessonId": "adua-l28",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O prazo para impor penalidade aduaneira conta da data",
+   "options": [
+    "da infração.",
+    "do exercício seguinte.",
+    "do pagamento do tributo.",
+    "da decisão definitiva.",
+    "do desembaraço somente."
+   ],
+   "answer": 0,
+   "explanation": "Cinco anos da infração.",
+   "optionNotes": [
+    "Correta: DL 37, art. 139.",
+    "Regra do lançamento geral.",
+    "Regra da diferença.",
+    "Marco da prescrição.",
+    "Não é o critério legal."
+   ],
+   "trap": "Usar o art. 138."
+  },
+  {
+   "id": "adua-q126",
+   "lessonId": "adua-l28",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Exigência de diferença de II pago a menor tem prazo contado",
+   "options": [
+    "do exercício seguinte ao fato.",
+    "da chegada do veículo.",
+    "da retificação voluntária.",
+    "do pagamento efetuado.",
+    "da notificação de lançamento."
+   ],
+   "answer": 3,
+   "explanation": "DL 37, art. 138, parágrafo único.",
+   "optionNotes": [
+    "Regra geral, não a de diferença.",
+    "Não é marco legal.",
+    "Não reinicia.",
+    "Correta.",
+    "Já é o lançamento."
+   ],
+   "trap": "Aplicar a regra geral."
+  },
+  {
+   "id": "adua-q127",
+   "lessonId": "adua-l28",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Prescrição é a perda do direito de",
+   "options": [
+    "lançar o tributo devido.",
+    "cobrar o crédito constituído.",
+    "impor penalidade nova.",
+    "restituir o pago a mais.",
+    "desembaraçar mercadoria."
+   ],
+   "answer": 1,
+   "explanation": "Cobrar x lançar.",
+   "optionNotes": [
+    "É decadência.",
+    "Correta.",
+    "É decadência.",
+    "Refere-se ao contribuinte.",
+    "Não há."
+   ],
+   "trap": "Trocar os institutos."
+  },
+  {
+   "id": "adua-q128",
+   "lessonId": "adua-l28",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Segundo o STJ (Tema 1.293), a prescrição intercorrente de três anos alcança",
+   "options": [
+    "todo crédito tributário em julgamento.",
+    "somente o imposto de importação devido.",
+    "apenas as penas de perdimento judicial.",
+    "os pedidos de restituição do importador.",
+    "multas aduaneiras não tributárias."
+   ],
+   "answer": 4,
+   "explanation": "Natureza não tributária.",
+   "optionNotes": [
+    "Não se aplica aos tributários.",
+    "É tributo.",
+    "Não é o recorte.",
+    "Não é penalidade.",
+    "Correta."
+   ],
+   "trap": "Aplicar a todo processo."
+  },
+  {
+   "id": "adua-q129",
+   "lessonId": "adua-l28",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Infração cometida em 01/06/2026. A penalidade pode ser aplicada até",
+   "options": [
+    "31/12/2031.",
+    "01/06/2029.",
+    "01/06/2031.",
+    "01/01/2032.",
+    "01/06/2036."
+   ],
+   "answer": 2,
+   "explanation": "5 anos da infração.",
+   "optionNotes": [
+    "Conta da data, não do exercício.",
+    "Seriam três anos.",
+    "Correta.",
+    "Regra do lançamento geral.",
+    "Dez anos não se aplicam."
+   ],
+   "trap": "Contar do exercício seguinte."
+  },
+  {
+   "id": "adua-q130",
+   "lessonId": "adua-l29",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No processo de perdimento, o prazo de impugnação, contado da ciência, é de",
+   "options": [
+    "20 dias.",
+    "30 dias.",
+    "10 dias.",
+    "15 dias.",
+    "60 dias."
+   ],
+   "answer": 0,
+   "explanation": "DL 1.455, art. 27-A (Lei 14.651).",
+   "optionNotes": [
+    "Correta.",
+    "Prazo do processo fiscal comum.",
+    "Não corresponde.",
+    "Não corresponde.",
+    "Não corresponde."
+   ],
+   "trap": "Usar o prazo do PAF."
+  },
+  {
+   "id": "adua-q131",
+   "lessonId": "adua-l29",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O recurso contra a decisão de primeira instância no perdimento é julgado pelo",
+   "options": [
+    "CARF.",
+    "STJ.",
+    "TCU.",
+    "Cejul.",
+    "Gecex."
+   ],
+   "answer": 3,
+   "explanation": "Centro de Julgamento de Penalidades Aduaneiras.",
+   "optionNotes": [
+    "Julga crédito tributário.",
+    "É Judiciário.",
+    "Controle externo.",
+    "Correta.",
+    "Defesa comercial."
+   ],
+   "trap": "Achar que vai ao CARF."
+  },
+  {
+   "id": "adua-q132",
+   "lessonId": "adua-l29",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Autuado que não impugna no prazo é considerado",
+   "options": [
+    "absolvido.",
+    "revel.",
+    "reincidente.",
+    "isento.",
+    "prescrito."
+   ],
+   "answer": 1,
+   "explanation": "Revelia.",
+   "optionNotes": [
+    "O oposto.",
+    "Correta.",
+    "Não há relação.",
+    "Não há isenção.",
+    "Não é efeito."
+   ],
+   "trap": "Confundir com confissão de crime."
+  },
+  {
+   "id": "adua-q133",
+   "lessonId": "adua-l29",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Ônibus com mercadoria sujeita a perdimento e sem dono identificado. Além do perdimento, cabe",
+   "options": [
+    "advertência ao motorista, sem outra medida.",
+    "suspensão automática do CNPJ do transportador.",
+    "prisão administrativa do condutor.",
+    "cobrança do II em dobro ao passageiro.",
+    "multa ao transportador e retenção do veículo."
+   ],
+   "answer": 4,
+   "explanation": "Art. 75.",
+   "optionNotes": [
+    "Há multa e retenção.",
+    "Não é automática.",
+    "Não existe.",
+    "Não é o art. 75.",
+    "Correta."
+   ],
+   "trap": "Esquecer a retenção."
+  },
+  {
+   "id": "adua-q134",
+   "lessonId": "adua-l29",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Mercadoria sujeita a perdimento já revendida e não localizada gera",
+   "options": [
+    "extinção da penalidade.",
+    "multa de 1% do valor.",
+    "multa no valor aduaneiro.",
+    "prazo novo para impugnar apenas.",
+    "restituição ao infrator."
+   ],
+   "answer": 2,
+   "explanation": "Conversão em multa.",
+   "optionNotes": [
+    "Há conversão.",
+    "Revogada.",
+    "Correta.",
+    "A pena se converte.",
+    "Não há."
+   ],
+   "trap": "Achar que desaparece."
+  },
+  {
+   "id": "adua-q135",
+   "lessonId": "adua-l30",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O órgão que decide sobre a aplicação de medidas de defesa comercial é o",
+   "options": [
+    "Gecex.",
+    "CARF.",
+    "Cejul.",
+    "Banco Central.",
+    "Ministério Público."
+   ],
+   "answer": 0,
+   "explanation": "Comitê Executivo de Gestão da Camex.",
+   "optionNotes": [
+    "Correta.",
+    "Julga créditos.",
+    "Julga penalidades.",
+    "Câmbio.",
+    "Ação penal."
+   ],
+   "trap": "Atribuir à Receita, que cobra."
+  },
+  {
+   "id": "adua-q136",
+   "lessonId": "adua-l30",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Salvaguarda se distingue do antidumping porque",
+   "options": [
+    "é aplicada só a serviços.",
+    "não exige investigação alguma.",
+    "é aplicada pelo exportador.",
+    "não exige prática desleal.",
+    "nunca altera o II devido."
+   ],
+   "answer": 3,
+   "explanation": "Reage a surto de importação.",
+   "optionNotes": [
+    "É para mercadorias.",
+    "Exige.",
+    "É o Estado importador.",
+    "Correta.",
+    "Pode elevar o II."
+   ],
+   "trap": "Supor que exige dumping."
+  },
+  {
+   "id": "adua-q137",
+   "lessonId": "adua-l30",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Consulta formal sobre classificação fiscal é solucionada",
+   "options": [
+    "com dois recursos ao CARF.",
+    "em instância única.",
+    "pelo Judiciário Federal.",
+    "pelo órgão anuente local.",
+    "em três graus na Receita."
+   ],
+   "answer": 1,
+   "explanation": "Decisão em instância única.",
+   "optionNotes": [
+    "Não há.",
+    "Correta.",
+    "É administrativa.",
+    "Não cabe.",
+    "Não há."
+   ],
+   "trap": "Supor recurso comum."
+  },
+  {
+   "id": "adua-q138",
+   "lessonId": "adua-l30",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Produto sob antidumping é apenas reembalado em país terceiro antes de vir ao Brasil. A origem",
+   "options": [
+    "passa a ser a do país de reembalagem.",
+    "torna-se brasileira após o despacho.",
+    "depende só do certificado apresentado.",
+    "é irrelevante para a medida.",
+    "permanece a do país de fabricação."
+   ],
+   "answer": 4,
+   "explanation": "Transformação substancial é o critério.",
+   "optionNotes": [
+    "Reembalar não transforma.",
+    "Não há.",
+    "Pode ser verificada.",
+    "É decisiva.",
+    "Correta."
+   ],
+   "trap": "Aceitar o certificado sem verificar."
+  },
+  {
+   "id": "adua-q139",
+   "lessonId": "adua-l30",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a consulta tributária, assinale a correta.",
+   "options": [
+    "Suspende todos os prazos de pagamento.",
+    "Autoriza importar sem declarar.",
+    "Não suspende o prazo de recolher tributo autolançado.",
+    "Vincula todos os contribuintes sempre.",
+    "Extingue a obrigação já vencida."
+   ],
+   "answer": 2,
+   "explanation": "Decreto 70.235, art. 49.",
+   "optionNotes": [
+    "Não suspende.",
+    "Não.",
+    "Correta.",
+    "O efeito tem alcance definido.",
+    "Não extingue."
+   ],
+   "trap": "Usar a consulta para adiar pagamento."
+  },
+  {
+   "id": "adua-q140",
+   "lessonId": "adua-l31",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No despacho, o despachante aduaneiro atua como",
+   "options": [
+    "representante do interessado.",
+    "autoridade aduaneira.",
+    "órgão anuente.",
+    "contribuinte substituto.",
+    "depositário da carga."
+   ],
+   "answer": 0,
+   "explanation": "Representação técnica.",
+   "optionNotes": [
+    "Correta.",
+    "É o Auditor.",
+    "É órgão público.",
+    "Não assume o tributo.",
+    "Guarda mercadoria."
+   ],
+   "trap": "Achar que paga como devedor."
+  },
+  {
+   "id": "adua-q141",
+   "lessonId": "adua-l31",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O profissional que identifica tecnicamente a mercadoria, emitindo laudo, é o",
+   "options": [
+    "transportador.",
+    "agente de carga.",
+    "depositário.",
+    "perito.",
+    "viajante."
+   ],
+   "answer": 3,
+   "explanation": "Perícia técnica.",
+   "optionNotes": [
+    "Desloca a carga.",
+    "Intermedeia o transporte.",
+    "Guarda.",
+    "Correta.",
+    "Traz bagagem."
+   ],
+   "trap": "Confundir com despachante."
+  },
+  {
+   "id": "adua-q142",
+   "lessonId": "adua-l31",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Diferença de II constatada após perícia é exigida do",
+   "options": [
+    "perito designado.",
+    "importador.",
+    "despachante contratado.",
+    "recinto alfandegado.",
+    "órgão anuente."
+   ],
+   "answer": 1,
+   "explanation": "Contribuinte é quem importa.",
+   "optionNotes": [
+    "Não é devedor.",
+    "Correta.",
+    "Não é contribuinte por representar.",
+    "Só em hipóteses próprias.",
+    "Não é devedor."
+   ],
+   "trap": "Cobrar o representante."
+  },
+  {
+   "id": "adua-q143",
+   "lessonId": "adua-l31",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mercadoria falsificada e apreendida, em regra, é",
+   "options": [
+    "leiloada com desconto.",
+    "devolvida ao importador.",
+    "doada para revenda.",
+    "guardada indefinidamente.",
+    "destruída."
+   ],
+   "answer": 4,
+   "explanation": "Destruição de produtos impróprios ou falsificados.",
+   "optionNotes": [
+    "Não se comercializa falsificação.",
+    "Não há devolução.",
+    "Não se permite.",
+    "Há destinação.",
+    "Correta."
+   ],
+   "trap": "Supor leilão de qualquer item."
+  },
+  {
+   "id": "adua-q144",
+   "lessonId": "adua-l31",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o laudo de um lote, em despachos do mesmo contribuinte com descrição idêntica, ele",
+   "options": [
+    "nunca pode ser usado de novo.",
+    "vincula a Receita para todos os importadores.",
+    "pode ser aproveitado pela presunção legal.",
+    "substitui a declaração de importação.",
+    "dispensa o direito de defesa."
+   ],
+   "answer": 2,
+   "explanation": "Lei 10.833, art. 68.",
+   "optionNotes": [
+    "A lei permite presunção.",
+    "O alcance é do mesmo contribuinte.",
+    "Correta.",
+    "Não substitui.",
+    "Admite prova em contrário."
+   ],
+   "trap": "Supor efeito absoluto."
   }
  ]
 }
