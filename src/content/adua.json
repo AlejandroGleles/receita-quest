@@ -72,6 +72,48 @@
    "title": "Decreto-Lei nº 288/1967 (Zona Franca de Manaus)",
    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0288.htm",
    "type": "norma"
+  },
+  {
+   "id": "adua-ctn",
+   "title": "Lei nº 5.172/1966 (CTN)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-dl1578",
+   "title": "Decreto-Lei nº 1.578/1977 (Imposto de Exportação)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1578.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l10336",
+   "title": "Lei nº 10.336/2001 (CIDE-Combustíveis)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10336.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l10893",
+   "title": "Lei nº 10.893/2004 (AFRMM e Taxa do Mercante)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.893.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l9716",
+   "title": "Lei nº 9.716/1998 (Taxa do Siscomex)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9716.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-dl2120",
+   "title": "Decreto-Lei nº 2.120/1984 (bagagem)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2120.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-l11898",
+   "title": "Lei nº 11.898/2009 (RTU)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11898.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -933,6 +975,490 @@
    "reviewedAt": "2027-01-01",
    "verification": "parcial",
    "checked": "arts. 99 a 104 da LC 214/2025 (ZPE); demais pontos redigidos de memória"
+  },
+  {
+   "id": "adua-l17",
+   "topicCode": "5.1.1",
+   "covers": [
+    "5",
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4"
+   ],
+   "title": "Imposto de Importação em detalhe",
+   "objectives": [
+    "Dominar fato gerador, contribuinte e cálculo do II",
+    "Reconhecer imunidades, isenções e reduções"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve",
+     "body": "O II é um imposto federal sobre a entrada de mercadoria estrangeira. Sua função principal é regular o comércio (proteger a produção nacional), mais que arrecadar. Por isso a Constituição permite ao Executivo alterar suas alíquotas dentro dos limites da lei, e ele é exceção à anterioridade anual e nonagesimal."
+    },
+    {
+     "heading": "Fato gerador",
+     "body": "Materialmente, é a entrada da mercadoria estrangeira no território (CTN, art. 19). Para a mercadoria submetida a despacho para consumo, considera-se ocorrido na data do registro da declaração (DL 37, art. 23). Em outros casos (bagagem, extravio, sem declaração), o momento é o do lançamento. Também há hipóteses de não incidência, como mercadoria devolvida antes do despacho."
+    },
+    {
+     "heading": "Sujeito passivo",
+     "body": "Contribuinte: o importador (quem promove a entrada), o destinatário de remessa postal e o adquirente de mercadoria entrepostada. Responsáveis: por exemplo, o transportador por mercadoria em trânsito ou faltante, o depositário e, solidariamente, quem adquire em conta e ordem ou o encomendante."
+    },
+    {
+     "heading": "Cálculo e pagamento",
+     "body": "Regra: alíquota ad valorem (percentual) sobre o valor aduaneiro, apurado segundo o Acordo de Valoração Aduaneira. Pode haver alíquota específica (valor por unidade). A alíquota vem da TEC (Tarifa Externa Comum) ou de lista de exceções. O pagamento é feito, em regra, no registro da declaração, por débito em conta."
+    },
+    {
+     "heading": "Imunidades, isenções e reduções",
+     "body": "Imunidade está na Constituição (ex.: livros, jornais, periódicos e o papel destinado à impressão; templos e entidades de certa natureza). Isenção e redução vêm da lei: missões diplomáticas, bagagem dentro dos limites, bens destinados à pesquisa, reduções por ex-tarifário para bens de capital sem produção nacional."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Mercadoria com valor aduaneiro de R$ 50.000 e alíquota de 14%: II = R$ 7.000. Se a declaração é registrada hoje, aplica-se a alíquota vigente hoje, mesmo que o navio tenha chegado na semana passada."
+   },
+   "pitfalls": [
+    "No despacho para consumo, vale a alíquota da data do registro.",
+    "O II não respeita anterioridade anual nem nonagesimal.",
+    "Imunidade é constitucional; isenção é legal."
+   ],
+   "summary": [
+    "II: extrafiscal, TEC, ad valorem sobre o valor aduaneiro.",
+    "Fato temporal: registro da declaração.",
+    "Contribuinte: importador."
+   ],
+   "sourceIds": [
+    "adua-ctn",
+    "adua-dl37",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l18",
+   "topicCode": "5.2",
+   "covers": [
+    "5.2",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4"
+   ],
+   "title": "Imposto de Exportação",
+   "objectives": [
+    "Identificar fato gerador, contribuinte e cálculo do IE",
+    "Saber quando há incentivo à exportação"
+   ],
+   "sections": [
+    {
+     "heading": "Papel do IE",
+     "body": "Imposto federal sobre a saída de produtos nacionais ou nacionalizados. Serve para regular (ex.: segurar no país um produto escasso ou taxar ganhos em certas commodities), e não para arrecadar. A maioria dos produtos exportados não paga IE. Alíquotas podem ser alteradas pelo Executivo, e é exceção às anterioridades."
+    },
+    {
+     "heading": "Fato gerador",
+     "body": "A saída do território nacional (CTN, art. 23). Para fins de cálculo, considera-se ocorrida no momento do registro da exportação no sistema (hoje a DU-E)."
+    },
+    {
+     "heading": "Sujeito passivo",
+     "body": "O exportador, ou quem a lei a ele equiparar (DL 1.578/1977)."
+    },
+    {
+     "heading": "Cálculo e pagamento",
+     "body": "A base é o preço que a mercadoria alcançaria, ao tempo da exportação, em venda em condições de livre concorrência (valor FOB, em linhas gerais). A alíquota padrão do DL 1.578 é de 30%, podendo o Executivo reduzi-la ou aumentá-la até 150%. O recolhimento segue prazos fixados pelo Ministério da Fazenda."
+    },
+    {
+     "heading": "Isenções e incentivos",
+     "body": "A Constituição desonera exportações de PIS/Cofins, IPI e ICMS, e agora de IBS e CBS (imunidade com manutenção de créditos). Há ainda o drawback e outros regimes. No IE, o próprio desenho já é de incidência seletiva: só alcança os produtos previstos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Governo cria IE de 9% sobre um produto exportado. Preço normal FOB de R$ 200.000: IE = R$ 18.000. O exportador é o contribuinte, e o cálculo considera a data do registro da exportação."
+   },
+   "pitfalls": [
+    "IE incide sobre produtos nacionais e nacionalizados.",
+    "Não há, em regra, IE sobre tudo que sai.",
+    "Imunidade de IBS/CBS nas exportações não é IE."
+   ],
+   "summary": [
+    "IE regula; poucos produtos pagam.",
+    "Fato temporal: registro da exportação.",
+    "Base: preço normal em livre concorrência."
+   ],
+   "sourceIds": [
+    "adua-ctn",
+    "adua-dl1578",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l19",
+   "topicCode": "5.3.1",
+   "covers": [
+    "5.3",
+    "5.3.1",
+    "5.3.1.1",
+    "5.3.1.2",
+    "5.3.1.3",
+    "5.3.1.4",
+    "5.3.1.5"
+   ],
+   "title": "IPI vinculado à importação",
+   "objectives": [
+    "Calcular o IPI na importação",
+    "Entender a mudança de 2027"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "O IPI incide também quando o produto industrializado é importado, para equiparar a carga do importado à do nacional. É chamado de IPI vinculado à importação, porque se calcula junto com o II no despacho."
+    },
+    {
+     "heading": "Fato gerador e sujeito passivo",
+     "body": "Fato gerador: o desembaraço aduaneiro de produto de procedência estrangeira (CTN, art. 46, I). Contribuinte: o importador (ou quem a lei equiparar)."
+    },
+    {
+     "heading": "Cálculo e pagamento",
+     "body": "Base (CTN, art. 47, I): o preço normal usado no II, acrescido do montante do II, das taxas exigidas para a entrada e dos encargos cambiais efetivamente pagos pelo importador. Alíquota conforme a TIPI, pela classificação do produto. O pagamento ocorre junto com o despacho."
+    },
+    {
+     "heading": "Imunidades, isenções e suspensões",
+     "body": "Há imunidade para livros, jornais e periódicos; isenções previstas em lei (ex.: bens de missões diplomáticas, bagagem) e suspensões em regimes como drawback e admissão temporária. O IPI é seletivo conforme a essencialidade."
+    },
+    {
+     "heading": "Reforma Tributária",
+     "body": "A partir de 2027, o IPI tem alíquotas reduzidas a zero, exceto para produtos que tenham industrialização incentivada na Zona Franca de Manaus (ADCT, art. 126, III). O imposto não acaba: continua para proteger a ZFM. Questões de prova podem cobrar exatamente essa exceção."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Regra de cálculo (exemplo de 2026): valor aduaneiro R$ 10.000, II de 16% (R$ 1.600), IPI de 10%. Base do IPI = 10.000 + 1.600 = R$ 11.600; IPI = R$ 1.160. Em 2027, o mesmo produto sem produção incentivada na ZFM tem IPI zero."
+   },
+   "pitfalls": [
+    "A base do IPI inclui o II.",
+    "IPI não foi extinto em 2027: foi zerado, com exceção.",
+    "Fato gerador na importação é o desembaraço, não o registro."
+   ],
+   "summary": [
+    "FG: desembaraço.",
+    "Base: valor do II + II + taxas e encargos cambiais.",
+    "2027: alíquota zero, salvo produtos com concorrência na ZFM."
+   ],
+   "sourceIds": [
+    "adua-ctn",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "adua-l20",
+   "topicCode": "5.3.2",
+   "covers": [
+    "5.3.2",
+    "5.3.2.1",
+    "5.3.2.2",
+    "5.3.2.3",
+    "5.3.2.4"
+   ],
+   "title": "Imposto Seletivo na importação",
+   "objectives": [
+    "Conhecer o IS e sua incidência na importação",
+    "Calcular a base em alíquota ad valorem"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Criado pela EC 132/2023 e regulado pela LC 214/2025, o IS é um imposto federal sobre bens e serviços prejudiciais à saúde ou ao meio ambiente (como veículos, embarcações e aeronaves, produtos fumígenos, bebidas alcoólicas, bebidas açucaradas, bens minerais e concursos de prognósticos), cobrado a partir de 2027. Administrado pela Receita Federal."
+    },
+    {
+     "heading": "Incidência e fato gerador",
+     "body": "Na importação de bens materiais, o fato gerador é a entrada do bem estrangeiro no território, nos mesmos termos do IBS/CBS, com apuração na liberação para consumo (LC 214, arts. 65, 67 e 434). É monofásico: incide uma única vez na cadeia."
+    },
+    {
+     "heading": "Não incidência",
+     "body": "Pela Constituição, o IS não incide sobre exportações nem sobre energia elétrica e telecomunicações (na extração de bens minerais há regra própria). Para a importação, aplicam-se as hipóteses de não incidência do art. 66 da LC 214."
+    },
+    {
+     "heading": "Sujeito passivo e pagamento",
+     "body": "O importador é contribuinte. Na importação, o IS deve ser pago no registro da declaração de importação (art. 434, § 3º)."
+    },
+    {
+     "heading": "Cálculo",
+     "body": "Quando a alíquota é ad valorem, a base na importação é o valor aduaneiro acrescido do II (art. 434, § 2º). Há produtos com alíquota específica (por unidade). Para fumígenos ad valorem há regra de base mínima própria."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Bebida importada com valor aduaneiro de R$ 5.000, II de R$ 1.000 e alíquota de IS hipotética de 10%: base = 6.000; IS = R$ 600. (A alíquota real é a fixada em lei; use a do enunciado.)"
+   },
+   "pitfalls": [
+    "IS não é IPI: tem outra finalidade e incide uma única vez.",
+    "IS não incide sobre exportações.",
+    "Na importação, a base ad valorem inclui o II."
+   ],
+   "summary": [
+    "IS: extrafiscal, saúde e meio ambiente.",
+    "Base ad valorem: valor aduaneiro + II.",
+    "Pago no registro da declaração."
+   ],
+   "sourceIds": [
+    "adua-lc214",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "base, momento de pagamento e remissões do art. 434 da LC 214/2025 em compilações; produtos sujeitos e data de início de memória"
+  },
+  {
+   "id": "adua-l21",
+   "topicCode": "5.3.3",
+   "covers": [
+    "5.3.3",
+    "5.3.3.1",
+    "5.3.3.1.1",
+    "5.3.3.1.2",
+    "5.3.3.1.3",
+    "5.3.3.1.4",
+    "5.3.3.1.5",
+    "5.3.3.2"
+   ],
+   "title": "CBS na importação e na exportação",
+   "objectives": [
+    "Saber o que substitui PIS/Cofins-Importação",
+    "Calcular a base e entender regimes, ZPE e bens de capital"
+   ],
+   "sections": [
+    {
+     "heading": "A substituição",
+     "body": "A CBS é a contribuição federal sobre bens e serviços criada pela reforma. A partir de 2027 substitui o PIS-Importação e a Cofins-Importação; incide sobre a importação de bens, qualquer que seja a finalidade, e com a mesma alíquota da operação interna (neutralidade)."
+    },
+    {
+     "heading": "Fato gerador, momento e sujeito passivo",
+     "body": "Fato gerador: a entrada de bem estrangeiro no território (art. 65). Apuração: na liberação para consumo, na admissão temporária para uso econômico ou no lançamento, em bagagem, extravio ou bens não declarados (art. 67). Contribuintes: o importador e o adquirente de mercadoria entrepostada (art. 72). Transportador, depositário, encomendante e outros podem responder (arts. 73 e 74)."
+    },
+    {
+     "heading": "Base, alíquota e pagamento",
+     "body": "Base: valor aduaneiro mais II, IS, taxa do Siscomex, AFRMM, CIDE, direitos antidumping, compensatórios e salvaguardas e outros até a liberação; não entram IPI, ICMS e ISS (art. 69). A conversão usa o câmbio do II. Devida até a entrega do bem (art. 76). Gera crédito para o contribuinte do regime regular (art. 78)."
+    },
+    {
+     "heading": "Isenções, regimes, ZPE e bens de capital",
+     "body": "Há imunidades e isenções (ex.: bagagens e remessas entre pessoas físicas isentas de II e sem plataforma, art. 94). Nos regimes especiais há suspensão (arts. 84 a 93); em ZPE, suspensão (arts. 99 a 104); para bens de capital, crédito integral e imediato (art. 108) e hipóteses de suspensão ou alíquota zero (arts. 109 e 110)."
+    },
+    {
+     "heading": "Na exportação",
+     "body": "A CBS não incide sobre exportações, que são imunes, com manutenção dos créditos. É o princípio do destino: tributa-se onde se consome."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Valor aduaneiro R$ 100.000; II R$ 10.000; taxa Siscomex R$ 200; AFRMM R$ 800. Base da CBS = 100.000 + 10.000 + 200 + 800 = R$ 111.000. IPI e ICMS ficam fora da base."
+   },
+   "pitfalls": [
+    "IPI, ICMS e ISS não integram a base da CBS na importação.",
+    "Diferente do PIS/Cofins-Importação, a base inclui II e outros encargos.",
+    "Exportação é imune e mantém créditos."
+   ],
+   "summary": [
+    "Alíquota igual à interna.",
+    "Base: aduaneiro + tributos e encargos do art. 69.",
+    "Exportação imune com crédito."
+   ],
+   "sourceIds": [
+    "adua-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 63 a 111 da LC 214/2025 (texto compilado do Planalto)"
+  },
+  {
+   "id": "adua-l22",
+   "topicCode": "5.3.4",
+   "covers": [
+    "5.3.4",
+    "5.3.4.1",
+    "5.3.4.2",
+    "5.3.4.3",
+    "5.3.4.4",
+    "5.3.5",
+    "5.3.5.1",
+    "5.3.5.2",
+    "5.3.5.3",
+    "5.3.5.4",
+    "5.3.6",
+    "5.3.7"
+   ],
+   "title": "CIDE-Combustíveis, AFRMM e taxas",
+   "objectives": [
+    "Reconhecer a CIDE na importação",
+    "Calcular o AFRMM",
+    "Distinguir taxas do Siscomex e do Mercante"
+   ],
+   "sections": [
+    {
+     "heading": "CIDE-Combustíveis",
+     "body": "Contribuição de intervenção no domínio econômico (CF, art. 177, § 4º; Lei 10.336/2001) sobre importação e comercialização de petróleo e derivados, gás natural e derivados e álcool etílico combustível. Contribuintes: produtor, formulador e importador. As alíquotas são específicas (valor por unidade de medida) e o Executivo pode reduzi-las e restabelecê-las. Há isenção para a exportação."
+    },
+    {
+     "heading": "AFRMM: incidência",
+     "body": "Adicional sobre o frete aquaviário da carga descarregada em porto brasileiro, que financia a marinha mercante. Alíquotas: 8% no longo curso e na cabotagem; 40% na navegação fluvial e lacustre para granéis líquidos no Norte e Nordeste; 8% para granéis sólidos e outras cargas nessa navegação."
+    },
+    {
+     "heading": "AFRMM: fato gerador, contribuinte e pagamento",
+     "body": "Em geral, o fato gerador é o início da descarga; no longo curso, a LC 227/2026 fixou o registro da declaração de importação. Contribuinte: o consignatário do conhecimento de embarque, com responsabilidade solidária do proprietário da carga. É pago antes da liberação da mercadoria. Não incide sobre frete de mercadoria sob pena de perdimento; há isenções (bagagem, mala postal, amostra sem valor comercial, livros, bens de missões diplomáticas, importações de entes públicos, entre outras)."
+    },
+    {
+     "heading": "Taxa do Siscomex",
+     "body": "Cobrada pelo uso do sistema no registro da declaração de importação: um valor por declaração e outro por adição, com faixas decrescentes (Portaria ME 4.131/2021: R$ 115,67 por declaração e até R$ 38,56 por adição). O STF considerou inconstitucional o reajuste por portaria de 2011 acima da inflação (Tema 1.085)."
+    },
+    {
+     "heading": "Taxa de Utilização do Mercante",
+     "body": "Devida na emissão do conhecimento eletrônico (CE-Mercante), até R$ 50 por unidade; o produto é destinado ao fundo da Receita (Fundaf). Não alcança, por exemplo, cargas destinadas ao exterior nem isentas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Frete marítimo internacional (longo curso) de R$ 25.000: AFRMM = 8% = R$ 2.000. O contribuinte é o consignatário do conhecimento, e o pagamento antecede a liberação."
+   },
+   "pitfalls": [
+    "AFRMM incide sobre o frete, não sobre o valor da mercadoria.",
+    "Taxa do Siscomex é pelo sistema; a do Mercante é pelo CE-Mercante.",
+    "CIDE tem alíquota específica, não percentual."
+   ],
+   "summary": [
+    "AFRMM: 8% no longo curso, sobre o frete.",
+    "Siscomex: por declaração e adição.",
+    "CIDE: combustíveis."
+   ],
+   "sourceIds": [
+    "adua-l10336",
+    "adua-l10893",
+    "adua-l9716",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "alíquotas, contribuinte, fato gerador e taxa do Mercante na Lei 10.893/2004 (Planalto); valores da taxa do Siscomex em fonte privada"
+  },
+  {
+   "id": "adua-l23",
+   "topicCode": "5.4",
+   "covers": [
+    "5.4",
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4"
+   ],
+   "title": "Regimes de tributação diferenciada: RTE, RTS, RTU e não identificadas",
+   "objectives": [
+    "Calcular a tributação de bagagem e remessas",
+    "Reconhecer o RTU e a mercadoria não identificada"
+   ],
+   "sections": [
+    {
+     "heading": "Regime de Tributação Especial (bagagem)",
+     "body": "Viajante que chega com bens acima da cota de isenção paga 50% de II sobre o excedente. A cota é de US$ 1.000 por via aérea ou marítima e de US$ 500 por via terrestre, fluvial ou lacustre, respeitados os limites quantitativos. Quem opta por 'nada a declarar' tendo excedente pode pagar multa de 50% sobre o excesso."
+    },
+    {
+     "heading": "Regime de Tributação Simplificada (remessas)",
+     "body": "Aplica-se a encomendas postais e expressas de até US$ 3.000. A alíquota geral é 60%. Nas plataformas do Remessa Conforme, para pessoa física: zero até US$ 50 e 60% com dedução de US$ 30 acima disso (regra vigente desde maio de 2026, Lei 15.502/2026). ICMS é cobrado à parte."
+    },
+    {
+     "heading": "Regime de Tributação Unificada (Paraguai)",
+     "body": "Microempresas habilitadas importam do Paraguai, por fronteira terrestre, com alíquota única (25%) que engloba tributos federais, sujeita a limite anual de valor (Lei 11.898/2009). Não vale para qualquer produto: há vedações (armas, bebidas, cigarros, veículos etc.). A partir de 2027, confira como a parcela de PIS/Cofins é ajustada para a CBS."
+    },
+    {
+     "heading": "Mercadorias não identificadas",
+     "body": "Quando a mercadoria não puder ser identificada (por extravio ou consumo, com descrição genérica), aplica-se alíquota única: a Lei 10.833, art. 67, com a redação da LC 214, fixa 70% a partir de 2027, sendo 35% a título de II e 35% a título de IPI (antes vigorava alíquota única maior, englobando também as contribuições)."
+    },
+    {
+     "heading": "Como diferenciar",
+     "body": "Pergunte quem importa e como chega: viajante → RTE; encomenda → RTS; microempresa pela fronteira com o Paraguai → RTU; não se sabe o que era → regra do art. 67."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Viajante de avião com compras de US$ 1.600: excedente de US$ 600; II = 50% × 600 = US$ 300. Encomenda de US$ 100 no Remessa Conforme: 60% de 100 − 30 = US$ 30."
+   },
+   "pitfalls": [
+    "Cota terrestre (US$ 500) é menor que a aérea (US$ 1.000).",
+    "No RTE o imposto incide só sobre o excedente.",
+    "RTS (encomenda) não é o mesmo que RTE (bagagem)."
+   ],
+   "summary": [
+    "RTE 50% do excedente; RTS 60%; RTU 25%.",
+    "Não identificada: 70% a partir de 2027."
+   ],
+   "sourceIds": [
+    "adua-dl2120",
+    "adua-l11898",
+    "adua-l10833",
+    "adua-l15502",
+    "adua-ra"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "cotas de bagagem e regra das remessas em fontes públicas de 2026; art. 67 da Lei 10.833 em compilação privada; RTU de memória"
+  },
+  {
+   "id": "adua-l24",
+   "topicCode": "5.5",
+   "covers": [
+    "5.5",
+    "5.6"
+   ],
+   "title": "Extravio, acréscimo, restituição e compensação",
+   "objectives": [
+    "Saber quem responde por falta de mercadoria",
+    "Conhecer a devolução de tributos pagos a mais"
+   ],
+   "sections": [
+    {
+     "heading": "Extravio e acréscimo",
+     "body": "Extravio é a falta de mercadoria declarada no manifesto ou na descarga; acréscimo é a sobra, mercadoria a mais. A aduana apura a responsabilidade de quem tinha a guarda: transportador (no percurso e descarga) ou depositário (no armazém). O tributo é lançado com base na data do lançamento."
+    },
+    {
+     "heading": "Consequências",
+     "body": "No extravio, o responsável paga o imposto sobre o que faltou e, em regra, uma multa de 50% do II. Há tolerâncias para granéis, dentro de percentuais admitidos, sem exigência. Acréscimos não justificados podem configurar infração, inclusive com perdimento, se houver indício de introdução clandestina."
+    },
+    {
+     "heading": "Exclusão de responsabilidade",
+     "body": "Caso fortuito e força maior comprovados, além de situações como mercadoria avariada ou destruída antes da entrada, podem afastar a exigência, conforme prova e procedimento."
+    },
+    {
+     "heading": "Restituição",
+     "body": "Quem pagou tributo a mais ou indevidamente na importação tem direito à restituição (CTN, art. 165), pedida no prazo de 5 anos (art. 168), normalmente por pedido eletrônico (PER/DCOMP). Exemplo: erro de alíquota, duplicidade, cancelamento da declaração sem entrada."
+    },
+    {
+     "heading": "Compensação: atenção",
+     "body": "Débitos relativos a tributos devidos no registro da declaração de importação não podem ser quitados por compensação (Lei 9.430, art. 74, § 3º, II). O contribuinte pode usar créditos de restituição para compensar outros débitos federais, mas não esses do despacho."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Na descarga faltam 10 caixas do manifesto. O transportador é responsabilizado pelo II dos volumes e pela multa. Já um importador que pagou R$ 5.000 a mais pode pedir restituição em até 5 anos, mas não 'abater' esse valor do II de uma nova declaração."
+   },
+   "pitfalls": [
+    "Não se compensa débito de tributo devido no registro da declaração.",
+    "Prazo de restituição: 5 anos.",
+    "Extravio gera responsabilidade de quem guardava a carga."
+   ],
+   "summary": [
+    "Extravio: falta; acréscimo: sobra.",
+    "Restituição em 5 anos.",
+    "Sem compensação para débitos do registro da DI."
+   ],
+   "sourceIds": [
+    "adua-ra",
+    "adua-ctn",
+    "adua-dl37"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1415,6 +1941,294 @@
    "lessonId": "adua-l16",
    "front": "ALC ficam principalmente onde?",
    "back": "Na região amazônica, perto de fronteiras."
+  },
+  {
+   "id": "adua-c81",
+   "lessonId": "adua-l17",
+   "front": "Fato gerador do II no despacho para consumo, no tempo?",
+   "back": "Data do registro da declaração."
+  },
+  {
+   "id": "adua-c82",
+   "lessonId": "adua-l17",
+   "front": "Base de cálculo da alíquota ad valorem?",
+   "back": "Valor aduaneiro."
+  },
+  {
+   "id": "adua-c83",
+   "lessonId": "adua-l17",
+   "front": "II obedece à noventena?",
+   "back": "Não. É exceção."
+  },
+  {
+   "id": "adua-c84",
+   "lessonId": "adua-l17",
+   "front": "Quem é contribuinte do II?",
+   "back": "Importador, destinatário de remessa postal e adquirente de mercadoria entrepostada."
+  },
+  {
+   "id": "adua-c85",
+   "lessonId": "adua-l17",
+   "front": "O que é TEC?",
+   "back": "Tarifa Externa Comum do Mercosul."
+  },
+  {
+   "id": "adua-c86",
+   "lessonId": "adua-l17",
+   "front": "Livros importados: II?",
+   "back": "Imunes."
+  },
+  {
+   "id": "adua-c87",
+   "lessonId": "adua-l18",
+   "front": "Fato gerador do IE?",
+   "back": "Saída do território de produto nacional ou nacionalizado."
+  },
+  {
+   "id": "adua-c88",
+   "lessonId": "adua-l18",
+   "front": "Marco temporal do IE?",
+   "back": "Registro da exportação."
+  },
+  {
+   "id": "adua-c89",
+   "lessonId": "adua-l18",
+   "front": "Contribuinte do IE?",
+   "back": "Exportador ou equiparado."
+  },
+  {
+   "id": "adua-c90",
+   "lessonId": "adua-l18",
+   "front": "Alíquota padrão do DL 1.578?",
+   "back": "30%, ajustável pelo Executivo até 150%."
+  },
+  {
+   "id": "adua-c91",
+   "lessonId": "adua-l18",
+   "front": "IE obedece à anterioridade?",
+   "back": "Não. É exceção."
+  },
+  {
+   "id": "adua-c92",
+   "lessonId": "adua-l18",
+   "front": "Base de cálculo do IE?",
+   "back": "Preço normal em livre concorrência ao tempo da exportação."
+  },
+  {
+   "id": "adua-c93",
+   "lessonId": "adua-l19",
+   "front": "FG do IPI na importação?",
+   "back": "Desembaraço aduaneiro."
+  },
+  {
+   "id": "adua-c94",
+   "lessonId": "adua-l19",
+   "front": "O II integra a base do IPI?",
+   "back": "Sim."
+  },
+  {
+   "id": "adua-c95",
+   "lessonId": "adua-l19",
+   "front": "Contribuinte do IPI na importação?",
+   "back": "O importador ou equiparado."
+  },
+  {
+   "id": "adua-c96",
+   "lessonId": "adua-l19",
+   "front": "Como fica o IPI a partir de 2027?",
+   "back": "Alíquota zero, exceto produtos incentivados na ZFM."
+  },
+  {
+   "id": "adua-c97",
+   "lessonId": "adua-l19",
+   "front": "Seletividade do IPI segue qual critério?",
+   "back": "Essencialidade do produto."
+  },
+  {
+   "id": "adua-c98",
+   "lessonId": "adua-l19",
+   "front": "Onde estão as alíquotas do IPI?",
+   "back": "Na TIPI."
+  },
+  {
+   "id": "adua-c99",
+   "lessonId": "adua-l20",
+   "front": "Finalidade do IS?",
+   "back": "Desestimular bens e serviços nocivos à saúde ou ao meio ambiente."
+  },
+  {
+   "id": "adua-c100",
+   "lessonId": "adua-l20",
+   "front": "Em que ano começa a cobrança do IS?",
+   "back": "2027."
+  },
+  {
+   "id": "adua-c101",
+   "lessonId": "adua-l20",
+   "front": "Base ad valorem do IS na importação?",
+   "back": "Valor aduaneiro + II."
+  },
+  {
+   "id": "adua-c102",
+   "lessonId": "adua-l20",
+   "front": "Quando se paga o IS na importação?",
+   "back": "No registro da declaração."
+  },
+  {
+   "id": "adua-c103",
+   "lessonId": "adua-l20",
+   "front": "O IS incide sobre exportação?",
+   "back": "Não, em regra."
+  },
+  {
+   "id": "adua-c104",
+   "lessonId": "adua-l20",
+   "front": "IS é monofásico?",
+   "back": "Sim, incide uma só vez."
+  },
+  {
+   "id": "adua-c105",
+   "lessonId": "adua-l21",
+   "front": "A CBS substitui quais tributos na importação?",
+   "back": "PIS-Importação e Cofins-Importação."
+  },
+  {
+   "id": "adua-c106",
+   "lessonId": "adua-l21",
+   "front": "IPI integra a base da CBS na importação?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c107",
+   "lessonId": "adua-l21",
+   "front": "Fato gerador da CBS na importação?",
+   "back": "Entrada de bem estrangeiro no território."
+  },
+  {
+   "id": "adua-c108",
+   "lessonId": "adua-l21",
+   "front": "Alíquota da CBS na importação?",
+   "back": "A mesma da operação interna equivalente."
+  },
+  {
+   "id": "adua-c109",
+   "lessonId": "adua-l21",
+   "front": "Exportação sofre CBS?",
+   "back": "Não: é imune, com manutenção de créditos."
+  },
+  {
+   "id": "adua-c110",
+   "lessonId": "adua-l21",
+   "front": "Até quando se paga a CBS na importação?",
+   "back": "Até a entrega do bem."
+  },
+  {
+   "id": "adua-c111",
+   "lessonId": "adua-l22",
+   "front": "Alíquota do AFRMM no longo curso?",
+   "back": "8% sobre o frete."
+  },
+  {
+   "id": "adua-c112",
+   "lessonId": "adua-l22",
+   "front": "Contribuinte do AFRMM?",
+   "back": "Consignatário do conhecimento de embarque."
+  },
+  {
+   "id": "adua-c113",
+   "lessonId": "adua-l22",
+   "front": "Base do AFRMM?",
+   "back": "Remuneração do transporte aquaviário (frete)."
+  },
+  {
+   "id": "adua-c114",
+   "lessonId": "adua-l22",
+   "front": "Taxa do Siscomex é cobrada por quê?",
+   "back": "Registro da declaração, por declaração e por adição."
+  },
+  {
+   "id": "adua-c115",
+   "lessonId": "adua-l22",
+   "front": "Taxa do Mercante: teto?",
+   "back": "R$ 50 por CE-Mercante."
+  },
+  {
+   "id": "adua-c116",
+   "lessonId": "adua-l22",
+   "front": "CIDE-Combustíveis incide sobre?",
+   "back": "Importação e comercialização de combustíveis e derivados."
+  },
+  {
+   "id": "adua-c117",
+   "lessonId": "adua-l23",
+   "front": "Cota de isenção de bagagem aérea?",
+   "back": "US$ 1.000."
+  },
+  {
+   "id": "adua-c118",
+   "lessonId": "adua-l23",
+   "front": "Cota por via terrestre?",
+   "back": "US$ 500."
+  },
+  {
+   "id": "adua-c119",
+   "lessonId": "adua-l23",
+   "front": "Alíquota do II no excedente de bagagem?",
+   "back": "50%."
+  },
+  {
+   "id": "adua-c120",
+   "lessonId": "adua-l23",
+   "front": "Alíquota geral do RTS?",
+   "back": "60%, para remessas até US$ 3.000."
+  },
+  {
+   "id": "adua-c121",
+   "lessonId": "adua-l23",
+   "front": "RTU vale para compras de qual país?",
+   "back": "Paraguai, por fronteira terrestre."
+  },
+  {
+   "id": "adua-c122",
+   "lessonId": "adua-l23",
+   "front": "Mercadoria não identificada a partir de 2027?",
+   "back": "70% (35% II + 35% IPI)."
+  },
+  {
+   "id": "adua-c123",
+   "lessonId": "adua-l24",
+   "front": "O que é extravio?",
+   "back": "Falta de mercadoria que deveria constar."
+  },
+  {
+   "id": "adua-c124",
+   "lessonId": "adua-l24",
+   "front": "O que é acréscimo?",
+   "back": "Mercadoria a mais que o declarado."
+  },
+  {
+   "id": "adua-c125",
+   "lessonId": "adua-l24",
+   "front": "Quem responde pela falta na descarga?",
+   "back": "Em regra, o transportador (ou o depositário, se na guarda dele)."
+  },
+  {
+   "id": "adua-c126",
+   "lessonId": "adua-l24",
+   "front": "Prazo para restituição?",
+   "back": "5 anos (CTN, art. 168)."
+  },
+  {
+   "id": "adua-c127",
+   "lessonId": "adua-l24",
+   "front": "Débito do registro da DI pode ser compensado?",
+   "back": "Não."
+  },
+  {
+   "id": "adua-c128",
+   "lessonId": "adua-l24",
+   "front": "Multa usual no extravio?",
+   "back": "50% do II."
   }
  ],
  "questions": [
@@ -3073,6 +3887,966 @@
     "Os incentivos persistem."
    ],
    "trap": "Achar que a ZFM é totalmente livre."
+  },
+  {
+   "id": "adua-q70",
+   "lessonId": "adua-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para mercadoria despachada para consumo, considera-se ocorrido o fato gerador do II na data",
+   "options": [
+    "do registro da declaração.",
+    "do embarque no exterior.",
+    "da chegada do navio ao porto.",
+    "do desembaraço final.",
+    "do pagamento do contrato."
+   ],
+   "answer": 0,
+   "explanation": "O registro fixa alíquota e câmbio.",
+   "optionNotes": [
+    "Correta: DL 37, art. 23.",
+    "Ainda não há entrada.",
+    "A chegada não é o marco para consumo.",
+    "O marco é anterior.",
+    "Contrato privado não define."
+   ],
+   "trap": "Usar a data da chegada."
+  },
+  {
+   "id": "adua-q71",
+   "lessonId": "adua-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Alteração de alíquota do II pelo Executivo, dentro dos limites legais,",
+   "options": [
+    "só vale no exercício seguinte.",
+    "só vale após noventa dias.",
+    "exige lei complementar.",
+    "pode valer de imediato.",
+    "depende do Senado."
+   ],
+   "answer": 3,
+   "explanation": "CF art. 150, §1º, e art. 153, §1º.",
+   "optionNotes": [
+    "Exceção à anterioridade.",
+    "Exceção à noventena.",
+    "Não exige.",
+    "Correta.",
+    "Não há essa exigência."
+   ],
+   "trap": "Aplicar as anterioridades ao II."
+  },
+  {
+   "id": "adua-q72",
+   "lessonId": "adua-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Valor aduaneiro de R$ 30.000 e alíquota de 10%. O II ad valorem é de",
+   "options": [
+    "R$ 300.",
+    "R$ 3.000.",
+    "R$ 4.800.",
+    "R$ 30.000.",
+    "R$ 2.727."
+   ],
+   "answer": 1,
+   "explanation": "II é calculado por fora sobre o valor aduaneiro.",
+   "optionNotes": [
+    "Erro de escala.",
+    "Correta.",
+    "Alíquota diferente.",
+    "É a própria base.",
+    "Cálculo por dentro, não aplicável ao II."
+   ],
+   "trap": "Calcular por dentro."
+  },
+  {
+   "id": "adua-q73",
+   "lessonId": "adua-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Imunidade de II alcança",
+   "options": [
+    "qualquer bem de capital importado.",
+    "todos os bens de uso pessoal.",
+    "mercadoria destinada à revenda.",
+    "veículos de missão diplomática.",
+    "livros e o papel de sua impressão."
+   ],
+   "answer": 4,
+   "explanation": "Art. 150, VI, d, da CF.",
+   "optionNotes": [
+    "Pode haver redução legal, não imunidade.",
+    "Bagagem tem isenção legal.",
+    "Não há imunidade.",
+    "É isenção, não imunidade.",
+    "Correta."
+   ],
+   "trap": "Chamar de imunidade o que é isenção."
+  },
+  {
+   "id": "adua-q74",
+   "lessonId": "adua-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Navio chega em 10/03 e a declaração é registrada em 18/03, após aumento de alíquota em 15/03. Aplica-se a alíquota",
+   "options": [
+    "antiga, vigente na chegada.",
+    "média das duas alíquotas.",
+    "nova, vigente em 18/03.",
+    "mais favorável ao importador.",
+    "do contrato de compra."
+   ],
+   "answer": 2,
+   "explanation": "Vale a data do registro.",
+   "optionNotes": [
+    "Não é o marco.",
+    "Não existe média.",
+    "Correta.",
+    "Não há essa regra.",
+    "Irrelevante."
+   ],
+   "trap": "Achar que o contrato ou a chegada protegem."
+  },
+  {
+   "id": "adua-q75",
+   "lessonId": "adua-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O contribuinte do Imposto de Exportação é o",
+   "options": [
+    "exportador ou equiparado.",
+    "importador do país de destino.",
+    "transportador internacional.",
+    "produtor rural de qualquer caso.",
+    "agente de câmbio contratado."
+   ],
+   "answer": 0,
+   "explanation": "DL 1.578, art. 5º.",
+   "optionNotes": [
+    "Correta.",
+    "Não é sujeito à lei brasileira.",
+    "Não é contribuinte.",
+    "Só se for o exportador.",
+    "Não é contribuinte."
+   ],
+   "trap": "Atribuir ao comprador estrangeiro."
+  },
+  {
+   "id": "adua-q76",
+   "lessonId": "adua-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O IE considera ocorrido o fato gerador, para cálculo, no momento",
+   "options": [
+    "da assinatura do contrato.",
+    "do recebimento do câmbio.",
+    "do desembarque no destino.",
+    "do registro da exportação.",
+    "da fabricação do produto."
+   ],
+   "answer": 3,
+   "explanation": "O registro fixa o momento.",
+   "optionNotes": [
+    "Não é o marco.",
+    "Irrelevante.",
+    "Ocorre fora do Brasil.",
+    "Correta.",
+    "Não há saída."
+   ],
+   "trap": "Usar o pagamento."
+  },
+  {
+   "id": "adua-q77",
+   "lessonId": "adua-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a alíquota do IE, assinale a correta.",
+   "options": [
+    "Só muda por lei complementar.",
+    "Pode ser alterada pelo Executivo nos limites legais.",
+    "É fixa em 10% para tudo.",
+    "Depende de resolução do Senado.",
+    "Aumento só vale no ano seguinte."
+   ],
+   "answer": 1,
+   "explanation": "Flexibilidade por sua natureza reguladora.",
+   "optionNotes": [
+    "Não exige.",
+    "Correta.",
+    "Não é fixa.",
+    "Não há essa regra.",
+    "É exceção à anterioridade."
+   ],
+   "trap": "Aplicar anterioridade."
+  },
+  {
+   "id": "adua-q78",
+   "lessonId": "adua-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Preço normal FOB de R$ 100.000 e alíquota de 30%. O IE é",
+   "options": [
+    "R$ 3.000.",
+    "R$ 15.000.",
+    "R$ 42.857.",
+    "R$ 130.000.",
+    "R$ 30.000."
+   ],
+   "answer": 4,
+   "explanation": "Cálculo direto.",
+   "optionNotes": [
+    "Erro de escala.",
+    "Metade da alíquota.",
+    "Cálculo por dentro.",
+    "Soma base e imposto.",
+    "Correta."
+   ],
+   "trap": "Calcular por dentro."
+  },
+  {
+   "id": "adua-q79",
+   "lessonId": "adua-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre as exportações e os novos tributos sobre o consumo, é correto que",
+   "options": [
+    "há alíquota igual à interna.",
+    "incide IBS e CBS com dedução de IE.",
+    "há imunidade, com manutenção de créditos.",
+    "há imunidade, com estorno de créditos.",
+    "o IE substituiu o IBS e a CBS."
+   ],
+   "answer": 2,
+   "explanation": "Exportação não é onerada por IBS/CBS.",
+   "optionNotes": [
+    "Há desoneração.",
+    "Não incidem.",
+    "Correta.",
+    "Os créditos são mantidos.",
+    "São tributos distintos."
+   ],
+   "trap": "Supor estorno de créditos."
+  },
+  {
+   "id": "adua-q80",
+   "lessonId": "adua-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na importação, o fato gerador do IPI é",
+   "options": [
+    "o desembaraço aduaneiro.",
+    "o registro da declaração.",
+    "a chegada ao porto.",
+    "a venda no mercado interno.",
+    "o pagamento ao exportador."
+   ],
+   "answer": 0,
+   "explanation": "CTN art. 46, I.",
+   "optionNotes": [
+    "Correta.",
+    "É o marco do II.",
+    "Não é o critério.",
+    "Aqui é importação.",
+    "Não é o marco."
+   ],
+   "trap": "Igualar o marco do IPI ao do II."
+  },
+  {
+   "id": "adua-q81",
+   "lessonId": "adua-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Valor aduaneiro de R$ 20.000, II de R$ 2.000 e alíquota de IPI de 5%, sem outros encargos. O IPI é",
+   "options": [
+    "R$ 1.000.",
+    "R$ 100.",
+    "R$ 1.158.",
+    "R$ 1.100.",
+    "R$ 2.000."
+   ],
+   "answer": 3,
+   "explanation": "Some II à base antes de aplicar a alíquota.",
+   "optionNotes": [
+    "Esquece o II na base.",
+    "Só sobre o II.",
+    "Cálculo por dentro.",
+    "Correta: 5% de 22.000.",
+    "É o valor do II."
+   ],
+   "trap": "Ignorar o II."
+  },
+  {
+   "id": "adua-q82",
+   "lessonId": "adua-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 2027, em relação ao IPI, é correto afirmar que",
+   "options": [
+    "foi extinto sem qualquer ressalva.",
+    "suas alíquotas são zeradas, com exceções.",
+    "dobra para compensar o PIS/Cofins.",
+    "passa a ser estadual.",
+    "incide só na exportação."
+   ],
+   "answer": 1,
+   "explanation": "ADCT art. 126, III.",
+   "optionNotes": [
+    "Há ressalva da ZFM.",
+    "Correta.",
+    "Não há esse aumento.",
+    "Continua federal.",
+    "Exportação é imune."
+   ],
+   "trap": "Decorar 'IPI acabou'."
+  },
+  {
+   "id": "adua-q83",
+   "lessonId": "adua-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a base de cálculo do IPI vinculado, além do valor do II, compõem a base",
+   "options": [
+    "o ICMS da operação interna posterior.",
+    "o lucro estimado do importador.",
+    "o IBS calculado sobre a mercadoria.",
+    "o frete interno após o desembaraço.",
+    "as taxas de entrada e os encargos cambiais pagos."
+   ],
+   "answer": 4,
+   "explanation": "CTN art. 47, I.",
+   "optionNotes": [
+    "Não integra.",
+    "Não integra.",
+    "Não integra o IPI.",
+    "Não integra a base aduaneira.",
+    "Correta."
+   ],
+   "trap": "Somar despesas internas."
+  },
+  {
+   "id": "adua-q84",
+   "lessonId": "adua-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A razão principal de cobrar IPI na importação é",
+   "options": [
+    "substituir o Imposto de Importação.",
+    "financiar a fiscalização da aduana.",
+    "equiparar o importado ao nacional.",
+    "cobrir o frete internacional pago.",
+    "punir o consumo de bens importados."
+   ],
+   "answer": 2,
+   "explanation": "Neutralidade entre nacional e importado.",
+   "optionNotes": [
+    "Somam-se.",
+    "Imposto não é vinculado.",
+    "Correta.",
+    "Não tem essa função.",
+    "Não é sanção."
+   ],
+   "trap": "Confundir com II."
+  },
+  {
+   "id": "adua-q85",
+   "lessonId": "adua-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O Imposto Seletivo tem por finalidade principal",
+   "options": [
+    "desestimular consumos nocivos.",
+    "substituir o Imposto de Importação.",
+    "financiar a aduana diretamente.",
+    "desonerar produtos essenciais.",
+    "tributar apenas serviços digitais."
+   ],
+   "answer": 0,
+   "explanation": "Caráter extrafiscal.",
+   "optionNotes": [
+    "Correta.",
+    "O II continua.",
+    "Imposto não é vinculado.",
+    "Esse não é o seu objeto.",
+    "Não é o recorte."
+   ],
+   "trap": "Confundir com IBS/CBS."
+  },
+  {
+   "id": "adua-q86",
+   "lessonId": "adua-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na importação com alíquota ad valorem, a base do IS é",
+   "options": [
+    "valor aduaneiro sem o II.",
+    "valor aduaneiro mais IBS e CBS.",
+    "preço de venda ao consumidor.",
+    "valor aduaneiro mais II.",
+    "valor FOB sem frete e seguro."
+   ],
+   "answer": 3,
+   "explanation": "Aduaneiro + II.",
+   "optionNotes": [
+    "Falta o II.",
+    "Não integram o IS.",
+    "Não é importação.",
+    "Correta: art. 434, §2º.",
+    "A base é o aduaneiro."
+   ],
+   "trap": "Somar IBS/CBS à base do IS."
+  },
+  {
+   "id": "adua-q87",
+   "lessonId": "adua-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O IS na importação deve ser pago",
+   "options": [
+    "após a venda no país.",
+    "no registro da declaração.",
+    "no embarque do exterior.",
+    "no fim do ano-calendário.",
+    "somente se houver autuação."
+   ],
+   "answer": 1,
+   "explanation": "LC 214, art. 434, §3º.",
+   "optionNotes": [
+    "Não é o momento.",
+    "Correta.",
+    "Não há apuração aí.",
+    "Não é anual.",
+    "É tributo ordinário."
+   ],
+   "trap": "Supor pagamento periódico."
+  },
+  {
+   "id": "adua-q88",
+   "lessonId": "adua-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Valor aduaneiro de R$ 8.000, II de R$ 1.600 e IS ad valorem de 5%. O IS é de",
+   "options": [
+    "R$ 400.",
+    "R$ 80.",
+    "R$ 505.",
+    "R$ 960.",
+    "R$ 480."
+   ],
+   "answer": 4,
+   "explanation": "Base 9.600.",
+   "optionNotes": [
+    "Esquece o II.",
+    "Só sobre o II.",
+    "Cálculo por dentro.",
+    "Alíquota dobrada.",
+    "Correta: 5% de 9.600."
+   ],
+   "trap": "Ignorar o II."
+  },
+  {
+   "id": "adua-q89",
+   "lessonId": "adua-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o IS, assinale a correta.",
+   "options": [
+    "É plurifásico e não cumulativo.",
+    "Incide sobre toda exportação.",
+    "Incide uma única vez sobre o bem.",
+    "É administrado pelo Comitê Gestor.",
+    "Incide só sobre serviços."
+   ],
+   "answer": 2,
+   "explanation": "Monofasia.",
+   "optionNotes": [
+    "Não há créditos em cadeia.",
+    "Não incide em regra.",
+    "Correta.",
+    "É a Receita.",
+    "Alcança bens."
+   ],
+   "trap": "Aplicar a lógica do IVA ao IS."
+  },
+  {
+   "id": "adua-q90",
+   "lessonId": "adua-l21",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A partir de 2027, o PIS-Importação e a Cofins-Importação são substituídos pela",
+   "options": [
+    "CBS.",
+    "CIDE.",
+    "IS.",
+    "IBS.",
+    "IOF."
+   ],
+   "answer": 0,
+   "explanation": "CBS: federal.",
+   "optionNotes": [
+    "Correta.",
+    "É sobre combustíveis.",
+    "É seletivo.",
+    "O IBS substitui ICMS e ISS.",
+    "É sobre operações financeiras."
+   ],
+   "trap": "Confundir CBS com IBS."
+  },
+  {
+   "id": "adua-q91",
+   "lessonId": "adua-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Integra a base de cálculo da CBS na importação o",
+   "options": [
+    "IPI.",
+    "ICMS.",
+    "ISS.",
+    "Imposto de Importação.",
+    "IRPJ."
+   ],
+   "answer": 3,
+   "explanation": "Art. 69: II sim; IPI, ICMS e ISS não.",
+   "optionNotes": [
+    "Excluído.",
+    "Excluído.",
+    "Excluído.",
+    "Correta.",
+    "Não é encargo da importação."
+   ],
+   "trap": "Incluir o IPI."
+  },
+  {
+   "id": "adua-q92",
+   "lessonId": "adua-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A alíquota da CBS na importação é",
+   "options": [
+    "o dobro da aplicada internamente.",
+    "a mesma da operação interna equivalente.",
+    "fixa em 9,25% para todos.",
+    "zero para qualquer importação.",
+    "definida pelo exportador estrangeiro."
+   ],
+   "answer": 1,
+   "explanation": "Art. 71.",
+   "optionNotes": [
+    "Violaria a neutralidade.",
+    "Correta.",
+    "Era a referência antiga de PIS/Cofins.",
+    "Há cobrança.",
+    "É lei brasileira."
+   ],
+   "trap": "Usar a antiga alíquota."
+  },
+  {
+   "id": "adua-q93",
+   "lessonId": "adua-l21",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Valor aduaneiro R$ 50.000, II R$ 5.000, AFRMM R$ 400 e IPI R$ 3.000. A base da CBS é",
+   "options": [
+    "R$ 58.400.",
+    "R$ 55.000.",
+    "R$ 50.400.",
+    "R$ 50.000.",
+    "R$ 55.400."
+   ],
+   "answer": 4,
+   "explanation": "Aduaneiro + II + AFRMM.",
+   "optionNotes": [
+    "Inclui o IPI.",
+    "Esquece o AFRMM.",
+    "Esquece o II.",
+    "Ignora encargos.",
+    "Correta: IPI fica fora."
+   ],
+   "trap": "Somar IPI."
+  },
+  {
+   "id": "adua-q94",
+   "lessonId": "adua-l21",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a CBS nas exportações, é correto que",
+   "options": [
+    "há imunidade e os créditos são estornados.",
+    "há alíquota reduzida em 50%.",
+    "há imunidade e os créditos são mantidos.",
+    "há incidência com restituição anual.",
+    "depende do destino dentro do Mercosul."
+   ],
+   "answer": 2,
+   "explanation": "Princípio do destino.",
+   "optionNotes": [
+    "São mantidos.",
+    "Não há alíquota.",
+    "Correta.",
+    "Não há incidência.",
+    "Vale para o exterior."
+   ],
+   "trap": "Supor estorno."
+  },
+  {
+   "id": "adua-q95",
+   "lessonId": "adua-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O AFRMM tem como base de cálculo",
+   "options": [
+    "o frete aquaviário.",
+    "o valor aduaneiro.",
+    "o preço FOB da carga.",
+    "o peso líquido.",
+    "o II devido."
+   ],
+   "answer": 0,
+   "explanation": "É adicional ao frete.",
+   "optionNotes": [
+    "Correta.",
+    "A base é o frete.",
+    "Não é o frete.",
+    "Não é a regra.",
+    "Não é adicional ao II."
+   ],
+   "trap": "Aplicar sobre a mercadoria."
+  },
+  {
+   "id": "adua-q96",
+   "lessonId": "adua-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No longo curso, a alíquota do AFRMM é de",
+   "options": [
+    "25%.",
+    "10%.",
+    "40%.",
+    "8%.",
+    "15%."
+   ],
+   "answer": 3,
+   "explanation": "Lei 14.301/2022.",
+   "optionNotes": [
+    "Alíquota anterior à Lei 14.301.",
+    "Era a da cabotagem antes.",
+    "Fluvial de granéis líquidos no N/NE.",
+    "Correta.",
+    "Não corresponde."
+   ],
+   "trap": "Usar a alíquota antiga."
+  },
+  {
+   "id": "adua-q97",
+   "lessonId": "adua-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Frete marítimo internacional de R$ 10.000. O AFRMM é de",
+   "options": [
+    "R$ 80.",
+    "R$ 800.",
+    "R$ 2.500.",
+    "R$ 4.000.",
+    "R$ 1.000."
+   ],
+   "answer": 1,
+   "explanation": "8% de 10.000.",
+   "optionNotes": [
+    "Erro de escala.",
+    "Correta.",
+    "Alíquota antiga de 25%.",
+    "Alíquota fluvial de líquidos.",
+    "Alíquota de 10%."
+   ],
+   "trap": "Usar alíquota antiga."
+  },
+  {
+   "id": "adua-q98",
+   "lessonId": "adua-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A CIDE-Combustíveis é cobrada com alíquotas",
+   "options": [
+    "ad valorem sobre o aduaneiro.",
+    "progressivas pelo faturamento.",
+    "fixadas por cada Estado.",
+    "iguais às do IPI.",
+    "específicas por unidade de medida."
+   ],
+   "answer": 4,
+   "explanation": "Alíquota por m³ ou tonelada.",
+   "optionNotes": [
+    "Não é percentual.",
+    "Não há.",
+    "É federal.",
+    "Não há vínculo.",
+    "Correta."
+   ],
+   "trap": "Tratar como percentual."
+  },
+  {
+   "id": "adua-q99",
+   "lessonId": "adua-l22",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre taxas no comércio exterior, assinale a correta.",
+   "options": [
+    "A do Mercante é paga no registro da DI.",
+    "A do Siscomex é um percentual do frete.",
+    "A do Siscomex é paga no registro da declaração.",
+    "A do Siscomex só existe na exportação.",
+    "A do Mercante é percentual do II."
+   ],
+   "answer": 2,
+   "explanation": "Cada taxa tem seu fato próprio.",
+   "optionNotes": [
+    "Liga-se ao CE-Mercante.",
+    "É valor fixo por declaração e adição.",
+    "Correta.",
+    "É de importação.",
+    "É valor por unidade."
+   ],
+   "trap": "Confundir taxas."
+  },
+  {
+   "id": "adua-q100",
+   "lessonId": "adua-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Viajante de via aérea com bens de US$ 1.300, sem outras isenções. O II devido é de",
+   "options": [
+    "US$ 150.",
+    "US$ 650.",
+    "US$ 300.",
+    "US$ 400.",
+    "US$ 180."
+   ],
+   "answer": 0,
+   "explanation": "Cota US$ 1.000.",
+   "optionNotes": [
+    "Correta: 50% de 300.",
+    "Aplica sobre o total.",
+    "É o excedente, não o imposto.",
+    "Usa a cota terrestre.",
+    "Alíquota de 60%."
+   ],
+   "trap": "Tributar o valor total."
+  },
+  {
+   "id": "adua-q101",
+   "lessonId": "adua-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A cota de isenção da bagagem por via terrestre é de",
+   "options": [
+    "US$ 1.000.",
+    "US$ 300.",
+    "US$ 50.",
+    "US$ 500.",
+    "US$ 3.000."
+   ],
+   "answer": 3,
+   "explanation": "Cotas diferem por via.",
+   "optionNotes": [
+    "É a aérea ou marítima.",
+    "Cota antiga.",
+    "Referência de remessas.",
+    "Correta.",
+    "Limite do RTS."
+   ],
+   "trap": "Usar a aérea."
+  },
+  {
+   "id": "adua-q102",
+   "lessonId": "adua-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O regime que tributa à alíquota única microempresa que importa do Paraguai é o",
+   "options": [
+    "RTS.",
+    "RTU.",
+    "RTE.",
+    "Recof.",
+    "Repetro."
+   ],
+   "answer": 1,
+   "explanation": "Tributação Unificada.",
+   "optionNotes": [
+    "É de remessas.",
+    "Correta.",
+    "É de bagagem.",
+    "É entreposto industrial.",
+    "É de petróleo e gás."
+   ],
+   "trap": "Trocar as siglas."
+  },
+  {
+   "id": "adua-q103",
+   "lessonId": "adua-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compra de US$ 80 por pessoa física em empresa do Remessa Conforme. O II é de",
+   "options": [
+    "US$ 48.",
+    "US$ 0.",
+    "US$ 16.",
+    "US$ 40.",
+    "US$ 18."
+   ],
+   "answer": 4,
+   "explanation": "60% × 80 − 30.",
+   "optionNotes": [
+    "Esquece a dedução.",
+    "Acima de US$ 50 há imposto.",
+    "Alíquota antiga de 20%.",
+    "Alíquota de 50%.",
+    "Correta: 48 − 30."
+   ],
+   "trap": "Aplicar isenção acima de US$ 50."
+  },
+  {
+   "id": "adua-q104",
+   "lessonId": "adua-l23",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A partir de 2027, a alíquota única para mercadoria importada não identificada é de",
+   "options": [
+    "80%, dividida entre quatro tributos.",
+    "50%, só a título de II.",
+    "70%, dividida entre II e IPI.",
+    "60%, como nas remessas comuns.",
+    "100%, como multa por omissão."
+   ],
+   "answer": 2,
+   "explanation": "Art. 67 na redação da LC 214.",
+   "optionNotes": [
+    "Redação anterior.",
+    "Não corresponde.",
+    "Correta.",
+    "É o RTS.",
+    "Não é essa a regra."
+   ],
+   "trap": "Usar o percentual antigo."
+  },
+  {
+   "id": "adua-q105",
+   "lessonId": "adua-l24",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A falta de mercadoria constatada na descarga é chamada de",
+   "options": [
+    "extravio.",
+    "acréscimo.",
+    "abandono.",
+    "avaria.",
+    "perdimento."
+   ],
+   "answer": 0,
+   "explanation": "Faltou: extravio.",
+   "optionNotes": [
+    "Correta.",
+    "É o contrário.",
+    "É inércia do importador.",
+    "É dano à mercadoria.",
+    "É sanção."
+   ],
+   "trap": "Confundir com avaria."
+  },
+  {
+   "id": "adua-q106",
+   "lessonId": "adua-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre débitos de tributos devidos no registro da declaração de importação,",
+   "options": [
+    "são compensáveis com créditos de PIS.",
+    "são compensáveis a pedido do contribuinte.",
+    "são compensáveis só após o desembaraço.",
+    "não podem ser compensados.",
+    "são restituíveis antes de pagos."
+   ],
+   "answer": 3,
+   "explanation": "Lei 9.430, art. 74, §3º, II.",
+   "optionNotes": [
+    "A lei veda.",
+    "Não há essa faculdade.",
+    "A vedação persiste.",
+    "Correta.",
+    "Não faz sentido."
+   ],
+   "trap": "Achar que DCOMP vale para tudo."
+  },
+  {
+   "id": "adua-q107",
+   "lessonId": "adua-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O prazo para pedir restituição de tributo pago indevidamente é de",
+   "options": [
+    "2 anos.",
+    "5 anos.",
+    "3 anos.",
+    "10 anos.",
+    "1 ano."
+   ],
+   "answer": 1,
+   "explanation": "CTN art. 168.",
+   "optionNotes": [
+    "Prazo da ação anulatória.",
+    "Correta.",
+    "Não é o do CTN.",
+    "Regra antiga superada.",
+    "Não corresponde."
+   ],
+   "trap": "Usar o prazo da ação."
+  },
+  {
+   "id": "adua-q108",
+   "lessonId": "adua-l24",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Volumes desaparecem enquanto estão armazenados no recinto alfandegado. A responsabilidade recai, em regra, sobre o",
+   "options": [
+    "importador que nunca recebeu.",
+    "órgão anuente envolvido.",
+    "despachante contratado.",
+    "exportador estrangeiro.",
+    "depositário."
+   ],
+   "answer": 4,
+   "explanation": "Quem guarda responde.",
+   "optionNotes": [
+    "Não tinha a guarda.",
+    "Não guarda carga.",
+    "Não tem a guarda física.",
+    "Não responde perante o Fisco.",
+    "Correta."
+   ],
+   "trap": "Cobrar o importador por perda na guarda alheia."
+  },
+  {
+   "id": "adua-q109",
+   "lessonId": "adua-l24",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um importador quer usar crédito de restituição para quitar o II de nova declaração. Essa operação é",
+   "options": [
+    "permitida sem restrições.",
+    "permitida para canal verde.",
+    "vedada pela legislação.",
+    "permitida para empresas OEA.",
+    "permitida com aval judicial."
+   ],
+   "answer": 2,
+   "explanation": "Compensação não alcança débitos do registro.",
+   "optionNotes": [
+    "Há vedação.",
+    "O canal é irrelevante.",
+    "Correta.",
+    "Não há essa exceção geral.",
+    "A lei não prevê assim."
+   ],
+   "trap": "Pensar em 'abater' no despacho."
   }
  ]
 }
