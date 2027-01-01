@@ -138,6 +138,18 @@
    "title": "Lei nº 9.430/1996",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm",
    "type": "norma"
+  },
+  {
+   "id": "adua-ra742",
+   "title": "Decreto nº 6.759/2009, arts. 742 e 743",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adua-dl1455",
+   "title": "Decreto-Lei nº 1.455/1976, art. 34",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1455.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -1880,6 +1892,61 @@
    ],
    "reviewedAt": "2027-01-01",
    "verification": "memoria"
+  },
+  {
+   "id": "adua-l32",
+   "topicCode": "6.8",
+   "covers": [
+    "6.8"
+   ],
+   "title": "Infrações praticadas pelos órgãos da Administração Pública",
+   "objectives": [
+    "Identificar a falta grave do chefe de órgão público",
+    "Saber o que acontece com o despacho e quem disciplina o procedimento"
+   ],
+   "sections": [
+    {
+     "heading": "Por que há regra própria",
+     "body": "Órgãos e entidades públicas também importam (equipamentos hospitalares, material de pesquisa, aeronaves). O Estado não está acima do controle aduaneiro. Mas não faz sentido tratar o órgão como um particular em tudo, pois a multa sairia do próprio orçamento público e o responsável pela irregularidade é uma pessoa. A lei então mira o dirigente."
+    },
+    {
+     "heading": "A conduta: falta grave",
+     "body": "Constitui falta grave, praticada pelos chefes de órgãos da administração pública direta ou indireta, promover importação ao desamparo de licença de importação ou documento de efeito equivalente, quando exigível (DL 1.455/1976, art. 34; RA, art. 742). Repare em quatro elementos: o sujeito (chefe de órgão), o alcance (direta e indireta), a conduta (promover a importação) e a condição (a licença ser exigível)."
+    },
+    {
+     "heading": "Apuração por inquérito",
+     "body": "A irregularidade é apurada por inquérito determinado pela autoridade competente (art. 742, § 1º). É um procedimento de responsabilização funcional: busca saber quem fez, como e por quê, com direito de defesa."
+    },
+    {
+     "heading": "Efeito sobre o despacho",
+     "body": "O prosseguimento do despacho aduaneiro dos bens importados nessas condições fica condicionado à conclusão do inquérito (art. 742, § 2º). Ou seja, a mercadoria não é liberada enquanto a apuração não termina."
+    },
+    {
+     "heading": "Procedimentos fiscais",
+     "body": "O Ministro da Fazenda disciplina os procedimentos que as unidades aduaneiras devem adotar quando infrações na importação envolverem órgãos da administração pública (art. 743). Para a prova: falta grave, inquérito, despacho condicionado e disciplina pelo Ministro."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma autarquia federal importa um equipamento que exigia licença e não a obteve. A conduta é falta grave do dirigente. A autoridade competente instaura inquérito, e o despacho do equipamento só prossegue depois da conclusão."
+   },
+   "pitfalls": [
+    "A falta grave é atribuída ao chefe do órgão, não a qualquer servidor nem ao órgão em si.",
+    "Alcança a administração direta e a indireta.",
+    "O despacho não é cancelado: fica condicionado à conclusão do inquérito."
+   ],
+   "summary": [
+    "Importar sem licença exigível é falta grave do chefe do órgão.",
+    "Há inquérito e o despacho aguarda sua conclusão.",
+    "Procedimentos fiscais são disciplinados pelo Ministro da Fazenda."
+   ],
+   "sourceIds": [
+    "adua-ra742",
+    "adua-dl1455"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 742 e 743 do RA em reprodução do cosif.com.br e art. 34 do DL 1.455/1976 em compilações; não li o texto no Planalto"
   }
  ],
  "cards": [
@@ -2902,6 +2969,42 @@
    "lessonId": "adua-l31",
    "front": "O importador pode acompanhar a perícia?",
    "back": "Sim, e apresentar quesitos."
+  },
+  {
+   "id": "adua-c171",
+   "lessonId": "adua-l32",
+   "front": "Quem comete a falta grave do art. 742 do RA?",
+   "back": "O chefe de órgão da administração pública direta ou indireta."
+  },
+  {
+   "id": "adua-c172",
+   "lessonId": "adua-l32",
+   "front": "Qual é a conduta?",
+   "back": "Promover importação sem licença de importação (ou documento equivalente) quando exigível."
+  },
+  {
+   "id": "adua-c173",
+   "lessonId": "adua-l32",
+   "front": "Como se apura a irregularidade?",
+   "back": "Por inquérito determinado pela autoridade competente."
+  },
+  {
+   "id": "adua-c174",
+   "lessonId": "adua-l32",
+   "front": "O que ocorre com o despacho?",
+   "back": "Seu prosseguimento depende da conclusão do inquérito."
+  },
+  {
+   "id": "adua-c175",
+   "lessonId": "adua-l32",
+   "front": "Quem disciplina os procedimentos fiscais nesses casos?",
+   "back": "O Ministro da Fazenda."
+  },
+  {
+   "id": "adua-c176",
+   "lessonId": "adua-l32",
+   "front": "Qual a base legal da falta grave?",
+   "back": "Decreto-Lei 1.455/1976, art. 34."
   }
  ],
  "questions": [
@@ -6360,6 +6463,126 @@
     "Admite prova em contrário."
    ],
    "trap": "Supor efeito absoluto."
+  },
+  {
+   "id": "adua-q145",
+   "lessonId": "adua-l32",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Promover importação sem a licença exigível, por órgão público, constitui falta grave praticada pelo",
+   "options": [
+    "chefe do órgão.",
+    "despachante contratado.",
+    "Auditor do despacho.",
+    "fornecedor estrangeiro.",
+    "transportador do bem."
+   ],
+   "answer": 0,
+   "explanation": "DL 1.455, art. 34.",
+   "optionNotes": [
+    "Correta.",
+    "A norma mira o dirigente.",
+    "Ele fiscaliza, não importa.",
+    "Não é agente público brasileiro.",
+    "Não promove a importação."
+   ],
+   "trap": "Atribuir ao despachante."
+  },
+  {
+   "id": "adua-q146",
+   "lessonId": "adua-l32",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A apuração dessa irregularidade se faz por meio de",
+   "options": [
+    "consulta fiscal.",
+    "ação penal.",
+    "revisão aduaneira.",
+    "inquérito.",
+    "auditoria OEA."
+   ],
+   "answer": 3,
+   "explanation": "Art. 742, §1º.",
+   "optionNotes": [
+    "Serve para interpretar norma.",
+    "Não é o meio previsto.",
+    "Reexamina tributos.",
+    "Correta.",
+    "É de certificação."
+   ],
+   "trap": "Confundir com processo penal."
+  },
+  {
+   "id": "adua-q147",
+   "lessonId": "adua-l32",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Enquanto não concluída a apuração, o despacho dos bens",
+   "options": [
+    "prossegue no canal verde.",
+    "fica condicionado ao seu término.",
+    "é cancelado em definitivo.",
+    "segue mediante fiança privada.",
+    "converte-se em perdimento."
+   ],
+   "answer": 1,
+   "explanation": "Art. 742, §2º.",
+   "optionNotes": [
+    "Há condição legal.",
+    "Correta.",
+    "Não há cancelamento.",
+    "Não é o previsto.",
+    "A regra não diz isso."
+   ],
+   "trap": "Supor cancelamento ou perdimento."
+  },
+  {
+   "id": "adua-q148",
+   "lessonId": "adua-l32",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A regra da falta grave alcança órgãos da administração",
+   "options": [
+    "direta, e não as autarquias.",
+    "indireta, e não os ministérios.",
+    "federal somente, sem outras.",
+    "militar, por regime próprio.",
+    "direta e também indireta."
+   ],
+   "answer": 4,
+   "explanation": "Abrangência ampla.",
+   "optionNotes": [
+    "Autarquias são indiretas e incluídas.",
+    "A direta também.",
+    "A norma fala em direta ou indireta.",
+    "Não há esse recorte.",
+    "Correta."
+   ],
+   "trap": "Restringir à direta."
+  },
+  {
+   "id": "adua-q149",
+   "lessonId": "adua-l32",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Os procedimentos fiscais para infrações de importação envolvendo órgãos públicos são disciplinados pelo",
+   "options": [
+    "Tribunal de Contas da União.",
+    "Secretário de Comércio Exterior.",
+    "Ministro da Fazenda.",
+    "chefe do órgão importador.",
+    "Comitê Gestor do IBS."
+   ],
+   "answer": 2,
+   "explanation": "DL 1.455, art. 34, §3º.",
+   "optionNotes": [
+    "Controle externo, não disciplina o rito aduaneiro.",
+    "Cuida de licenças e política.",
+    "Correta: art. 743.",
+    "Não disciplina o próprio controle.",
+    "Trata de IBS."
+   ],
+   "trap": "Atribuir à Secex por envolver licença."
   }
  ]
 }
