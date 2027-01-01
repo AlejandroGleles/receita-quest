@@ -18,6 +18,12 @@
    "title": "Lei nº 8.213/1991",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
    "type": "norma"
+  },
+  {
+   "id": "prev-cp",
+   "title": "Código Penal, arts. 168-A e 337-A",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -250,6 +256,484 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "prev-l6",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "2",
+    "2.1",
+    "3",
+    "3.1"
+   ],
+   "title": "Seguridade Social: conceito, história, princípios e fontes da legislação",
+   "objectives": [
+    "Distinguir seguridade e previdência",
+    "Situar os marcos históricos",
+    "Memorizar os objetivos constitucionais"
+   ],
+   "sections": [
+    {
+     "heading": "Do zero",
+     "body": "SEGURIDADE é o conjunto SAÚDE + PREVIDÊNCIA + ASSISTÊNCIA (art. 194). Saúde é de todos; assistência, de quem precisar; previdência, só de quem contribui."
+    },
+    {
+     "heading": "Teoria",
+     "body": "Seguro social bismarckiano (contributivo, Alemanha, 1880) x modelo beveridgiano (universal, Reino Unido, 1942). O Brasil mistura os dois."
+    },
+    {
+     "heading": "Evolução",
+     "body": "1923: Lei Eloy Chaves (caixas de ferroviários), marco da previdência. Anos 1930: institutos por categoria (IAPs). 1960: Lei Orgânica da Previdência Social. 1966: INPS. 1977: SINPAS. 1988: Seguridade na Constituição. 1990: INSS. 1991: Leis 8.212 e 8.213. Reformas: EC 20/1998, EC 41/2003, EC 103/2019."
+    },
+    {
+     "heading": "Objetivos do art. 194",
+     "body": "Universalidade da cobertura e do atendimento; uniformidade e equivalência entre urbanos e rurais; seletividade e distributividade; irredutibilidade do valor dos benefícios; equidade na participação no custeio; diversidade da base de financiamento; gestão democrática, descentralizada e quadripartite (trabalhadores, empregadores, aposentados e governo)."
+    },
+    {
+     "heading": "Conteúdo, fontes e autonomia",
+     "body": "Direito Previdenciário é ramo autônomo do direito público: princípios e objeto próprios. Fontes: Constituição, leis complementares e ordinárias, decretos (Decreto 3.048/1999, o Regulamento), instruções e jurisprudência vinculante. Competência: União legisla privativamente sobre seguridade; previdência social também consta da competência concorrente."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Seletividade: o legislador escolhe quais riscos cobrir e para quem (salário-família só para baixa renda). Distributividade: redistribui renda."
+   },
+   "pitfalls": [
+    "Universalidade não torna a previdência gratuita.",
+    "A gestão é QUADRIPARTITE.",
+    "Irredutibilidade é do valor do benefício."
+   ],
+   "summary": [
+    "Saúde, previdência, assistência.",
+    "1923 Eloy Chaves.",
+    "Sete objetivos."
+   ],
+   "sourceIds": [
+    "prev-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l7",
+   "topicCode": "3.2",
+   "covers": [
+    "3.2",
+    "3.2.1",
+    "3.2.2",
+    "3.3"
+   ],
+   "title": "Aplicação das normas previdenciárias e orientação dos tribunais",
+   "objectives": [
+    "Resolver conflitos de vigência",
+    "Distinguir direito adquirido de expectativa",
+    "Conhecer teses dos tribunais superiores"
+   ],
+   "sections": [
+    {
+     "heading": "Vigência e hierarquia",
+     "body": "Contribuições novas ou majoradas da seguridade só podem ser exigidas 90 DIAS após a publicação da lei (art. 195, §6º), sem anterioridade anual. A Constituição prevalece; decreto regulamenta, não inova."
+    },
+    {
+     "heading": "Interpretação e integração",
+     "body": "Métodos gerais; na dúvida sobre benefícios, fala-se em proteção do segurado (in dubio pro misero), o que não autoriza benefício sem fonte de custeio (art. 195, §5º). Lacunas: analogia, costume, princípios gerais, equidade."
+    },
+    {
+     "heading": "Tempo rege o ato",
+     "body": "Aplica-se a lei vigente quando cumpridos os requisitos. Súmula 340 do STJ: a pensão por morte rege-se pela lei da data do óbito."
+    },
+    {
+     "heading": "Direito adquirido x expectativa",
+     "body": "ADQUIRIDO: todos os requisitos já cumpridos, mesmo sem requerer; lei nova não atinge. EXPECTATIVA: faltava requisito; vale a lei nova, podendo haver regra de transição (EC 103). Proteção da confiança modera mudanças abruptas."
+    },
+    {
+     "heading": "Tribunais",
+     "body": "SV 8: são inconstitucionais os prazos de 10 anos de decadência e prescrição das contribuições (valem 5). STF, Tema 72: inconstitucional a contribuição patronal sobre salário-maternidade. STF (2024): afastada a carência do salário-maternidade da contribuinte individual."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Segurado completou todos os requisitos antes da EC 103, mas só pede depois: direito adquirido à regra antiga. Faltavam dois meses: regra de transição."
+   },
+   "pitfalls": [
+    "Noventena, não anterioridade anual.",
+    "Não requerer não elimina direito adquirido.",
+    "Pro misero não cria benefício sem custeio."
+   ],
+   "summary": [
+    "90 dias.",
+    "Tempo rege o ato.",
+    "Adquirido x expectativa."
+   ],
+   "sourceIds": [
+    "prev-cf",
+    "prev-l8212"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l8",
+   "topicCode": "4",
+   "covers": [
+    "4",
+    "4.1",
+    "5",
+    "5.1",
+    "5.2",
+    "5.3"
+   ],
+   "title": "Regimes previdenciários, o RGPS, o CNPS e a organização do custeio",
+   "objectives": [
+    "Diferenciar RGPS, RPPS e complementar",
+    "Compreender os problemas estruturais",
+    "Saber a composição do CNPS"
+   ],
+   "sections": [
+    {
+     "heading": "Modelos de financiamento",
+     "body": "REPARTIÇÃO: ativos pagam os inativos de hoje. CAPITALIZAÇÃO: cada um acumula reserva. O RGPS é de repartição."
+    },
+    {
+     "heading": "Regimes",
+     "body": "RGPS (INSS): obrigatório para a iniciativa privada e para quem não tem regime próprio. RPPS: servidores efetivos do ente que o instituiu. Militares: sistema de proteção próprio. COMPLEMENTAR: facultativa; fechada (fundos de pensão, como a Funpresp) ou aberta (bancos e seguradoras)."
+    },
+    {
+     "heading": "Problemas estruturais",
+     "body": "Envelhecimento e queda da fecundidade reduzem a relação contribuintes/beneficiários; informalidade; longevidade; equilíbrio financeiro e atuarial (art. 201)."
+    },
+    {
+     "heading": "RGPS: princípios",
+     "body": "Universalidade de participação nos planos; uniformidade urbano-rural; seletividade; cálculo considerando salários de contribuição corrigidos; irredutibilidade; renda substitutiva não inferior ao salário mínimo; previdência complementar facultativa; gestão democrática."
+    },
+    {
+     "heading": "CNPS",
+     "body": "Órgão superior de deliberação colegiada. Pelo art. 3º da Lei 8.213: seis representantes do Governo Federal e nove da sociedade civil (três de aposentados e pensionistas, três de trabalhadores e três de empregadores). Confira atualizações por decreto."
+    },
+    {
+     "heading": "Custeio (Lei 8.212)",
+     "body": "Organiza a Seguridade e o plano de custeio: orçamento próprio, contribuições e competências de arrecadação, hoje na Receita Federal (Lei 11.457/2007)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Auditor-fiscal federal (servidor efetivo) é do RPPS da União. Se também der consultoria como autônomo, será segurado obrigatório do RGPS por essa atividade."
+   },
+   "pitfalls": [
+    "RPPS não é automático para comissionado: este é do RGPS.",
+    "Quem tem RPPS não pode se filiar ao RGPS como facultativo.",
+    "Quem arrecada é a RFB; quem concede benefício é o INSS."
+   ],
+   "summary": [
+    "Repartição x capitalização.",
+    "RGPS, RPPS, complementar.",
+    "CNPS: 6 + 9."
+   ],
+   "sourceIds": [
+    "prev-l8213",
+    "prev-l8212",
+    "prev-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l9",
+   "topicCode": "5.4",
+   "covers": [
+    "5.4",
+    "5.4.1",
+    "5.4.2",
+    "5.6"
+   ],
+   "title": "Filiação, inscrição, carência e categorias de segurados",
+   "objectives": [
+    "Distinguir filiação de inscrição",
+    "Aplicar as carências",
+    "Enquadrar o trabalhador"
+   ],
+   "sections": [
+    {
+     "heading": "Filiação x inscrição",
+     "body": "FILIAÇÃO é o vínculo jurídico: para o obrigatório, nasce AUTOMATICAMENTE do exercício de atividade remunerada. INSCRIÇÃO é o cadastro. O FACULTATIVO só se filia com inscrição e primeira contribuição."
+    },
+    {
+     "heading": "Carência",
+     "body": "Número mínimo de contribuições: em regra 12 para benefícios por incapacidade (dispensada em acidente e doenças listadas) e 180 para aposentadorias programadas. Não há carência para pensão por morte, auxílio-acidente e salário-família."
+    },
+    {
+     "heading": "Empregado",
+     "body": "Presta serviço não eventual, subordinado e remunerado. Inclui diretor empregado, temporário, comissionado sem vínculo efetivo. DOMÉSTICO: serviço contínuo, sem fins lucrativos, à pessoa ou família, por mais de 2 dias por semana."
+    },
+    {
+     "heading": "Contribuinte individual",
+     "body": "Por conta própria: empresário (sócio com pró-labore, titular de firma), autônomo, ministro de confissão religiosa, quem presta serviço eventual. MEI é contribuinte individual com regime simplificado. Equiparados: produtor rural pessoa física com empregados, entre outros."
+    },
+    {
+     "heading": "Avulso, especial, facultativo",
+     "body": "AVULSO: serviços a várias empresas sem vínculo, com intermediação obrigatória do sindicato ou órgão gestor de mão de obra (portuários). SEGURADO ESPECIAL: pequeno produtor em economia familiar (até 4 módulos fiscais) e pescador artesanal. FACULTATIVO: maior de 16 anos sem atividade que o obrigue (estudante, dona de casa)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Diarista que trabalha duas vezes por semana para a mesma família: contribuinte individual. Três vezes: empregada doméstica."
+   },
+   "pitfalls": [
+    "Doméstico: mais de 2 dias.",
+    "Síndico remunerado é contribuinte individual.",
+    "Filiação do obrigatório não depende de inscrição."
+   ],
+   "summary": [
+    "Filiação automática; facultativo com contribuição.",
+    "12 e 180.",
+    "Cinco categorias obrigatórias e o facultativo."
+   ],
+   "sourceIds": [
+    "prev-l8213",
+    "prev-l8212"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l10",
+   "topicCode": "5.7.1",
+   "covers": [
+    "5.7.1",
+    "6",
+    "7"
+   ],
+   "title": "Período de graça, excluídos do RGPS, empresa e empregador doméstico",
+   "objectives": [
+    "Calcular a manutenção da qualidade de segurado",
+    "Identificar excluídos",
+    "Conceituar empresa para a previdência"
+   ],
+   "sections": [
+    {
+     "heading": "Período de graça (art. 15 da Lei 8.213)",
+     "body": "Mantém a qualidade sem contribuir: sem limite para quem recebe benefício (exceto auxílio-acidente); 12 meses após cessar a atividade ou o benefício por incapacidade; 12 após a segregação por doença; 12 após o livramento do preso; 3 após licenciamento militar; 6 para o FACULTATIVO."
+    },
+    {
+     "heading": "Prorrogações",
+     "body": "+12 meses com mais de 120 contribuições sem perda da qualidade; +12 se desempregado comprovado. Máximo de 36 meses na hipótese geral."
+    },
+    {
+     "heading": "Excluídos",
+     "body": "Servidores efetivos e militares cobertos por regime próprio. Se exercerem outra atividade remunerada abrangida pelo RGPS, filiam-se também em relação a ela."
+    },
+    {
+     "heading": "Empresa",
+     "body": "Firma individual ou sociedade que assume o risco de atividade econômica, urbana ou rural, com ou sem fins lucrativos, e órgãos da administração pública (art. 15 da Lei 8.212). Equiparam-se: contribuinte individual em relação a quem lhe presta serviço, cooperativa, associação, missão diplomática."
+    },
+    {
+     "heading": "Empregador doméstico",
+     "body": "Pessoa ou família que admite empregado doméstico sem finalidade lucrativa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empregado com 130 contribuições é demitido e comprova desemprego: 12 + 12 + 12 = 36 meses de graça."
+   },
+   "pitfalls": [
+    "Facultativo tem só 6 meses e não ganha essas prorrogações gerais.",
+    "Auxílio-acidente não mantém sozinho a qualidade.",
+    "Órgão público é 'empresa' para fins previdenciários."
+   ],
+   "summary": [
+    "12, +12, +12; facultativo 6.",
+    "RPPS exclui do RGPS.",
+    "Empresa: conceito amplo."
+   ],
+   "sourceIds": [
+    "prev-l8213",
+    "prev-l8212"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l11",
+   "topicCode": "8",
+   "covers": [
+    "8",
+    "8.1",
+    "8.1.1",
+    "8.2",
+    "8.3"
+   ],
+   "title": "Financiamento da Seguridade: fontes e contribuições",
+   "objectives": [
+    "Mapear as fontes",
+    "Aplicar alíquotas de empresa e segurado",
+    "Conhecer receitas específicas"
+   ],
+   "sections": [
+    {
+     "heading": "Financiamento",
+     "body": "Toda a sociedade, de forma direta e indireta: orçamentos da União, estados, DF e municípios e contribuições sociais (art. 195). Outras fontes exigem lei complementar (§4º)."
+    },
+    {
+     "heading": "Contribuições (art. 195)",
+     "body": "Do empregador: sobre folha e demais rendimentos, sobre receita ou faturamento (PIS/Cofins, substituídas pela CBS na transição da reforma) e sobre o lucro (CSLL); do trabalhador; sobre concursos de prognósticos; do importador. Natureza: tributária."
+    },
+    {
+     "heading": "Empresa sobre a folha",
+     "body": "20% sobre remunerações de empregados e avulsos; 20% sobre contribuintes individuais; GILRAT de 1%, 2% ou 3% conforme o risco, ajustado pelo FAP; instituições financeiras pagam adicional de 2,5%. Há regimes substitutivos sobre a receita, em extinção gradual para a desoneração da folha (Lei 14.973/2024)."
+    },
+    {
+     "heading": "Segurados e doméstico",
+     "body": "Empregado, doméstico e avulso: alíquotas progressivas de 7,5% a 14% por faixa (faixas atualizadas anualmente). Contribuinte individual e facultativo: 20% (ou planos reduzidos; MEI 5% do salário mínimo). Empregador doméstico: 8% patronal e 0,8% de acidentes."
+    },
+    {
+     "heading": "Outras receitas",
+     "body": "Produtor rural pessoa física e segurado especial: percentual sobre a comercialização. Clube de futebol profissional: 5% da receita de espetáculos e de patrocínios, em lugar da folha. Concursos de prognósticos: parcela da arrecadação. União: recursos do orçamento, cobrindo insuficiências. Outras: multas, juros, receitas patrimoniais."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa de risco médio (2%), folha de empregados R$ 100.000, FAP 1,0: patronal 20.000 + GILRAT 2.000 = 22.000, além das contribuições descontadas dos empregados."
+   },
+   "pitfalls": [
+    "Alíquota do empregado é progressiva por faixas, não única.",
+    "Não há teto na contribuição patronal sobre a folha.",
+    "Nova fonte: lei complementar."
+   ],
+   "summary": [
+    "195: folha, receita, lucro, trabalhador, prognósticos, importador.",
+    "20% + GILRAT."
+   ],
+   "sourceIds": [
+    "prev-cf",
+    "prev-l8212"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l12",
+   "topicCode": "8.5.1",
+   "covers": [
+    "8.4",
+    "8.5.1",
+    "8.5.2",
+    "8.5.3",
+    "8.5.4",
+    "8.5.5",
+    "8.5.6",
+    "8.6",
+    "8.6.1",
+    "8.6.2"
+   ],
+   "title": "Salário de contribuição, arrecadação, prazos, prescrição e decadência",
+   "objectives": [
+    "Separar parcelas integrantes",
+    "Aplicar limites e prazos",
+    "Conhecer obrigações da empresa"
+   ],
+   "sections": [
+    {
+     "heading": "Conceito",
+     "body": "Base de cálculo da contribuição do segurado (art. 28). Empregado e avulso: total da remuneração, inclusive ganhos habituais em utilidades. Doméstico: remuneração registrada. Contribuinte individual: remuneração auferida. Facultativo: valor declarado. Entre o salário mínimo (piso) e o teto, reajustados anualmente."
+    },
+    {
+     "heading": "Integram",
+     "body": "Salário, comissões, gratificações, horas extras, adicionais, 13º, salário-maternidade (quanto ao segurado), gorjetas, férias gozadas."
+    },
+    {
+     "heading": "Não integram (§9º)",
+     "body": "Benefícios previdenciários, férias indenizadas e seu terço, vale-transporte, diárias e ajuda de custo nos termos da lei, PLR paga conforme a lei, previdência complementar e assistência médica extensivas nos termos legais, alimentação fornecida nos termos legais. Aviso prévio indenizado: sem incidência (STJ)."
+    },
+    {
+     "heading": "Proporcionalidade, reajuste, salário-base",
+     "body": "Admissão ou desligamento no mês: limite mínimo proporcional aos dias. Limites seguem os reajustes oficiais. O antigo SALÁRIO-BASE (escala de classes do contribuinte individual, com progressão e regressão) foi extinto (Lei 9.876/1999 e Lei 10.666/2003): hoje vale a remuneração efetiva."
+    },
+    {
+     "heading": "Obrigações e prazos",
+     "body": "Empresa: arrecadar descontando dos segurados e recolher até o dia 20 do mês seguinte (antecipa se não houver expediente bancário); escriturar, preparar folha, informar em eSocial/DCTFWeb. Contribuinte individual por conta própria e facultativo: até o dia 15 (prorroga para o dia útil seguinte). Empregador doméstico: até o dia 20, em guia única. O desconto presume-se feito."
+    },
+    {
+     "heading": "Prescrição e decadência",
+     "body": "Cinco anos: decadência para lançar; prescrição para cobrar (CTN, SV 8)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empregado recebe salário, horas extras, vale-transporte e férias indenizadas: integram salário e horas extras; ficam fora VT e férias indenizadas."
+   },
+   "pitfalls": [
+    "Férias gozadas integram; indenizadas não.",
+    "Empresa não se exime alegando não ter descontado.",
+    "Salário-base é histórico."
+   ],
+   "summary": [
+    "Integra o que remunera; fica fora o que indeniza.",
+    "Dia 20 (empresa), dia 15 (individual)."
+   ],
+   "sourceIds": [
+    "prev-l8212"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "prev-l13",
+   "topicCode": "9",
+   "covers": [
+    "9",
+    "9.1",
+    "10",
+    "11"
+   ],
+   "title": "Solidariedade, isenções, parcelamentos e ilícitos previdenciários",
+   "objectives": [
+    "Aplicar a responsabilidade solidária",
+    "Conhecer requisitos de imunidade",
+    "Distinguir os crimes"
+   ],
+   "sections": [
+    {
+     "heading": "Solidariedade",
+     "body": "Duas ou mais pessoas respondem pela mesma dívida, SEM benefício de ordem (CTN, art. 124): o fisco cobra o todo de qualquer uma, que pode ter regresso. Natureza legal; não se presume fora da lei."
+    },
+    {
+     "heading": "Casos",
+     "body": "Empresas do mesmo GRUPO ECONÔMICO respondem entre si (art. 30, IX). CONSTRUÇÃO CIVIL: proprietário, incorporador ou dono da obra com o construtor (art. 30, VI). CESSÃO DE MÃO DE OBRA: o contratante RETÉM 11% do valor da nota e recolhe em nome da cedente (art. 31), substituindo a antiga solidariedade nesses casos."
+    },
+    {
+     "heading": "Isenção (imunidade) e parcelamento",
+     "body": "Entidades beneficentes de assistência social que atendam aos requisitos em lei complementar (art. 195, §7º; LC 187/2021, com certificação) são imunes às contribuições da seguridade; descumprido o requisito, perde-se o benefício e lança-se. Parcelamento: forma de suspensão da exigibilidade; a EC 103 veda parcelamento ou moratória em prazo superior a 60 meses para contribuições sobre folha e dos segurados."
+    },
+    {
+     "heading": "Infrações",
+     "body": "Administrativas: descumprir obrigação principal (multa de mora ou de ofício) ou acessória (multa própria). A responsabilidade tributária independe de intenção."
+    },
+    {
+     "heading": "Crimes",
+     "body": "Apropriação indébita previdenciária (CP 168-A): deixar de repassar o que foi DESCONTADO. Sonegação (337-A): suprimir ou reduzir contribuição omitindo segurados, receitas ou fatos. Estelionato previdenciário (171, §3º): obter benefício mediante fraude. No 168-A e 337-A, há hipóteses de extinção da punibilidade pela confissão e pelo pagamento."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Patrão desconta do salário e não repassa: apropriação indébita. Omite o empregado da folha para não pagar: sonegação."
+   },
+   "pitfalls": [
+    "Solidariedade tributária não admite benefício de ordem.",
+    "Retenção de 11% não é nova contribuição: é antecipação compensável.",
+    "Imunidade é dada como 'isenção' no texto constitucional."
+   ],
+   "summary": [
+    "Grupo, construção, retenção.",
+    "168-A retém; 337-A omite."
+   ],
+   "sourceIds": [
+    "prev-l8212",
+    "prev-cp",
+    "prev-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -396,6 +880,294 @@
    "lessonId": "prev-l5",
    "front": "Carência da aposentadoria programada?",
    "back": "180 contribuições."
+  },
+  {
+   "id": "prev-c25",
+   "lessonId": "prev-l6",
+   "front": "Marco inicial da previdência no Brasil",
+   "back": "Lei Eloy Chaves, 1923."
+  },
+  {
+   "id": "prev-c26",
+   "lessonId": "prev-l6",
+   "front": "Gestão da seguridade",
+   "back": "Quadripartite."
+  },
+  {
+   "id": "prev-c27",
+   "lessonId": "prev-l6",
+   "front": "Quem acessa a assistência",
+   "back": "Quem dela necessitar."
+  },
+  {
+   "id": "prev-c28",
+   "lessonId": "prev-l6",
+   "front": "Seletividade",
+   "back": "Escolher riscos e beneficiários prioritários."
+  },
+  {
+   "id": "prev-c29",
+   "lessonId": "prev-l6",
+   "front": "Regulamento da Previdência",
+   "back": "Decreto 3.048/1999."
+  },
+  {
+   "id": "prev-c30",
+   "lessonId": "prev-l6",
+   "front": "Modelo de Beveridge",
+   "back": "Proteção universal."
+  },
+  {
+   "id": "prev-c31",
+   "lessonId": "prev-l7",
+   "front": "Prazo para exigir contribuição da seguridade nova",
+   "back": "90 dias."
+  },
+  {
+   "id": "prev-c32",
+   "lessonId": "prev-l7",
+   "front": "Lei da pensão por morte",
+   "back": "A da data do óbito."
+  },
+  {
+   "id": "prev-c33",
+   "lessonId": "prev-l7",
+   "front": "Direito adquirido",
+   "back": "Requisitos completos antes da lei nova."
+  },
+  {
+   "id": "prev-c34",
+   "lessonId": "prev-l7",
+   "front": "SV 8",
+   "back": "Decadência e prescrição de 5 anos."
+  },
+  {
+   "id": "prev-c35",
+   "lessonId": "prev-l7",
+   "front": "Princípio da contrapartida",
+   "back": "Sem fonte de custeio não há benefício novo."
+  },
+  {
+   "id": "prev-c36",
+   "lessonId": "prev-l7",
+   "front": "Tema 72 do STF",
+   "back": "Sem contribuição patronal sobre salário-maternidade."
+  },
+  {
+   "id": "prev-c37",
+   "lessonId": "prev-l8",
+   "front": "Regime de financiamento do RGPS",
+   "back": "Repartição."
+  },
+  {
+   "id": "prev-c38",
+   "lessonId": "prev-l8",
+   "front": "Cargo só em comissão: qual regime?",
+   "back": "RGPS."
+  },
+  {
+   "id": "prev-c39",
+   "lessonId": "prev-l8",
+   "front": "Quem arrecada contribuições",
+   "back": "Receita Federal."
+  },
+  {
+   "id": "prev-c40",
+   "lessonId": "prev-l8",
+   "front": "CNPS: governo x sociedade",
+   "back": "6 x 9."
+  },
+  {
+   "id": "prev-c41",
+   "lessonId": "prev-l8",
+   "front": "Previdência complementar",
+   "back": "Facultativa."
+  },
+  {
+   "id": "prev-c42",
+   "lessonId": "prev-l8",
+   "front": "Equilíbrio exigido pelo art. 201",
+   "back": "Financeiro e atuarial."
+  },
+  {
+   "id": "prev-c43",
+   "lessonId": "prev-l9",
+   "front": "Filiação do obrigatório",
+   "back": "Automática pelo trabalho remunerado."
+  },
+  {
+   "id": "prev-c44",
+   "lessonId": "prev-l9",
+   "front": "Carência das aposentadorias programadas",
+   "back": "180 contribuições."
+  },
+  {
+   "id": "prev-c45",
+   "lessonId": "prev-l9",
+   "front": "Doméstico: frequência",
+   "back": "Mais de 2 dias por semana."
+  },
+  {
+   "id": "prev-c46",
+   "lessonId": "prev-l9",
+   "front": "Avulso exige",
+   "back": "Intermediação do sindicato ou OGMO."
+  },
+  {
+   "id": "prev-c47",
+   "lessonId": "prev-l9",
+   "front": "Idade mínima do facultativo",
+   "back": "16 anos."
+  },
+  {
+   "id": "prev-c48",
+   "lessonId": "prev-l9",
+   "front": "MEI é",
+   "back": "Contribuinte individual."
+  },
+  {
+   "id": "prev-c49",
+   "lessonId": "prev-l10",
+   "front": "Período de graça do facultativo",
+   "back": "6 meses."
+  },
+  {
+   "id": "prev-c50",
+   "lessonId": "prev-l10",
+   "front": "Quando há +12 meses",
+   "back": "Mais de 120 contribuições; desemprego comprovado."
+  },
+  {
+   "id": "prev-c51",
+   "lessonId": "prev-l10",
+   "front": "Máximo na regra geral",
+   "back": "36 meses."
+  },
+  {
+   "id": "prev-c52",
+   "lessonId": "prev-l10",
+   "front": "Em gozo de benefício",
+   "back": "Qualidade mantida sem limite (exceto auxílio-acidente)."
+  },
+  {
+   "id": "prev-c53",
+   "lessonId": "prev-l10",
+   "front": "Órgão público para a Lei 8.212",
+   "back": "Equivale a empresa."
+  },
+  {
+   "id": "prev-c54",
+   "lessonId": "prev-l10",
+   "front": "Militar licenciado",
+   "back": "3 meses de graça."
+  },
+  {
+   "id": "prev-c55",
+   "lessonId": "prev-l11",
+   "front": "Criar nova fonte de custeio exige",
+   "back": "Lei complementar."
+  },
+  {
+   "id": "prev-c56",
+   "lessonId": "prev-l11",
+   "front": "Alíquota patronal básica",
+   "back": "20% sobre a folha."
+  },
+  {
+   "id": "prev-c57",
+   "lessonId": "prev-l11",
+   "front": "GILRAT",
+   "back": "1, 2 ou 3%, ajustado pelo FAP."
+  },
+  {
+   "id": "prev-c58",
+   "lessonId": "prev-l11",
+   "front": "Clube de futebol profissional",
+   "back": "5% da receita de espetáculos e patrocínios."
+  },
+  {
+   "id": "prev-c59",
+   "lessonId": "prev-l11",
+   "front": "MEI",
+   "back": "5% do salário mínimo."
+  },
+  {
+   "id": "prev-c60",
+   "lessonId": "prev-l11",
+   "front": "Adicional de instituições financeiras",
+   "back": "2,5%."
+  },
+  {
+   "id": "prev-c61",
+   "lessonId": "prev-l12",
+   "front": "Férias indenizadas",
+   "back": "Não integram o salário de contribuição."
+  },
+  {
+   "id": "prev-c62",
+   "lessonId": "prev-l12",
+   "front": "13º salário",
+   "back": "Integra."
+  },
+  {
+   "id": "prev-c63",
+   "lessonId": "prev-l12",
+   "front": "Prazo da empresa",
+   "back": "Dia 20 do mês seguinte."
+  },
+  {
+   "id": "prev-c64",
+   "lessonId": "prev-l12",
+   "front": "Prazo do contribuinte individual",
+   "back": "Dia 15."
+  },
+  {
+   "id": "prev-c65",
+   "lessonId": "prev-l12",
+   "front": "Salário-base hoje",
+   "back": "Extinto."
+  },
+  {
+   "id": "prev-c66",
+   "lessonId": "prev-l12",
+   "front": "Decadência das contribuições",
+   "back": "5 anos."
+  },
+  {
+   "id": "prev-c67",
+   "lessonId": "prev-l13",
+   "front": "Benefício de ordem na solidariedade tributária",
+   "back": "Não há."
+  },
+  {
+   "id": "prev-c68",
+   "lessonId": "prev-l13",
+   "front": "Retenção na cessão de mão de obra",
+   "back": "11% da nota."
+  },
+  {
+   "id": "prev-c69",
+   "lessonId": "prev-l13",
+   "front": "Art. 168-A",
+   "back": "Não repassar contribuição descontada."
+  },
+  {
+   "id": "prev-c70",
+   "lessonId": "prev-l13",
+   "front": "Art. 337-A",
+   "back": "Sonegação por omissão de informações."
+  },
+  {
+   "id": "prev-c71",
+   "lessonId": "prev-l13",
+   "front": "Parcelamento máximo (EC 103)",
+   "back": "60 meses para folha e segurados."
+  },
+  {
+   "id": "prev-c72",
+   "lessonId": "prev-l13",
+   "front": "Lei da certificação beneficente",
+   "back": "LC 187/2021."
   }
  ],
  "questions": [
@@ -830,6 +1602,966 @@
     "Correta: 12 + 12."
    ],
    "trap": "Dar 24 meses por 60 contribuições sozinhas."
+  },
+  {
+   "id": "prev-q19",
+   "lessonId": "prev-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Selecionar as prestações conforme a necessidade social atende ao objetivo da:",
+   "options": [
+    "universalidade da cobertura.",
+    "irredutibilidade do valor.",
+    "seletividade e distributividade.",
+    "uniformidade urbana e rural.",
+    "diversidade da base de financiamento."
+   ],
+   "answer": 2,
+   "explanation": "Escolha.",
+   "optionNotes": [
+    "Amplia, não seleciona.",
+    "Protege o valor.",
+    "Art. 194, III.",
+    "Igualdade.",
+    "Custeio."
+   ],
+   "trap": "Universalidade."
+  },
+  {
+   "id": "prev-q20",
+   "lessonId": "prev-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É considerada o marco inicial da previdência social brasileira:",
+   "options": [
+    "a Lei Eloy Chaves, de 1923.",
+    "a Lei Orgânica da Previdência, de 1960.",
+    "a criação do INPS, em 1966.",
+    "a Constituição Federal de 1988.",
+    "a criação do INSS, em 1990."
+   ],
+   "answer": 0,
+   "explanation": "1923.",
+   "optionNotes": [
+    "Caixas de ferroviários.",
+    "Uniformizou.",
+    "Unificou.",
+    "Seguridade.",
+    "Posterior."
+   ],
+   "trap": "1988."
+  },
+  {
+   "id": "prev-q21",
+   "lessonId": "prev-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A gestão da seguridade, segundo a Constituição, envolve:",
+   "options": [
+    "apenas o governo federal e os estados.",
+    "trabalhadores, empregadores e governo, só.",
+    "servidores, militares e o Congresso.",
+    "trabalhadores, empregadores, aposentados e governo.",
+    "sindicatos patronais e o Judiciário."
+   ],
+   "answer": 3,
+   "explanation": "Quatro.",
+   "optionNotes": [
+    "Não.",
+    "Faltam aposentados.",
+    "Não.",
+    "Quadripartite.",
+    "Não."
+   ],
+   "trap": "Tripartite."
+  },
+  {
+   "id": "prev-q22",
+   "lessonId": "prev-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Independe de contribuição do beneficiário:",
+   "options": [
+    "a aposentadoria do regime geral.",
+    "o acesso à saúde e à assistência.",
+    "o auxílio por incapacidade temporária.",
+    "a pensão por morte previdenciária.",
+    "o salário-maternidade da segurada."
+   ],
+   "answer": 1,
+   "explanation": "Previdência contribui.",
+   "optionNotes": [
+    "Contributiva.",
+    "Arts. 196 e 203.",
+    "Contributivo.",
+    "Depende de segurado.",
+    "Previdenciário."
+   ],
+   "trap": "Incluir previdência."
+  },
+  {
+   "id": "prev-q23",
+   "lessonId": "prev-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O modelo beveridgiano caracteriza-se por:",
+   "options": [
+    "seguro restrito a quem contribui.",
+    "capitalização em contas individuais.",
+    "caixas mantidas por cada empresa.",
+    "ausência de participação estatal.",
+    "proteção universal financiada pela sociedade."
+   ],
+   "answer": 4,
+   "explanation": "Universal.",
+   "optionNotes": [
+    "Bismarck.",
+    "Outro.",
+    "Não.",
+    "Não.",
+    "1942."
+   ],
+   "trap": "Bismarck."
+  },
+  {
+   "id": "prev-q24",
+   "lessonId": "prev-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei que majora contribuição para a seguridade pode ser exigida:",
+   "options": [
+    "só no exercício financeiro seguinte.",
+    "imediatamente na data da publicação.",
+    "90 dias após a sua publicação.",
+    "180 dias após a regulamentação.",
+    "no exercício seguinte e após 90 dias."
+   ],
+   "answer": 2,
+   "explanation": "Noventena.",
+   "optionNotes": [
+    "Não se aplica.",
+    "Há noventena.",
+    "Art. 195, §6º.",
+    "Não.",
+    "Só a noventena."
+   ],
+   "trap": "Anterioridade anual."
+  },
+  {
+   "id": "prev-q25",
+   "lessonId": "prev-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quem cumpriu todos os requisitos antes da lei nova e não requereu:",
+   "options": [
+    "conserva o direito adquirido à regra anterior.",
+    "perde o direito por não ter requerido.",
+    "tem mera expectativa de direito.",
+    "submete-se à regra de transição.",
+    "depende de decisão judicial para tê-lo."
+   ],
+   "answer": 0,
+   "explanation": "Requisitos.",
+   "optionNotes": [
+    "Art. 5º, XXXVI.",
+    "Não perde.",
+    "Já adquiriu.",
+    "Não precisa.",
+    "Não."
+   ],
+   "trap": "Exigir requerimento."
+  },
+  {
+   "id": "prev-q26",
+   "lessonId": "prev-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A pensão por morte rege-se pela lei vigente:",
+   "options": [
+    "na data do requerimento administrativo.",
+    "na data da filiação do segurado.",
+    "na data da primeira contribuição.",
+    "na data do óbito do segurado.",
+    "na data da concessão pelo INSS."
+   ],
+   "answer": 3,
+   "explanation": "Fato gerador.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Súmula 340.",
+    "Não."
+   ],
+   "trap": "Requerimento."
+  },
+  {
+   "id": "prev-q27",
+   "lessonId": "prev-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Nenhum benefício da seguridade pode ser criado ou majorado sem:",
+   "options": [
+    "a aprovação por lei complementar sempre.",
+    "a correspondente fonte de custeio total.",
+    "o referendo dos segurados atingidos.",
+    "o parecer vinculante do CNPS.",
+    "a anterioridade do exercício anterior."
+   ],
+   "answer": 1,
+   "explanation": "Contrapartida.",
+   "optionNotes": [
+    "Não exigida em geral.",
+    "§5º.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Exigir LC."
+  },
+  {
+   "id": "prev-q28",
+   "lessonId": "prev-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Conforme o STF, os prazos de prescrição e decadência das contribuições:",
+   "options": [
+    "são de dez anos, como previa a Lei 8.212.",
+    "são de trinta anos, como os do FGTS antigo.",
+    "não existem para contribuições sociais.",
+    "são fixados por decreto do Executivo.",
+    "são de cinco anos, como nos demais tributos."
+   ],
+   "answer": 4,
+   "explanation": "Reserva de LC.",
+   "optionNotes": [
+    "Inconstitucionais.",
+    "Não.",
+    "Existem.",
+    "Exigem LC.",
+    "SV 8."
+   ],
+   "trap": "Dez anos."
+  },
+  {
+   "id": "prev-q29",
+   "lessonId": "prev-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ocupante exclusivamente de cargo em comissão vincula-se:",
+   "options": [
+    "ao regime próprio do ente que o nomeou.",
+    "ao sistema de proteção dos militares.",
+    "ao Regime Geral de Previdência Social.",
+    "apenas à previdência complementar.",
+    "a nenhum regime enquanto durar o cargo."
+   ],
+   "answer": 2,
+   "explanation": "§13.",
+   "optionNotes": [
+    "Só efetivos.",
+    "Não.",
+    "Art. 40, §13.",
+    "É facultativa.",
+    "Há filiação."
+   ],
+   "trap": "RPPS."
+  },
+  {
+   "id": "prev-q30",
+   "lessonId": "prev-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No regime de repartição simples:",
+   "options": [
+    "as contribuições atuais pagam os benefícios atuais.",
+    "cada segurado forma sua reserva individual.",
+    "o Tesouro paga tudo sem contribuições.",
+    "o benefício depende só da rentabilidade.",
+    "a empresa banca sozinha as aposentadorias."
+   ],
+   "answer": 0,
+   "explanation": "Pacto geracional.",
+   "optionNotes": [
+    "Solidariedade entre gerações.",
+    "Capitalização.",
+    "Não.",
+    "Capitalização.",
+    "Não."
+   ],
+   "trap": "Capitalização."
+  },
+  {
+   "id": "prev-q31",
+   "lessonId": "prev-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A previdência complementar no Brasil é:",
+   "options": [
+    "obrigatória para quem ganha acima do teto.",
+    "administrada exclusivamente pelo INSS.",
+    "substitutiva do regime geral.",
+    "facultativa e autônoma em relação ao RGPS.",
+    "restrita aos servidores militares."
+   ],
+   "answer": 3,
+   "explanation": "Art. 202.",
+   "optionNotes": [
+    "Facultativa.",
+    "Não.",
+    "Complementa.",
+    "Art. 202.",
+    "Não."
+   ],
+   "trap": "Obrigatória."
+  },
+  {
+   "id": "prev-q32",
+   "lessonId": "prev-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No CNPS, segundo a Lei 8.213, a sociedade civil tem:",
+   "options": [
+    "seis representantes, como o governo federal.",
+    "nove representantes, em três grupos de três.",
+    "três representantes, um por categoria.",
+    "quinze representantes eleitos pelo voto.",
+    "representação apenas consultiva e sem voto."
+   ],
+   "answer": 1,
+   "explanation": "6 + 9.",
+   "optionNotes": [
+    "São nove.",
+    "Art. 3º.",
+    "Três por grupo.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Paridade."
+  },
+  {
+   "id": "prev-q33",
+   "lessonId": "prev-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Servidor com regime próprio pode filiar-se ao RGPS como facultativo?",
+   "options": [
+    "Sim, sempre que desejar complementar a renda.",
+    "Sim, desde que contribua pelo teto.",
+    "Somente após cumprir o estágio probatório.",
+    "Apenas com autorização do órgão de origem.",
+    "Não, é vedado pela Constituição."
+   ],
+   "answer": 4,
+   "explanation": "§5º.",
+   "optionNotes": [
+    "Vedado.",
+    "Vedado.",
+    "Não.",
+    "Não.",
+    "Art. 201, §5º."
+   ],
+   "trap": "Confundir com atividade remunerada."
+  },
+  {
+   "id": "prev-q34",
+   "lessonId": "prev-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Trabalhador portuário sem vínculo, intermediado por órgão gestor, é:",
+   "options": [
+    "empregado do operador portuário.",
+    "contribuinte individual autônomo.",
+    "trabalhador avulso.",
+    "segurado especial da pesca.",
+    "segurado facultativo inscrito."
+   ],
+   "answer": 2,
+   "explanation": "OGMO.",
+   "optionNotes": [
+    "Sem vínculo.",
+    "Há intermediação.",
+    "Intermediação obrigatória.",
+    "Não.",
+    "Exerce atividade."
+   ],
+   "trap": "Autônomo."
+  },
+  {
+   "id": "prev-q35",
+   "lessonId": "prev-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A filiação do segurado facultativo ocorre com:",
+   "options": [
+    "a inscrição e o primeiro recolhimento.",
+    "o simples exercício de uma atividade.",
+    "a idade mínima de dezesseis anos.",
+    "o registro em carteira de trabalho.",
+    "o requerimento do primeiro benefício."
+   ],
+   "answer": 0,
+   "explanation": "Vontade + pagamento.",
+   "optionNotes": [
+    "Ato de vontade.",
+    "Obrigatório.",
+    "Não basta.",
+    "Empregado.",
+    "Não."
+   ],
+   "trap": "Automática."
+  },
+  {
+   "id": "prev-q36",
+   "lessonId": "prev-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A carência da aposentadoria programada no RGPS é de:",
+   "options": [
+    "12 contribuições mensais.",
+    "24 contribuições mensais.",
+    "60 contribuições mensais.",
+    "180 contribuições mensais.",
+    "420 contribuições mensais."
+   ],
+   "answer": 3,
+   "explanation": "15 anos.",
+   "optionNotes": [
+    "Incapacidade.",
+    "Não.",
+    "Não.",
+    "Regra geral.",
+    "Tempo, não carência."
+   ],
+   "trap": "12."
+  },
+  {
+   "id": "prev-q37",
+   "lessonId": "prev-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Diarista que trabalha em uma residência dois dias por semana é enquadrada como:",
+   "options": [
+    "empregada doméstica com registro.",
+    "contribuinte individual.",
+    "segurada especial de baixa renda.",
+    "trabalhadora avulsa intermediada.",
+    "segurada facultativa do lar."
+   ],
+   "answer": 1,
+   "explanation": "LC 150.",
+   "optionNotes": [
+    "Exige mais de dois.",
+    "Não supera dois dias.",
+    "Rural.",
+    "Não.",
+    "Há atividade."
+   ],
+   "trap": "Doméstica."
+  },
+  {
+   "id": "prev-q38",
+   "lessonId": "prev-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não exige carência:",
+   "options": [
+    "a aposentadoria programada comum.",
+    "o auxílio por doença comum.",
+    "a aposentadoria por incapacidade comum.",
+    "o auxílio-reclusão ao dependente.",
+    "a pensão por morte."
+   ],
+   "answer": 4,
+   "explanation": "Rol.",
+   "optionNotes": [
+    "180.",
+    "12.",
+    "12.",
+    "24.",
+    "Art. 26."
+   ],
+   "trap": "Auxílio-reclusão."
+  },
+  {
+   "id": "prev-q39",
+   "lessonId": "prev-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empregado com 40 contribuições, demitido e sem prova de desemprego, mantém a qualidade por:",
+   "options": [
+    "6 meses, como o facultativo.",
+    "24 meses, pela demissão.",
+    "12 meses.",
+    "36 meses, na regra geral.",
+    "3 meses, como o militar."
+   ],
+   "answer": 2,
+   "explanation": "Base.",
+   "optionNotes": [
+    "Não é facultativo.",
+    "Sem prorrogação.",
+    "Regra base.",
+    "Faltam requisitos.",
+    "Não."
+   ],
+   "trap": "Somar sem requisito."
+  },
+  {
+   "id": "prev-q40",
+   "lessonId": "prev-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O segurado facultativo que para de contribuir mantém a qualidade por:",
+   "options": [
+    "seis meses.",
+    "doze meses, como os obrigatórios.",
+    "três meses, como o licenciado.",
+    "vinte e quatro meses, se comprovar.",
+    "prazo nenhum, perdendo de imediato."
+   ],
+   "answer": 0,
+   "explanation": "VI.",
+   "optionNotes": [
+    "Art. 15, VI.",
+    "Não.",
+    "Não.",
+    "Não.",
+    "Há 6."
+   ],
+   "trap": "12."
+  },
+  {
+   "id": "prev-q41",
+   "lessonId": "prev-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Segurado com 150 contribuições, desempregado comprovadamente, tem período de graça de:",
+   "options": [
+    "12 meses.",
+    "24 meses.",
+    "48 meses.",
+    "36 meses.",
+    "60 meses."
+   ],
+   "answer": 3,
+   "explanation": "Duas extensões.",
+   "optionNotes": [
+    "Faltam prorrogações.",
+    "São duas.",
+    "Acima do máximo.",
+    "12+12+12.",
+    "Não."
+   ],
+   "trap": "Parar em 24."
+  },
+  {
+   "id": "prev-q42",
+   "lessonId": "prev-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Considera-se empresa, para a legislação previdenciária:",
+   "options": [
+    "apenas a sociedade com fins lucrativos.",
+    "também o órgão da administração pública.",
+    "somente quem tenha mais de dez empregados.",
+    "exclusivamente a pessoa jurídica privada.",
+    "a família que emprega doméstico."
+   ],
+   "answer": 1,
+   "explanation": "Amplo.",
+   "optionNotes": [
+    "Conceito amplo.",
+    "Art. 15.",
+    "Não.",
+    "Não.",
+    "É empregador doméstico."
+   ],
+   "trap": "Só lucro."
+  },
+  {
+   "id": "prev-q43",
+   "lessonId": "prev-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Servidor efetivo com RPPS que também é sócio com pró-labore de uma empresa:",
+   "options": [
+    "fica dispensado de contribuir ao RGPS.",
+    "deve optar por apenas um dos regimes.",
+    "perde o vínculo com o regime próprio.",
+    "contribui ao RGPS como facultativo.",
+    "filia-se ao RGPS quanto à atividade privada."
+   ],
+   "answer": 4,
+   "explanation": "Dupla filiação.",
+   "optionNotes": [
+    "Contribui.",
+    "Acumula.",
+    "Não.",
+    "Obrigatório.",
+    "Art. 12, §1º."
+   ],
+   "trap": "Opção."
+  },
+  {
+   "id": "prev-q44",
+   "lessonId": "prev-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A contribuição patronal sobre a folha de empregados:",
+   "options": [
+    "limita-se ao teto de cada empregado.",
+    "é progressiva, de 7,5% a 14%.",
+    "incide sobre o total, sem o teto do salário de contribuição.",
+    "incide apenas sobre o salário-base.",
+    "depende de opção anual do empregado."
+   ],
+   "answer": 2,
+   "explanation": "Total.",
+   "optionNotes": [
+    "Sem teto.",
+    "É do segurado.",
+    "Art. 22.",
+    "Total.",
+    "Não."
+   ],
+   "trap": "Aplicar teto."
+  },
+  {
+   "id": "prev-q45",
+   "lessonId": "prev-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "As alíquotas do GILRAT, antes do FAP, são de:",
+   "options": [
+    "1%, 2% ou 3%.",
+    "5%, 11% ou 20%.",
+    "7,5%, 9% ou 12%.",
+    "0,8% para todas as empresas.",
+    "2,5% para todas as atividades."
+   ],
+   "answer": 0,
+   "explanation": "Risco.",
+   "optionNotes": [
+    "Grau de risco.",
+    "Individuais.",
+    "Segurado.",
+    "Doméstico.",
+    "Financeiras."
+   ],
+   "trap": "Segurado."
+  },
+  {
+   "id": "prev-q46",
+   "lessonId": "prev-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A instituição de outras fontes para a seguridade exige:",
+   "options": [
+    "lei ordinária com noventena.",
+    "medida provisória convertida.",
+    "decreto do Presidente.",
+    "lei complementar.",
+    "resolução do CNPS."
+   ],
+   "answer": 3,
+   "explanation": "§4º.",
+   "optionNotes": [
+    "Não basta.",
+    "Não.",
+    "Não.",
+    "Art. 195, §4º.",
+    "Não."
+   ],
+   "trap": "LO."
+  },
+  {
+   "id": "prev-q47",
+   "lessonId": "prev-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Substitui a contribuição patronal sobre a folha dos clubes de futebol profissional:",
+   "options": [
+    "20% sobre o lucro líquido anual.",
+    "5% sobre espetáculos e patrocínios.",
+    "1,2% sobre a venda de atletas.",
+    "5% sobre a folha dos jogadores.",
+    "3% sobre a bilheteria líquida."
+   ],
+   "answer": 1,
+   "explanation": "Receita bruta.",
+   "optionNotes": [
+    "Não.",
+    "Art. 22, §6º.",
+    "Não.",
+    "Substitui a folha.",
+    "Não."
+   ],
+   "trap": "Folha."
+  },
+  {
+   "id": "prev-q48",
+   "lessonId": "prev-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Folha de R$ 50.000, risco leve (1%) e FAP 1,0. Patronal mais GILRAT:",
+   "options": [
+    "R$ 10.000.",
+    "R$ 11.500.",
+    "R$ 500.",
+    "R$ 7.000.",
+    "R$ 10.500."
+   ],
+   "answer": 4,
+   "explanation": "21%.",
+   "optionNotes": [
+    "Sem GILRAT.",
+    "23%.",
+    "Só GILRAT.",
+    "14%.",
+    "20% + 1%."
+   ],
+   "trap": "Esquecer RAT."
+  },
+  {
+   "id": "prev-q49",
+   "lessonId": "prev-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não integra o salário de contribuição:",
+   "options": [
+    "a remuneração de horas extras habituais.",
+    "o décimo terceiro salário pago.",
+    "a férias indenizada com o respectivo terço.",
+    "o adicional de insalubridade.",
+    "a comissão sobre as vendas."
+   ],
+   "answer": 2,
+   "explanation": "Indenização.",
+   "optionNotes": [
+    "Integra.",
+    "Integra.",
+    "§9º.",
+    "Integra.",
+    "Integra."
+   ],
+   "trap": "Férias gozadas."
+  },
+  {
+   "id": "prev-q50",
+   "lessonId": "prev-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A empresa deve recolher as contribuições até:",
+   "options": [
+    "o dia 20 do mês seguinte à competência.",
+    "o dia 15 do mês seguinte à competência.",
+    "o dia 7 do mês seguinte à competência.",
+    "o último dia do próprio mês trabalhado.",
+    "o dia 10 do segundo mês subsequente."
+   ],
+   "answer": 0,
+   "explanation": "Dia 20.",
+   "optionNotes": [
+    "Art. 30.",
+    "Individual.",
+    "FGTS antigo.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Dia 15."
+  },
+  {
+   "id": "prev-q51",
+   "lessonId": "prev-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Quando o dia 20 não tem expediente bancário, a empresa:",
+   "options": [
+    "prorroga para o dia útil seguinte.",
+    "paga no mês seguinte sem acréscimos.",
+    "fica dispensada naquele mês.",
+    "antecipa o recolhimento para o dia útil anterior.",
+    "recolhe apenas a parte patronal."
+   ],
+   "answer": 3,
+   "explanation": "Antecipa.",
+   "optionNotes": [
+    "Regra do individual.",
+    "Não.",
+    "Não.",
+    "Lei 8.212.",
+    "Não."
+   ],
+   "trap": "Prorrogar."
+  },
+  {
+   "id": "prev-q52",
+   "lessonId": "prev-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o salário-base do contribuinte individual:",
+   "options": [
+    "é obrigatória, com progressão a cada ano.",
+    "a escala de classes foi extinta.",
+    "permite escolher livremente a classe.",
+    "aplica-se apenas aos segurados especiais.",
+    "substitui o teto para autônomos."
+   ],
+   "answer": 1,
+   "explanation": "Histórico.",
+   "optionNotes": [
+    "Extinta.",
+    "Leis 9.876 e 10.666.",
+    "Não existe.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Aplicar regra antiga."
+  },
+  {
+   "id": "prev-q53",
+   "lessonId": "prev-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa deixou de descontar a contribuição do empregado. Ela:",
+   "options": [
+    "fica isenta, cabendo cobrar só o empregado.",
+    "paga somente a multa, sem o principal.",
+    "responde apenas se houve má-fé provada.",
+    "pode compensar com a parte patronal.",
+    "responde pelo valor, pois o desconto se presume."
+   ],
+   "answer": 4,
+   "explanation": "Presunção.",
+   "optionNotes": [
+    "Responde.",
+    "Principal também.",
+    "Não exige.",
+    "Não.",
+    "Art. 33, §5º."
+   ],
+   "trap": "Cobrar do empregado."
+  },
+  {
+   "id": "prev-q54",
+   "lessonId": "prev-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Descontar contribuição do empregado e não repassar configura:",
+   "options": [
+    "sonegação de contribuição previdenciária.",
+    "estelionato contra a previdência.",
+    "apropriação indébita previdenciária.",
+    "mera infração sem relevância penal.",
+    "falsificação de documento público."
+   ],
+   "answer": 2,
+   "explanation": "Descontou e reteve.",
+   "optionNotes": [
+    "Omissão.",
+    "Benefício fraudulento.",
+    "Art. 168-A.",
+    "É crime.",
+    "Não."
+   ],
+   "trap": "Sonegação."
+  },
+  {
+   "id": "prev-q55",
+   "lessonId": "prev-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O contratante de serviços com cessão de mão de obra deve reter:",
+   "options": [
+    "11% do valor da nota fiscal ou fatura.",
+    "20% da folha da empresa cedente.",
+    "5% do valor do contrato anual.",
+    "11% do salário de cada trabalhador.",
+    "3% da receita bruta da contratante."
+   ],
+   "answer": 0,
+   "explanation": "Nota.",
+   "optionNotes": [
+    "Art. 31.",
+    "Não.",
+    "Não.",
+    "Sobre a nota.",
+    "Não."
+   ],
+   "trap": "Folha."
+  },
+  {
+   "id": "prev-q56",
+   "lessonId": "prev-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Integrantes de grupo econômico, quanto às contribuições:",
+   "options": [
+    "respondem apenas de forma subsidiária.",
+    "respondem só pela própria folha.",
+    "dividem a dívida em partes iguais.",
+    "respondem solidariamente entre si.",
+    "respondem somente com fraude comprovada."
+   ],
+   "answer": 3,
+   "explanation": "Lei.",
+   "optionNotes": [
+    "Solidária.",
+    "Solidariedade.",
+    "Não há divisão.",
+    "Art. 30, IX.",
+    "Decorre da lei."
+   ],
+   "trap": "Subsidiária."
+  },
+  {
+   "id": "prev-q57",
+   "lessonId": "prev-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na responsabilidade solidária tributária:",
+   "options": [
+    "cobra-se primeiro o contribuinte direto.",
+    "o devedor não pode invocar benefício de ordem.",
+    "cada devedor responde só por sua cota.",
+    "o pagamento por um não aproveita aos outros.",
+    "a solidariedade é presumida pelo fiscal."
+   ],
+   "answer": 1,
+   "explanation": "Sem ordem.",
+   "optionNotes": [
+    "Não há ordem.",
+    "CTN 124.",
+    "Todo.",
+    "Aproveita.",
+    "Decorre de lei."
+   ],
+   "trap": "Subsidiariedade."
+  },
+  {
+   "id": "prev-q58",
+   "lessonId": "prev-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Omitir segurados da folha para reduzir contribuição é:",
+   "options": [
+    "apropriação indébita previdenciária.",
+    "corrupção ativa do empregador.",
+    "peculato contra a autarquia.",
+    "infração apenas trabalhista.",
+    "sonegação de contribuição previdenciária."
+   ],
+   "answer": 4,
+   "explanation": "Omissão.",
+   "optionNotes": [
+    "Exige desconto.",
+    "Não.",
+    "Servidor.",
+    "Há crime.",
+    "Art. 337-A."
+   ],
+   "trap": "168-A."
   }
  ]
 }
