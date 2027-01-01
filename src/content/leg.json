@@ -126,6 +126,36 @@
    "title": "Decreto nº 9.580/2018 (Regulamento do IR)",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm",
    "type": "norma"
+  },
+  {
+   "id": "leg-l9718",
+   "title": "Lei nº 9.718/1998",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l10637",
+   "title": "Lei nº 10.637/2002 (PIS não cumulativo)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-d6306",
+   "title": "Decreto nº 6.306/2007 (Regulamento do IOF)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l10336",
+   "title": "Lei nº 10.336/2001 (CIDE-Combustíveis)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10336.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-d13200",
+   "title": "Decreto nº 13.200/2026 (Cide sobre gasolina)",
+   "url": "https://www.legjur.com/legislacao/htm/dec_00132002026",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -1317,6 +1347,239 @@
    ],
    "reviewedAt": "2027-01-01",
    "verification": "memoria"
+  },
+  {
+   "id": "leg-l23",
+   "topicCode": "3.2.2",
+   "covers": [
+    "3.2.1",
+    "3.2.2",
+    "3.2.2.1",
+    "3.2.2.2",
+    "3.2.2.3",
+    "3.2.2.4"
+   ],
+   "title": "PIS/Cofins no regime cumulativo",
+   "objectives": [
+    "Identificar fato gerador, contribuintes e base",
+    "Calcular as contribuições"
+   ],
+   "sections": [
+    {
+     "heading": "Antes de tudo",
+     "body": "PIS e Cofins são extintos a partir de 1º/1/2027, substituídos pela CBS. Continuam no edital e valem para fatos ocorridos até 31/12/2026. Cumulativo significa que o tributo de uma etapa não gera crédito na seguinte: ele se acumula na cadeia."
+    },
+    {
+     "heading": "Fato gerador e base",
+     "body": "O fato gerador é auferir faturamento, entendido como a receita bruta da atividade (Lei 9.718/1998 e art. 12 do DL 1.598): venda de bens, prestação de serviços e demais receitas do objeto principal. Receitas financeiras de empresa comum, em regra, ficam fora."
+    },
+    {
+     "heading": "Quem está no cumulativo",
+     "body": "Em regra, as pessoas jurídicas no lucro presumido ou arbitrado. Também ficam nele, mesmo no lucro real, instituições financeiras, seguradoras e certas receitas listadas em lei, como transporte coletivo de passageiros, serviços de saúde, educação e telecomunicações."
+    },
+    {
+     "heading": "Exclusões da base",
+     "body": "Vendas canceladas, descontos incondicionais concedidos, IPI, ICMS-ST na condição de substituto e receita da venda de ativo não circulante. O STF (Tema 69) decidiu que o ICMS não compõe a base do PIS e da Cofins. Exportações são imunes."
+    },
+    {
+     "heading": "Apuração",
+     "body": "Alíquotas gerais de 0,65% (PIS) e 3% (Cofins); para bancos, a Cofins é de 4%. Apura-se por mês, sem créditos, e o pagamento vence no 25º dia do mês seguinte, antecipado se não for dia útil. Retenções sofridas na fonte são abatidas do devido."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa do presumido fatura R$ 200.000 no mês, com R$ 10.000 de vendas canceladas e R$ 34.200 de ICMS destacado. Base: 200.000 − 10.000 − 34.200 = 155.800. PIS: 0,65% = R$ 1.012,70. Cofins: 3% = R$ 4.674,00."
+   },
+   "pitfalls": [
+    "Cumulativo não dá crédito.",
+    "O ICMS sai da base (Tema 69).",
+    "Há lucro real com receitas no cumulativo."
+   ],
+   "summary": [
+    "0,65% e 3% sobre a receita bruta.",
+    "Regra do presumido e arbitrado.",
+    "Mensal; extintos em 2027."
+   ],
+   "sourceIds": [
+    "leg-l9718"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l24",
+   "topicCode": "3.2.3",
+   "covers": [
+    "3.2.3",
+    "3.2.3.1",
+    "3.2.3.2",
+    "3.2.3.3",
+    "3.2.3.4",
+    "3.2.3.5"
+   ],
+   "title": "PIS/Cofins no regime não cumulativo",
+   "objectives": [
+    "Calcular débitos e créditos",
+    "Aplicar o conceito de insumo"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia",
+     "body": "PIS e Cofins são extintos a partir de 1º/1/2027, substituídos pela CBS. Continuam no edital e valem para fatos ocorridos até 31/12/2026. Na não cumulatividade, calcula-se o débito sobre as receitas e subtraem-se créditos calculados sobre determinadas aquisições e despesas. É um método de base contra base: o crédito aplica a alíquota sobre o valor da aquisição, não importando quanto o fornecedor pagou."
+    },
+    {
+     "heading": "Fato gerador, contribuinte e base",
+     "body": "Incide sobre o total das receitas auferidas, independentemente da denominação (Leis 10.637/2002 e 10.833/2003). São contribuintes, em regra, as empresas no lucro real. A base exclui, entre outros, vendas canceladas, descontos incondicionais, ganhos de equivalência, venda de ativo não circulante, ICMS e exportações."
+    },
+    {
+     "heading": "Créditos",
+     "body": "Bens para revenda; insumos de produção e serviços; energia elétrica; aluguéis pagos a pessoa jurídica; depreciação de máquinas e edificações usadas na atividade; frete na venda suportado pelo vendedor; devoluções. Não geram crédito a mão de obra paga a pessoa física nem, em regra, aquisições não sujeitas à contribuição."
+    },
+    {
+     "heading": "Insumo",
+     "body": "O STJ (Tema 779) definiu insumo pelos critérios de essencialidade ou relevância para a atividade, considerados caso a caso. É mais amplo que a matéria-prima física e mais estreito que toda despesa necessária."
+    },
+    {
+     "heading": "Apuração",
+     "body": "Alíquotas gerais 1,65% e 7,6%. Apura-se mensalmente na EFD-Contribuições, com vencimento no 25º dia do mês seguinte. Crédito não usado passa para os meses seguintes; o vinculado a exportações pode ser compensado ou ressarcido. Receitas financeiras têm alíquotas próprias (0,65% e 4%). Saldos de créditos podem ser aproveitados na transição para a CBS, conforme a LC 214."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Indústria no lucro real vende R$ 500.000 e adquire R$ 200.000 em insumos. Débitos: 9,25% × 500.000 = 46.250. Créditos: 9,25% × 200.000 = 18.500. A recolher: R$ 27.750 (PIS e Cofins somados)."
+   },
+   "pitfalls": [
+    "Crédito não depende do que o fornecedor pagou.",
+    "Insumo exige essencialidade ou relevância.",
+    "Salário não gera crédito."
+   ],
+   "summary": [
+    "1,65% + 7,6% = 9,25%.",
+    "Débito menos crédito, mensal.",
+    "Regra do lucro real."
+   ],
+   "sourceIds": [
+    "leg-l10637"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l25",
+   "topicCode": "5.3",
+   "covers": [
+    "5.3",
+    "5.4",
+    "5.5",
+    "6.3",
+    "6.5"
+   ],
+   "title": "IOF e ITR: sujeitos, base e apuração",
+   "objectives": [
+    "Identificar contribuinte e responsável",
+    "Calcular o ITR e saber quando recolher"
+   ],
+   "sections": [
+    {
+     "heading": "IOF: quem paga e quem recolhe",
+     "body": "Contribuintes: o tomador do crédito; quem compra ou vende moeda estrangeira; o segurado; o adquirente ou titular de títulos. Responsáveis pela cobrança e recolhimento: a instituição que concede o crédito, a autorizada a operar câmbio, a seguradora e a instituição intermediária de títulos."
+    },
+    {
+     "heading": "IOF: base e apuração",
+     "body": "Crédito: o valor do principal, com alíquota diária e adicional. Câmbio: o montante em moeda nacional. Seguro: o valor do prêmio. Títulos: o valor da operação, como resgate ou negociação. O responsável retém e recolhe, em regra, até o terceiro dia útil após o fim de cada decêndio. A partir de 2027, o IOF sobre seguros deixa de existir."
+    },
+    {
+     "heading": "ITR: sujeitos",
+     "body": "Contribuinte é o proprietário, o titular do domínio útil ou o possuidor a qualquer título de imóvel rural (Lei 9.393/1996, art. 4º). O adquirente pode responder por débitos anteriores, nos termos do CTN."
+    },
+    {
+     "heading": "ITR: base de cálculo",
+     "body": "Parte-se do Valor da Terra Nua (VTN): o preço do solo, sem construções, benfeitorias, culturas e pastagens plantadas. Retiram-se as áreas não tributáveis, como preservação permanente e reserva legal, chegando ao VTN tributável: VTN × área tributável ÷ área total. A alíquota cruza o tamanho da área total com o grau de utilização: quanto maior a área e menor o uso, maior a alíquota."
+    },
+    {
+     "heading": "ITR: apuração",
+     "body": "Apuração anual, com fato gerador em 1º de janeiro, feita pelo próprio contribuinte (lançamento por homologação) na DITR, entregue em regra até setembro. Pode ser parcelado em até quatro quotas. Município que fiscaliza e cobra, por convênio, fica com 100% da receita; nos demais casos, com 50%."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Imóvel de 100 ha, com 20 ha de reserva legal, VTN de R$ 1.000.000. Área tributável: 80 ha. VTN tributável: 1.000.000 × 80 ÷ 100 = R$ 800.000. Sobre esse valor aplica-se a alíquota da tabela conforme área total e utilização."
+   },
+   "pitfalls": [
+    "Responsável pelo IOF não é o contribuinte.",
+    "Benfeitorias não entram no VTN.",
+    "Possuidor também é contribuinte do ITR."
+   ],
+   "summary": [
+    "IOF: instituição recolhe.",
+    "ITR: VTN tributável e alíquota por área e uso.",
+    "ITR anual, por homologação."
+   ],
+   "sourceIds": [
+    "leg-d6306"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l26",
+   "topicCode": "7",
+   "covers": [
+    "7",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5"
+   ],
+   "title": "CIDE-Combustíveis",
+   "objectives": [
+    "Explicar as regras constitucionais da CIDE",
+    "Identificar fato gerador, contribuintes, base e apuração"
+   ],
+   "sections": [
+    {
+     "heading": "Do zero",
+     "body": "Uma CIDE é uma contribuição usada pela União para intervir em um setor da economia (CF, art. 149). A CIDE-Combustíveis incide sobre petróleo, gás natural, seus derivados e álcool combustível (art. 177, § 4º; Lei 10.336/2001). A arrecadação tem destino: subsídios a preços e transporte de combustíveis, projetos ambientais da indústria e infraestrutura de transportes."
+    },
+    {
+     "heading": "Regras constitucionais",
+     "body": "A alíquota pode variar por produto ou uso e ser reduzida e restabelecida por ato do Executivo, sem anterioridade do exercício (mas com noventena no restabelecimento). Não incide sobre receitas de exportação e incide sobre importações. A União entrega 29% do arrecadado aos Estados e ao DF, que repassam 25% do recebido aos Municípios."
+    },
+    {
+     "heading": "Fato gerador e contribuintes",
+     "body": "Importação e comercialização no mercado interno de gasolinas, diesel, querosenes, óleos combustíveis, GLP e álcool etílico combustível. São contribuintes o produtor, o formulador e o importador. Quem adquire com fim específico de exportação e não exporta responde pela contribuição."
+    },
+    {
+     "heading": "Base de cálculo",
+     "body": "É uma quantidade: metro cúbico ou tonelada (alíquota específica, ou ad rem), e não o preço. A lei fixa tetos por produto e decretos reduzem. A gasolina ficou com a Cide zerada, por medida temporária, até 31/12/2026 (Decreto 13.200/2026): confira se houve prorrogação."
+    },
+    {
+     "heading": "Apuração",
+     "body": "Apuração mensal: alíquota × volume. Na importação, paga-se no registro da declaração; no mercado interno, até o último dia útil da primeira quinzena do mês seguinte. Há possibilidade de deduzir a CIDE paga na etapa anterior. A administração é da Receita Federal."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Com alíquota vigente de R$ 100 por m³ para a gasolina, um importador que traz 5.000 m³ apura R$ 500.000, pagos no registro da declaração de importação. Se a alíquota estivesse zerada, nada seria devido, embora a incidência continuasse prevista em lei."
+   },
+   "pitfalls": [
+    "Base é volume, não preço.",
+    "Não incide sobre exportação.",
+    "Alíquota zero temporária não extingue o tributo."
+   ],
+   "summary": [
+    "Competência da União; art. 177, § 4º.",
+    "Produtor, formulador e importador.",
+    "Específica e mensal; 29% aos Estados."
+   ],
+   "sourceIds": [
+    "leg-l10336",
+    "leg-d13200"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "redução temporária da Cide sobre gasolina (Decreto 13.200/2026); demais regras de memória"
   }
  ],
  "cards": [
@@ -2009,6 +2272,150 @@
    "lessonId": "leg-l22",
    "front": "O que é saldo negativo?",
    "back": "Antecipações maiores que o imposto devido."
+  },
+  {
+   "id": "leg-c116",
+   "lessonId": "leg-l23",
+   "front": "Alíquotas gerais do cumulativo?",
+   "back": "PIS 0,65% e Cofins 3%."
+  },
+  {
+   "id": "leg-c117",
+   "lessonId": "leg-l23",
+   "front": "Há crédito no cumulativo?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c118",
+   "lessonId": "leg-l23",
+   "front": "Quem em regra está no cumulativo?",
+   "back": "Presumido e arbitrado."
+  },
+  {
+   "id": "leg-c119",
+   "lessonId": "leg-l23",
+   "front": "O ICMS integra a base?",
+   "back": "Não (STF, Tema 69)."
+  },
+  {
+   "id": "leg-c120",
+   "lessonId": "leg-l23",
+   "front": "Periodicidade?",
+   "back": "Mensal."
+  },
+  {
+   "id": "leg-c121",
+   "lessonId": "leg-l23",
+   "front": "Quando PIS e Cofins são extintos?",
+   "back": "A partir de 1º/1/2027, com a CBS."
+  },
+  {
+   "id": "leg-c122",
+   "lessonId": "leg-l24",
+   "front": "Alíquotas gerais do não cumulativo?",
+   "back": "PIS 1,65% e Cofins 7,6%."
+  },
+  {
+   "id": "leg-c123",
+   "lessonId": "leg-l24",
+   "front": "Critério de insumo do STJ?",
+   "back": "Essencialidade ou relevância (Tema 779)."
+  },
+  {
+   "id": "leg-c124",
+   "lessonId": "leg-l24",
+   "front": "Folha de pagamento gera crédito?",
+   "back": "Não (pessoa física)."
+  },
+  {
+   "id": "leg-c125",
+   "lessonId": "leg-l24",
+   "front": "Quem em regra está no não cumulativo?",
+   "back": "Lucro real."
+  },
+  {
+   "id": "leg-c126",
+   "lessonId": "leg-l24",
+   "front": "O que ocorre com crédito excedente?",
+   "back": "É aproveitado nos meses seguintes."
+  },
+  {
+   "id": "leg-c127",
+   "lessonId": "leg-l24",
+   "front": "Alíquotas sobre receitas financeiras?",
+   "back": "0,65% e 4%."
+  },
+  {
+   "id": "leg-c128",
+   "lessonId": "leg-l25",
+   "front": "Quem é contribuinte do IOF-crédito?",
+   "back": "O tomador do crédito."
+  },
+  {
+   "id": "leg-c129",
+   "lessonId": "leg-l25",
+   "front": "Quem recolhe o IOF-crédito?",
+   "back": "A instituição que concede o crédito."
+  },
+  {
+   "id": "leg-c130",
+   "lessonId": "leg-l25",
+   "front": "Base do IOF-seguro?",
+   "back": "O prêmio pago (extinto a partir de 2027)."
+  },
+  {
+   "id": "leg-c131",
+   "lessonId": "leg-l25",
+   "front": "O que o VTN exclui?",
+   "back": "Construções, benfeitorias, culturas e pastagens plantadas."
+  },
+  {
+   "id": "leg-c132",
+   "lessonId": "leg-l25",
+   "front": "Data do fato gerador do ITR?",
+   "back": "1º de janeiro."
+  },
+  {
+   "id": "leg-c133",
+   "lessonId": "leg-l25",
+   "front": "Quando o Município fica com todo o ITR?",
+   "back": "Quando fiscaliza e cobra por convênio."
+  },
+  {
+   "id": "leg-c134",
+   "lessonId": "leg-l26",
+   "front": "Qual a natureza da CIDE-Combustíveis?",
+   "back": "Contribuição de intervenção no domínio econômico."
+  },
+  {
+   "id": "leg-c135",
+   "lessonId": "leg-l26",
+   "front": "Quem são os contribuintes?",
+   "back": "Produtor, formulador e importador."
+  },
+  {
+   "id": "leg-c136",
+   "lessonId": "leg-l26",
+   "front": "Qual o tipo de alíquota?",
+   "back": "Específica, por volume ou peso."
+  },
+  {
+   "id": "leg-c137",
+   "lessonId": "leg-l26",
+   "front": "Incide sobre exportação?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c138",
+   "lessonId": "leg-l26",
+   "front": "Qual parcela vai aos Estados e ao DF?",
+   "back": "29%."
+  },
+  {
+   "id": "leg-c139",
+   "lessonId": "leg-l26",
+   "front": "A alíquota pode ser alterada por decreto?",
+   "back": "Sim, reduzida e restabelecida."
   }
  ],
  "questions": [
@@ -4387,6 +4794,486 @@
     "Não se exige."
    ],
    "trap": "Autuar sempre."
+  },
+  {
+   "id": "leg-q100",
+   "lessonId": "leg-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No regime cumulativo, as alíquotas gerais de PIS e Cofins são",
+   "options": [
+    "0,65% e 3%, sem créditos.",
+    "1,65% e 7,6%, com créditos.",
+    "0,65% e 7,6%, sem créditos.",
+    "1% e 4%, com créditos.",
+    "9% e 15%, sobre o lucro."
+   ],
+   "answer": 0,
+   "explanation": "Lei 9.718.",
+   "optionNotes": [
+    "Correta.",
+    "É o não cumulativo.",
+    "Mistura regimes.",
+    "Não é a regra.",
+    "São CSLL e IRPJ."
+   ],
+   "trap": "Trocar regimes."
+  },
+  {
+   "id": "leg-q101",
+   "lessonId": "leg-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Empresa tributada pelo lucro presumido apura PIS e Cofins, em regra, no regime",
+   "options": [
+    "não cumulativo.",
+    "monofásico.",
+    "de importação.",
+    "cumulativo.",
+    "do Simples."
+   ],
+   "answer": 3,
+   "explanation": "Regra geral.",
+   "optionNotes": [
+    "Regra do lucro real.",
+    "Depende do produto.",
+    "Só na entrada externa.",
+    "Correta.",
+    "É outro regime."
+   ],
+   "trap": "Achar que depende da receita."
+  },
+  {
+   "id": "leg-q102",
+   "lessonId": "leg-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Segundo o STF, o ICMS destacado nas vendas",
+   "options": [
+    "compõe a base integralmente.",
+    "não compõe a base.",
+    "gera crédito de Cofins.",
+    "é deduzido do imposto devido.",
+    "compõe apenas a base do PIS."
+   ],
+   "answer": 1,
+   "explanation": "Tema 69.",
+   "optionNotes": [
+    "Contraria o Tema 69.",
+    "Correta.",
+    "Não há crédito aqui.",
+    "Sai da base.",
+    "Sai das duas."
+   ],
+   "trap": "Abater do valor devido."
+  },
+  {
+   "id": "leg-q103",
+   "lessonId": "leg-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Receita bruta de R$ 100.000, sem exclusões, gera Cofins cumulativa de",
+   "options": [
+    "sete mil e seiscentos.",
+    "seiscentos e cinquenta.",
+    "quatro mil reais.",
+    "nove mil reais.",
+    "três mil reais."
+   ],
+   "answer": 4,
+   "explanation": "3% de 100 mil.",
+   "optionNotes": [
+    "Não cumulativa.",
+    "É o PIS.",
+    "Alíquota de bancos.",
+    "Não é contribuição.",
+    "Correta."
+   ],
+   "trap": "Confundir com PIS."
+  },
+  {
+   "id": "leg-q104",
+   "lessonId": "leg-l23",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre a reforma tributária, o PIS e a Cofins",
+   "options": [
+    "convivem com a CBS até 2033.",
+    "viram adicionais do IBS.",
+    "são extintos em 2027.",
+    "permanecem só para o presumido.",
+    "são substituídos pelo Seletivo."
+   ],
+   "answer": 2,
+   "explanation": "EC 132 e LC 214.",
+   "optionNotes": [
+    "Quem convive é ICMS e ISS.",
+    "São extintos.",
+    "Correta.",
+    "Extinção geral.",
+    "É a CBS."
+   ],
+   "trap": "Confundir com ICMS."
+  },
+  {
+   "id": "leg-q105",
+   "lessonId": "leg-l24",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No regime não cumulativo, a soma das alíquotas gerais é",
+   "options": [
+    "9,25% sobre as receitas.",
+    "3,65% sobre as receitas.",
+    "7,60% sobre o lucro.",
+    "11,75% sobre as vendas.",
+    "8,80% sobre o lucro."
+   ],
+   "answer": 0,
+   "explanation": "1,65 + 7,6.",
+   "optionNotes": [
+    "Correta.",
+    "É o cumulativo.",
+    "Só Cofins e na receita.",
+    "Importação.",
+    "Não existe."
+   ],
+   "trap": "Confundir com cumulativo."
+  },
+  {
+   "id": "leg-q106",
+   "lessonId": "leg-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para o STJ, considera-se insumo aquilo que, para a atividade, é",
+   "options": [
+    "incorporado ao produto.",
+    "dedutível no imposto.",
+    "pago a pessoa física.",
+    "essencial ou relevante.",
+    "registrado como ativo."
+   ],
+   "answer": 3,
+   "explanation": "Tema 779.",
+   "optionNotes": [
+    "Critério restrito demais.",
+    "Critério amplo demais.",
+    "Não gera crédito.",
+    "Correta.",
+    "Não é o teste."
+   ],
+   "trap": "Usar o critério do IPI."
+  },
+  {
+   "id": "leg-q107",
+   "lessonId": "leg-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não gera crédito da não cumulatividade o gasto com",
+   "options": [
+    "energia elétrica consumida.",
+    "salários de empregados.",
+    "mercadorias para revenda.",
+    "aluguel pago a empresa.",
+    "frete suportado na venda."
+   ],
+   "answer": 1,
+   "explanation": "Mão de obra de pessoa física.",
+   "optionNotes": [
+    "Gera crédito.",
+    "Correta.",
+    "Gera crédito.",
+    "Gera crédito.",
+    "Gera crédito."
+   ],
+   "trap": "Creditar a folha."
+  },
+  {
+   "id": "leg-q108",
+   "lessonId": "leg-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Débito de R$ 9.250 e créditos de R$ 11.100 no mês resultam em",
+   "options": [
+    "valor a pagar em dobro.",
+    "perda do crédito excedente.",
+    "restituição automática geral.",
+    "ajuste no lucro presumido.",
+    "saldo a aproveitar depois."
+   ],
+   "answer": 4,
+   "explanation": "Crédito acumula.",
+   "optionNotes": [
+    "Há sobra de crédito.",
+    "Ele é mantido.",
+    "Só casos legais.",
+    "Regime diverso.",
+    "Correta."
+   ],
+   "trap": "Perder o excedente."
+  },
+  {
+   "id": "leg-q109",
+   "lessonId": "leg-l24",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O crédito na sistemática não cumulativa de PIS e Cofins é calculado",
+   "options": [
+    "sobre o tributo pago antes.",
+    "sobre o lucro do vendedor.",
+    "sobre o valor adquirido.",
+    "sobre a folha da empresa.",
+    "sobre a margem de venda."
+   ],
+   "answer": 2,
+   "explanation": "Base contra base.",
+   "optionNotes": [
+    "Não é imposto contra imposto.",
+    "Irrelevante.",
+    "Correta.",
+    "Não gera crédito.",
+    "Não é o método."
+   ],
+   "trap": "Exigir destaque anterior."
+  },
+  {
+   "id": "leg-q110",
+   "lessonId": "leg-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No empréstimo bancário, o contribuinte e o responsável pelo IOF são",
+   "options": [
+    "o tomador e o banco.",
+    "o banco e o tomador.",
+    "o fiador e o tomador.",
+    "o tomador e o Banco Central.",
+    "o banco e a União."
+   ],
+   "answer": 0,
+   "explanation": "Decreto 6.306.",
+   "optionNotes": [
+    "Correta.",
+    "Invertido.",
+    "Fiador não é sujeito.",
+    "Quem cobra é a instituição.",
+    "União é o credor."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "leg-q111",
+   "lessonId": "leg-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na base de cálculo do ITR, as benfeitorias do imóvel",
+   "options": [
+    "entram pelo custo histórico.",
+    "entram pelo valor de mercado.",
+    "entram pela metade do valor.",
+    "ficam fora do valor.",
+    "só entram se forem construções."
+   ],
+   "answer": 3,
+   "explanation": "Terra nua.",
+   "optionNotes": [
+    "Não entram.",
+    "Não entram.",
+    "Não há essa regra.",
+    "Correta.",
+    "Também excluídas."
+   ],
+   "trap": "Somar o galpão."
+  },
+  {
+   "id": "leg-q112",
+   "lessonId": "leg-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Imóvel de 200 ha, 50 ha não tributáveis, VTN de 2 milhões, tem VTN tributável de",
+   "options": [
+    "dois milhões de reais.",
+    "um milhão e meio.",
+    "quinhentos mil reais.",
+    "um milhão de reais.",
+    "um milhão e oitocentos."
+   ],
+   "answer": 1,
+   "explanation": "2.000.000 × 150/200.",
+   "optionNotes": [
+    "Não excluiu a área.",
+    "Correta.",
+    "É a parte excluída.",
+    "Proporção errada.",
+    "Conta errada."
+   ],
+   "trap": "Usar área total."
+  },
+  {
+   "id": "leg-q113",
+   "lessonId": "leg-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É contribuinte do ITR",
+   "options": [
+    "apenas o proprietário registrado.",
+    "o Município conveniado.",
+    "o comprador da produção.",
+    "somente o arrendador urbano.",
+    "o possuidor a qualquer título."
+   ],
+   "answer": 4,
+   "explanation": "Lei 9.393, art. 4º.",
+   "optionNotes": [
+    "O rol é maior.",
+    "É fiscalizador.",
+    "Sem relação.",
+    "Imóvel rural.",
+    "Correta."
+   ],
+   "trap": "Restringir ao dono."
+  },
+  {
+   "id": "leg-q114",
+   "lessonId": "leg-l25",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Quanto à alíquota do ITR, é correto que ela",
+   "options": [
+    "é única para todo imóvel.",
+    "sobe com a produtividade.",
+    "sobe com área e ociosidade.",
+    "depende do valor das casas.",
+    "é fixada por cada Estado."
+   ],
+   "answer": 2,
+   "explanation": "Função extrafiscal.",
+   "optionNotes": [
+    "É progressiva.",
+    "É o contrário.",
+    "Correta.",
+    "Casas ficam fora.",
+    "Tributo federal."
+   ],
+   "trap": "Premiar a improdutividade."
+  },
+  {
+   "id": "leg-q115",
+   "lessonId": "leg-l26",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não é contribuinte da CIDE-Combustíveis, segundo a lei, o",
+   "options": [
+    "consumidor no posto.",
+    "produtor de combustível.",
+    "formulador de combustível.",
+    "importador de derivados.",
+    "importador de álcool."
+   ],
+   "answer": 0,
+   "explanation": "Lei 10.336, art. 2º.",
+   "optionNotes": [
+    "Correta.",
+    "É contribuinte.",
+    "É contribuinte.",
+    "É contribuinte.",
+    "É contribuinte."
+   ],
+   "trap": "Incluir o consumidor."
+  },
+  {
+   "id": "leg-q116",
+   "lessonId": "leg-l26",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A base de cálculo da CIDE-Combustíveis é expressa em",
+   "options": [
+    "percentual sobre o preço.",
+    "margem de lucro do setor.",
+    "faturamento do distribuidor.",
+    "unidades de volume ou peso.",
+    "valor aduaneiro mais o II."
+   ],
+   "answer": 3,
+   "explanation": "Alíquota específica.",
+   "optionNotes": [
+    "Seria ad valorem.",
+    "Não é a base.",
+    "Não é a base.",
+    "Correta.",
+    "Não é o critério."
+   ],
+   "trap": "Pensar em percentual."
+  },
+  {
+   "id": "leg-q117",
+   "lessonId": "leg-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a alíquota da CIDE, o Poder Executivo pode",
+   "options": [
+    "criar produtos tributáveis.",
+    "reduzi-la e restabelecê-la.",
+    "majorá-la acima do legal.",
+    "transferi-la aos Estados.",
+    "cobrá-la das exportações."
+   ],
+   "answer": 1,
+   "explanation": "Art. 177, § 4º, I, b.",
+   "optionNotes": [
+    "Exige lei.",
+    "Correta.",
+    "Há limite na lei.",
+    "Competência é federal.",
+    "Imunidade."
+   ],
+   "trap": "Achar que majora livremente."
+  },
+  {
+   "id": "leg-q118",
+   "lessonId": "leg-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Do produto arrecadado da CIDE, os Estados e o DF recebem",
+   "options": [
+    "cinquenta por cento.",
+    "dez por cento somente.",
+    "cem por cento.",
+    "setenta por cento.",
+    "vinte e nove por cento."
+   ],
+   "answer": 4,
+   "explanation": "Art. 159, III.",
+   "optionNotes": [
+    "É o IR e IPI.",
+    "É o IPI exportações.",
+    "É federal.",
+    "Não existe.",
+    "Correta."
+   ],
+   "trap": "Confundir fundos."
+  },
+  {
+   "id": "leg-q119",
+   "lessonId": "leg-l26",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A comercial exportadora que não exporta o produto adquirido",
+   "options": [
+    "mantém a não incidência.",
+    "perde só o registro fiscal.",
+    "passa a dever a CIDE.",
+    "transfere o ônus ao produtor.",
+    "paga apenas multa formal."
+   ],
+   "answer": 2,
+   "explanation": "Lei 10.336, art. 10.",
+   "optionNotes": [
+    "A condição foi descumprida.",
+    "Há tributo devido.",
+    "Correta.",
+    "Ela responde.",
+    "Tributo é exigido."
+   ],
+   "trap": "Manter o benefício."
   }
  ]
 }
