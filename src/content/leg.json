@@ -60,6 +60,36 @@
    "title": "Lei nº 9.393/1996 (ITR)",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9393.htm",
    "type": "norma"
+  },
+  {
+   "id": "leg-cf153",
+   "title": "Constituição Federal, arts. 145, 150, 153, 157, 158 e 159",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l7713",
+   "title": "Lei nº 7.713/1988",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l9250",
+   "title": "Lei nº 9.250/1995",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l13259",
+   "title": "Lei nº 13.259/2016 (ganho de capital)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13259.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-lc224",
+   "title": "Lei Complementar nº 224/2025",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -584,6 +614,340 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "leg-l11",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "1.1"
+   ],
+   "title": "IR na Constituição: competência, critérios e limites",
+   "objectives": [
+    "Explicar generalidade, universalidade e progressividade",
+    "Saber quais anterioridades se aplicam ao IR"
+   ],
+   "sections": [
+    {
+     "heading": "Do zero: o que é o imposto",
+     "body": "O Imposto sobre a Renda é um tributo federal (CF, art. 153, III) que alcança a riqueza nova obtida por pessoas físicas e jurídicas. É a principal fonte de arrecadação direta da União e a matéria com mais regras desta disciplina. A Constituição não diz quanto cobrar: ela entrega a competência e fixa limites. A lei ordinária institui; o CTN (arts. 43 a 45) dá as normas gerais."
+    },
+    {
+     "heading": "Os três critérios do art. 153, § 2º, I",
+     "body": "Generalidade: todas as pessoas que estejam na situação são contribuintes (critério subjetivo, 'quem'). Universalidade: todas as rendas e proventos entram na base, sem discriminar a espécie (critério objetivo, 'o quê'). Progressividade: a alíquota cresce conforme a base aumenta. Um truque: generalidade olha para pessoas; universalidade, para rendas."
+    },
+    {
+     "heading": "Capacidade contributiva",
+     "body": "O art. 145, § 1º, manda graduar os impostos, sempre que possível, segundo a capacidade econômica. No IR isso aparece na tabela progressiva, no mínimo existencial (faixa sem imposto) e nas deduções com saúde, educação e dependentes. A progressividade é obrigatória no IR, e não uma faculdade do legislador."
+    },
+    {
+     "heading": "Anterioridade, noventena e medida provisória",
+     "body": "O IR respeita a legalidade e a anterioridade do exercício: aumento publicado em um ano só vale no seguinte. Mas é exceção à noventena (art. 150, § 1º): uma lei publicada em 31 de dezembro pode aumentar o IR já em 1º de janeiro. Se o aumento vier por medida provisória, ela precisa ser convertida em lei até o fim do ano para valer no seguinte (art. 62, § 2º)."
+    },
+    {
+     "heading": "Repartição da receita",
+     "body": "A União cria o IR, mas divide o dinheiro. Pertence a Estados, DF e Municípios o imposto retido na fonte sobre rendimentos que eles, suas autarquias e fundações pagarem (arts. 157, I, e 158, I); o STF (Tema 1.130) incluiu os pagamentos a pessoas jurídicas por bens e serviços. Além disso, 50% do IR e do IPI vão para os fundos constitucionais (art. 159, I). Repartir receita não transfere competência: só a União legisla sobre o IR."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma lei publicada em 28 de dezembro de 2026 eleva uma alíquota do IR. Desde quando vale? O IR segue a anterioridade de exercício, mas não a noventena. Logo, vale em 1º de janeiro de 2027. Se fosse uma contribuição social (como a CSLL), a regra seria só a noventena, e a cobrança começaria 90 dias depois da publicação."
+   },
+   "pitfalls": [
+    "Generalidade não é o mesmo que universalidade.",
+    "IR é exceção à noventena, não à anterioridade do exercício.",
+    "O IRRF que fica com o Estado continua sendo tributo federal."
+   ],
+   "summary": [
+    "Competência da União; generalidade, universalidade e progressividade.",
+    "Respeita anterioridade; dispensa noventena.",
+    "Receita repartida sem mudar a competência."
+   ],
+   "sourceIds": [
+    "leg-cf153"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l12",
+   "topicCode": "1.2.1",
+   "covers": [
+    "1.2",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3"
+   ],
+   "title": "O que é renda: produto, proventos, disponibilidade e acréscimo patrimonial",
+   "objectives": [
+    "Aplicar o art. 43 do CTN",
+    "Separar renda de simples recomposição do patrimônio"
+   ],
+   "sections": [
+    {
+     "heading": "Renda e proventos (CTN, art. 43)",
+     "body": "Renda é o produto do capital (juros, aluguéis), do trabalho (salários, honorários) ou da combinação de ambos (lucro da empresa). Proventos de qualquer natureza são os acréscimos patrimoniais que não se encaixam nisso, como certos prêmios ou ganhos sem origem identificada. A soma das duas ideias aponta para um núcleo: acréscimo patrimonial."
+    },
+    {
+     "heading": "Acréscimo patrimonial",
+     "body": "Só há fato gerador se o patrimônio cresce. Entrada de dinheiro nem sempre é renda: quem recebe um empréstimo tem dinheiro e dívida iguais; quem recebe indenização por dano material apenas repõe o que perdeu. Já um acréscimo patrimonial sem origem comprovada (patrimônio maior que o explicado pelos rendimentos) autoriza a tributação por presunção de omissão de receitas."
+    },
+    {
+     "heading": "Disponibilidade econômica ou jurídica",
+     "body": "O art. 43 exige que a renda esteja disponível. Disponibilidade econômica é ter o recurso de fato, como o salário depositado. Disponibilidade jurídica é ter o direito adquirido de usá-lo por um título válido, mesmo sem o dinheiro em mãos: juros creditados em conta ou receita de venda a prazo no regime de competência. Mera expectativa de ganho não basta, como a valorização de um imóvel ainda não vendido."
+    },
+    {
+     "heading": "Origem e denominação não importam",
+     "body": "O § 1º do art. 43 diz que a incidência independe do nome dado ao rendimento, da localização, condição jurídica ou nacionalidade da fonte e da forma de recebimento. Por isso renda ilícita é tributável (art. 118 do CTN: a validade do ato é irrelevante). O § 2º permite à lei fixar o momento em que a renda do exterior se considera disponível."
+    },
+    {
+     "heading": "Decisões que caem em prova",
+     "body": "Não incide IR sobre: indenização por danos morais (STJ, Súmula 498); férias e licença-prêmio não gozadas por necessidade do serviço (Súmulas 125 e 136); juros de mora pelo atraso de remuneração (STF, Tema 808); pensão alimentícia de família (STF, ADI 5422). E não incidem IRPJ e CSLL sobre a Selic recebida na devolução de tributo pago a maior (STF, Tema 962). A ideia comum é que falta acréscimo patrimonial ou há mera recomposição."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ana recebe: R$ 5.000 de salário, R$ 20.000 emprestados pelo banco, R$ 8.000 de seguradora pelo conserto do carro batido e vê seu apartamento valorizar R$ 50.000. Somente o salário é renda tributável: o empréstimo tem dívida correspondente, o seguro repõe o dano e a valorização ainda não está disponível (só haverá ganho de capital na venda)."
+   },
+   "pitfalls": [
+    "Nem todo ingresso é renda.",
+    "Disponibilidade jurídica dispensa o dinheiro em caixa.",
+    "Ato ilícito não afasta a tributação."
+   ],
+   "summary": [
+    "Renda: capital, trabalho ou ambos; proventos: demais acréscimos.",
+    "Exige disponibilidade econômica ou jurídica.",
+    "Indenização que só repõe não é tributada."
+   ],
+   "sourceIds": [
+    "leg-cf153"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l13",
+   "topicCode": "1.3.1",
+   "covers": [
+    "1.3.1",
+    "1.3.2",
+    "1.3.3"
+   ],
+   "title": "IRPF: fato gerador, contribuintes e base de cálculo",
+   "objectives": [
+    "Identificar quem é contribuinte e quando o fato ocorre",
+    "Separar rendimentos tributáveis, isentos e de tributação separada"
+   ],
+   "sections": [
+    {
+     "heading": "Quando o fato gerador acontece",
+     "body": "Desde a Lei 7.713/1988, o imposto é devido mensalmente, à medida que os rendimentos são recebidos (regime de caixa). Mas os rendimentos sujeitos ao ajuste se acumulam ao longo do ano, e o fato gerador se completa em 31 de dezembro (fato complexivo). Assim, o que se paga no mês é antecipação; o acerto vem na declaração."
+    },
+    {
+     "heading": "Quem é o contribuinte",
+     "body": "A pessoa física que tem a disponibilidade da renda (art. 45 do CTN). O residente no Brasil é tributado pela renda mundial; o não residente, apenas pela renda de fonte brasileira, e exclusivamente na fonte. O espólio continua contribuinte até a partilha, com declarações inicial, intermediárias e final. A fonte pagadora é responsável quando a lei manda reter."
+    },
+    {
+     "heading": "Família",
+     "body": "O casal pode declarar em separado ou em conjunto. Nos bens comuns, cada cônjuge declara metade dos rendimentos, ou um deles declara tudo. Dependentes (filhos, enteados, pais sem renda relevante etc.) permitem dedução, mas seus rendimentos passam a integrar a declaração do titular."
+    },
+    {
+     "heading": "Do rendimento bruto à base",
+     "body": "Rendimento bruto é todo o produto do capital, do trabalho e os proventos. Dele se retiram os isentos e os de tributação exclusiva ou definitiva, e depois as deduções. O que sobra é a base de cálculo, sobre a qual se aplica a tabela progressiva, subtraindo a parcela a deduzir. Alíquotas mensais desde maio de 2025: zero até R$ 2.428,80; 7,5%; 15%; 22,5%; e 27,5% acima de R$ 4.664,68."
+    },
+    {
+     "heading": "Principais isenções",
+     "body": "Rendimentos da poupança; FGTS; indenização por rescisão de contrato e por acidente de trabalho; heranças e doações; aposentadoria de quem tem moléstia grave; parcela extra de aposentadoria a partir dos 65 anos. A isenção se interpreta literalmente (CTN, art. 111): a da moléstia grave não se estende ao salário de quem ainda trabalha (STF, ADI 6.025; STJ, Tema 1.037)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "João recebe em março salário de R$ 7.000, rendimento de poupança de R$ 300 e R$ 10.000 de herança. Entram na base mensal só os R$ 7.000. A poupança é isenta e a herança também (para o herdeiro, no IR). Sobre os R$ 7.000, ele subtrai as deduções permitidas, aplica a tabela e, em 2026 ou depois, ainda verifica o redutor da Lei 15.270/2025."
+   },
+   "pitfalls": [
+    "O IRPF é apurado por caixa, não por competência.",
+    "Renda do dependente soma-se à do titular.",
+    "Isenção por moléstia grave não alcança salário."
+   ],
+   "summary": [
+    "Devido no mês; fato completo em 31/12.",
+    "Residente: renda mundial; não residente: fonte.",
+    "Base = tributáveis menos deduções."
+   ],
+   "sourceIds": [
+    "leg-l7713",
+    "leg-l9250"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "faixas mensais vigentes desde maio/2025 e redutor da Lei 15.270/2025"
+  },
+  {
+   "id": "leg-l14",
+   "topicCode": "1.3.4",
+   "covers": [
+    "1.3.4"
+   ],
+   "title": "IRPF: deduções, desconto simplificado e redutor",
+   "objectives": [
+    "Saber o que deduz no mês e no ano",
+    "Calcular o imposto mensal com o redutor de 2026"
+   ],
+   "sections": [
+    {
+     "heading": "Para que servem",
+     "body": "Dedução é uma despesa que a lei permite subtrair antes de calcular o imposto. Ela só vale se estiver na lista legal: não há dedução por analogia. Há um conjunto para o cálculo mensal (carnê-leão e retenção) e outro, mais amplo, para o ajuste anual."
+    },
+    {
+     "heading": "No mês",
+     "body": "Contribuição à previdência oficial; dependentes (R$ 189,59 cada); pensão alimentícia judicial ou por escritura; previdência privada ou PGBL nos casos legais; parcela isenta de aposentadoria para maiores de 65 anos; e, no carnê-leão, despesas do livro-caixa do autônomo. Alternativamente, há o desconto simplificado mensal, de até R$ 607,20, que substitui as deduções."
+    },
+    {
+     "heading": "No ano",
+     "body": "Somam-se: despesas com saúde do titular e dependentes, sem limite; educação formal, com limite individual (R$ 3.561,50); dependentes (R$ 2.275,08); previdência oficial; PGBL e fundos de pensão até 12% dos rendimentos tributáveis; pensão judicial; livro-caixa. Cursos livres, remédios comprados em farmácia e seguro de vida não são dedutíveis."
+    },
+    {
+     "heading": "Desconto simplificado anual",
+     "body": "Quem não quer comprovar despesas usa 20% dos rendimentos tributáveis como desconto único, limitado a R$ 17.640,00 a partir do ano-calendário de 2026 (era R$ 16.754,34). Não se acumula com as deduções: o programa compara os dois modelos."
+    },
+    {
+     "heading": "Redutor da Lei 15.270/2025",
+     "body": "Calculado o imposto pela tabela, abate-se a redução. Mensal: até R$ 5.000 de rendimento, redução de até R$ 312,89, zerando o imposto; de R$ 5.000,01 a R$ 7.350, redução = R$ 978,62 − 0,133145 × rendimento; acima disso, nada. Anual: até R$ 60.000, redução de até R$ 2.694,15; diminui até zerar em R$ 88.200. Repare: o redutor usa o rendimento tributável, e não a base já líquida."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Salário de R$ 6.000 em 2026, com desconto simplificado mensal. Base: 6.000 − 607,20 = 5.392,80. Tabela: 5.392,80 × 27,5% − 908,73 = R$ 574,29. Redutor: 978,62 − 0,133145 × 6.000 = R$ 179,75. Imposto devido: 574,29 − 179,75 = R$ 394,54."
+   },
+   "pitfalls": [
+    "O redutor usa o rendimento, não a base.",
+    "Saúde não tem limite; educação tem.",
+    "Desconto simplificado substitui as deduções."
+   ],
+   "summary": [
+    "Deduções são taxativas.",
+    "Simplificado anual: 20% até R$ 17.640.",
+    "Redutor zera o IR até R$ 5.000 mensais."
+   ],
+   "sourceIds": [
+    "leg-l9250"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "redutor mensal e anual e teto do simplificado (Lei 15.270/2025); demais valores de memória"
+  },
+  {
+   "id": "leg-l15",
+   "topicCode": "1.3.5",
+   "covers": [
+    "1.3.5",
+    "1.3.6",
+    "1.3.7",
+    "1.3.8"
+   ],
+   "title": "Tributação exclusiva, definitiva, bases correntes e carnê-leão",
+   "objectives": [
+    "Diferenciar antecipação, tributação exclusiva e definitiva",
+    "Saber quando o carnê-leão é obrigatório"
+   ],
+   "sections": [
+    {
+     "heading": "Três destinos do imposto pago",
+     "body": "Antecipação: o valor pago no mês é abatido no ajuste (salários, aluguéis). Exclusiva na fonte: a fonte retém e o assunto se encerra; o rendimento não entra na tabela anual nem gera restituição (13º salário, aplicações de renda fixa, prêmios de loteria a 30%, participação nos lucros). Definitiva: o próprio contribuinte apura e paga, sem ajuste posterior (ganho de capital, renda variável)."
+    },
+    {
+     "heading": "Exemplos que a banca gosta",
+     "body": "Renda fixa segue tabela regressiva de 22,5% a 15% conforme o prazo. Juros sobre capital próprio sofrem retenção de 17,5% desde 2026 (LC 224/2025). Já a retenção de 10% sobre dividendos altos da Lei 15.270/2025 é antecipação da tributação mínima, não exclusiva."
+    },
+    {
+     "heading": "Sistema de bases correntes",
+     "body": "É o modelo em que o imposto é pago à medida que a renda é recebida, no próprio mês (Leis 7.713/1988 e 8.134/1990), em vez de esperar o ano seguinte. Seus instrumentos são a retenção na fonte, o carnê-leão e o recolhimento complementar facultativo (o mensalão)."
+    },
+    {
+     "heading": "Carnê-leão",
+     "body": "Obrigatório quando a pessoa física recebe, sem retenção na fonte, rendimentos de outra pessoa física ou do exterior: aluguel pago por inquilino pessoa física, honorários de cliente pessoa física, serventuários não remunerados pelos cofres públicos. Vence no último dia útil do mês seguinte ao recebimento. Aluguel pago por empresa segue a retenção na fonte, não o carnê-leão."
+    },
+    {
+     "heading": "Ganho de capital",
+     "body": "É a diferença positiva entre o valor de venda e o custo de aquisição. Alíquotas progressivas (Lei 13.259/2016): 15% até R$ 5 milhões; 17,5% até R$ 10 milhões; 20% até R$ 30 milhões; 22,5% acima. Paga-se até o último dia útil do mês seguinte. Há isenções: único imóvel vendido por até R$ 440 mil (sem outra venda em 5 anos); venda de imóvel residencial com recompra em 180 dias; bens de pequeno valor (até R$ 35 mil, ou R$ 20 mil no mercado de balcão); ações em bolsa até R$ 20 mil de vendas no mês, exceto day trade."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Carla aluga uma sala para um dentista pessoa física por R$ 4.000 e vende um terreno com ganho de R$ 200 mil. Sobre o aluguel, ela apura carnê-leão mensal, que depois será antecipação no ajuste. Sobre o ganho, paga 15% (R$ 30 mil) como tributação definitiva até o fim do mês seguinte à venda."
+   },
+   "pitfalls": [
+    "Exclusiva não volta ao ajuste.",
+    "Aluguel de pessoa jurídica é IRRF, não carnê-leão.",
+    "Dividendo com 10% retido é antecipação."
+   ],
+   "summary": [
+    "Antecipação se compensa; exclusiva e definitiva encerram.",
+    "Carnê-leão: fonte PF ou exterior.",
+    "Ganho de capital: 15% a 22,5%."
+   ],
+   "sourceIds": [
+    "leg-l7713",
+    "leg-l13259",
+    "leg-lc224"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "JCP a 17,5% (LC 224/2025); demais valores de memória"
+  },
+  {
+   "id": "leg-l16",
+   "topicCode": "1.3.9",
+   "covers": [
+    "1.3.9"
+   ],
+   "title": "IRPF: declaração de ajuste anual",
+   "objectives": [
+    "Montar a conta do ajuste",
+    "Entender saldo, restituição e tributação mínima"
+   ],
+   "sections": [
+    {
+     "heading": "Para que existe",
+     "body": "Durante o ano, o imposto é pago aos pedaços, com base em cada fonte isoladamente. A Declaração de Ajuste Anual reúne tudo, aplica a tabela anual sobre o conjunto e compara com o que já foi pago. O prazo costuma terminar no fim de maio, conforme ato da Receita Federal, que também define quem está obrigado."
+    },
+    {
+     "heading": "A conta, passo a passo",
+     "body": "1) Somar rendimentos tributáveis sujeitos ao ajuste. 2) Subtrair deduções legais ou o desconto simplificado. 3) Aplicar a tabela anual. 4) Abater o redutor (a partir do ano-calendário de 2026) e as deduções do imposto, como doações incentivadas (em regra até 6%). 5) Subtrair IRRF, carnê-leão e complementar já pagos. O resultado é saldo a pagar ou a restituir."
+    },
+    {
+     "heading": "Pagamento e restituição",
+     "body": "Saldo a pagar pode ser parcelado em quotas mensais (até oito, com valor mínimo), com Selic a partir da segunda. A restituição é corrigida pela Selic e paga em lotes. Atraso na entrega gera multa de 1% ao mês sobre o imposto devido, com mínimo de R$ 165,74 e máximo de 20%."
+    },
+    {
+     "heading": "Várias fontes",
+     "body": "Quem tem duas fontes pode ter pouca ou nenhuma retenção em cada uma e ainda assim ter imposto a pagar, porque a tabela e o redutor são reaplicados sobre a soma. Para evitar surpresa, existe o recolhimento complementar facultativo."
+    },
+    {
+     "heading": "Tributação mínima das altas rendas",
+     "body": "A Lei 15.270/2025 exige um imposto mínimo de quem tem rendimentos totais acima de R$ 600 mil no ano, com alíquota crescente até 10% a partir de R$ 1,2 milhão. Calcula-se sobre quase todos os rendimentos, inclusive dividendos, descontando o imposto já devido e certas exclusões previstas em lei. Só se paga a diferença."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Duas fontes pagam R$ 4.000 mensais cada, sem retenção relevante. No ano, os rendimentos somam R$ 96 mil, acima de R$ 88.200: não há redutor anual e a tabela anual é aplicada sobre o total menos o desconto. O contribuinte terá saldo a pagar, mesmo sem ter tido retenção."
+   },
+   "pitfalls": [
+    "Isenção na fonte não garante imposto zero no ajuste.",
+    "Rendimento exclusivo não volta à tabela.",
+    "Mínimo cobra só a diferença."
+   ],
+   "summary": [
+    "Ajuste: base anual, tabela, abatimentos e compensação.",
+    "Saldo em até oito quotas; restituição com Selic.",
+    "Mínimo até 10% acima de R$ 600 mil."
+   ],
+   "sourceIds": [
+    "leg-l9250"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "limites da tributação mínima (Lei 15.270/2025); prazos e multa de memória"
   }
  ],
  "cards": [
@@ -844,6 +1208,222 @@
    "lessonId": "leg-l2",
    "front": "LC 224/2025 no presumido?",
    "back": "Acréscimo de 10% na presunção sobre a receita que exceder R$ 5 milhões ao ano."
+  },
+  {
+   "id": "leg-c44",
+   "lessonId": "leg-l11",
+   "front": "Quais os três critérios constitucionais do IR?",
+   "back": "Generalidade, universalidade e progressividade (art. 153, § 2º, I)."
+  },
+  {
+   "id": "leg-c45",
+   "lessonId": "leg-l11",
+   "front": "Generalidade se refere a quê?",
+   "back": "Às pessoas: todos que estejam na situação são contribuintes."
+  },
+  {
+   "id": "leg-c46",
+   "lessonId": "leg-l11",
+   "front": "Universalidade se refere a quê?",
+   "back": "Às rendas: todas compõem a base, sem distinção de espécie."
+  },
+  {
+   "id": "leg-c47",
+   "lessonId": "leg-l11",
+   "front": "O IR observa a noventena?",
+   "back": "Não. Observa só a anterioridade do exercício."
+  },
+  {
+   "id": "leg-c48",
+   "lessonId": "leg-l11",
+   "front": "A quem pertence o IRRF pago por um Município?",
+   "back": "Ao próprio Município (art. 158, I)."
+  },
+  {
+   "id": "leg-c49",
+   "lessonId": "leg-l11",
+   "front": "Que parcela do IR e do IPI alimenta os fundos do art. 159, I?",
+   "back": "50%."
+  },
+  {
+   "id": "leg-c50",
+   "lessonId": "leg-l12",
+   "front": "O que é renda segundo o art. 43, I, do CTN?",
+   "back": "Produto do capital, do trabalho ou da combinação de ambos."
+  },
+  {
+   "id": "leg-c51",
+   "lessonId": "leg-l12",
+   "front": "O que são proventos?",
+   "back": "Acréscimos patrimoniais não compreendidos no conceito de renda."
+  },
+  {
+   "id": "leg-c52",
+   "lessonId": "leg-l12",
+   "front": "Disponibilidade econômica x jurídica?",
+   "back": "Econômica: posse de fato; jurídica: direito adquirido por título, sem dinheiro em mãos."
+  },
+  {
+   "id": "leg-c53",
+   "lessonId": "leg-l12",
+   "front": "Renda ilícita é tributável?",
+   "back": "Sim (arts. 43, § 1º, e 118 do CTN)."
+  },
+  {
+   "id": "leg-c54",
+   "lessonId": "leg-l12",
+   "front": "IR sobre dano moral?",
+   "back": "Não incide (STJ, Súmula 498)."
+  },
+  {
+   "id": "leg-c55",
+   "lessonId": "leg-l12",
+   "front": "IR sobre pensão alimentícia de família?",
+   "back": "Não incide (STF, ADI 5422)."
+  },
+  {
+   "id": "leg-c56",
+   "lessonId": "leg-l13",
+   "front": "Regime do IRPF?",
+   "back": "Caixa: tributa quando o rendimento é recebido."
+  },
+  {
+   "id": "leg-c57",
+   "lessonId": "leg-l13",
+   "front": "Quando se completa o fato gerador anual?",
+   "back": "Em 31 de dezembro."
+  },
+  {
+   "id": "leg-c58",
+   "lessonId": "leg-l13",
+   "front": "Como é tributado o não residente?",
+   "back": "Exclusivamente na fonte, sobre rendimentos de fonte brasileira."
+  },
+  {
+   "id": "leg-c59",
+   "lessonId": "leg-l13",
+   "front": "O que ocorre com a renda do dependente?",
+   "back": "Integra a declaração do titular."
+  },
+  {
+   "id": "leg-c60",
+   "lessonId": "leg-l13",
+   "front": "A moléstia grave isenta salário?",
+   "back": "Não: só proventos de aposentadoria, reforma ou pensão."
+  },
+  {
+   "id": "leg-c61",
+   "lessonId": "leg-l13",
+   "front": "Alíquota máxima da tabela progressiva?",
+   "back": "27,5%."
+  },
+  {
+   "id": "leg-c62",
+   "lessonId": "leg-l14",
+   "front": "Saúde tem limite de dedução?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c63",
+   "lessonId": "leg-l14",
+   "front": "Limite do PGBL?",
+   "back": "12% dos rendimentos tributáveis."
+  },
+  {
+   "id": "leg-c64",
+   "lessonId": "leg-l14",
+   "front": "Teto do desconto simplificado anual a partir de 2026?",
+   "back": "R$ 17.640,00."
+  },
+  {
+   "id": "leg-c65",
+   "lessonId": "leg-l14",
+   "front": "Redutor mensal zera o imposto até qual rendimento?",
+   "back": "R$ 5.000."
+  },
+  {
+   "id": "leg-c66",
+   "lessonId": "leg-l14",
+   "front": "A partir de qual rendimento mensal não há redutor?",
+   "back": "Acima de R$ 7.350."
+  },
+  {
+   "id": "leg-c67",
+   "lessonId": "leg-l14",
+   "front": "Dedução por dependente no mês?",
+   "back": "R$ 189,59."
+  },
+  {
+   "id": "leg-c68",
+   "lessonId": "leg-l15",
+   "front": "Diferença entre tributação exclusiva e definitiva?",
+   "back": "Exclusiva é retida pela fonte; definitiva é apurada e paga pelo contribuinte. Nenhuma entra no ajuste."
+  },
+  {
+   "id": "leg-c69",
+   "lessonId": "leg-l15",
+   "front": "13º salário tem que tributação?",
+   "back": "Exclusiva na fonte."
+  },
+  {
+   "id": "leg-c70",
+   "lessonId": "leg-l15",
+   "front": "Quando há carnê-leão?",
+   "back": "Rendimento de pessoa física ou do exterior sem retenção."
+  },
+  {
+   "id": "leg-c71",
+   "lessonId": "leg-l15",
+   "front": "Vencimento do carnê-leão?",
+   "back": "Último dia útil do mês seguinte."
+  },
+  {
+   "id": "leg-c72",
+   "lessonId": "leg-l15",
+   "front": "Alíquota do IRRF sobre JCP em 2026?",
+   "back": "17,5%."
+  },
+  {
+   "id": "leg-c73",
+   "lessonId": "leg-l15",
+   "front": "Alíquotas do ganho de capital?",
+   "back": "15%, 17,5%, 20% e 22,5%."
+  },
+  {
+   "id": "leg-c74",
+   "lessonId": "leg-l16",
+   "front": "O que a declaração de ajuste compara?",
+   "back": "O imposto devido no ano com o já pago."
+  },
+  {
+   "id": "leg-c75",
+   "lessonId": "leg-l16",
+   "front": "Quantas quotas pode ter o saldo a pagar?",
+   "back": "Até oito."
+  },
+  {
+   "id": "leg-c76",
+   "lessonId": "leg-l16",
+   "front": "A restituição é corrigida?",
+   "back": "Sim, pela Selic."
+  },
+  {
+   "id": "leg-c77",
+   "lessonId": "leg-l16",
+   "front": "Multa mínima por atraso na entrega?",
+   "back": "R$ 165,74."
+  },
+  {
+   "id": "leg-c78",
+   "lessonId": "leg-l16",
+   "front": "A partir de que renda anual há tributação mínima?",
+   "back": "Acima de R$ 600 mil."
+  },
+  {
+   "id": "leg-c79",
+   "lessonId": "leg-l16",
+   "front": "Por que duas fontes geram saldo a pagar?",
+   "back": "Porque a tabela é aplicada sobre a soma."
   }
  ],
  "questions": [
@@ -1782,6 +2362,726 @@
     "Não."
    ],
    "trap": "Aplicar a nominal."
+  },
+  {
+   "id": "leg-q40",
+   "lessonId": "leg-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A exigência de que o IR alcance todas as espécies de renda corresponde ao critério da",
+   "options": [
+    "universalidade.",
+    "generalidade.",
+    "seletividade.",
+    "não cumulatividade.",
+    "uniformidade."
+   ],
+   "answer": 0,
+   "explanation": "Universalidade é o critério objetivo.",
+   "optionNotes": [
+    "Correta.",
+    "Refere-se às pessoas alcançadas.",
+    "É própria de IPI e ICMS.",
+    "Trata de créditos entre operações.",
+    "Trata de igualdade no território."
+   ],
+   "trap": "Trocar com generalidade."
+  },
+  {
+   "id": "leg-q41",
+   "lessonId": "leg-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei publicada em 30 de dezembro que majora o IR produz efeitos",
+   "options": [
+    "somente após noventa dias.",
+    "na própria data de publicação.",
+    "após dois exercícios inteiros.",
+    "no dia 1º de janeiro seguinte.",
+    "apenas depois de regulamentada."
+   ],
+   "answer": 3,
+   "explanation": "Art. 150, § 1º.",
+   "optionNotes": [
+    "O IR é exceção à noventena.",
+    "Há anterioridade do exercício.",
+    "Não existe essa regra.",
+    "Correta.",
+    "Regulamento não é condição."
+   ],
+   "trap": "Aplicar noventena ao IR."
+  },
+  {
+   "id": "leg-q42",
+   "lessonId": "leg-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O IR retido na fonte sobre salários pagos por um Estado a seus servidores",
+   "options": [
+    "pertence integralmente à União.",
+    "pertence ao próprio Estado.",
+    "é dividido com os Municípios.",
+    "vai para o fundo constitucional.",
+    "deixa de ser tributo federal."
+   ],
+   "answer": 1,
+   "explanation": "Art. 157, I.",
+   "optionNotes": [
+    "O art. 157, I, destina ao Estado.",
+    "Correta.",
+    "Não há essa divisão aqui.",
+    "O valor é retido pelo ente.",
+    "A natureza não muda."
+   ],
+   "trap": "Achar que a competência se transfere."
+  },
+  {
+   "id": "leg-q43",
+   "lessonId": "leg-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A cobrança de alíquotas maiores sobre bases maiores decorre da",
+   "options": [
+    "proporcionalidade da base.",
+    "generalidade do tributo.",
+    "legalidade estrita.",
+    "anterioridade anual.",
+    "progressividade do imposto."
+   ],
+   "answer": 4,
+   "explanation": "Art. 153, § 2º, I.",
+   "optionNotes": [
+    "Proporcional tem alíquota única.",
+    "Trata de quem paga.",
+    "Trata do instrumento.",
+    "Trata de vigência.",
+    "Correta."
+   ],
+   "trap": "Confundir com proporcionalidade."
+  },
+  {
+   "id": "leg-q44",
+   "lessonId": "leg-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o IR e a medida provisória que o majore, é correto afirmar que",
+   "options": [
+    "é vedada por falta de urgência.",
+    "produz efeito imediato na edição.",
+    "deve virar lei até o fim do ano.",
+    "segue a noventena após convertida.",
+    "depende de lei complementar."
+   ],
+   "answer": 2,
+   "explanation": "Art. 62, § 2º.",
+   "optionNotes": [
+    "Não há vedação para o IR.",
+    "Precisa de conversão e exercício seguinte.",
+    "Correta.",
+    "O IR é exceção.",
+    "Não há essa exigência."
+   ],
+   "trap": "Pensar em efeito imediato."
+  },
+  {
+   "id": "leg-q45",
+   "lessonId": "leg-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O conceito de proventos de qualquer natureza, no CTN, abrange",
+   "options": [
+    "outros acréscimos patrimoniais.",
+    "apenas os benefícios do INSS.",
+    "todos os ingressos em caixa.",
+    "somente rendimentos do capital.",
+    "as doações feitas pelo titular."
+   ],
+   "answer": 0,
+   "explanation": "Art. 43, II.",
+   "optionNotes": [
+    "Correta.",
+    "O conceito é bem mais amplo.",
+    "Ingresso sem acréscimo fica fora.",
+    "Isso é renda.",
+    "Quem doa perde patrimônio."
+   ],
+   "trap": "Ler proventos como aposentadoria."
+  },
+  {
+   "id": "leg-q46",
+   "lessonId": "leg-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O crédito de juros em conta, ainda não sacado, representa",
+   "options": [
+    "simples expectativa de direito.",
+    "ausência de fato gerador.",
+    "reposição de patrimônio perdido.",
+    "disponibilidade jurídica da renda.",
+    "ingresso sem qualquer acréscimo."
+   ],
+   "answer": 3,
+   "explanation": "Art. 43, caput.",
+   "optionNotes": [
+    "O direito já se adquiriu.",
+    "Há acréscimo disponível.",
+    "É rendimento novo.",
+    "Correta.",
+    "Juros aumentam o patrimônio."
+   ],
+   "trap": "Exigir saque."
+  },
+  {
+   "id": "leg-q47",
+   "lessonId": "leg-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre rendimento obtido de atividade ilícita, o CTN permite concluir que",
+   "options": [
+    "o ato nulo impede o tributo.",
+    "há incidência do imposto.",
+    "só incide após sentença penal.",
+    "a União perde a competência.",
+    "o valor é isento de declaração."
+   ],
+   "answer": 1,
+   "explanation": "Art. 118.",
+   "optionNotes": [
+    "A validade do ato é irrelevante.",
+    "Correta.",
+    "Não há essa condição.",
+    "A competência permanece.",
+    "Não há isenção."
+   ],
+   "trap": "Moralizar o fato gerador."
+  },
+  {
+   "id": "leg-q48",
+   "lessonId": "leg-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Segundo o STJ, a indenização por dano moral",
+   "options": [
+    "é tributada na tabela mensal.",
+    "tem tributação exclusiva na fonte.",
+    "só é isenta até certo valor.",
+    "compõe o ganho de capital.",
+    "não sofre incidência do IR."
+   ],
+   "answer": 4,
+   "explanation": "Súmula 498.",
+   "optionNotes": [
+    "Súmula 498 afasta.",
+    "Não há tributação.",
+    "Não há teto na súmula.",
+    "Não há alienação.",
+    "Correta."
+   ],
+   "trap": "Supor limite de valor."
+  },
+  {
+   "id": "leg-q49",
+   "lessonId": "leg-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A valorização de um imóvel ainda não alienado",
+   "options": [
+    "é renda disponível no ano.",
+    "deve entrar no carnê-leão.",
+    "não configura fato gerador.",
+    "sofre tributação definitiva.",
+    "equivale a provento tributável."
+   ],
+   "answer": 2,
+   "explanation": "Falta disponibilidade.",
+   "optionNotes": [
+    "Falta realização.",
+    "Não houve rendimento.",
+    "Correta.",
+    "Só na alienação.",
+    "É mera expectativa."
+   ],
+   "trap": "Tributar ganho não realizado."
+  },
+  {
+   "id": "leg-q50",
+   "lessonId": "leg-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O IRPF sobre rendimentos recebidos de pessoa jurídica é apurado pelo regime de",
+   "options": [
+    "caixa, no mês do recebimento.",
+    "competência, no mês do serviço.",
+    "exercício, só no ano seguinte.",
+    "lucro, após o balanço anual.",
+    "caixa, só na declaração anual."
+   ],
+   "answer": 0,
+   "explanation": "Lei 7.713, art. 2º.",
+   "optionNotes": [
+    "Correta.",
+    "A pessoa física segue caixa.",
+    "Há antecipação mensal.",
+    "Regra de empresa.",
+    "A antecipação é no mês."
+   ],
+   "trap": "Usar competência."
+  },
+  {
+   "id": "leg-q51",
+   "lessonId": "leg-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um filho incluído como dependente recebe estágio remunerado. Esses valores",
+   "options": [
+    "são ignorados na declaração.",
+    "têm declaração obrigatória à parte.",
+    "sofrem tributação exclusiva.",
+    "somam-se aos do titular.",
+    "reduzem a dedução em dobro."
+   ],
+   "answer": 3,
+   "explanation": "Renda do dependente integra a do titular.",
+   "optionNotes": [
+    "Devem ser informados.",
+    "Não, se é dependente.",
+    "Não é o caso.",
+    "Correta.",
+    "Não existe essa regra."
+   ],
+   "trap": "Deduzir sem somar."
+  },
+  {
+   "id": "leg-q52",
+   "lessonId": "leg-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contribuinte com moléstia grave, ainda na ativa, quanto ao salário",
+   "options": [
+    "fica isento de todo o valor.",
+    "paga o imposto normalmente.",
+    "fica isento até dois salários.",
+    "tem tributação definitiva.",
+    "recolhe só no ajuste anual."
+   ],
+   "answer": 1,
+   "explanation": "Interpretação literal.",
+   "optionNotes": [
+    "Isenção é de inativo.",
+    "Correta.",
+    "Não há esse limite.",
+    "Segue a tabela.",
+    "Há retenção mensal."
+   ],
+   "trap": "Estender isenção."
+  },
+  {
+   "id": "leg-q53",
+   "lessonId": "leg-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Pessoa não residente que recebe rendimento de fonte no Brasil",
+   "options": [
+    "entrega declaração de ajuste.",
+    "usa a tabela anual progressiva.",
+    "está fora do alcance da União.",
+    "paga carnê-leão todo mês.",
+    "é tributada só na fonte."
+   ],
+   "answer": 4,
+   "explanation": "Tributação exclusiva na fonte.",
+   "optionNotes": [
+    "Não residente não ajusta.",
+    "Há alíquotas próprias.",
+    "A fonte é brasileira.",
+    "A fonte retém.",
+    "Correta."
+   ],
+   "trap": "Tratar como residente."
+  },
+  {
+   "id": "leg-q54",
+   "lessonId": "leg-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No casamento com bens comuns, os aluguéis desses bens podem ser declarados",
+   "options": [
+    "somente pelo cônjuge mais velho.",
+    "em triplicidade, com o filho.",
+    "metade por cada cônjuge.",
+    "fora da declaração de ambos.",
+    "apenas como ganho de capital."
+   ],
+   "answer": 2,
+   "explanation": "Há a opção de um declarar tudo.",
+   "optionNotes": [
+    "Não há esse critério.",
+    "Não faz sentido.",
+    "Correta.",
+    "São tributáveis.",
+    "Aluguel não é alienação."
+   ],
+   "trap": "Achar que há regra única."
+  },
+  {
+   "id": "leg-q55",
+   "lessonId": "leg-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na declaração anual, as despesas com saúde do titular são dedutíveis",
+   "options": [
+    "sem limite de valor.",
+    "até doze por cento da renda.",
+    "até o teto de instrução.",
+    "apenas se pagas em dinheiro.",
+    "somente no modelo simplificado."
+   ],
+   "answer": 0,
+   "explanation": "Saúde é ilimitada.",
+   "optionNotes": [
+    "Correta.",
+    "Esse limite é do PGBL.",
+    "São limites distintos.",
+    "Exige-se comprovação, não espécie.",
+    "É o contrário."
+   ],
+   "trap": "Aplicar teto."
+  },
+  {
+   "id": "leg-q56",
+   "lessonId": "leg-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O contribuinte que opta pelo desconto simplificado",
+   "options": [
+    "soma o desconto às despesas médicas.",
+    "perde o direito à restituição.",
+    "deixa de precisar declarar.",
+    "abre mão das demais deduções.",
+    "passa a pagar alíquota única."
+   ],
+   "answer": 3,
+   "explanation": "É substitutivo.",
+   "optionNotes": [
+    "Não acumula.",
+    "Não perde.",
+    "Continua obrigado.",
+    "Correta.",
+    "A tabela segue progressiva."
+   ],
+   "trap": "Acumular."
+  },
+  {
+   "id": "leg-q57",
+   "lessonId": "leg-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Rendimento mensal tributável de R$ 4.500 em 2026 resulta em imposto",
+   "options": [
+    "calculado a 22,5% sem abatimento.",
+    "zero, pela redução legal.",
+    "calculado a 27,5% com parcela.",
+    "fixo de R$ 312,89 no mês.",
+    "adiado para a declaração anual."
+   ],
+   "answer": 1,
+   "explanation": "Até R$ 5.000 zera.",
+   "optionNotes": [
+    "Há redutor.",
+    "Correta.",
+    "Faixa errada.",
+    "Esse é o teto da redução.",
+    "Não há diferimento."
+   ],
+   "trap": "Ler o redutor como imposto."
+  },
+  {
+   "id": "leg-q58",
+   "lessonId": "leg-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É despesa dedutível no ajuste anual a",
+   "options": [
+    "compra de remédio em farmácia.",
+    "mensalidade de curso de idiomas.",
+    "parcela de seguro de vida.",
+    "aquisição de material escolar.",
+    "mensalidade de curso superior."
+   ],
+   "answer": 4,
+   "explanation": "Instrução formal, com limite.",
+   "optionNotes": [
+    "Fora da lista.",
+    "Curso livre não deduz.",
+    "Fora da lista.",
+    "Fora da lista.",
+    "Correta."
+   ],
+   "trap": "Incluir cursos livres."
+  },
+  {
+   "id": "leg-q59",
+   "lessonId": "leg-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para salário de R$ 6.000, o redutor mensal é obtido sobre",
+   "options": [
+    "a base após o simplificado.",
+    "o imposto da tabela progressiva.",
+    "o rendimento de R$ 6.000.",
+    "a diferença para R$ 5.000.",
+    "a média dos últimos doze meses."
+   ],
+   "answer": 2,
+   "explanation": "Lei 15.270/2025.",
+   "optionNotes": [
+    "A lei usa o rendimento.",
+    "Ele só limita a redução.",
+    "Correta.",
+    "A fórmula é outra.",
+    "Não há média."
+   ],
+   "trap": "Usar a base líquida."
+  },
+  {
+   "id": "leg-q60",
+   "lessonId": "leg-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O imposto retido sobre o 13º salário",
+   "options": [
+    "encerra a tributação do valor.",
+    "é abatido no ajuste anual.",
+    "é restituído na declaração.",
+    "deve ser pago por carnê-leão.",
+    "segue regime de ganho de capital."
+   ],
+   "answer": 0,
+   "explanation": "Tributação exclusiva.",
+   "optionNotes": [
+    "Correta.",
+    "Não compõe o ajuste.",
+    "Não gera restituição.",
+    "Há retenção na fonte.",
+    "Não há alienação."
+   ],
+   "trap": "Somar à base anual."
+  },
+  {
+   "id": "leg-q61",
+   "lessonId": "leg-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Está sujeito ao carnê-leão o aluguel recebido de",
+   "options": [
+    "empresa que faz a retenção.",
+    "órgão público que loca sala.",
+    "banco que aluga a agência.",
+    "inquilino que é pessoa física.",
+    "autarquia que ocupa o imóvel."
+   ],
+   "answer": 3,
+   "explanation": "Sem retenção na fonte.",
+   "optionNotes": [
+    "A retenção é na fonte.",
+    "A fonte retém.",
+    "É pessoa jurídica.",
+    "Correta.",
+    "Há retenção."
+   ],
+   "trap": "Ignorar a natureza do pagador."
+  },
+  {
+   "id": "leg-q62",
+   "lessonId": "leg-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O pagamento do imposto no próprio mês em que a renda é recebida caracteriza o sistema de",
+   "options": [
+    "competência anual.",
+    "bases correntes.",
+    "lançamento de ofício.",
+    "tributação diferida.",
+    "substituição progressiva."
+   ],
+   "answer": 1,
+   "explanation": "Leis 7.713 e 8.134.",
+   "optionNotes": [
+    "Não é pagamento mensal.",
+    "Correta.",
+    "É feito pelo Fisco.",
+    "É o oposto.",
+    "Não é o nome."
+   ],
+   "trap": "Confundir com diferimento."
+  },
+  {
+   "id": "leg-q63",
+   "lessonId": "leg-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O ganho de capital na venda de um terreno por pessoa física",
+   "options": [
+    "integra a base da tabela anual.",
+    "é isento para qualquer valor.",
+    "é retido pelo comprador.",
+    "segue a tabela mensal comum.",
+    "tem tributação definitiva."
+   ],
+   "answer": 4,
+   "explanation": "Apuração separada.",
+   "optionNotes": [
+    "É apurado à parte.",
+    "Há hipóteses limitadas.",
+    "O vendedor apura.",
+    "Tem alíquotas próprias.",
+    "Correta."
+   ],
+   "trap": "Somar ao salário."
+  },
+  {
+   "id": "leg-q64",
+   "lessonId": "leg-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Venda do único imóvel por R$ 400 mil, sem outra alienação em cinco anos, é",
+   "options": [
+    "tributada a quinze por cento.",
+    "tributada só sobre a metade.",
+    "isenta de imposto.",
+    "diferida para a herança.",
+    "sujeita a carnê-leão."
+   ],
+   "answer": 2,
+   "explanation": "Lei 9.250, art. 23.",
+   "optionNotes": [
+    "A isenção vai até R$ 440 mil.",
+    "Não há essa regra.",
+    "Correta.",
+    "Não existe isso.",
+    "Não é o instrumento."
+   ],
+   "trap": "Esquecer o teto."
+  },
+  {
+   "id": "leg-q65",
+   "lessonId": "leg-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O saldo apurado na declaração de ajuste resulta da diferença entre",
+   "options": [
+    "imposto devido e já pago.",
+    "renda bruta e patrimônio.",
+    "deduções e isenções do ano.",
+    "ganho de capital e salário.",
+    "tabela mensal e o redutor."
+   ],
+   "answer": 0,
+   "explanation": "Devido menos antecipações.",
+   "optionNotes": [
+    "Correta.",
+    "Não é a conta do ajuste.",
+    "Não definem o saldo.",
+    "São apurados à parte.",
+    "Faltam os pagamentos."
+   ],
+   "trap": "Confundir base com saldo."
+  },
+  {
+   "id": "leg-q66",
+   "lessonId": "leg-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contribuinte com duas fontes sem retenção em cada uma pode",
+   "options": [
+    "ficar isento por definição.",
+    "dividir a declaração em duas.",
+    "escolher uma fonte para declarar.",
+    "ter imposto a pagar no ajuste.",
+    "aplicar o redutor duas vezes."
+   ],
+   "answer": 3,
+   "explanation": "Tabela sobre o total.",
+   "optionNotes": [
+    "Soma-se tudo.",
+    "A declaração é única.",
+    "Deve declarar todas.",
+    "Correta.",
+    "Aplica-se sobre a soma."
+   ],
+   "trap": "Achar que a fonte encerra."
+  },
+  {
+   "id": "leg-q67",
+   "lessonId": "leg-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para o ajuste, o imposto retido sobre rendimento de renda fixa",
+   "options": [
+    "reduz o saldo a pagar.",
+    "não é compensado na tabela.",
+    "gera restituição integral.",
+    "substitui as deduções.",
+    "vira crédito para o ano seguinte."
+   ],
+   "answer": 1,
+   "explanation": "Tributação exclusiva.",
+   "optionNotes": [
+    "É exclusivo.",
+    "Correta.",
+    "Não volta.",
+    "Não tem relação.",
+    "Não há crédito."
+   ],
+   "trap": "Compensar."
+  },
+  {
+   "id": "leg-q68",
+   "lessonId": "leg-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A tributação mínima da Lei 15.270/2025 alcança rendimentos anuais acima de",
+   "options": [
+    "sessenta mil reais.",
+    "cinquenta mil reais.",
+    "cento e vinte mil reais.",
+    "cinco milhões de reais.",
+    "seiscentos mil reais."
+   ],
+   "answer": 4,
+   "explanation": "Art. 16-A.",
+   "optionNotes": [
+    "Esse é o limite do redutor.",
+    "Referência mensal dos dividendos.",
+    "Não é o limite.",
+    "Referência do lucro presumido.",
+    "Correta."
+   ],
+   "trap": "Trocar limites."
+  },
+  {
+   "id": "leg-q69",
+   "lessonId": "leg-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na tributação mínima, o contribuinte paga",
+   "options": [
+    "dez por cento somados ao devido.",
+    "dez por cento só de dividendos.",
+    "a diferença para o mínimo.",
+    "o dobro do imposto regular.",
+    "um valor fixo por faixa."
+   ],
+   "answer": 2,
+   "explanation": "Abate-se o já devido.",
+   "optionNotes": [
+    "Há compensação.",
+    "A base é ampla.",
+    "Correta.",
+    "Não é essa a regra.",
+    "Há alíquota progressiva."
+   ],
+   "trap": "Somar sem compensar."
   }
  ]
 }
