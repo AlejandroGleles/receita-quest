@@ -6,6 +6,24 @@
    "title": "Decreto nº 9.203/2017 (política de governança)",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
    "type": "norma"
+  },
+  {
+   "id": "adm-ref",
+   "title": "Referência de estudo: teoria geral da administração e administração pública (Enap)",
+   "url": "https://repositorio.enap.gov.br",
+   "type": "referencia"
+  },
+  {
+   "id": "adm-d9203",
+   "title": "Decreto nº 9.203/2017 (governança pública)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+   "type": "norma"
+  },
+  {
+   "id": "adm-l14129",
+   "title": "Lei nº 14.129/2021 (Governo Digital)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -157,6 +175,540 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "adm-l4",
+   "topicCode": "1.1",
+   "covers": [
+    "1",
+    "1.1",
+    "1.1.1.1",
+    "1.1.1.2",
+    "1.1.1.3",
+    "1.1.1.4",
+    "1.1.1.5"
+   ],
+   "title": "Escolas da Administração: da clássica à contingencial",
+   "objectives": [
+    "Comparar as cinco abordagens",
+    "Associar autores e ideias-chave",
+    "Reconhecer a abordagem em um caso"
+   ],
+   "sections": [
+    {
+     "heading": "Por onde começar",
+     "body": "Organização é um grupo de pessoas que coordena recursos para atingir objetivos. Administrar é fazer isso com EFICIÊNCIA (bom uso dos recursos) e EFICÁCIA (alcançar o objetivo); EFETIVIDADE é o impacto gerado."
+    },
+    {
+     "heading": "Clássica",
+     "body": "Taylor (Administração Científica): de baixo para cima, foco na TAREFA, estudo de tempos e movimentos, especialização e incentivo financeiro. Fayol (Teoria Clássica): de cima para baixo, foco na ESTRUTURA, funções POCCC (prever, organizar, comandar, coordenar, controlar) e 14 princípios (unidade de comando, divisão do trabalho, escalar)."
+    },
+    {
+     "heading": "Burocrática (Weber)",
+     "body": "Autoridade racional-legal: normas escritas, hierarquia, impessoalidade, mérito, profissionalização e previsibilidade. Disfunções: apego ao regulamento, formalismo, resistência à mudança, despersonalização."
+    },
+    {
+     "heading": "Relações humanas",
+     "body": "Experiências de Hawthorne (Mayo): grupos informais, atenção e integração social influenciam a produtividade. 'Homem social' em lugar do 'homem econômico'."
+    },
+    {
+     "heading": "Sistêmica e contingencial",
+     "body": "SISTÊMICA: organização é sistema ABERTO (entradas, processamento, saídas, retroalimentação), com partes interdependentes, sinergia e equifinalidade. CONTINGENCIAL: não há uma melhor forma; a estrutura depende do ambiente e da tecnologia (ambiente estável: mecanicista; dinâmico: orgânica)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Caso: a chefia cronometra cada etapa da análise e paga por produção: Taylor. Redesenha o organograma para unidade de comando: Fayol. Descobre que o clima do grupo mudou a produtividade: relações humanas."
+   },
+   "pitfalls": [
+    "Taylor: tarefa (operacional); Fayol: estrutura (direção).",
+    "Burocracia no sentido de Weber não é sinônimo de lentidão.",
+    "Contingência: 'depende'."
+   ],
+   "summary": [
+    "Tarefa, estrutura, normas, pessoas, sistema, ambiente."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l5",
+   "topicCode": "1.1.2",
+   "covers": [
+    "1.1.2.1",
+    "1.1.2.2",
+    "1.1.2.3",
+    "1.1.2.4",
+    "1.1.3",
+    "1.1.3.1",
+    "1.1.3.2",
+    "1.1.3.3"
+   ],
+   "title": "Processo administrativo e níveis de planejamento",
+   "objectives": [
+    "Distinguir planejar, organizar, dirigir e controlar",
+    "Separar níveis estratégico, tático e operacional",
+    "Usar ferramentas de planejamento"
+   ],
+   "sections": [
+    {
+     "heading": "PODC como ciclo",
+     "body": "PLANEJAR: definir objetivos e caminhos. ORGANIZAR: dividir trabalho, alocar recursos, definir estrutura. DIRIGIR: liderar, motivar, comunicar. CONTROLAR: medir, comparar com o padrão e corrigir; o resultado realimenta o planejamento."
+    },
+    {
+     "heading": "Controle no tempo",
+     "body": "PRÉVIO (antes: conferir insumos), CONCOMITANTE (durante) e POSTERIOR (feedback)."
+    },
+    {
+     "heading": "Níveis",
+     "body": "ESTRATÉGICO: cúpula, longo prazo, organização toda (missão, visão, valores, SWOT). TÁTICO: gerência, médio prazo, uma área. OPERACIONAL: execução, curto prazo, tarefas, cronogramas e procedimentos."
+    },
+    {
+     "heading": "SWOT",
+     "body": "Forças e Fraquezas são INTERNAS; Oportunidades e Ameaças são EXTERNAS. Missão: razão de existir (hoje). Visão: onde se quer chegar (futuro)."
+    },
+    {
+     "heading": "Estrutura",
+     "body": "Funcional (por especialidade), divisional (produto, região, cliente), matricial (duas chefias), em rede. Centralização é onde se decide; departamentalização é como se agrupa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Falta de pessoal na unidade: fraqueza (interna). Nova lei que amplia o uso de dados fiscais: oportunidade (externa)."
+   },
+   "pitfalls": [
+    "Fraqueza não é ameaça.",
+    "Missão é presente; visão é futuro.",
+    "Matricial quebra a unidade de comando."
+   ],
+   "summary": [
+    "Planejar, organizar, dirigir, controlar.",
+    "Estratégico, tático, operacional.",
+    "SWOT: interno x externo."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l6",
+   "topicCode": "1.2.1",
+   "covers": [
+    "1.2",
+    "1.2.1",
+    "1.2.1.1",
+    "1.2.1.2",
+    "1.2.1.3",
+    "1.2.1.4"
+   ],
+   "title": "Comportamento organizacional: cultura, liderança, comunicação e equipes",
+   "objectives": [
+    "Analisar níveis da cultura",
+    "Comparar estilos de liderança",
+    "Identificar barreiras de comunicação e estágios de equipes"
+   ],
+   "sections": [
+    {
+     "heading": "Comportamento organizacional",
+     "body": "Estuda indivíduos, grupos e estrutura para entender e melhorar o desempenho."
+    },
+    {
+     "heading": "Cultura (Schein)",
+     "body": "Três níveis: ARTEFATOS (visíveis: roupas, rituais), VALORES declarados e PRESSUPOSTOS básicos (crenças inconscientes, as mais difíceis de mudar). Clima é a percepção do momento; cultura é mais profunda e estável."
+    },
+    {
+     "heading": "Liderança",
+     "body": "Estilos (Lewin): autocrática, democrática, liberal. Situacional (Hersey e Blanchard): ajustar à maturidade do liderado (determinar, persuadir, compartilhar, delegar). TRANSACIONAL: troca recompensa por desempenho. TRANSFORMACIONAL: inspira e muda valores."
+    },
+    {
+     "heading": "Comunicação",
+     "body": "Emissor, codificação, canal, decodificação, receptor, feedback; ruído atrapalha. Fluxos: descendente, ascendente, lateral. Formal x informal (rumores). Canais ricos (face a face) para mensagens ambíguas."
+    },
+    {
+     "heading": "Equipes",
+     "body": "Grupo soma esforços; equipe gera SINERGIA, responsabilidade compartilhada e habilidades complementares. Estágios (Tuckman): formação, tormenta, normatização, desempenho e dissolução."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Servidor novo, disposto mas inexperiente: liderança situacional indica persuadir (explicar e apoiar). Veterano competente e motivado: delegar."
+   },
+   "pitfalls": [
+    "Clima não é cultura.",
+    "Liderança não depende de cargo formal.",
+    "Transacional não é negativa: é baseada em troca."
+   ],
+   "summary": [
+    "Artefatos, valores, pressupostos.",
+    "Estilo conforme maturidade.",
+    "Tuckman: cinco fases."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l7",
+   "topicCode": "1.2.2",
+   "covers": [
+    "1.2.2",
+    "1.2.2.1",
+    "1.2.2.2",
+    "1.2.2.3"
+   ],
+   "title": "Gestão de pessoas: força de trabalho, competências e desempenho",
+   "objectives": [
+    "Planejar a força de trabalho",
+    "Definir competência",
+    "Avaliar desempenho sem os erros clássicos"
+   ],
+   "sections": [
+    {
+     "heading": "Planejamento da força de trabalho",
+     "body": "Compara a força atual (quantidade e perfil) com a futura necessária, identifica LACUNAS e define ações: concurso, capacitação, realocação, automação."
+    },
+    {
+     "heading": "Competências",
+     "body": "CHA: Conhecimentos (saber), Habilidades (saber fazer) e Atitudes (querer fazer), entregues em resultado. Gestão por competências mapeia, identifica lacunas (gap), desenvolve e avalia. Competências organizacionais e individuais."
+    },
+    {
+     "heading": "Desempenho",
+     "body": "Ciclo: planejar metas, acompanhar com feedback, avaliar, reconhecer e desenvolver. Métodos: escala gráfica, incidentes críticos, autoavaliação, 360 graus (chefia, pares, subordinados, clientes)."
+    },
+    {
+     "heading": "Erros de avaliação",
+     "body": "Efeito HALO (um traço contamina tudo), LENIÊNCIA, SEVERIDADE, TENDÊNCIA CENTRAL (todos na média) e RECÊNCIA (só o último período)."
+    },
+    {
+     "heading": "Motivação (apoio)",
+     "body": "Maslow (hierarquia de necessidades) e Herzberg (higiênicos evitam insatisfação; motivacionais geram satisfação)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Avaliador dá nota alta em tudo porque o servidor é pontual: efeito halo. Todos recebem 3 em 5: tendência central."
+   },
+   "pitfalls": [
+    "Treinamento não resolve lacuna de quantidade.",
+    "360 graus inclui várias fontes, não só a chefia.",
+    "Salário é fator higiênico em Herzberg."
+   ],
+   "summary": [
+    "Lacuna orienta ação.",
+    "CHA.",
+    "Halo, leniência, central, recência."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l8",
+   "topicCode": "1.3",
+   "covers": [
+    "1.3",
+    "1.3.1",
+    "1.3.1.1",
+    "1.3.1.2",
+    "1.3.1.3",
+    "1.3.2",
+    "1.3.2.1",
+    "1.3.2.2",
+    "1.3.2.3"
+   ],
+   "title": "Gestão por resultados, indicadores e gestão de processos",
+   "objectives": [
+    "Formular objetivos e metas SMART",
+    "Classificar indicadores",
+    "Mapear e melhorar processos"
+   ],
+   "sections": [
+    {
+     "heading": "Gestão por resultados",
+     "body": "Foco no que é entregue e no valor gerado, não só no cumprimento de ritos. Objetivo é o que se quer; meta é o objetivo quantificado com prazo. SMART: específica, mensurável, atingível, relevante, temporal. BSC equilibra perspectivas (sociedade/cliente, processos, aprendizado, orçamento/finanças)."
+    },
+    {
+     "heading": "Indicadores (6 Es)",
+     "body": "Economicidade (custo dos insumos), eficiência (produto por recurso), eficácia (quantidade e qualidade entregue), efetividade (impacto), execução (cumprimento do plano) e excelência (padrão). Monitoramento é contínuo; avaliação é pontual e mais profunda."
+    },
+    {
+     "heading": "Processos",
+     "body": "Sequência de atividades que transforma entradas em saídas com valor ao destinatário, atravessando áreas (visão horizontal). Tipos: finalísticos, de apoio e gerenciais."
+    },
+    {
+     "heading": "Mapear e analisar",
+     "body": "AS IS (como é), análise de gargalos e desperdícios, TO BE (como será). Ferramentas: fluxograma, BPMN, SIPOC, diagrama de causa e efeito (Ishikawa), Pareto (poucas causas, maior parte do efeito)."
+    },
+    {
+     "heading": "Melhorar",
+     "body": "PDCA (planejar, fazer, checar, agir), melhoria contínua (kaizen) x reengenharia (redesenho radical). Lean elimina desperdício."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Meta: 'reduzir de 30 para 15 dias o prazo médio de restituição até dezembro'. Indicador de eficiência: processos concluídos por servidor; de efetividade: aumento do cumprimento voluntário."
+   },
+   "pitfalls": [
+    "Indicador não é meta.",
+    "Eficiência não mede impacto.",
+    "Reengenharia é radical; kaizen, incremental."
+   ],
+   "summary": [
+    "SMART.",
+    "Eficiência, eficácia, efetividade.",
+    "AS IS, TO BE, PDCA."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l9",
+   "topicCode": "1.3.3",
+   "covers": [
+    "1.3.3",
+    "1.3.3.1",
+    "1.3.3.2",
+    "1.3.3.3",
+    "1.3.3.4"
+   ],
+   "title": "Gestão de riscos",
+   "objectives": [
+    "Identificar e descrever riscos",
+    "Avaliar probabilidade e impacto",
+    "Escolher tratamento e monitorar"
+   ],
+   "sections": [
+    {
+     "heading": "Conceito",
+     "body": "Risco é o efeito da incerteza sobre os objetivos (ISO 31000). Pode ser ameaça ou oportunidade. Sem objetivo definido não há como falar em risco."
+    },
+    {
+     "heading": "Identificar",
+     "body": "Descreva CAUSA, EVENTO e CONSEQUÊNCIA: 'por falta de validação (causa), dados errados entram no sistema (evento), gerando lançamentos indevidos (consequência)'."
+    },
+    {
+     "heading": "Avaliar",
+     "body": "Nível = probabilidade x impacto, em matriz. Risco INERENTE: antes dos controles; RESIDUAL: depois deles. APETITE: quanto de risco a organização aceita buscar."
+    },
+    {
+     "heading": "Tratar",
+     "body": "EVITAR (não realizar a atividade), REDUZIR/mitigar (controles), COMPARTILHAR/transferir (seguro, parceria) e ACEITAR (dentro do apetite)."
+    },
+    {
+     "heading": "Monitorar e responsabilidades",
+     "body": "Revisão contínua, indicadores de risco. Modelo das três linhas: gestão (dona do risco), funções de supervisão de riscos e conformidade, e auditoria interna (avaliação independente)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Risco de vazamento: probabilidade 4, impacto 5: nível 20 (crítico). Com controle de acesso, probabilidade cai a 2: residual 10."
+   },
+   "pitfalls": [
+    "Problema já ocorrido não é risco.",
+    "Transferir não elimina a responsabilidade.",
+    "Auditoria interna não é dona do risco."
+   ],
+   "summary": [
+    "Causa-evento-consequência.",
+    "Inerente x residual.",
+    "Evitar, reduzir, compartilhar, aceitar."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l10",
+   "topicCode": "2",
+   "covers": [
+    "2",
+    "2.1",
+    "2.1.1.1",
+    "2.1.1.2",
+    "2.1.1.3"
+   ],
+   "title": "Modelos de Administração Pública: patrimonial, burocrático e gerencial",
+   "objectives": [
+    "Comparar os três modelos",
+    "Situar as reformas brasileiras",
+    "Evitar a visão de substituição total"
+   ],
+   "sections": [
+    {
+     "heading": "Patrimonialista",
+     "body": "O Estado é extensão do patrimônio do governante: confusão entre público e privado, nepotismo, cargos como favores. Típico do absolutismo."
+    },
+    {
+     "heading": "Burocrático",
+     "body": "Reage ao patrimonialismo com regras, hierarquia, impessoalidade, mérito e controle A PRIORI dos PROCESSOS. No Brasil: Dasp, 1938."
+    },
+    {
+     "heading": "Gerencial",
+     "body": "Foco em resultados e no cidadão, autonomia com responsabilização, descentralização, controle A POSTERIORI. No Brasil: Decreto-Lei 200/1967 como primeiro ensaio de descentralização; Plano Diretor da Reforma do Aparelho do Estado (1995); EC 19/1998 (eficiência)."
+    },
+    {
+     "heading": "Coexistência",
+     "body": "Os modelos se sobrepõem; o gerencial não abandona o mérito nem a impessoalidade. Traços patrimonialistas persistem (clientelismo)."
+    },
+    {
+     "heading": "Depois do gerencialismo",
+     "body": "Nova Gestão Pública importou práticas privadas; abordagens posteriores (governança, valor público) enfatizam colaboração e resultados para a sociedade."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Exigir três carimbos antes do ato: lógica burocrática (processo). Pactuar metas com a unidade e cobrar o resultado: gerencial."
+   },
+   "pitfalls": [
+    "Gerencial não é privatização.",
+    "Burocracia surgiu para combater o patrimonialismo.",
+    "Controle: a priori (burocrático) x de resultados (gerencial)."
+   ],
+   "summary": [
+    "Patrimonial, burocrático, gerencial.",
+    "1938, 1967, 1995."
+   ],
+   "sourceIds": [
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l11",
+   "topicCode": "2.1.2",
+   "covers": [
+    "2.1.2",
+    "2.1.2.1",
+    "2.1.2.2",
+    "2.1.2.3",
+    "2.1.2.4",
+    "2.1.3"
+   ],
+   "title": "Governança pública, transparência, accountability e participação",
+   "objectives": [
+    "Separar governança de gestão",
+    "Memorizar funções e mecanismos",
+    "Distinguir os instrumentos de controle social"
+   ],
+   "sections": [
+    {
+     "heading": "Governança x gestão",
+     "body": "Governança AVALIA, DIRECIONA e MONITORA (alta administração, para o interesse da sociedade). Gestão planeja, executa e controla a operação para cumprir a direção dada."
+    },
+    {
+     "heading": "Mecanismos (Decreto 9.203/2017)",
+     "body": "LIDERANÇA (pessoas e competências), ESTRATÉGIA (objetivos, prioridades, alinhamento) e CONTROLE (riscos, controles internos, prestação de contas)."
+    },
+    {
+     "heading": "Valor público",
+     "body": "Entregas (produtos) geram resultados (mudanças) que produzem valor: benefícios que a sociedade reconhece. Não é só eficiência."
+    },
+    {
+     "heading": "Transparência e accountability",
+     "body": "Transparência ATIVA: divulga sem pedido; PASSIVA: responde a pedidos (LAI, Lei 12.527/2011). Accountability: dever de prestar contas e ser responsabilizado; VERTICAL (eleitores e sociedade) e HORIZONTAL (órgãos de controle)."
+    },
+    {
+     "heading": "Participação e controle social",
+     "body": "Conselhos, conferências, audiências e consultas públicas, ouvidorias, ação popular, denúncias ao TCU."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Comitê define prioridades e acompanha indicadores: governança. Equipe executa o plano de fiscalização: gestão."
+   },
+   "pitfalls": [
+    "Governança não é sinônimo de governabilidade (condições políticas).",
+    "Publicar na internet sem pedido é transparência ativa.",
+    "Participar não substitui o controle institucional."
+   ],
+   "summary": [
+    "Avaliar, direcionar, monitorar.",
+    "Liderança, estratégia, controle.",
+    "Ativa x passiva."
+   ],
+   "sourceIds": [
+    "adm-d9203",
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "adm-l12",
+   "topicCode": "2.2",
+   "covers": [
+    "2.2",
+    "2.2.1",
+    "2.2.2",
+    "2.2.3",
+    "2.2.3.1",
+    "2.2.3.2",
+    "2.2.4",
+    "2.2.4.1",
+    "2.2.4.2"
+   ],
+   "title": "Governo digital, serviços centrados no usuário e inovação",
+   "objectives": [
+    "Conhecer diretrizes da Lei 14.129/2021",
+    "Aplicar foco no usuário",
+    "Relacionar inovação e redesenho"
+   ],
+   "sections": [
+    {
+     "heading": "Lei do Governo Digital",
+     "body": "Princípios e diretrizes: desburocratização e simplificação, disponibilização em plataforma única de acesso, possibilidade de atendimento sem presença física (preservado o presencial), linguagem clara, interoperabilidade de dados, proteção de dados pessoais, transparência e participação."
+    },
+    {
+     "heading": "Integração",
+     "body": "Transformação digital não é digitalizar papel: é redesenhar o serviço. Autenticação única, canais integrados e não pedir ao cidadão documento que o poder público já possui."
+    },
+    {
+     "heading": "Foco no usuário",
+     "body": "Lei 13.460/2017: Carta de Serviços ao Usuário, ouvidoria e avaliação continuada. Acessibilidade para pessoas com deficiência. Medir satisfação e jornada (do início ao fim do ponto de vista do usuário)."
+    },
+    {
+     "heading": "Inovação",
+     "body": "Implementar algo novo ou melhorado que gera valor. Design thinking: empatia, definição, ideação, prototipagem e teste. Incremental x radical."
+    },
+    {
+     "heading": "Tecnologia nos processos",
+     "body": "Automação, análise de dados e IA, sempre com redesenho prévio: automatizar um processo ruim apenas acelera o problema."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Serviço exige certidão que o próprio governo emite: a diretriz manda obter o dado por interoperabilidade, e não pedi-lo ao cidadão."
+   },
+   "pitfalls": [
+    "Digital não elimina o direito ao atendimento presencial.",
+    "Digitalizar não é transformar.",
+    "Protótipo serve para testar cedo."
+   ],
+   "summary": [
+    "Simplificação, plataforma única, interoperabilidade.",
+    "Usuário no centro."
+   ],
+   "sourceIds": [
+    "adm-l14129",
+    "adm-ref"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -249,6 +801,330 @@
    "lessonId": "adm-l3",
    "front": "Novo Serviço Público vê o cidadão como?",
    "back": "Titular de direitos que participa, não mero cliente."
+  },
+  {
+   "id": "adm-c16",
+   "lessonId": "adm-l4",
+   "front": "Foco de Taylor x Fayol",
+   "back": "Tarefa x estrutura."
+  },
+  {
+   "id": "adm-c17",
+   "lessonId": "adm-l4",
+   "front": "Autoridade da burocracia",
+   "back": "Racional-legal."
+  },
+  {
+   "id": "adm-c18",
+   "lessonId": "adm-l4",
+   "front": "Experiência de Hawthorne mostrou",
+   "back": "Peso de fatores sociais na produtividade."
+  },
+  {
+   "id": "adm-c19",
+   "lessonId": "adm-l4",
+   "front": "Equifinalidade",
+   "back": "Chegar ao mesmo fim por caminhos diferentes."
+  },
+  {
+   "id": "adm-c20",
+   "lessonId": "adm-l4",
+   "front": "Premissa contingencial",
+   "back": "Não há uma única melhor forma."
+  },
+  {
+   "id": "adm-c21",
+   "lessonId": "adm-l4",
+   "front": "Eficiência x eficácia x efetividade",
+   "back": "Meios; fins; impacto."
+  },
+  {
+   "id": "adm-c22",
+   "lessonId": "adm-l5",
+   "front": "Função que compara e corrige",
+   "back": "Controle."
+  },
+  {
+   "id": "adm-c23",
+   "lessonId": "adm-l5",
+   "front": "Nível de longo prazo",
+   "back": "Estratégico."
+  },
+  {
+   "id": "adm-c24",
+   "lessonId": "adm-l5",
+   "front": "Na SWOT, o que é externo",
+   "back": "Oportunidades e ameaças."
+  },
+  {
+   "id": "adm-c25",
+   "lessonId": "adm-l5",
+   "front": "Visão",
+   "back": "Estado futuro desejado."
+  },
+  {
+   "id": "adm-c26",
+   "lessonId": "adm-l5",
+   "front": "Estrutura com dupla chefia",
+   "back": "Matricial."
+  },
+  {
+   "id": "adm-c27",
+   "lessonId": "adm-l5",
+   "front": "Controle antes da execução",
+   "back": "Prévio ou preventivo."
+  },
+  {
+   "id": "adm-c28",
+   "lessonId": "adm-l6",
+   "front": "Nível mais profundo da cultura",
+   "back": "Pressupostos básicos."
+  },
+  {
+   "id": "adm-c29",
+   "lessonId": "adm-l6",
+   "front": "Liderança que inspira mudança de valores",
+   "back": "Transformacional."
+  },
+  {
+   "id": "adm-c30",
+   "lessonId": "adm-l6",
+   "front": "Equipe difere de grupo por",
+   "back": "Sinergia e responsabilidade compartilhada."
+  },
+  {
+   "id": "adm-c31",
+   "lessonId": "adm-l6",
+   "front": "Fase de conflitos (Tuckman)",
+   "back": "Tormenta."
+  },
+  {
+   "id": "adm-c32",
+   "lessonId": "adm-l6",
+   "front": "Comunicação de baixo para cima",
+   "back": "Ascendente."
+  },
+  {
+   "id": "adm-c33",
+   "lessonId": "adm-l6",
+   "front": "Delegar é indicado quando",
+   "back": "O liderado é competente e motivado."
+  },
+  {
+   "id": "adm-c34",
+   "lessonId": "adm-l7",
+   "front": "CHA",
+   "back": "Conhecimentos, habilidades, atitudes."
+  },
+  {
+   "id": "adm-c35",
+   "lessonId": "adm-l7",
+   "front": "Avaliação 360 graus",
+   "back": "Múltiplas fontes de avaliação."
+  },
+  {
+   "id": "adm-c36",
+   "lessonId": "adm-l7",
+   "front": "Efeito halo",
+   "back": "Um traço contamina o julgamento geral."
+  },
+  {
+   "id": "adm-c37",
+   "lessonId": "adm-l7",
+   "front": "Tendência central",
+   "back": "Evitar notas extremas."
+  },
+  {
+   "id": "adm-c38",
+   "lessonId": "adm-l7",
+   "front": "Fator higiênico (Herzberg)",
+   "back": "Sua falta gera insatisfação."
+  },
+  {
+   "id": "adm-c39",
+   "lessonId": "adm-l7",
+   "front": "Lacuna de competência",
+   "back": "Diferença entre a necessária e a existente."
+  },
+  {
+   "id": "adm-c40",
+   "lessonId": "adm-l8",
+   "front": "Meta SMART",
+   "back": "Específica, mensurável, atingível, relevante, temporal."
+  },
+  {
+   "id": "adm-c41",
+   "lessonId": "adm-l8",
+   "front": "Indicador de efetividade mede",
+   "back": "Impacto na sociedade."
+  },
+  {
+   "id": "adm-c42",
+   "lessonId": "adm-l8",
+   "front": "AS IS",
+   "back": "Processo atual."
+  },
+  {
+   "id": "adm-c43",
+   "lessonId": "adm-l8",
+   "front": "PDCA",
+   "back": "Planejar, fazer, checar, agir."
+  },
+  {
+   "id": "adm-c44",
+   "lessonId": "adm-l8",
+   "front": "Diagrama de Pareto",
+   "back": "Prioriza as poucas causas principais."
+  },
+  {
+   "id": "adm-c45",
+   "lessonId": "adm-l8",
+   "front": "Monitoramento x avaliação",
+   "back": "Contínuo x pontual e aprofundado."
+  },
+  {
+   "id": "adm-c46",
+   "lessonId": "adm-l9",
+   "front": "Risco (ISO 31000)",
+   "back": "Efeito da incerteza nos objetivos."
+  },
+  {
+   "id": "adm-c47",
+   "lessonId": "adm-l9",
+   "front": "Risco residual",
+   "back": "O que sobra após os controles."
+  },
+  {
+   "id": "adm-c48",
+   "lessonId": "adm-l9",
+   "front": "Quatro respostas",
+   "back": "Evitar, reduzir, compartilhar, aceitar."
+  },
+  {
+   "id": "adm-c49",
+   "lessonId": "adm-l9",
+   "front": "Apetite a risco",
+   "back": "Quantidade de risco aceita."
+  },
+  {
+   "id": "adm-c50",
+   "lessonId": "adm-l9",
+   "front": "Dona do risco",
+   "back": "A primeira linha: a gestão."
+  },
+  {
+   "id": "adm-c51",
+   "lessonId": "adm-l9",
+   "front": "Nível de risco",
+   "back": "Probabilidade x impacto."
+  },
+  {
+   "id": "adm-c52",
+   "lessonId": "adm-l10",
+   "front": "Marca do patrimonialismo",
+   "back": "Confusão entre público e privado."
+  },
+  {
+   "id": "adm-c53",
+   "lessonId": "adm-l10",
+   "front": "Controle burocrático",
+   "back": "A priori, sobre processos."
+  },
+  {
+   "id": "adm-c54",
+   "lessonId": "adm-l10",
+   "front": "Controle gerencial",
+   "back": "A posteriori, sobre resultados."
+  },
+  {
+   "id": "adm-c55",
+   "lessonId": "adm-l10",
+   "front": "Dasp",
+   "back": "Marco burocrático de 1938."
+  },
+  {
+   "id": "adm-c56",
+   "lessonId": "adm-l10",
+   "front": "PDRAE",
+   "back": "Reforma gerencial de 1995."
+  },
+  {
+   "id": "adm-c57",
+   "lessonId": "adm-l10",
+   "front": "DL 200/1967",
+   "back": "Descentralização administrativa."
+  },
+  {
+   "id": "adm-c58",
+   "lessonId": "adm-l11",
+   "front": "Três funções da governança",
+   "back": "Avaliar, direcionar, monitorar."
+  },
+  {
+   "id": "adm-c59",
+   "lessonId": "adm-l11",
+   "front": "Três mecanismos",
+   "back": "Liderança, estratégia, controle."
+  },
+  {
+   "id": "adm-c60",
+   "lessonId": "adm-l11",
+   "front": "Transparência ativa",
+   "back": "Divulgação espontânea."
+  },
+  {
+   "id": "adm-c61",
+   "lessonId": "adm-l11",
+   "front": "Accountability horizontal",
+   "back": "Entre órgãos e Poderes."
+  },
+  {
+   "id": "adm-c62",
+   "lessonId": "adm-l11",
+   "front": "Governabilidade",
+   "back": "Condições políticas para governar."
+  },
+  {
+   "id": "adm-c63",
+   "lessonId": "adm-l11",
+   "front": "Valor público",
+   "back": "Benefício percebido pela sociedade."
+  },
+  {
+   "id": "adm-c64",
+   "lessonId": "adm-l12",
+   "front": "Interoperabilidade",
+   "back": "Sistemas trocam e usam dados entre si."
+  },
+  {
+   "id": "adm-c65",
+   "lessonId": "adm-l12",
+   "front": "Carta de Serviços",
+   "back": "Informa serviços, requisitos e padrões ao usuário."
+  },
+  {
+   "id": "adm-c66",
+   "lessonId": "adm-l12",
+   "front": "Fases do design thinking",
+   "back": "Empatia, definição, ideação, protótipo, teste."
+  },
+  {
+   "id": "adm-c67",
+   "lessonId": "adm-l12",
+   "front": "Transformação x digitalização",
+   "back": "Redesenhar x apenas converter."
+  },
+  {
+   "id": "adm-c68",
+   "lessonId": "adm-l12",
+   "front": "Atendimento presencial no governo digital",
+   "back": "Deve ser preservado como opção."
+  },
+  {
+   "id": "adm-c69",
+   "lessonId": "adm-l12",
+   "front": "Jornada do usuário",
+   "back": "Experiência completa até obter o serviço."
   }
  ],
  "questions": [
@@ -539,6 +1415,1086 @@
     "Baseia-se no favor."
    ],
    "trap": "Visão de etapas estanques."
+  },
+  {
+   "id": "adm-q13",
+   "lessonId": "adm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um órgão obtém a meta, mas gastando muito além do necessário. Ele foi:",
+   "options": [
+    "eficiente, porém nada eficaz.",
+    "efetivo e, por isso, eficiente.",
+    "eficiente quanto aos meios empregados.",
+    "ineficaz por não respeitar o orçamento.",
+    "eficaz, porém pouco eficiente."
+   ],
+   "answer": 4,
+   "explanation": "Fim x meios.",
+   "optionNotes": [
+    "Inverteu.",
+    "Não decorre.",
+    "Gastou demais.",
+    "A meta foi atingida.",
+    "Alcançou o fim."
+   ],
+   "trap": "Trocar os dois."
+  },
+  {
+   "id": "adm-q14",
+   "lessonId": "adm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A premissa de que a estrutura adequada depende do ambiente pertence à abordagem:",
+   "options": [
+    "clássica de Fayol.",
+    "científica de Taylor.",
+    "contingencial.",
+    "das relações humanas.",
+    "burocrática de Weber."
+   ],
+   "answer": 2,
+   "explanation": "Sem receita única.",
+   "optionNotes": [
+    "Princípios universais.",
+    "The one best way.",
+    "'Depende'.",
+    "Foco social.",
+    "Normas gerais."
+   ],
+   "trap": "Marcar sistêmica."
+  },
+  {
+   "id": "adm-q15",
+   "lessonId": "adm-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O estudo de tempos e movimentos caracteriza:",
+   "options": [
+    "a Administração Científica de Taylor.",
+    "a Teoria Clássica de Henri Fayol.",
+    "o modelo burocrático de Max Weber.",
+    "a Escola das Relações Humanas.",
+    "a abordagem de sistemas abertos."
+   ],
+   "answer": 0,
+   "explanation": "Taylor.",
+   "optionNotes": [
+    "Foco na tarefa.",
+    "Estrutura.",
+    "Normas.",
+    "Pessoas.",
+    "Interação."
+   ],
+   "trap": "Fayol."
+  },
+  {
+   "id": "adm-q16",
+   "lessonId": "adm-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Apego excessivo a regulamentos, que vira um fim em si, é:",
+   "options": [
+    "característica desejada do modelo de Weber.",
+    "princípio da unidade de comando de Fayol.",
+    "efeito Hawthorne sobre os grupos informais.",
+    "disfunção da burocracia.",
+    "entropia negativa dos sistemas abertos."
+   ],
+   "answer": 3,
+   "explanation": "Meio vira fim.",
+   "optionNotes": [
+    "É desvio.",
+    "Outro.",
+    "Outro.",
+    "Merton e outros.",
+    "Outro."
+   ],
+   "trap": "Achar que é característica."
+  },
+  {
+   "id": "adm-q17",
+   "lessonId": "adm-l4",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A noção de retroalimentação e interdependência das partes vem da abordagem:",
+   "options": [
+    "das relações humanas, centrada nos grupos.",
+    "sistêmica.",
+    "clássica, centrada no organograma.",
+    "burocrática, centrada na impessoalidade.",
+    "científica, centrada nos métodos."
+   ],
+   "answer": 1,
+   "explanation": "Feedback.",
+   "optionNotes": [
+    "Não.",
+    "Sistemas abertos.",
+    "Sistema fechado.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Contingencial."
+  },
+  {
+   "id": "adm-q18",
+   "lessonId": "adm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Redução do orçamento decidida pelo Congresso é, para um órgão, na análise SWOT:",
+   "options": [
+    "uma fraqueza da organização.",
+    "uma força a ser explorada.",
+    "uma oportunidade de mercado.",
+    "um objetivo tático da área.",
+    "uma ameaça."
+   ],
+   "answer": 4,
+   "explanation": "Origem externa.",
+   "optionNotes": [
+    "É interna.",
+    "Negativa.",
+    "Negativa.",
+    "Não é objetivo.",
+    "Externa e negativa."
+   ],
+   "trap": "Fraqueza."
+  },
+  {
+   "id": "adm-q19",
+   "lessonId": "adm-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O plano de escala semanal de uma equipe é de nível:",
+   "options": [
+    "estratégico, por afetar as pessoas.",
+    "tático, por envolver uma gerência.",
+    "operacional.",
+    "institucional, por ser oficial.",
+    "corporativo, por ser obrigatório."
+   ],
+   "answer": 2,
+   "explanation": "Rotina.",
+   "optionNotes": [
+    "Longo prazo.",
+    "Médio prazo de área.",
+    "Curto prazo, tarefas.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Tático."
+  },
+  {
+   "id": "adm-q20",
+   "lessonId": "adm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Distribuir tarefas, recursos e autoridade corresponde à função de:",
+   "options": [
+    "organização.",
+    "planejamento das metas futuras.",
+    "direção e motivação das pessoas.",
+    "controle do desempenho obtido.",
+    "coordenação externa de parceiros."
+   ],
+   "answer": 0,
+   "explanation": "PODC.",
+   "optionNotes": [
+    "Estruturar.",
+    "Define objetivos.",
+    "Liderar.",
+    "Medir.",
+    "Não é o enunciado."
+   ],
+   "trap": "Direção."
+  },
+  {
+   "id": "adm-q21",
+   "lessonId": "adm-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na estrutura matricial, é típico:",
+   "options": [
+    "haver estrita unidade de comando.",
+    "inexistirem especialistas funcionais.",
+    "agrupar apenas por região geográfica.",
+    "o servidor responder a duas chefias.",
+    "eliminar todos os níveis gerenciais."
+   ],
+   "answer": 3,
+   "explanation": "Duas linhas.",
+   "optionNotes": [
+    "Há dupla.",
+    "Existem.",
+    "Divisional.",
+    "Funcional e de projeto.",
+    "Não."
+   ],
+   "trap": "Unidade de comando."
+  },
+  {
+   "id": "adm-q22",
+   "lessonId": "adm-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Conferir se o sistema está configurado antes de abrir o atendimento é controle:",
+   "options": [
+    "posterior, por retroalimentação.",
+    "prévio.",
+    "concomitante, durante a ação.",
+    "estratégico de longo prazo.",
+    "social exercido pelo cidadão."
+   ],
+   "answer": 1,
+   "explanation": "Momento.",
+   "optionNotes": [
+    "Depois.",
+    "Antecede a execução.",
+    "Durante.",
+    "Nível, não momento.",
+    "Outro."
+   ],
+   "trap": "Concomitante."
+  },
+  {
+   "id": "adm-q23",
+   "lessonId": "adm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um logotipo e cerimônias de posse são, na cultura organizacional:",
+   "options": [
+    "pressupostos básicos inconscientes.",
+    "valores compartilhados declarados.",
+    "indicadores de clima do mês.",
+    "normas legais do serviço público.",
+    "artefatos."
+   ],
+   "answer": 4,
+   "explanation": "Nível visível.",
+   "optionNotes": [
+    "Invisíveis.",
+    "Justificativas.",
+    "Clima é percepção.",
+    "Não é o modelo.",
+    "Visíveis."
+   ],
+   "trap": "Valores."
+  },
+  {
+   "id": "adm-q24",
+   "lessonId": "adm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na liderança situacional, para liderado capaz e disposto, o líder deve:",
+   "options": [
+    "determinar cada passo da tarefa.",
+    "persuadir com forte direção.",
+    "delegar.",
+    "controlar de forma autocrática.",
+    "substituir o liderado na decisão."
+   ],
+   "answer": 2,
+   "explanation": "Hersey-Blanchard.",
+   "optionNotes": [
+    "Baixa maturidade.",
+    "Pouca capacidade.",
+    "Maturidade alta.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Persuadir."
+  },
+  {
+   "id": "adm-q25",
+   "lessonId": "adm-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Conflitos sobre papéis e liderança são típicos da fase de:",
+   "options": [
+    "tormenta.",
+    "formação inicial do grupo.",
+    "normatização das condutas.",
+    "desempenho pleno da equipe.",
+    "dissolução após o projeto."
+   ],
+   "answer": 0,
+   "explanation": "Storming.",
+   "optionNotes": [
+    "Tuckman.",
+    "Cortesia e incerteza.",
+    "Acordos.",
+    "Foco na tarefa.",
+    "Encerramento."
+   ],
+   "trap": "Formação."
+  },
+  {
+   "id": "adm-q26",
+   "lessonId": "adm-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O líder que recompensa metas cumpridas e corrige desvios exerce liderança:",
+   "options": [
+    "transformacional, que eleva valores.",
+    "liberal, sem intervenção alguma.",
+    "carismática, baseada na admiração.",
+    "transacional.",
+    "servidora, focada em apoiar."
+   ],
+   "answer": 3,
+   "explanation": "Contrato implícito.",
+   "optionNotes": [
+    "Inspira.",
+    "Intervém.",
+    "Não descreve.",
+    "Troca.",
+    "Não descreve."
+   ],
+   "trap": "Transformacional."
+  },
+  {
+   "id": "adm-q27",
+   "lessonId": "adm-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para tratar assunto delicado e ambíguo, o canal mais adequado é:",
+   "options": [
+    "o comunicado em mural da unidade.",
+    "a conversa presencial.",
+    "a mensagem curta em grupo.",
+    "o relatório estatístico mensal.",
+    "a circular enviada por sistema."
+   ],
+   "answer": 1,
+   "explanation": "Riqueza do canal.",
+   "optionNotes": [
+    "Pobre.",
+    "Canal rico, feedback imediato.",
+    "Ambígua.",
+    "Sem interação.",
+    "Sem retorno."
+   ],
+   "trap": "Formalidade."
+  },
+  {
+   "id": "adm-q28",
+   "lessonId": "adm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Avaliar o ano inteiro pelo que ocorreu nas últimas semanas é erro de:",
+   "options": [
+    "halo, por um traço isolado.",
+    "leniência generalizada.",
+    "tendência central nas notas.",
+    "severidade excessiva.",
+    "recência."
+   ],
+   "answer": 4,
+   "explanation": "Memória recente.",
+   "optionNotes": [
+    "Outro.",
+    "Notas altas.",
+    "Média.",
+    "Notas baixas.",
+    "Peso no fim."
+   ],
+   "trap": "Halo."
+  },
+  {
+   "id": "adm-q29",
+   "lessonId": "adm-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na sigla CHA, 'saber fazer' corresponde a:",
+   "options": [
+    "conhecimentos teóricos.",
+    "atitudes perante o trabalho.",
+    "habilidades.",
+    "resultados entregues no período.",
+    "experiências formais registradas."
+   ],
+   "answer": 2,
+   "explanation": "CHA.",
+   "optionNotes": [
+    "Saber.",
+    "Querer fazer.",
+    "H.",
+    "Não está na sigla.",
+    "Não."
+   ],
+   "trap": "Conhecimento."
+  },
+  {
+   "id": "adm-q30",
+   "lessonId": "adm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O primeiro passo do planejamento da força de trabalho é:",
+   "options": [
+    "diagnosticar a força atual e a necessidade futura.",
+    "abrir concurso para todas as vagas existentes.",
+    "aplicar treinamento igual a todos os servidores.",
+    "avaliar a satisfação com os benefícios.",
+    "redefinir a tabela de remuneração."
+   ],
+   "answer": 0,
+   "explanation": "Diagnóstico.",
+   "optionNotes": [
+    "Para achar lacunas.",
+    "Antes do diagnóstico.",
+    "Sem foco.",
+    "Outro tema.",
+    "Não é o início."
+   ],
+   "trap": "Concurso."
+  },
+  {
+   "id": "adm-q31",
+   "lessonId": "adm-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para Herzberg, o reconhecimento pelo trabalho é fator:",
+   "options": [
+    "higiênico, ligado ao ambiente.",
+    "neutro, sem efeito algum.",
+    "de segurança na hierarquia.",
+    "motivacional.",
+    "fisiológico, necessidade básica."
+   ],
+   "answer": 3,
+   "explanation": "Dois fatores.",
+   "optionNotes": [
+    "São condições.",
+    "Não.",
+    "Maslow.",
+    "Gera satisfação.",
+    "Maslow."
+   ],
+   "trap": "Higiênico."
+  },
+  {
+   "id": "adm-q32",
+   "lessonId": "adm-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Reunir percepções de chefia, pares, equipe e usuários caracteriza:",
+   "options": [
+    "escala gráfica de avaliação.",
+    "avaliação em 360 graus.",
+    "método dos incidentes críticos.",
+    "autoavaliação orientada.",
+    "avaliação por objetivos pactuados."
+   ],
+   "answer": 1,
+   "explanation": "Multifonte.",
+   "optionNotes": [
+    "Formulário de fatores.",
+    "Várias fontes.",
+    "Registro de fatos.",
+    "Só o próprio.",
+    "Foco em metas."
+   ],
+   "trap": "Escala."
+  },
+  {
+   "id": "adm-q33",
+   "lessonId": "adm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'Número de declarações analisadas por servidor/mês' mede principalmente:",
+   "options": [
+    "efetividade do controle sobre a sociedade.",
+    "economicidade na compra de insumos.",
+    "eficácia jurídica das autuações.",
+    "excelência em relação a padrões.",
+    "eficiência."
+   ],
+   "answer": 4,
+   "explanation": "Razão produto/insumo.",
+   "optionNotes": [
+    "Impacto.",
+    "Custo.",
+    "Não.",
+    "Não.",
+    "Produto por recurso."
+   ],
+   "trap": "Eficácia."
+  },
+  {
+   "id": "adm-q34",
+   "lessonId": "adm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Redesenho radical do processo, partindo do zero, é a:",
+   "options": [
+    "melhoria contínua por kaizen.",
+    "padronização pelo ciclo PDCA.",
+    "reengenharia.",
+    "análise de Pareto das causas.",
+    "documentação do tipo AS IS."
+   ],
+   "answer": 2,
+   "explanation": "Radical.",
+   "optionNotes": [
+    "Incremental.",
+    "Incremental.",
+    "Hammer e Champy.",
+    "Priorização.",
+    "Descreve."
+   ],
+   "trap": "Kaizen."
+  },
+  {
+   "id": "adm-q35",
+   "lessonId": "adm-l8",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No PDCA, comparar o resultado com o planejado é a etapa:",
+   "options": [
+    "Check.",
+    "Plan, de planejamento.",
+    "Do, de execução.",
+    "Act, de ação corretiva.",
+    "Map, de mapeamento."
+   ],
+   "answer": 0,
+   "explanation": "C.",
+   "optionNotes": [
+    "Verificação.",
+    "Define.",
+    "Executa.",
+    "Corrige.",
+    "Não integra."
+   ],
+   "trap": "Act."
+  },
+  {
+   "id": "adm-q36",
+   "lessonId": "adm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ferramenta que organiza possíveis causas de um problema em categorias:",
+   "options": [
+    "fluxograma de atividades.",
+    "matriz SWOT de ambiente.",
+    "diagrama de Gantt.",
+    "diagrama de Ishikawa.",
+    "organograma funcional."
+   ],
+   "answer": 3,
+   "explanation": "Causa e efeito.",
+   "optionNotes": [
+    "Sequência.",
+    "Estratégia.",
+    "Cronograma.",
+    "Espinha de peixe.",
+    "Estrutura."
+   ],
+   "trap": "Pareto."
+  },
+  {
+   "id": "adm-q37",
+   "lessonId": "adm-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma meta bem formulada segundo SMART é:",
+   "options": [
+    "melhorar o atendimento sempre que for possível.",
+    "reduzir em 20% o estoque de processos até junho.",
+    "ser a melhor unidade de todo o país.",
+    "trabalhar mais nos processos pendentes.",
+    "valorizar os servidores da repartição."
+   ],
+   "answer": 1,
+   "explanation": "Número e prazo.",
+   "optionNotes": [
+    "Vaga.",
+    "Mensurável e com prazo.",
+    "Sem medida.",
+    "Sem número.",
+    "Sem prazo."
+   ],
+   "trap": "Intenção genérica."
+  },
+  {
+   "id": "adm-q38",
+   "lessonId": "adm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O risco remanescente após a implantação dos controles é o:",
+   "options": [
+    "inerente à atividade.",
+    "de oportunidade positiva.",
+    "de apetite institucional.",
+    "de detecção do auditor.",
+    "residual."
+   ],
+   "answer": 4,
+   "explanation": "Depois.",
+   "optionNotes": [
+    "Antes dos controles.",
+    "Outro.",
+    "É o aceitável.",
+    "Termo de auditoria.",
+    "Definição."
+   ],
+   "trap": "Inerente."
+  },
+  {
+   "id": "adm-q39",
+   "lessonId": "adm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Contratar seguro para um bem valioso é resposta de:",
+   "options": [
+    "eliminação completa do risco.",
+    "aceitação sem qualquer medida.",
+    "compartilhamento ou transferência.",
+    "evitação da atividade geradora.",
+    "redução da probabilidade do evento."
+   ],
+   "answer": 2,
+   "explanation": "Divide o impacto.",
+   "optionNotes": [
+    "Não elimina.",
+    "Há medida.",
+    "Divide consequências.",
+    "Mantém a atividade.",
+    "Não reduz a chance."
+   ],
+   "trap": "Mitigação."
+  },
+  {
+   "id": "adm-q40",
+   "lessonId": "adm-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No modelo de três linhas, a avaliação independente cabe à:",
+   "options": [
+    "auditoria interna.",
+    "gestão operacional do processo.",
+    "assessoria de conformidade.",
+    "alta administração, que a executa.",
+    "empresa fornecedora do sistema."
+   ],
+   "answer": 0,
+   "explanation": "Independência.",
+   "optionNotes": [
+    "Terceira linha.",
+    "Primeira.",
+    "Segunda.",
+    "Supervisiona.",
+    "Não integra."
+   ],
+   "trap": "Conformidade."
+  },
+  {
+   "id": "adm-q41",
+   "lessonId": "adm-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Risco é definido como o efeito:",
+   "options": [
+    "de erros já ocorridos na gestão.",
+    "dos controles sobre o orçamento.",
+    "das normas sobre os servidores.",
+    "da incerteza sobre os objetivos.",
+    "das perdas financeiras certas."
+   ],
+   "answer": 3,
+   "explanation": "Definição.",
+   "optionNotes": [
+    "São problemas.",
+    "Não.",
+    "Não.",
+    "ISO 31000.",
+    "Há incerteza."
+   ],
+   "trap": "Só perdas."
+  },
+  {
+   "id": "adm-q42",
+   "lessonId": "adm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Deixar de lançar um serviço cujo risco é inaceitável é:",
+   "options": [
+    "reduzir o risco com controles.",
+    "evitar o risco.",
+    "aceitar o risco residual.",
+    "transferir o risco a terceiros.",
+    "monitorar o risco inerente."
+   ],
+   "answer": 1,
+   "explanation": "Não fazer.",
+   "optionNotes": [
+    "Mantém.",
+    "Não inicia.",
+    "Mantém.",
+    "Mantém.",
+    "Não trata."
+   ],
+   "trap": "Mitigar."
+  },
+  {
+   "id": "adm-q43",
+   "lessonId": "adm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O controle predominantemente a posteriori e voltado a resultados é próprio do modelo:",
+   "options": [
+    "burocrático, de inspiração weberiana.",
+    "patrimonialista, de origem absolutista.",
+    "clientelista, baseado em favores.",
+    "taylorista, baseado em tarefas.",
+    "gerencial."
+   ],
+   "answer": 4,
+   "explanation": "Resultados.",
+   "optionNotes": [
+    "A priori.",
+    "Sem controle impessoal.",
+    "Não é modelo de controle.",
+    "Fora da classificação.",
+    "Resultados."
+   ],
+   "trap": "Burocrático."
+  },
+  {
+   "id": "adm-q44",
+   "lessonId": "adm-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A não distinção entre o patrimônio público e o do governante caracteriza:",
+   "options": [
+    "a burocracia racional-legal.",
+    "a administração gerencial.",
+    "o patrimonialismo.",
+    "a nova governança pública.",
+    "o modelo societal participativo."
+   ],
+   "answer": 2,
+   "explanation": "Público x privado.",
+   "optionNotes": [
+    "Separa.",
+    "Separa.",
+    "Definição.",
+    "Separa.",
+    "Separa."
+   ],
+   "trap": "Gerencial."
+  },
+  {
+   "id": "adm-q45",
+   "lessonId": "adm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A criação do Dasp, em 1938, é marco da reforma:",
+   "options": [
+    "burocrática.",
+    "gerencial, orientada ao cidadão.",
+    "patrimonialista, de cargos livres.",
+    "digital, de serviços integrados.",
+    "descentralizadora do Decreto-Lei 200."
+   ],
+   "answer": 0,
+   "explanation": "Era Vargas.",
+   "optionNotes": [
+    "Concurso, padronização.",
+    "1995.",
+    "Oposto.",
+    "Atual.",
+    "1967."
+   ],
+   "trap": "DL 200."
+  },
+  {
+   "id": "adm-q46",
+   "lessonId": "adm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a reforma gerencial, é correto afirmar:",
+   "options": [
+    "extingue o concurso público e a estabilidade.",
+    "substitui integralmente a burocracia no país.",
+    "prioriza o controle prévio de procedimentos.",
+    "mantém a impessoalidade e o mérito, focando resultados.",
+    "equipara o cidadão a um eleitor apenas."
+   ],
+   "answer": 3,
+   "explanation": "Coexistência.",
+   "optionNotes": [
+    "Não.",
+    "Coexistem.",
+    "Burocrático.",
+    "Não rompe tudo.",
+    "Foco no usuário."
+   ],
+   "trap": "Ruptura total."
+  },
+  {
+   "id": "adm-q47",
+   "lessonId": "adm-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O Plano Diretor de 1995 é associado a:",
+   "options": [
+    "implantação do concurso no serviço público.",
+    "reforma gerencial do aparelho do Estado.",
+    "criação das autarquias pelo DL 200.",
+    "retorno ao modelo patrimonialista.",
+    "instituição da Lei de Governo Digital."
+   ],
+   "answer": 1,
+   "explanation": "1995.",
+   "optionNotes": [
+    "Anterior.",
+    "Bresser-Pereira.",
+    "1967.",
+    "Não.",
+    "2021."
+   ],
+   "trap": "DL 200."
+  },
+  {
+   "id": "adm-q48",
+   "lessonId": "adm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "São mecanismos de governança pública no Decreto 9.203/2017:",
+   "options": [
+    "avaliação, direção e monitoramento.",
+    "planejamento, execução e auditoria.",
+    "transparência, ética e eficiência.",
+    "orçamento, pessoal e tecnologia.",
+    "liderança, estratégia e controle."
+   ],
+   "answer": 4,
+   "explanation": "Mecanismo x função.",
+   "optionNotes": [
+    "São funções.",
+    "Não.",
+    "Não são os mecanismos.",
+    "Recursos.",
+    "Art. 5º."
+   ],
+   "trap": "Trocar com funções."
+  },
+  {
+   "id": "adm-q49",
+   "lessonId": "adm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Responder a um pedido de acesso à informação é transparência:",
+   "options": [
+    "ativa, por iniciativa do órgão.",
+    "vertical, exercida pelo eleitor.",
+    "passiva.",
+    "horizontal, entre os Poderes.",
+    "sigilosa, restrita ao requerente."
+   ],
+   "answer": 2,
+   "explanation": "LAI.",
+   "optionNotes": [
+    "Sem pedido.",
+    "Accountability.",
+    "Sob demanda.",
+    "Accountability.",
+    "Não existe."
+   ],
+   "trap": "Ativa."
+  },
+  {
+   "id": "adm-q50",
+   "lessonId": "adm-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Compete essencialmente à governança:",
+   "options": [
+    "avaliar, direcionar e monitorar a gestão.",
+    "executar as tarefas rotineiras da unidade.",
+    "processar a folha de pagamento mensal.",
+    "atender o público nos balcões.",
+    "emitir cada ato administrativo."
+   ],
+   "answer": 0,
+   "explanation": "Direção superior.",
+   "optionNotes": [
+    "Conceito.",
+    "Gestão.",
+    "Gestão.",
+    "Operação.",
+    "Gestão."
+   ],
+   "trap": "Executar."
+  },
+  {
+   "id": "adm-q51",
+   "lessonId": "adm-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O controle exercido pelo TCU sobre o Executivo exemplifica accountability:",
+   "options": [
+    "vertical eleitoral periódica.",
+    "societal, feita pela imprensa.",
+    "informal, sem consequências.",
+    "horizontal.",
+    "interna de autocontrole do órgão."
+   ],
+   "answer": 3,
+   "explanation": "Instituições.",
+   "optionNotes": [
+    "Voto.",
+    "Sociedade.",
+    "Há sanções.",
+    "Entre instituições.",
+    "É externo."
+   ],
+   "trap": "Vertical."
+  },
+  {
+   "id": "adm-q52",
+   "lessonId": "adm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "São instrumentos de participação social:",
+   "options": [
+    "decretos regulamentares e portarias.",
+    "conselhos e consultas públicas.",
+    "auditorias internas e correições.",
+    "sindicâncias e processos disciplinares.",
+    "empenhos e liquidações de despesa."
+   ],
+   "answer": 1,
+   "explanation": "Cidadão.",
+   "optionNotes": [
+    "Atos.",
+    "Canais de voz.",
+    "Controle interno.",
+    "Apuração.",
+    "Execução."
+   ],
+   "trap": "Controle interno."
+  },
+  {
+   "id": "adm-q53",
+   "lessonId": "adm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Evitar exigir do cidadão documento que o poder público já detém depende de:",
+   "options": [
+    "sigilo absoluto em cada sistema.",
+    "aumento do número de balcões.",
+    "digitalização do formulário em PDF.",
+    "criação de cadastro novo por órgão.",
+    "interoperabilidade entre as bases."
+   ],
+   "answer": 4,
+   "explanation": "Dados integrados.",
+   "optionNotes": [
+    "Impede.",
+    "Não.",
+    "Só converte.",
+    "Fragmenta.",
+    "Troca de dados."
+   ],
+   "trap": "Digitalizar."
+  },
+  {
+   "id": "adm-q54",
+   "lessonId": "adm-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Sobre o governo digital, é correto:",
+   "options": [
+    "obriga o uso exclusivo de canais digitais.",
+    "dispensa a proteção de dados pessoais.",
+    "permite serviço remoto sem extinguir o presencial.",
+    "limita o acesso a quem tem certificado.",
+    "substitui a transparência por aplicativos."
+   ],
+   "answer": 2,
+   "explanation": "Inclusão.",
+   "optionNotes": [
+    "Não.",
+    "Exige.",
+    "Lei 14.129.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Exclusividade."
+  },
+  {
+   "id": "adm-q55",
+   "lessonId": "adm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A primeira fase do design thinking busca:",
+   "options": [
+    "compreender as necessidades do usuário.",
+    "escolher o fornecedor de tecnologia.",
+    "implantar a solução em larga escala.",
+    "medir o retorno financeiro do projeto.",
+    "publicar a norma que rege o serviço."
+   ],
+   "answer": 0,
+   "explanation": "Empatia.",
+   "optionNotes": [
+    "Empatia.",
+    "Não.",
+    "Fim.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Solução primeiro."
+  },
+  {
+   "id": "adm-q56",
+   "lessonId": "adm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Automatizar um processo mal desenhado tende a:",
+   "options": [
+    "corrigir sozinho os problemas do fluxo.",
+    "eliminar a necessidade de monitorar.",
+    "garantir a satisfação dos usuários.",
+    "reproduzir as falhas em maior velocidade.",
+    "dispensar a participação das equipes."
+   ],
+   "answer": 3,
+   "explanation": "Redesenho.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Redesenhar antes.",
+    "Não."
+   ],
+   "trap": "Tecnologia resolve tudo."
+  },
+  {
+   "id": "adm-q57",
+   "lessonId": "adm-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A Carta de Serviços ao Usuário destina-se a:",
+   "options": [
+    "aplicar sanções a servidores faltosos.",
+    "informar serviços, requisitos e padrões de qualidade.",
+    "fixar a remuneração por atendimento.",
+    "autorizar despesas com tecnologia.",
+    "substituir a lei que cria o serviço."
+   ],
+   "answer": 1,
+   "explanation": "Transparência ao usuário.",
+   "optionNotes": [
+    "Disciplina.",
+    "Lei 13.460.",
+    "Não.",
+    "Orçamento.",
+    "Não."
+   ],
+   "trap": "Regulamento interno."
   }
  ]
 }
