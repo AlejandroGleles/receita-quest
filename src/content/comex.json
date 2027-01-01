@@ -18,6 +18,24 @@
    "title": "Banco Central — Balanço de pagamentos e câmbio",
    "url": "https://www.bcb.gov.br/estatisticas/notasmetodologicas",
    "type": "referencia"
+  },
+  {
+   "id": "comex-omc",
+   "title": "OMC — textos dos acordos",
+   "url": "https://www.wto.org/english/docs_e/legal_e/legal_e.htm",
+   "type": "norma"
+  },
+  {
+   "id": "comex-msul",
+   "title": "Siscomex — acordos comerciais (Mercosul–União Europeia)",
+   "url": "https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-uniao-europeia",
+   "type": "referencia"
+  },
+  {
+   "id": "comex-cambio",
+   "title": "Lei nº 14.286/2021 (mercado de câmbio)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14286.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -261,6 +279,591 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "comex-l6",
+   "topicCode": "1.2",
+   "covers": [
+    "1",
+    "1.2",
+    "1.3",
+    "1.5"
+   ],
+   "title": "Economias abertas, mercados internacionais e sistema monetário",
+   "objectives": [
+    "Aplicar o trilema",
+    "Descrever os mercados internacionais",
+    "Ordenar a evolução monetária"
+   ],
+   "sections": [
+    {
+     "heading": "Fundamentos",
+     "body": "Países trocam porque têm custos relativos diferentes (vantagem comparativa) e por escala e variedade. O comércio eleva o bem-estar total, mas há ganhadores e perdedores internos."
+    },
+    {
+     "heading": "Política em economia aberta",
+     "body": "TRILEMA: não é possível ter ao mesmo tempo câmbio fixo, livre mobilidade de capitais e política monetária autônoma. No modelo Mundell-Fleming com mobilidade de capital: câmbio flutuante torna a política monetária potente; câmbio fixo torna a fiscal potente."
+    },
+    {
+     "heading": "Mercados",
+     "body": "Bens, serviços, câmbio (à vista e futuro), capitais e crédito internacional. Hedge protege contra variação cambial; arbitragem explora diferenças de preço; especulação assume risco."
+    },
+    {
+     "heading": "Sistema monetário",
+     "body": "PADRÃO-OURO (até 1914): moedas conversíveis em ouro. Entreguerras: instabilidade e desvalorizações. BRETTON WOODS (1944): paridades ajustáveis em dólar, dólar conversível em ouro a US$ 35; cria FMI e Banco Mundial. 1971: fim da conversibilidade; a partir de 1973, flutuação."
+    },
+    {
+     "heading": "Instituições atuais",
+     "body": "FMI (balanço de pagamentos e estabilidade, DES); Banco Mundial (desenvolvimento); BIS (bancos centrais)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Brasil com câmbio flutuante e capitais livres mantém autonomia para fixar a Selic. Um país com câmbio fixo e capitais livres perde essa autonomia."
+   },
+   "pitfalls": [
+    "Bretton Woods não era padrão-ouro puro.",
+    "O GATT não é instituição monetária.",
+    "Trilema: no máximo dois."
+   ],
+   "summary": [
+    "Trilema.",
+    "1944, 1971, 1973."
+   ],
+   "sourceIds": [
+    "comex-omc"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l7",
+   "topicCode": "2.1",
+   "covers": [
+    "2",
+    "2.1",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3"
+   ],
+   "title": "GATT, protecionismo e barreiras ao comércio",
+   "objectives": [
+    "Conhecer os princípios do GATT",
+    "Classificar barreiras",
+    "Reconhecer exceções"
+   ],
+   "sections": [
+    {
+     "heading": "Conceitos",
+     "body": "Comércio internacional: troca de bens e serviços entre residentes de países diferentes. Comércio exterior é a visão de um país específico."
+    },
+    {
+     "heading": "GATT",
+     "body": "Acordo Geral sobre Tarifas e Comércio, 1947: reduzir tarifas em rodadas (a última, Uruguai, 1986-1994, criou a OMC). Princípios: NAÇÃO MAIS FAVORECIDA (art. I: vantagem a um estende-se a todos), TRATAMENTO NACIONAL (art. III: importado nacionalizado tratado como o nacional), consolidação tarifária (art. II), proibição de restrições quantitativas (art. XI) e transparência."
+    },
+    {
+     "heading": "Exceções",
+     "body": "Integração regional (art. XXIV), cláusula de habilitação (1979, tratamento diferenciado a países em desenvolvimento), exceções gerais (art. XX: saúde, recursos esgotáveis), segurança (art. XXI), dificuldades de balanço de pagamentos e defesa comercial."
+    },
+    {
+     "heading": "Protecionismo",
+     "body": "Argumentos: indústria nascente, segurança nacional, emprego, termos de troca. Custos: preços maiores, ineficiência, retaliação."
+    },
+    {
+     "heading": "Barreiras",
+     "body": "TARIFÁRIAS: ad valorem (percentual), específica (valor por unidade), mista. NÃO TARIFÁRIAS: cotas, licenças, medidas técnicas e sanitárias, subsídios, compras governamentais, valoração arbitrária. Cota tarifária: alíquota menor até um volume e maior acima."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Imposto interno maior só sobre o vinho importado viola o tratamento nacional. Tarifa menor dada só a um parceiro fora de acordo regional viola a NMF."
+   },
+   "pitfalls": [
+    "NMF é na fronteira, entre parceiros; tratamento nacional é interno, entre importado e nacional.",
+    "Cota tarifária não proíbe importar acima do volume.",
+    "Art. XX exige não discriminação arbitrária."
+   ],
+   "summary": [
+    "NMF, tratamento nacional.",
+    "Tarifárias e não tarifárias."
+   ],
+   "sourceIds": [
+    "comex-omc"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l8",
+   "topicCode": "2.2.3",
+   "covers": [
+    "2.2",
+    "2.2.2",
+    "2.2.3",
+    "2.2.3.1",
+    "2.2.3.2",
+    "2.2.3.3",
+    "2.2.3.4",
+    "2.2.3.5",
+    "2.2.3.6",
+    "2.2.4"
+   ],
+   "title": "Integração na América Latina e Mercosul",
+   "objectives": [
+    "Ordenar as etapas de integração",
+    "Conhecer os protocolos e órgãos",
+    "Entender TEC, origem e o acordo com a UE"
+   ],
+   "sections": [
+    {
+     "heading": "Etapas",
+     "body": "Área de preferências; zona de livre comércio (elimina barreiras entre si); união aduaneira (mais TARIFA EXTERNA COMUM); mercado comum (mais livre circulação de fatores); união econômica e monetária."
+    },
+    {
+     "heading": "Na América Latina",
+     "body": "ALADI (Montevidéu, 1980), Comunidade Andina, SICA, CARICOM, Aliança do Pacífico."
+    },
+    {
+     "heading": "Mercosul",
+     "body": "Tratado de Assunção (1991): Argentina, Brasil, Paraguai e Uruguai, com objetivo de mercado comum. Venezuela suspensa; Bolívia em adesão plena desde 2024, com período de adaptação. Hoje funciona como união aduaneira IMPERFEITA (exceções à TEC)."
+    },
+    {
+     "heading": "Ouro Preto (1994)",
+     "body": "Dá personalidade jurídica internacional. Órgãos decisórios: Conselho do Mercado Comum (superior, Decisões), Grupo Mercado Comum (executivo, Resoluções), Comissão de Comércio (Diretrizes). Também: Comissão Parlamentar (hoje Parlamento do Mercosul), Foro Consultivo Econômico-Social e Secretaria. Decisões por CONSENSO; normas exigem incorporação interna."
+    },
+    {
+     "heading": "Olivos (2002)",
+     "body": "Solução de controvérsias: negociações diretas, eventual intervenção do GMC, tribunal arbitral ad hoc e Tribunal Permanente de Revisão (Assunção). Há escolha de foro entre Mercosul e OMC, excludente."
+    },
+    {
+     "heading": "TEC e origem",
+     "body": "TEC baseada na NCM, com listas de exceções. Regime de Origem define o que é produto do bloco (salto tarifário, conteúdo regional, requisitos específicos), provado por certificação de origem."
+    },
+    {
+     "heading": "Mercosul–União Europeia",
+     "body": "Acordo assinado em 17/01/2026; a parte comercial (Acordo Provisório) vigora provisoriamente desde 01/05/2026, com desgravação gradual e cotas para produtos sensíveis."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Produto chinês apenas reembalado no Paraguai não ganha origem Mercosul: operações mínimas não conferem origem."
+   },
+   "pitfalls": [
+    "ZLC não tem TEC.",
+    "Mercosul não é supranacional: decisões por consenso e incorporação.",
+    "GMC é o órgão executivo; CMC é o superior."
+   ],
+   "summary": [
+    "Assunção 1991, Ouro Preto 1994, Olivos 2002.",
+    "CMC, GMC, CCM.",
+    "UE: provisório desde 05/2026."
+   ],
+   "sourceIds": [
+    "comex-msul"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l9",
+   "topicCode": "2.3.1",
+   "covers": [
+    "2.3",
+    "2.3.1",
+    "2.3.2",
+    "2.3.3",
+    "2.3.12"
+   ],
+   "title": "OMC: acordo constitutivo, GATT 1994, barreiras técnicas e solução de controvérsias",
+   "objectives": [
+    "Descrever a estrutura da OMC",
+    "Separar TBT de SPS",
+    "Explicar os impasses atuais"
+   ],
+   "sections": [
+    {
+     "heading": "Acordo de Marraqueche (1994)",
+     "body": "Cria a OMC, em vigor em 1995. Funções: administrar acordos, ser foro de negociação, solucionar controvérsias, examinar políticas comerciais, cooperar com FMI e Banco Mundial."
+    },
+    {
+     "heading": "Estrutura",
+     "body": "Conferência Ministerial (ao menos a cada dois anos), Conselho Geral (que também atua como Órgão de Solução de Controvérsias e de Exame de Políticas), conselhos de bens, serviços (GATS) e propriedade intelectual (TRIPS), Secretariado."
+    },
+    {
+     "heading": "Regras de funcionamento",
+     "body": "Decisão por consenso; 'single undertaking' (aceitar o pacote), salvo acordos plurilaterais (compras governamentais, aeronaves civis)."
+    },
+    {
+     "heading": "GATT 1994",
+     "body": "Incorpora o GATT 1947 e entendimentos posteriores; continua regendo o comércio de bens, ao lado dos acordos específicos, que prevalecem em caso de conflito."
+    },
+    {
+     "heading": "Barreiras técnicas (TBT)",
+     "body": "Regulamento técnico (obrigatório) x norma (voluntária) e avaliação de conformidade. Não discriminar, não restringir além do necessário para objetivo legítimo, preferir normas internacionais e notificar. Medidas sanitárias e fitossanitárias têm acordo próprio (SPS), baseado em ciência."
+    },
+    {
+     "heading": "Controvérsias e desafios",
+     "body": "Consultas, painel, apelação, cumprimento e, em último caso, retaliação autorizada. O Órgão de Apelação está paralisado desde dezembro de 2019 por falta de nomeações; parte dos membros, inclusive o Brasil, usa o arranjo provisório de arbitragem (MPIA). Outros desafios: medidas unilaterais, subsídios industriais, comércio digital e negociação travada."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Exigir selo de segurança elétrica para brinquedos: regulamento técnico (TBT). Limitar resíduo de agrotóxico em frutas: medida sanitária (SPS)."
+   },
+   "pitfalls": [
+    "Norma é voluntária; regulamento é obrigatório.",
+    "Retaliação depende de autorização.",
+    "Acordo plurilateral não vincula todos."
+   ],
+   "summary": [
+    "OMC desde 1995.",
+    "TBT x SPS.",
+    "Apelação paralisada; MPIA."
+   ],
+   "sourceIds": [
+    "comex-omc"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l10",
+   "topicCode": "2.3.4",
+   "covers": [
+    "2.3.4",
+    "2.3.9",
+    "2.3.10"
+   ],
+   "title": "Defesa comercial: antidumping, subsídios e salvaguardas",
+   "objectives": [
+    "Identificar o instrumento correto",
+    "Aplicar os requisitos",
+    "Comparar prazos"
+   ],
+   "sections": [
+    {
+     "heading": "Três remédios",
+     "body": "ANTIDUMPING: contra prática de EMPRESA (preço de exportação abaixo do valor normal). MEDIDA COMPENSATÓRIA: contra SUBSÍDIO de governo. SALVAGUARDA: contra SURTO de importações, mesmo leal."
+    },
+    {
+     "heading": "Antidumping (art. VI)",
+     "body": "Provar dumping, DANO à indústria doméstica e NEXO causal. Margem de minimis: 2% do preço de exportação. Investigação em regra de 1 ano, no máximo 18 meses. Direito limitado à margem; vigência de até 5 anos, prorrogável por revisão."
+    },
+    {
+     "heading": "Subsídios",
+     "body": "Contribuição financeira do governo que confere benefício. PROIBIDOS: ligados ao desempenho exportador ou ao uso de insumo nacional. ACIONÁVEIS: específicos que causem efeitos adversos. Compensação exige subsídio, dano e nexo; de minimis de 1% (maior para países em desenvolvimento)."
+    },
+    {
+     "heading": "Salvaguardas",
+     "body": "Aumento das importações que cause ou ameace PREJUÍZO GRAVE (padrão mais alto que o dano). Aplicada a todas as origens, em princípio; até 4 anos, podendo chegar a 8, com liberalização progressiva; pode exigir compensação."
+    },
+    {
+     "heading": "No Brasil",
+     "body": "Investigação pelo departamento de defesa comercial da Secex (Decom); decisão de aplicar pela Camex; cobrança pela Receita Federal."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Exportador vende a US$ 10 no mercado interno e US$ 8 ao Brasil: margem de 25% sobre o preço de exportação. Se não houver dano à indústria brasileira, não há direito antidumping."
+   },
+   "pitfalls": [
+    "Dumping sozinho não basta.",
+    "Direito antidumping não é tributo.",
+    "Salvaguarda não exige prática desleal."
+   ],
+   "summary": [
+    "Empresa, governo, surto.",
+    "Dano x prejuízo grave.",
+    "5 anos; salvaguarda 4 a 8."
+   ],
+   "sourceIds": [
+    "comex-omc"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l11",
+   "topicCode": "2.3.5",
+   "covers": [
+    "2.3.5",
+    "2.3.6",
+    "2.3.7",
+    "2.3.8",
+    "2.3.11"
+   ],
+   "title": "Valoração, inspeção, origem, licenciamento e facilitação",
+   "objectives": [
+    "Aplicar os métodos de valoração em ordem",
+    "Conhecer os acordos procedimentais",
+    "Relacionar facilitação e controle"
+   ],
+   "sections": [
+    {
+     "heading": "Valoração (art. VII)",
+     "body": "Ordem: 1) VALOR DE TRANSAÇÃO (preço pago ou a pagar, ajustado); 2) mercadorias idênticas; 3) similares; 4) método dedutivo (preço de revenda); 5) computado (custo de produção); 6) último recurso, por critérios razoáveis. Vedados valores arbitrários ou fictícios. Os métodos 4 e 5 podem ser invertidos a pedido do importador."
+    },
+    {
+     "heading": "Inspeção pré-embarque",
+     "body": "Verificação, no país exportador, de qualidade, quantidade, preço e classificação por entidades contratadas pelo importador (governo); exige não discriminação, transparência e recurso."
+    },
+    {
+     "heading": "Regras de origem",
+     "body": "Não preferenciais (defesa comercial, cotas, estatísticas) são objeto do acordo, que busca harmonização; preferenciais decorrem de acordos regionais. Critérios: totalmente obtido; transformação substancial (salto tarifário, valor agregado, processo)."
+    },
+    {
+     "heading": "Licenciamento",
+     "body": "Automático (concedido sempre que pedido corretamente, em até 10 dias úteis) e não automático (administra restrições). Não deve criar entrave além do necessário."
+    },
+    {
+     "heading": "Facilitação (AFC, em vigor em 2017)",
+     "body": "Publicação de normas, soluções antecipadas, recurso, liberação com garantia, gestão de risco, auditoria posterior, OEA e GUICHÊ ÚNICO. Países em desenvolvimento classificam compromissos nas categorias A, B e C."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Preço faturado US$ 1.000, mas o importador paga à parte US$ 200 de royalties como condição da venda: o valor de transação é ajustado para US$ 1.200."
+   },
+   "pitfalls": [
+    "Preço de mercado interno do país exportador não serve de base.",
+    "Não se pula método.",
+    "Licença automática não é restrição quantitativa."
+   ],
+   "summary": [
+    "Seis métodos em ordem.",
+    "AFC: previsibilidade e risco."
+   ],
+   "sourceIds": [
+    "comex-omc"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l12",
+   "topicCode": "2.4",
+   "covers": [
+    "2.4",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3"
+   ],
+   "title": "OMA: Sistema Harmonizado, Quioto Revisada e Marco SAFE",
+   "objectives": [
+    "Classificar pelas regras gerais",
+    "Reconhecer os instrumentos",
+    "Relacionar segurança e facilitação"
+   ],
+   "sections": [
+    {
+     "heading": "OMA",
+     "body": "Organização Mundial das Aduanas (Bruxelas): padroniza procedimentos, classificação, valoração técnica e origem."
+    },
+    {
+     "heading": "Sistema Harmonizado",
+     "body": "Nomenclatura de 6 dígitos (Seções, Capítulos, posições, subposições). A NCM acrescenta dois (8 dígitos) no Mercosul."
+    },
+    {
+     "heading": "Regras Gerais Interpretativas",
+     "body": "RGI 1: textos das posições e Notas têm valor legal; títulos são indicativos. RGI 2: incompleto com característica essencial e desmontado classificam-se como o completo; misturas. RGI 3: mais específica; característica essencial; última na ordem numérica. RGI 4: mais semelhante. RGI 5: embalagens. RGI 6: subposições."
+    },
+    {
+     "heading": "Convenção de Quioto Revisada",
+     "body": "Simplificação e harmonização de procedimentos aduaneiros: gestão de risco, uso de tecnologia, controle posterior, transparência, facilidades para operadores autorizados e direito de recurso. Brasil aderiu."
+    },
+    {
+     "heading": "Marco SAFE",
+     "body": "Segurança e facilitação da cadeia: informação eletrônica antecipada, gestão de risco, inspeção não intrusiva; pilares aduana-aduana, aduana-empresa e aduana-outros órgãos. Base do OEA."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Bicicleta enviada desmontada classifica-se como bicicleta (RGI 2a), e não como peças avulsas."
+   },
+   "pitfalls": [
+    "Títulos de capítulo não têm valor legal.",
+    "Aplique as RGI em ordem.",
+    "SAFE não é tratado tarifário."
+   ],
+   "summary": [
+    "SH 6; NCM 8.",
+    "RGI em sequência.",
+    "SAFE gera OEA."
+   ],
+   "sourceIds": [
+    "comex-omc"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l13",
+   "topicCode": "3.1",
+   "covers": [
+    "3",
+    "3.1",
+    "3.2",
+    "3.3"
+   ],
+   "title": "Política de comércio exterior do Brasil, órgãos e tratamento administrativo",
+   "objectives": [
+    "Saber quem faz o quê",
+    "Distinguir controles de exportação e importação",
+    "Conhecer os instrumentos de apoio"
+   ],
+   "sections": [
+    {
+     "heading": "Diretrizes",
+     "body": "Inserção internacional, competitividade, facilitação, defesa comercial e negociações (em regra, via Mercosul)."
+    },
+    {
+     "heading": "Órgãos",
+     "body": "CAMEX: formula e coordena a política e fixa alíquotas de II e IE e medidas de defesa. MDIC/SECEX: licenças, estatísticas, drawback, defesa comercial (Decom). Receita Federal: aduana, fiscalização e tributos. MRE: negociações e promoção. Banco Central: câmbio. Anuentes: Anvisa, Mapa, Ibama, Inmetro, Exército, entre outros."
+    },
+    {
+     "heading": "Siscomex e Portal Único",
+     "body": "Sistema que integra registro, controle e acompanhamento. O Portal Único traz DU-E (exportação), Duimp (importação) e LPCO (licenças, permissões, certificados)."
+    },
+    {
+     "heading": "Tratamento administrativo",
+     "body": "Regra: dispensa de licenciamento. Quando exigido, pode ser automático ou não automático, em geral ANTES do embarque na importação. Operar exige habilitação no Siscomex (Radar). Há produtos proibidos e sujeitos a cotas."
+    },
+    {
+     "heading": "Apoio à exportação",
+     "body": "Financiamento (Proex, ACC e ACE), seguro de crédito à exportação, drawback, promoção (ApexBrasil)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Importar medicamento: além do despacho na Receita, é preciso a anuência da Anvisa, obtida pelo Portal Único."
+   },
+   "pitfalls": [
+    "Camex decide; Secex opera; RFB controla a aduana.",
+    "Nem toda importação precisa de licença.",
+    "BCB não anui mercadoria."
+   ],
+   "summary": [
+    "Camex, Secex, RFB, anuentes.",
+    "Portal Único: DU-E, Duimp, LPCO."
+   ],
+   "sourceIds": [
+    "comex-msul"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l14",
+   "topicCode": "4.1",
+   "covers": [
+    "4",
+    "4.1",
+    "4.4",
+    "4.5",
+    "4.7"
+   ],
+   "title": "Câmbio brasileiro, comissão de agente, disponibilidades no exterior e seguros",
+   "objectives": [
+    "Descrever o mercado de câmbio",
+    "Tratar comissões e recursos no exterior",
+    "Escolher o seguro"
+   ],
+   "sections": [
+    {
+     "heading": "Mercado de câmbio (Lei 14.286/2021)",
+     "body": "Operações livres, por instituições autorizadas pelo Banco Central, sem limite, com legalidade e fundamentação econômica. O BC regula. Compensação privada de créditos com o exterior só nos casos regulados."
+    },
+    {
+     "heading": "Pagamentos",
+     "body": "Contrato de câmbio; ACC (antes do embarque) e ACE (depois). Ordem de pagamento, cobrança e carta de crédito."
+    },
+    {
+     "heading": "Comissão de agente",
+     "body": "Remuneração do intermediário na venda. Formas usuais: remetida pelo exportador; deduzida na fatura (o importador paga líquido e repassa); conta gráfica (retida no câmbio)."
+    },
+    {
+     "heading": "Disponibilidades no exterior",
+     "body": "O exportador pode manter no exterior os recursos das exportações; deve observar a tributação e as declarações ao Banco Central (capitais brasileiros no exterior) quando superados os limites."
+    },
+    {
+     "heading": "Seguros",
+     "body": "Transporte internacional de carga: coberturas do Institute Cargo Clauses A (mais ampla), B e C (restrita). Crédito à exportação: cobre o não pagamento por risco comercial e político, com apoio público via Fundo de Garantia à Exportação. Apólice avulsa ou aberta (várias expedições)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Fatura de US$ 100.000 com 5% de comissão deduzida na fatura: o exportador recebe US$ 95.000 e o agente fica com US$ 5.000."
+   },
+   "pitfalls": [
+    "ACC é pré-embarque; ACE, pós.",
+    "Cláusula C é a mais restrita.",
+    "Manter no exterior não isenta de tributo."
+   ],
+   "summary": [
+    "Câmbio livre em instituição autorizada.",
+    "ICC A, B, C."
+   ],
+   "sourceIds": [
+    "comex-cambio"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "comex-l15",
+   "topicCode": "5.2",
+   "covers": [
+    "5",
+    "5.2",
+    "5.4"
+   ],
+   "title": "Incoterms 2020 e operadores logísticos",
+   "objectives": [
+    "Saber onde o risco passa",
+    "Separar custo de risco",
+    "Identificar os operadores"
+   ],
+   "sections": [
+    {
+     "heading": "O que regulam",
+     "body": "Regras da Câmara de Comércio Internacional sobre entrega, risco, custos e formalidades. NÃO tratam de propriedade nem de pagamento."
+    },
+    {
+     "heading": "Qualquer modal (7)",
+     "body": "EXW (na fábrica; mínimo do vendedor), FCA (entregue ao transportador), CPT e CIP (transporte pago, mas risco passa na entrega ao primeiro transportador; CIP com seguro), DAP (no destino, sem descarregar), DPU (no destino, descarregado), DDP (com tributos pagos; máximo do vendedor)."
+    },
+    {
+     "heading": "Só aquaviário (4)",
+     "body": "FAS (ao lado do navio), FOB (a bordo), CFR (frete pago, risco passa a bordo na origem), CIF (CFR mais seguro)."
+    },
+    {
+     "heading": "Seguro",
+     "body": "Em CIP a cobertura padrão é a ampla (cláusula A); em CIF, a mínima (cláusula C), salvo ajuste."
+    },
+    {
+     "heading": "Operadores",
+     "body": "Agente de carga (freight forwarder); NVOCC (transportador sem navio, consolida carga); operador de transporte multimodal (um contrato, vários modais, responsabilidade única); agente marítimo (representa o armador); empresas de remessa expressa; prestadores 3PL."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "CIF Santos, vindo de Xangai: o vendedor paga frete e seguro até Santos, mas o risco passa quando a carga está a bordo em Xangai."
+   },
+   "pitfalls": [
+    "Grupo C: custo até o destino, risco na origem.",
+    "FOB não serve bem a contêiner entregue no terminal (use FCA).",
+    "DDP inclui tributos de importação."
+   ],
+   "summary": [
+    "E e F: comprador paga o principal.",
+    "C: vendedor paga, risco na origem.",
+    "D: vendedor arrisca até o destino."
+   ],
+   "sourceIds": [
+    "comex-msul"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -401,6 +1004,366 @@
    "lessonId": "comex-l5",
    "front": "D/A x D/P?",
    "back": "Contra aceite x contra pagamento."
+  },
+  {
+   "id": "comex-c24",
+   "lessonId": "comex-l6",
+   "front": "Trilema",
+   "back": "Câmbio fixo, capital livre e autonomia monetária: só dois."
+  },
+  {
+   "id": "comex-c25",
+   "lessonId": "comex-l6",
+   "front": "Bretton Woods criou",
+   "back": "FMI e Banco Mundial."
+  },
+  {
+   "id": "comex-c26",
+   "lessonId": "comex-l6",
+   "front": "Fim da conversibilidade dólar-ouro",
+   "back": "1971."
+  },
+  {
+   "id": "comex-c27",
+   "lessonId": "comex-l6",
+   "front": "Política potente no câmbio flutuante com capital livre",
+   "back": "Monetária."
+  },
+  {
+   "id": "comex-c28",
+   "lessonId": "comex-l6",
+   "front": "Hedge",
+   "back": "Proteção contra risco."
+  },
+  {
+   "id": "comex-c29",
+   "lessonId": "comex-l6",
+   "front": "DES",
+   "back": "Ativo de reserva do FMI."
+  },
+  {
+   "id": "comex-c30",
+   "lessonId": "comex-l7",
+   "front": "NMF",
+   "back": "Vantagem concedida a um estende-se a todos os membros."
+  },
+  {
+   "id": "comex-c31",
+   "lessonId": "comex-l7",
+   "front": "Tratamento nacional",
+   "back": "Importado tratado como nacional internamente."
+  },
+  {
+   "id": "comex-c32",
+   "lessonId": "comex-l7",
+   "front": "Tarifa específica",
+   "back": "Valor fixo por unidade."
+  },
+  {
+   "id": "comex-c33",
+   "lessonId": "comex-l7",
+   "front": "Art. XXIV do GATT",
+   "back": "Permite integração regional."
+  },
+  {
+   "id": "comex-c34",
+   "lessonId": "comex-l7",
+   "front": "Argumento da indústria nascente",
+   "back": "Proteção temporária até ganhar escala."
+  },
+  {
+   "id": "comex-c35",
+   "lessonId": "comex-l7",
+   "front": "Cláusula de habilitação",
+   "back": "Preferências para países em desenvolvimento."
+  },
+  {
+   "id": "comex-c36",
+   "lessonId": "comex-l8",
+   "front": "União aduaneira = ZLC mais",
+   "back": "Tarifa externa comum."
+  },
+  {
+   "id": "comex-c37",
+   "lessonId": "comex-l8",
+   "front": "Protocolo de Ouro Preto",
+   "back": "Estrutura institucional e personalidade jurídica."
+  },
+  {
+   "id": "comex-c38",
+   "lessonId": "comex-l8",
+   "front": "Protocolo de Olivos",
+   "back": "Solução de controvérsias."
+  },
+  {
+   "id": "comex-c39",
+   "lessonId": "comex-l8",
+   "front": "Órgão superior",
+   "back": "Conselho do Mercado Comum."
+  },
+  {
+   "id": "comex-c40",
+   "lessonId": "comex-l8",
+   "front": "Sede do Tribunal Permanente de Revisão",
+   "back": "Assunção."
+  },
+  {
+   "id": "comex-c41",
+   "lessonId": "comex-l8",
+   "front": "Mercosul-UE em vigor provisório",
+   "back": "Desde 1º/5/2026."
+  },
+  {
+   "id": "comex-c42",
+   "lessonId": "comex-l9",
+   "front": "Órgão máximo da OMC",
+   "back": "Conferência Ministerial."
+  },
+  {
+   "id": "comex-c43",
+   "lessonId": "comex-l9",
+   "front": "Regra de decisão",
+   "back": "Consenso."
+  },
+  {
+   "id": "comex-c44",
+   "lessonId": "comex-l9",
+   "front": "Regulamento técnico",
+   "back": "Cumprimento obrigatório."
+  },
+  {
+   "id": "comex-c45",
+   "lessonId": "comex-l9",
+   "front": "SPS trata de",
+   "back": "Saúde humana, animal e vegetal."
+  },
+  {
+   "id": "comex-c46",
+   "lessonId": "comex-l9",
+   "front": "Órgão de Apelação",
+   "back": "Paralisado desde 2019."
+  },
+  {
+   "id": "comex-c47",
+   "lessonId": "comex-l9",
+   "front": "Plurilateral",
+   "back": "Vincula só quem aderiu."
+  },
+  {
+   "id": "comex-c48",
+   "lessonId": "comex-l10",
+   "front": "Requisitos do antidumping",
+   "back": "Dumping, dano e nexo causal."
+  },
+  {
+   "id": "comex-c49",
+   "lessonId": "comex-l10",
+   "front": "Margem de minimis (dumping)",
+   "back": "2%."
+  },
+  {
+   "id": "comex-c50",
+   "lessonId": "comex-l10",
+   "front": "Subsídio proibido",
+   "back": "À exportação ou ao conteúdo local."
+  },
+  {
+   "id": "comex-c51",
+   "lessonId": "comex-l10",
+   "front": "Salvaguarda exige",
+   "back": "Prejuízo grave por surto de importações."
+  },
+  {
+   "id": "comex-c52",
+   "lessonId": "comex-l10",
+   "front": "Prazo do direito antidumping",
+   "back": "Até 5 anos, prorrogável."
+  },
+  {
+   "id": "comex-c53",
+   "lessonId": "comex-l10",
+   "front": "Quem investiga no Brasil",
+   "back": "Decom/Secex."
+  },
+  {
+   "id": "comex-c54",
+   "lessonId": "comex-l11",
+   "front": "1º método de valoração",
+   "back": "Valor de transação."
+  },
+  {
+   "id": "comex-c55",
+   "lessonId": "comex-l11",
+   "front": "Ordem após transação",
+   "back": "Idênticas, similares, dedutivo, computado, razoável."
+  },
+  {
+   "id": "comex-c56",
+   "lessonId": "comex-l11",
+   "front": "Transformação substancial",
+   "back": "Critério de origem para produto com vários países."
+  },
+  {
+   "id": "comex-c57",
+   "lessonId": "comex-l11",
+   "front": "Licença automática",
+   "back": "Decidida em até 10 dias úteis."
+  },
+  {
+   "id": "comex-c58",
+   "lessonId": "comex-l11",
+   "front": "AFC",
+   "back": "Acordo de Facilitação de Comércio."
+  },
+  {
+   "id": "comex-c59",
+   "lessonId": "comex-l11",
+   "front": "Categoria C do AFC",
+   "back": "Exige tempo e assistência técnica."
+  },
+  {
+   "id": "comex-c60",
+   "lessonId": "comex-l12",
+   "front": "Dígitos do SH",
+   "back": "Seis."
+  },
+  {
+   "id": "comex-c61",
+   "lessonId": "comex-l12",
+   "front": "Dígitos da NCM",
+   "back": "Oito."
+  },
+  {
+   "id": "comex-c62",
+   "lessonId": "comex-l12",
+   "front": "RGI 1",
+   "back": "Textos das posições e notas de seção e capítulo."
+  },
+  {
+   "id": "comex-c63",
+   "lessonId": "comex-l12",
+   "front": "RGI 3a",
+   "back": "Posição mais específica prevalece."
+  },
+  {
+   "id": "comex-c64",
+   "lessonId": "comex-l12",
+   "front": "Quioto Revisada",
+   "back": "Simplificação dos procedimentos."
+  },
+  {
+   "id": "comex-c65",
+   "lessonId": "comex-l12",
+   "front": "Marco SAFE",
+   "back": "Segurança e facilitação; base do OEA."
+  },
+  {
+   "id": "comex-c66",
+   "lessonId": "comex-l13",
+   "front": "Quem fixa alíquotas de II e IE",
+   "back": "Camex."
+  },
+  {
+   "id": "comex-c67",
+   "lessonId": "comex-l13",
+   "front": "Documento de exportação no Portal Único",
+   "back": "DU-E."
+  },
+  {
+   "id": "comex-c68",
+   "lessonId": "comex-l13",
+   "front": "Documento de importação novo",
+   "back": "Duimp."
+  },
+  {
+   "id": "comex-c69",
+   "lessonId": "comex-l13",
+   "front": "Regra do licenciamento",
+   "back": "Dispensado, salvo exigência."
+  },
+  {
+   "id": "comex-c70",
+   "lessonId": "comex-l13",
+   "front": "Radar",
+   "back": "Habilitação para operar no Siscomex."
+  },
+  {
+   "id": "comex-c71",
+   "lessonId": "comex-l13",
+   "front": "Anuente",
+   "back": "Órgão que autoriza produtos sob seu controle."
+  },
+  {
+   "id": "comex-c72",
+   "lessonId": "comex-l14",
+   "front": "ACC x ACE",
+   "back": "Antes x depois do embarque."
+  },
+  {
+   "id": "comex-c73",
+   "lessonId": "comex-l14",
+   "front": "ICC mais ampla",
+   "back": "Cláusula A."
+  },
+  {
+   "id": "comex-c74",
+   "lessonId": "comex-l14",
+   "front": "Comissão em conta gráfica",
+   "back": "Retida na liquidação do câmbio."
+  },
+  {
+   "id": "comex-c75",
+   "lessonId": "comex-l14",
+   "front": "Lei do câmbio",
+   "back": "14.286/2021."
+  },
+  {
+   "id": "comex-c76",
+   "lessonId": "comex-l14",
+   "front": "Seguro de crédito à exportação",
+   "back": "Cobre calote comercial e risco político."
+  },
+  {
+   "id": "comex-c77",
+   "lessonId": "comex-l14",
+   "front": "Apólice aberta",
+   "back": "Cobre várias expedições."
+  },
+  {
+   "id": "comex-c78",
+   "lessonId": "comex-l15",
+   "front": "Termo de menor obrigação do vendedor",
+   "back": "EXW."
+  },
+  {
+   "id": "comex-c79",
+   "lessonId": "comex-l15",
+   "front": "Termo de maior obrigação",
+   "back": "DDP."
+  },
+  {
+   "id": "comex-c80",
+   "lessonId": "comex-l15",
+   "front": "CIF: onde passa o risco",
+   "back": "A bordo, no porto de embarque."
+  },
+  {
+   "id": "comex-c81",
+   "lessonId": "comex-l15",
+   "front": "Termos só marítimos",
+   "back": "FAS, FOB, CFR, CIF."
+  },
+  {
+   "id": "comex-c82",
+   "lessonId": "comex-l15",
+   "front": "DPU",
+   "back": "Entregue descarregado no destino."
+  },
+  {
+   "id": "comex-c83",
+   "lessonId": "comex-l15",
+   "front": "NVOCC",
+   "back": "Transportador sem navio que consolida carga."
   }
  ],
  "questions": [
@@ -835,6 +1798,1206 @@
     "Correta."
    ],
    "trap": "Inverter siglas."
+  },
+  {
+   "id": "comex-q19",
+   "lessonId": "comex-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com livre mobilidade de capitais, um país que fixa o câmbio:",
+   "options": [
+    "ganha autonomia para fixar juros.",
+    "torna a política fiscal inócua.",
+    "perde autonomia de política monetária.",
+    "deixa de precisar de reservas.",
+    "elimina o risco de ataque cambial."
+   ],
+   "answer": 2,
+   "explanation": "Dois de três.",
+   "optionNotes": [
+    "Perde.",
+    "Fica potente.",
+    "Trilema.",
+    "Precisa mais.",
+    "Não."
+   ],
+   "trap": "Achar que tem os três."
+  },
+  {
+   "id": "comex-q20",
+   "lessonId": "comex-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O sistema de Bretton Woods caracterizou-se por:",
+   "options": [
+    "paridades ajustáveis ancoradas no dólar conversível em ouro.",
+    "livre flutuação de todas as moedas nacionais.",
+    "conversão direta de cada moeda em ouro.",
+    "moeda única para os países signatários.",
+    "ausência de instituições multilaterais."
+   ],
+   "answer": 0,
+   "explanation": "Dólar-ouro.",
+   "optionNotes": [
+    "1944-1971.",
+    "Depois de 1973.",
+    "Padrão-ouro.",
+    "Não.",
+    "Criou o FMI."
+   ],
+   "trap": "Padrão-ouro."
+  },
+  {
+   "id": "comex-q21",
+   "lessonId": "comex-l6",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O encerramento da conversibilidade do dólar em ouro ocorreu em:",
+   "options": [
+    "1944, na conferência de Bretton Woods.",
+    "1929, com a crise da bolsa americana.",
+    "1995, com a criação da OMC.",
+    "1971.",
+    "2008, na crise financeira."
+   ],
+   "answer": 3,
+   "explanation": "1971.",
+   "optionNotes": [
+    "Criação.",
+    "Não.",
+    "Outro tema.",
+    "Governo Nixon.",
+    "Não."
+   ],
+   "trap": "1944."
+  },
+  {
+   "id": "comex-q22",
+   "lessonId": "comex-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Exportador que vende dólares a termo para fixar a receita em reais faz:",
+   "options": [
+    "arbitragem entre duas praças.",
+    "hedge cambial.",
+    "especulação com posição aberta.",
+    "esterilização monetária.",
+    "triangulação comercial."
+   ],
+   "answer": 1,
+   "explanation": "Travar a taxa.",
+   "optionNotes": [
+    "Diferença de preço.",
+    "Proteção.",
+    "Assume risco.",
+    "Banco central.",
+    "Outro."
+   ],
+   "trap": "Especulação."
+  },
+  {
+   "id": "comex-q23",
+   "lessonId": "comex-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "No Mundell-Fleming com capital móvel e câmbio fixo, é mais eficaz para a renda a:",
+   "options": [
+    "política monetária expansionista.",
+    "venda de títulos pelo banco central.",
+    "redução do compulsório bancário.",
+    "elevação da taxa de redesconto.",
+    "política fiscal."
+   ],
+   "answer": 4,
+   "explanation": "Câmbio fixo: fiscal.",
+   "optionNotes": [
+    "Anulada.",
+    "Anulada.",
+    "Anulada.",
+    "Anulada.",
+    "A moeda acompanha."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "comex-q24",
+   "lessonId": "comex-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Tributar o produto importado, já nacionalizado, mais que o similar nacional viola o:",
+   "options": [
+    "princípio da nação mais favorecida.",
+    "princípio da consolidação tarifária.",
+    "tratamento nacional.",
+    "acordo de facilitação de comércio.",
+    "regime de regras de origem."
+   ],
+   "answer": 2,
+   "explanation": "Interno.",
+   "optionNotes": [
+    "Entre parceiros.",
+    "Tarifa na fronteira.",
+    "Art. III.",
+    "Procedimentos.",
+    "Origem."
+   ],
+   "trap": "NMF."
+  },
+  {
+   "id": "comex-q25",
+   "lessonId": "comex-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "US$ 2 por quilo importado é exemplo de tarifa:",
+   "options": [
+    "específica.",
+    "ad valorem, sobre o valor da carga.",
+    "mista, combinando dois critérios.",
+    "sazonal, conforme a época.",
+    "compensatória, contra subsídio."
+   ],
+   "answer": 0,
+   "explanation": "Por quantidade.",
+   "optionNotes": [
+    "Por unidade.",
+    "Percentual.",
+    "Só um.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Ad valorem."
+  },
+  {
+   "id": "comex-q26",
+   "lessonId": "comex-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A permissão para blocos regionais darem preferências entre si está no:",
+   "options": [
+    "artigo III, sobre tratamento nacional.",
+    "artigo VI, sobre antidumping.",
+    "artigo VII, sobre valor aduaneiro.",
+    "artigo XXIV do GATT.",
+    "artigo XI, sobre cotas de importação."
+   ],
+   "answer": 3,
+   "explanation": "XXIV.",
+   "optionNotes": [
+    "Interno.",
+    "Defesa.",
+    "Valoração.",
+    "Exceção à NMF.",
+    "Proíbe."
+   ],
+   "trap": "XX."
+  },
+  {
+   "id": "comex-q27",
+   "lessonId": "comex-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É barreira não tarifária:",
+   "options": [
+    "o imposto de importação ad valorem.",
+    "a exigência de licença de importação.",
+    "a alíquota específica por tonelada.",
+    "a tarifa mista sobre calçados.",
+    "a tarifa externa comum do bloco."
+   ],
+   "answer": 1,
+   "explanation": "Não é tributo aduaneiro.",
+   "optionNotes": [
+    "Tarifa.",
+    "Controle administrativo.",
+    "Tarifa.",
+    "Tarifa.",
+    "Tarifa."
+   ],
+   "trap": "Tarifa."
+  },
+  {
+   "id": "comex-q28",
+   "lessonId": "comex-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Numa cota tarifária:",
+   "options": [
+    "fica vedado importar acima da quantidade fixada.",
+    "todo o volume paga a mesma alíquota reduzida.",
+    "a alíquota cai à medida que o volume cresce.",
+    "não há cobrança dentro nem fora do volume.",
+    "há alíquota menor até certo volume e maior acima dele."
+   ],
+   "answer": 4,
+   "explanation": "Dois degraus.",
+   "optionNotes": [
+    "Cota absoluta.",
+    "Há dois níveis.",
+    "Inverso.",
+    "Há.",
+    "Não proíbe."
+   ],
+   "trap": "Cota absoluta."
+  },
+  {
+   "id": "comex-q29",
+   "lessonId": "comex-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O que diferencia a união aduaneira da zona de livre comércio é a:",
+   "options": [
+    "livre circulação de capitais e pessoas.",
+    "adoção de uma moeda única no bloco.",
+    "adoção de uma tarifa externa comum.",
+    "eliminação de tarifas entre os membros.",
+    "criação de um tribunal supranacional."
+   ],
+   "answer": 2,
+   "explanation": "TEC.",
+   "optionNotes": [
+    "Mercado comum.",
+    "União monetária.",
+    "TEC.",
+    "Há nas duas.",
+    "Não define."
+   ],
+   "trap": "Mercado comum."
+  },
+  {
+   "id": "comex-q30",
+   "lessonId": "comex-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A personalidade jurídica internacional do Mercosul foi conferida pelo:",
+   "options": [
+    "Protocolo de Ouro Preto.",
+    "Tratado de Assunção, de 1991.",
+    "Protocolo de Olivos, de 2002.",
+    "Tratado de Montevidéu, de 1980.",
+    "Protocolo de Ushuaia, democrático."
+   ],
+   "answer": 0,
+   "explanation": "Ouro Preto.",
+   "optionNotes": [
+    "1994.",
+    "Constitui.",
+    "Controvérsias.",
+    "ALADI.",
+    "Democracia."
+   ],
+   "trap": "Assunção."
+  },
+  {
+   "id": "comex-q31",
+   "lessonId": "comex-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "As normas do Conselho do Mercado Comum chamam-se:",
+   "options": [
+    "Resoluções, como as do Grupo.",
+    "Diretrizes, como as da Comissão.",
+    "Recomendações do Parlamento.",
+    "Decisões.",
+    "Laudos do Tribunal Permanente."
+   ],
+   "answer": 3,
+   "explanation": "CMC, Decisão.",
+   "optionNotes": [
+    "GMC.",
+    "CCM.",
+    "Não vinculam.",
+    "CMC decide.",
+    "Controvérsias."
+   ],
+   "trap": "GMC."
+  },
+  {
+   "id": "comex-q32",
+   "lessonId": "comex-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o sistema de decisão do Mercosul:",
+   "options": [
+    "decide por maioria e aplica-se de imediato.",
+    "decide por consenso e depende de incorporação interna.",
+    "é supranacional, com efeito direto nos Estados.",
+    "atribui voto proporcional ao PIB de cada país.",
+    "delega a decisão à Secretaria do bloco."
+   ],
+   "answer": 1,
+   "explanation": "Consenso.",
+   "optionNotes": [
+    "Não.",
+    "Intergovernamental.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Supranacional."
+  },
+  {
+   "id": "comex-q33",
+   "lessonId": "comex-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O Acordo Provisório de Comércio Mercosul–União Europeia:",
+   "options": [
+    "segue sem assinatura pelas partes do acordo.",
+    "elimina de imediato todas as tarifas.",
+    "cria uma tarifa externa comum entre os blocos.",
+    "substitui o Tratado de Assunção.",
+    "aplica-se provisoriamente desde maio de 2026."
+   ],
+   "answer": 4,
+   "explanation": "Gradual.",
+   "optionNotes": [
+    "Assinado.",
+    "Gradual.",
+    "É livre comércio.",
+    "Não.",
+    "Siscomex."
+   ],
+   "trap": "União aduaneira."
+  },
+  {
+   "id": "comex-q34",
+   "lessonId": "comex-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A diferença entre regulamento técnico e norma, no acordo TBT, é que:",
+   "options": [
+    "a norma é obrigatória e o regulamento é opcional.",
+    "ambos são obrigatórios para todos os membros.",
+    "o regulamento é obrigatório e a norma é voluntária.",
+    "o regulamento só se aplica a produtos agrícolas.",
+    "a norma trata apenas de saúde animal."
+   ],
+   "answer": 2,
+   "explanation": "Obrigatoriedade.",
+   "optionNotes": [
+    "Inverso.",
+    "Não.",
+    "Anexo 1.",
+    "Não.",
+    "SPS."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "comex-q35",
+   "lessonId": "comex-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O órgão máximo de decisão da OMC é a:",
+   "options": [
+    "Conferência Ministerial.",
+    "Secretaria, chefiada pelo Diretor-Geral.",
+    "Conselho de Bens, em Genebra.",
+    "Órgão de Apelação permanente.",
+    "Assembleia Geral das Nações Unidas."
+   ],
+   "answer": 0,
+   "explanation": "Ministros.",
+   "optionNotes": [
+    "Art. IV.",
+    "Apoio.",
+    "Subordinado.",
+    "Controvérsias.",
+    "Outra organização."
+   ],
+   "trap": "Conselho."
+  },
+  {
+   "id": "comex-q36",
+   "lessonId": "comex-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Restrição a carne por risco de doença animal é regida principalmente pelo acordo:",
+   "options": [
+    "de barreiras técnicas ao comércio.",
+    "de salvaguardas comerciais.",
+    "de subsídios e medidas compensatórias.",
+    "de medidas sanitárias e fitossanitárias.",
+    "de inspeção pré-embarque."
+   ],
+   "answer": 3,
+   "explanation": "Saúde animal.",
+   "optionNotes": [
+    "Outras exigências.",
+    "Surto de importação.",
+    "Subsídio.",
+    "SPS.",
+    "Verificação."
+   ],
+   "trap": "TBT."
+  },
+  {
+   "id": "comex-q37",
+   "lessonId": "comex-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O arranjo provisório de arbitragem (MPIA) busca:",
+   "options": [
+    "substituir a Conferência Ministerial.",
+    "suprir a paralisação do Órgão de Apelação entre aderentes.",
+    "criar tarifas comuns entre os participantes.",
+    "extinguir os painéis de primeira instância.",
+    "dispensar as consultas obrigatórias."
+   ],
+   "answer": 1,
+   "explanation": "Apelação.",
+   "optionNotes": [
+    "Não.",
+    "Art. 25 do entendimento.",
+    "Não.",
+    "Mantém.",
+    "Não."
+   ],
+   "trap": "Achar que vale a todos."
+  },
+  {
+   "id": "comex-q38",
+   "lessonId": "comex-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A retaliação comercial na OMC:",
+   "options": [
+    "pode ser adotada livremente pelo vencedor.",
+    "é vedada em qualquer hipótese.",
+    "depende de votação unânime do Secretariado.",
+    "ocorre antes das consultas entre as partes.",
+    "exige autorização do Órgão de Solução de Controvérsias."
+   ],
+   "answer": 4,
+   "explanation": "Autorizada.",
+   "optionNotes": [
+    "Precisa autorizar.",
+    "Permitida.",
+    "Não.",
+    "Último recurso.",
+    "Multilateral."
+   ],
+   "trap": "Unilateral."
+  },
+  {
+   "id": "comex-q39",
+   "lessonId": "comex-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Surto de importações leais que causa prejuízo grave autoriza:",
+   "options": [
+    "direito antidumping sobre o exportador.",
+    "medida compensatória contra o governo.",
+    "medida de salvaguarda.",
+    "retaliação cruzada autorizada.",
+    "licenciamento automático das compras."
+   ],
+   "answer": 2,
+   "explanation": "Leal.",
+   "optionNotes": [
+    "Exige dumping.",
+    "Exige subsídio.",
+    "Sem deslealdade.",
+    "Controvérsia.",
+    "Não é defesa."
+   ],
+   "trap": "Antidumping."
+  },
+  {
+   "id": "comex-q40",
+   "lessonId": "comex-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É subsídio proibido:",
+   "options": [
+    "o condicionado ao desempenho exportador.",
+    "o concedido de modo geral a toda a economia.",
+    "o destinado a hospitais públicos locais.",
+    "a redução geral do imposto de renda.",
+    "o gasto com infraestrutura geral."
+   ],
+   "answer": 0,
+   "explanation": "Exportação.",
+   "optionNotes": [
+    "Art. 3.",
+    "Não específico.",
+    "Não.",
+    "Geral.",
+    "Excluído."
+   ],
+   "trap": "Qualquer subsídio."
+  },
+  {
+   "id": "comex-q41",
+   "lessonId": "comex-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Valor normal 12, preço de exportação 10. A margem de dumping sobre o preço de exportação é:",
+   "options": [
+    "16,7%.",
+    "2%.",
+    "12%.",
+    "20%.",
+    "80%."
+   ],
+   "answer": 3,
+   "explanation": "Sobre a exportação.",
+   "optionNotes": [
+    "Sobre o valor normal.",
+    "É o valor absoluto.",
+    "Sem base.",
+    "2/10.",
+    "Razão errada."
+   ],
+   "trap": "Base errada."
+  },
+  {
+   "id": "comex-q42",
+   "lessonId": "comex-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para aplicar direito antidumping, além do dumping, exige-se:",
+   "options": [
+    "surto de importações de todas as origens.",
+    "dano à indústria doméstica e nexo causal.",
+    "subsídio estatal específico ao exportador.",
+    "déficit na balança comercial do país.",
+    "autorização prévia da OMC ao governo."
+   ],
+   "answer": 1,
+   "explanation": "Três requisitos.",
+   "optionNotes": [
+    "Salvaguarda.",
+    "Art. VI.",
+    "Compensatória.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Só dumping."
+  },
+  {
+   "id": "comex-q43",
+   "lessonId": "comex-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A medida compensatória combate:",
+   "options": [
+    "a venda abaixo do valor normal pela firma.",
+    "o aumento súbito de compras externas.",
+    "a falta de certificado de origem.",
+    "o subfaturamento na declaração.",
+    "o subsídio concedido pelo país exportador."
+   ],
+   "answer": 4,
+   "explanation": "Subsídio.",
+   "optionNotes": [
+    "Antidumping.",
+    "Salvaguarda.",
+    "Origem.",
+    "Fraude.",
+    "Governo."
+   ],
+   "trap": "Dumping."
+  },
+  {
+   "id": "comex-q44",
+   "lessonId": "comex-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não sendo aplicável o valor de transação, passa-se ao valor de:",
+   "options": [
+    "mercadorias similares, diretamente.",
+    "revenda no mercado interno.",
+    "mercadorias idênticas.",
+    "custo de produção computado.",
+    "pauta fixada pela aduana."
+   ],
+   "answer": 2,
+   "explanation": "Sequência.",
+   "optionNotes": [
+    "Depois.",
+    "Dedutivo é o 4º.",
+    "Ordem.",
+    "5º.",
+    "Vedado."
+   ],
+   "trap": "Pular."
+  },
+  {
+   "id": "comex-q45",
+   "lessonId": "comex-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O valor computado baseia-se:",
+   "options": [
+    "no custo de produção acrescido de lucro e despesas.",
+    "no preço de revenda no país importador.",
+    "no preço de mercadoria idêntica importada.",
+    "no valor arbitrado livremente pela aduana.",
+    "no preço interno do país de exportação."
+   ],
+   "answer": 0,
+   "explanation": "Produção.",
+   "optionNotes": [
+    "Art. 6.",
+    "Dedutivo.",
+    "2º.",
+    "Vedado.",
+    "Vedado."
+   ],
+   "trap": "Dedutivo."
+  },
+  {
+   "id": "comex-q46",
+   "lessonId": "comex-l11",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O guichê único, no Acordo de Facilitação, permite:",
+   "options": [
+    "dispensar todo controle sobre as cargas.",
+    "unificar os tributos em uma só alíquota.",
+    "concentrar as importações em um porto.",
+    "entregar dados uma só vez a todos os órgãos.",
+    "substituir as regras de origem do bloco."
+   ],
+   "answer": 3,
+   "explanation": "Ponto único.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Art. 10.4.",
+    "Não."
+   ],
+   "trap": "Fim do controle."
+  },
+  {
+   "id": "comex-q47",
+   "lessonId": "comex-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um produto usa insumos de três países. Sua origem não preferencial tende a ser a do país:",
+   "options": [
+    "que forneceu o insumo de maior peso físico.",
+    "da última transformação substancial.",
+    "do porto de onde a carga foi embarcada.",
+    "onde está a sede da empresa vendedora.",
+    "que emitiu a fatura comercial da operação."
+   ],
+   "answer": 1,
+   "explanation": "Origem x procedência.",
+   "optionNotes": [
+    "Não é o critério.",
+    "Critério.",
+    "Procedência.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Procedência."
+  },
+  {
+   "id": "comex-q48",
+   "lessonId": "comex-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A inspeção pré-embarque é realizada:",
+   "options": [
+    "no porto de destino, após o desembaraço.",
+    "pela OMC, em todas as operações.",
+    "pelo próprio exportador, sem terceiros.",
+    "apenas em mercadorias em trânsito.",
+    "no país exportador, por entidade contratada."
+   ],
+   "answer": 4,
+   "explanation": "Pré-embarque.",
+   "optionNotes": [
+    "Antes do embarque.",
+    "Não.",
+    "Não.",
+    "Não.",
+    "Definição."
+   ],
+   "trap": "Destino."
+  },
+  {
+   "id": "comex-q49",
+   "lessonId": "comex-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Segundo a RGI 1, a classificação é determinada:",
+   "options": [
+    "pelos títulos das seções e capítulos.",
+    "pela posição de alíquota mais elevada.",
+    "pelos textos das posições e pelas Notas.",
+    "pelo nome comercial dado pelo fabricante.",
+    "pelo uso declarado pelo importador."
+   ],
+   "answer": 2,
+   "explanation": "RGI 1.",
+   "optionNotes": [
+    "Indicativos.",
+    "Irrelevante.",
+    "Valor legal.",
+    "Não.",
+    "Não é a regra."
+   ],
+   "trap": "Títulos."
+  },
+  {
+   "id": "comex-q50",
+   "lessonId": "comex-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A NCM acrescenta ao Sistema Harmonizado:",
+   "options": [
+    "dois dígitos, totalizando oito.",
+    "quatro dígitos, totalizando dez.",
+    "um dígito, totalizando sete.",
+    "nenhum dígito, repetindo o sistema.",
+    "três letras de identificação do país."
+   ],
+   "answer": 0,
+   "explanation": "6+2.",
+   "optionNotes": [
+    "Mercosul.",
+    "Não.",
+    "Não.",
+    "Acrescenta.",
+    "Não."
+   ],
+   "trap": "Dez."
+  },
+  {
+   "id": "comex-q51",
+   "lessonId": "comex-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Móvel desmontado, completo em suas partes, classifica-se:",
+   "options": [
+    "como cada parte em posição própria.",
+    "como madeira serrada em bruto.",
+    "pela parte de maior valor apenas.",
+    "como o móvel montado.",
+    "na posição residual do capítulo."
+   ],
+   "answer": 3,
+   "explanation": "Desmontado.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não é a regra.",
+    "RGI 2a.",
+    "Não."
+   ],
+   "trap": "Peças."
+  },
+  {
+   "id": "comex-q52",
+   "lessonId": "comex-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O Marco SAFE fundamenta os programas de:",
+   "options": [
+    "restituição de tributos na exportação.",
+    "Operador Econômico Autorizado.",
+    "preferências tarifárias regionais.",
+    "defesa contra subsídios externos.",
+    "tributação simplificada de remessas."
+   ],
+   "answer": 1,
+   "explanation": "OEA.",
+   "optionNotes": [
+    "Drawback.",
+    "Aduana-empresa.",
+    "Acordos.",
+    "OMC.",
+    "RTS."
+   ],
+   "trap": "Origem."
+  },
+  {
+   "id": "comex-q53",
+   "lessonId": "comex-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Duas posições parecem aplicáveis; uma é mais específica. Pela RGI 3:",
+   "options": [
+    "aplica-se a última em ordem numérica.",
+    "escolhe-se a de menor carga tributária.",
+    "divide-se o valor entre as duas posições.",
+    "usa-se a da característica essencial primeiro.",
+    "prevalece a posição mais específica."
+   ],
+   "answer": 4,
+   "explanation": "Ordem a, b, c.",
+   "optionNotes": [
+    "Só se 3a e 3b falharem.",
+    "Não.",
+    "Não.",
+    "3a vem antes.",
+    "3a."
+   ],
+   "trap": "Pular para c."
+  },
+  {
+   "id": "comex-q54",
+   "lessonId": "comex-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A fixação das alíquotas do imposto de importação, como instrumento de política, cabe à:",
+   "options": [
+    "Receita Federal, por instrução normativa.",
+    "Secretaria de Comércio Exterior, por portaria.",
+    "Câmara de Comércio Exterior.",
+    "Banco Central, por resolução cambial.",
+    "Agência de Promoção de Exportações."
+   ],
+   "answer": 2,
+   "explanation": "Camex.",
+   "optionNotes": [
+    "Arrecada.",
+    "Opera.",
+    "Camex.",
+    "Câmbio.",
+    "Promove."
+   ],
+   "trap": "RFB."
+  },
+  {
+   "id": "comex-q55",
+   "lessonId": "comex-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O documento eletrônico que instrui o despacho de exportação é a:",
+   "options": [
+    "DU-E.",
+    "Duimp, do Portal Único.",
+    "LPCO de anuência prévia.",
+    "Fatura proforma do comprador.",
+    "Conhecimento de embarque marítimo."
+   ],
+   "answer": 0,
+   "explanation": "DU-E.",
+   "optionNotes": [
+    "Declaração Única de Exportação.",
+    "Importação.",
+    "Licença.",
+    "Comercial.",
+    "Transporte."
+   ],
+   "trap": "Duimp."
+  },
+  {
+   "id": "comex-q56",
+   "lessonId": "comex-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No tratamento administrativo das importações brasileiras, a regra é:",
+   "options": [
+    "a licença não automática para tudo.",
+    "a anuência prévia do Banco Central.",
+    "a autorização individual da Camex.",
+    "a dispensa de licenciamento.",
+    "a licença após o consumo do bem."
+   ],
+   "answer": 3,
+   "explanation": "Dispensa.",
+   "optionNotes": [
+    "Não.",
+    "Não.",
+    "Não.",
+    "Exceção é licenciar.",
+    "Não."
+   ],
+   "trap": "Tudo precisa."
+  },
+  {
+   "id": "comex-q57",
+   "lessonId": "comex-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A investigação de defesa comercial é conduzida no âmbito da:",
+   "options": [
+    "Receita Federal, na unidade de despacho.",
+    "Secretaria de Comércio Exterior.",
+    "Justiça Federal da região do porto.",
+    "Banco Central, no mercado de câmbio.",
+    "Anvisa, como órgão anuente."
+   ],
+   "answer": 1,
+   "explanation": "Decom.",
+   "optionNotes": [
+    "Cobra.",
+    "Decom.",
+    "Não.",
+    "Não.",
+    "Sanitário."
+   ],
+   "trap": "RFB."
+  },
+  {
+   "id": "comex-q58",
+   "lessonId": "comex-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É exemplo de financiamento ligado à exportação:",
+   "options": [
+    "o imposto seletivo sobre o produto.",
+    "a taxa de utilização do Siscomex.",
+    "a medida compensatória aplicada.",
+    "o licenciamento não automático.",
+    "o adiantamento sobre contrato de câmbio."
+   ],
+   "answer": 4,
+   "explanation": "ACC.",
+   "optionNotes": [
+    "Tributo.",
+    "Taxa.",
+    "Defesa.",
+    "Controle.",
+    "ACC."
+   ],
+   "trap": "Tributo."
+  },
+  {
+   "id": "comex-q59",
+   "lessonId": "comex-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O adiantamento obtido antes do embarque da mercadoria exportada é o:",
+   "options": [
+    "ACE, sobre cambiais entregues.",
+    "drawback na modalidade isenção.",
+    "ACC.",
+    "seguro de crédito à exportação.",
+    "crédito documentário irrevogável."
+   ],
+   "answer": 2,
+   "explanation": "Contrato.",
+   "optionNotes": [
+    "Pós-embarque.",
+    "Tributo.",
+    "Pré-embarque.",
+    "Seguro.",
+    "Pagamento."
+   ],
+   "trap": "ACE."
+  },
+  {
+   "id": "comex-q60",
+   "lessonId": "comex-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A cobertura de carga mais abrangente do padrão internacional é a:",
+   "options": [
+    "cláusula A.",
+    "cláusula B, intermediária.",
+    "cláusula C, básica.",
+    "cobertura de crédito externo.",
+    "apólice de responsabilidade civil."
+   ],
+   "answer": 0,
+   "explanation": "A.",
+   "optionNotes": [
+    "ICC.",
+    "Menor.",
+    "Restrita.",
+    "Não é carga.",
+    "Outro."
+   ],
+   "trap": "C."
+  },
+  {
+   "id": "comex-q61",
+   "lessonId": "comex-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre o mercado de câmbio na Lei 14.286/2021:",
+   "options": [
+    "há limite anual de valor por empresa.",
+    "a taxa é fixada diariamente por decreto.",
+    "só o Banco Central compra e vende moeda.",
+    "as operações são livres, por instituições autorizadas.",
+    "exportações dispensam qualquer documentação."
+   ],
+   "answer": 3,
+   "explanation": "Livre e regulado.",
+   "optionNotes": [
+    "Sem limite.",
+    "Livre.",
+    "Não.",
+    "Arts. 2º e 3º.",
+    "Não."
+   ],
+   "trap": "Controle antigo."
+  },
+  {
+   "id": "comex-q62",
+   "lessonId": "comex-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Comissão de 4% sobre venda de US$ 50.000 paga com dedução na fatura. O importador remete ao exportador:",
+   "options": [
+    "US$ 50.000.",
+    "US$ 48.000.",
+    "US$ 52.000.",
+    "US$ 2.000.",
+    "US$ 46.000."
+   ],
+   "answer": 1,
+   "explanation": "Líquido.",
+   "optionNotes": [
+    "Sem deduzir.",
+    "50.000 - 2.000.",
+    "Somou.",
+    "É a comissão.",
+    "8%."
+   ],
+   "trap": "Bruto."
+  },
+  {
+   "id": "comex-q63",
+   "lessonId": "comex-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O seguro de crédito à exportação protege contra:",
+   "options": [
+    "a avaria física da carga no porão.",
+    "a multa aduaneira por erro de registro.",
+    "a variação da taxa de câmbio.",
+    "o atraso do órgão anuente.",
+    "o não pagamento pelo importador."
+   ],
+   "answer": 4,
+   "explanation": "Crédito.",
+   "optionNotes": [
+    "Seguro de transporte.",
+    "Não.",
+    "Hedge.",
+    "Não.",
+    "Risco comercial e político."
+   ],
+   "trap": "Carga."
+  },
+  {
+   "id": "comex-q64",
+   "lessonId": "comex-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No termo CFR, o risco transfere-se ao comprador:",
+   "options": [
+    "na chegada ao porto de destino combinado.",
+    "na saída da fábrica do vendedor.",
+    "quando a carga está a bordo no porto de embarque.",
+    "após o desembaraço de importação.",
+    "na entrega descarregada no destino."
+   ],
+   "answer": 2,
+   "explanation": "Custo x risco.",
+   "optionNotes": [
+    "Custo, não risco.",
+    "EXW.",
+    "Grupo C.",
+    "Não.",
+    "DPU."
+   ],
+   "trap": "Destino."
+  },
+  {
+   "id": "comex-q65",
+   "lessonId": "comex-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Entre os termos, exclusivo para transporte aquaviário é:",
+   "options": [
+    "FOB.",
+    "FCA, entregue ao transportador.",
+    "CIP, com seguro incluído.",
+    "DAP, no local de destino.",
+    "EXW, no estabelecimento."
+   ],
+   "answer": 0,
+   "explanation": "FAS, FOB, CFR, CIF.",
+   "optionNotes": [
+    "Marítimo.",
+    "Qualquer.",
+    "Qualquer.",
+    "Qualquer.",
+    "Qualquer."
+   ],
+   "trap": "FCA."
+  },
+  {
+   "id": "comex-q66",
+   "lessonId": "comex-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O termo em que o vendedor paga também os tributos de importação é:",
+   "options": [
+    "DAP, entregue no local nomeado.",
+    "DPU, entregue e descarregado.",
+    "CIP, transporte e seguro pagos.",
+    "DDP.",
+    "CIF, custo, seguro e frete."
+   ],
+   "answer": 3,
+   "explanation": "DDP.",
+   "optionNotes": [
+    "Sem tributos.",
+    "Sem tributos.",
+    "Não.",
+    "Delivered Duty Paid.",
+    "Não."
+   ],
+   "trap": "DAP."
+  },
+  {
+   "id": "comex-q67",
+   "lessonId": "comex-l15",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Os Incoterms NÃO disciplinam:",
+   "options": [
+    "a repartição dos custos de transporte.",
+    "a transferência da propriedade da mercadoria.",
+    "o momento de passagem do risco.",
+    "a contratação de seguro em CIF e CIP.",
+    "a responsabilidade pelo desembaraço."
+   ],
+   "answer": 1,
+   "explanation": "Propriedade fica no contrato.",
+   "optionNotes": [
+    "Disciplinam.",
+    "Fora do escopo.",
+    "Disciplinam.",
+    "Disciplinam.",
+    "Disciplinam."
+   ],
+   "trap": "Achar que transfere."
+  },
+  {
+   "id": "comex-q68",
+   "lessonId": "comex-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quem emite um único contrato cobrindo vários modais é o:",
+   "options": [
+    "agente marítimo, representante do armador.",
+    "despachante aduaneiro do importador.",
+    "depositário do recinto alfandegado.",
+    "corretor de câmbio do exportador.",
+    "operador de transporte multimodal."
+   ],
+   "answer": 4,
+   "explanation": "Um contrato.",
+   "optionNotes": [
+    "Não.",
+    "Despacho.",
+    "Armazena.",
+    "Câmbio.",
+    "OTM."
+   ],
+   "trap": "Agente."
   }
  ]
 }
