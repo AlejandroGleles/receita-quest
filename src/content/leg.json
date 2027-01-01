@@ -156,6 +156,18 @@
    "title": "Decreto nº 13.200/2026 (Cide sobre gasolina)",
    "url": "https://www.legjur.com/legislacao/htm/dec_00132002026",
    "type": "referencia"
+  },
+  {
+   "id": "leg-l15588",
+   "title": "Lei nº 15.588/2026 (regras transitórias do IS) — notícia",
+   "url": "https://www.sitecontabil.com.br/utilitarios2/noticias-ler.php?id=15407",
+   "type": "referencia"
+  },
+  {
+   "id": "leg-pec26",
+   "title": "PEC 26/2026: IPI até o início do IS — notícia",
+   "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/congresso-aprova-pec-ipi-imposto-seletivo-2027/",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -503,7 +515,8 @@
    },
    "pitfalls": [
     "IPI é noventena sim, anterioridade anual não.",
-    "Desconto incondicional e a base: a lei o incluía, mas o STF afastou a inclusão."
+    "Desconto incondicional e a base: a lei o incluía, mas o STF afastou a inclusão.",
+    "Atenção (2027): nos produtos que também sofrem Imposto Seletivo (veículos, embarcações, aeronaves, fumígenos, bebidas), a PEC 26/2026 manteve o IPI até 2 de fevereiro de 2027, quando o Seletivo começa a ser cobrado."
    ],
    "summary": [
     "Seletivo e não cumulativo.",
@@ -617,7 +630,8 @@
    "pitfalls": [
     "IS é extrafiscal: não confundir com a seletividade do IPI ou do ICMS.",
     "Não gera crédito.",
-    "O Seletivo não é não cumulativo."
+    "O Seletivo não é não cumulativo.",
+    "As regras transitórias da Lei 15.588/2026 fazem a cobrança começar em 2 de fevereiro de 2027 (ver a aula sobre sujeito passivo, base e apuração)."
    ],
    "summary": [
     "Saúde e meio ambiente.",
@@ -1580,6 +1594,292 @@
    "reviewedAt": "2027-01-01",
    "verification": "parcial",
    "checked": "redução temporária da Cide sobre gasolina (Decreto 13.200/2026); demais regras de memória"
+  },
+  {
+   "id": "leg-l27",
+   "topicCode": "8",
+   "covers": [
+    "8",
+    "8.1",
+    "8.2",
+    "8.3"
+   ],
+   "title": "CBS: princípios, hipóteses de incidência e imunidades",
+   "objectives": [
+    "Entender o desenho da CBS",
+    "Separar incidência, não incidência e imunidade"
+   ],
+   "sections": [
+    {
+     "heading": "Do zero: o que é a CBS",
+     "body": "A Contribuição sobre Bens e Serviços é federal, criada pela EC 132/2023 (CF, art. 195, V) e regulada pela LC 214/2025. É um IVA: cobrado em cada etapa, com desconto do que foi pago antes. É 'gêmea' do IBS (de Estados e Municípios): mesmos fatos geradores, bases, contribuintes, imunidades e regimes."
+    },
+    {
+     "heading": "Princípios",
+     "body": "Neutralidade (não distorcer decisões), base ampla, destino (arrecada onde se consome), não cumulatividade plena, cálculo por fora (não integra a própria base), alíquota uniforme com exceções apenas as previstas na Constituição, e desoneração de exportações e investimentos. Por ser contribuição social, observa a noventena e não a anterioridade do exercício."
+    },
+    {
+     "heading": "Incidência (arts. 4º e 5º)",
+     "body": "Incide sobre operações onerosas com bens ou serviços, inclusive direitos: compra e venda, troca, locação, licenciamento, cessão, doação com contrapartida. A forma jurídica e o lucro são irrelevantes. Também alcança certas operações gratuitas ou abaixo do mercado, como fornecimento a pessoas ligadas, brindes e bonificações, pelo valor de mercado."
+    },
+    {
+     "heading": "Não incidência (art. 6º)",
+     "body": "Serviços prestados por empregados e administradores; transferência entre estabelecimentos do mesmo contribuinte; incorporações, fusões e cisões; rendimentos financeiros e dividendos; contribuições associativas. Não incidência significa que o fato está fora do alcance da regra."
+    },
+    {
+     "heading": "Imunidades (arts. 8º e 9º)",
+     "body": "Imunidade é vedação constitucional de tributar: exportações; entes públicos; entidades religiosas e templos; partidos, sindicatos e instituições de educação e assistência sem fins lucrativos; livros, jornais, periódicos e o papel; fonogramas e videofonogramas musicais nacionais; radiodifusão de recepção livre e gratuita; ouro como ativo financeiro. A imunidade do ente ou entidade não alcança, em regra, as compras que ele faz."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma editora vende livros, exporta software e doa brindes aos clientes. Livros: imunes. Exportação: imune, com manutenção dos créditos. Brindes: podem ser tributados pelo valor de mercado, salvo exceções legais."
+   },
+   "pitfalls": [
+    "Imunidade de quem vende não é imunidade de quem compra.",
+    "Nem toda operação gratuita fica de fora.",
+    "CBS é contribuição: noventena."
+   ],
+   "summary": [
+    "IVA federal, gêmeo do IBS.",
+    "Incide sobre operações onerosas e algumas gratuitas.",
+    "Exportações e entidades listadas são imunes."
+   ],
+   "sourceIds": [
+    "leg-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 4 a 57 da LC 214/2025 consultados em 1º/1/2027 (resumo); detalhes podem exigir leitura do texto"
+  },
+  {
+   "id": "leg-l28",
+   "topicCode": "8.4",
+   "covers": [
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7"
+   ],
+   "title": "CBS: fato gerador, local, base e alíquotas",
+   "objectives": [
+    "Identificar quando, onde, sobre quanto e quanto"
+   ],
+   "sections": [
+    {
+     "heading": "Fato gerador (art. 10)",
+     "body": "Ocorre no momento do fornecimento. Em serviço ou fornecimento continuado, no primeiro entre o vencimento de cada parcela e o pagamento. Na importação de bens, na liberação aduaneira. Havendo pagamento antecipado, antecipa-se o tributo, ajustando depois."
+    },
+    {
+     "heading": "Local da operação (art. 11)",
+     "body": "Define para qual ente vai o IBS e segue o destino: bem móvel, onde é entregue; imóvel, onde está situado; serviço pessoal, onde é prestado; nos demais casos, o domicílio principal do adquirente. Para a CBS, que é federal, o local importa menos para a partilha, mas a regra é comum."
+    },
+    {
+     "heading": "Base de cálculo (art. 12)",
+     "body": "Valor da operação, incluindo acréscimos, juros, multas, encargos e descontos condicionais. Não integram a base: a própria CBS e o IBS, o IPI, descontos incondicionais e, na transição, ICMS, ISS, PIS e Cofins. Faltando valor ou sendo ele inidôneo, usa-se o valor de mercado ou arbitra-se (art. 13)."
+    },
+    {
+     "heading": "Alíquotas (arts. 14 a 20)",
+     "body": "A União fixa a alíquota da CBS por lei; o Senado calcula e fixa a alíquota de referência, aplicada se a lei não fixar outra. Em 2027 e 2028, a alíquota é a de referência reduzida em 0,1 ponto. A Resolução do Senado nº 61/2026 fixou a referência em 10,5%, resultando em 10,4%."
+    },
+    {
+     "heading": "Cálculo por fora",
+     "body": "Como o tributo não integra a própria base, a conta é direta: preço sem tributo × alíquota. Diferente do ICMS e do PIS/Cofins antigos, calculados 'por dentro' em vários casos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Venda por R$ 1.000 (sem tributos) em 2027, com frete cobrado do cliente de R$ 100. Base: R$ 1.100. CBS: 10,4% × 1.100 = R$ 114,40. O cliente ainda paga o IBS, à alíquota de 0,1%."
+   },
+   "pitfalls": [
+    "Desconto condicional integra a base; o incondicional não.",
+    "Alíquota de referência não é a efetiva em 2027.",
+    "Serviço continuado: vencimento ou pagamento."
+   ],
+   "summary": [
+    "Fato gerador no fornecimento.",
+    "Base: valor total, por fora.",
+    "2027: CBS de 10,4% e IBS de 0,1%."
+   ],
+   "sourceIds": [
+    "leg-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 10 a 20 da LC 214 e Resolução do Senado nº 61/2026"
+  },
+  {
+   "id": "leg-l29",
+   "topicCode": "8.8",
+   "covers": [
+    "8.8",
+    "8.9",
+    "8.10",
+    "8.11"
+   ],
+   "title": "CBS: sujeição passiva, extinção, pagamento indevido e ressarcimento",
+   "objectives": [
+    "Saber quem paga e como o débito se extingue",
+    "Distinguir restituição de ressarcimento"
+   ],
+   "sections": [
+    {
+     "heading": "Quem é contribuinte (arts. 21 a 23)",
+     "body": "O fornecedor que atua com habitualidade ou em caráter profissional, quem compra em leilão bens apreendidos ou abandonados, o importador e outros previstos em lei. Plataformas digitais podem responder solidariamente ou como substitutas em certos casos."
+    },
+    {
+     "heading": "Responsáveis (arts. 24 e 25)",
+     "body": "Respondem solidariamente, por exemplo, quem adquire sem documento fiscal, o transportador e o leiloeiro, e quem abusa da personalidade jurídica. Pertencer ao mesmo grupo econômico, sozinho, não basta. A responsabilidade alcança tributo, correção e multas."
+    },
+    {
+     "heading": "Como o débito se extingue (art. 27)",
+     "body": "Compensação com créditos; pagamento pelo contribuinte; split payment (o meio de pagamento separa e recolhe o tributo na liquidação); recolhimento pelo adquirente; ou pagamento pelo responsável. O split payment é implantado gradualmente a partir de 2027."
+    },
+    {
+     "heading": "Pagamento indevido ou a maior (art. 38)",
+     "body": "A restituição só cabe se a operação não gerou crédito ao adquirente, e observa o art. 166 do CTN (tributo que se repassa: prova de que assumiu o encargo ou autorização de quem assumiu)."
+    },
+    {
+     "heading": "Ressarcimento (art. 39)",
+     "body": "É a devolução em dinheiro do saldo credor. A apreciação leva até 30 dias para contribuintes em programas de conformidade, 60 dias em hipóteses especiais (como créditos de ativo imobilizado) e 180 dias nos demais; depois vem o pagamento em até 15 dias, com Selic se houver atraso."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Exportadora acumula créditos porque suas vendas são imunes. Ela não pede restituição (não houve pagamento indevido): pede ressarcimento do saldo credor, observando os prazos do art. 39."
+   },
+   "pitfalls": [
+    "Restituição: pagou indevidamente. Ressarcimento: tem saldo credor.",
+    "Grupo econômico sozinho não gera solidariedade.",
+    "Split payment é forma de extinção."
+   ],
+   "summary": [
+    "Contribuinte: fornecedor habitual e importador.",
+    "Extinção: compensação, pagamento, split, adquirente, responsável.",
+    "Ressarcimento: 30, 60 ou 180 dias."
+   ],
+   "sourceIds": [
+    "leg-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 4 a 57 da LC 214/2025 consultados em 1º/1/2027 (resumo); detalhes podem exigir leitura do texto"
+  },
+  {
+   "id": "leg-l30",
+   "topicCode": "8.12",
+   "covers": [
+    "8.12",
+    "8.13",
+    "8.14",
+    "8.15",
+    "8.16"
+   ],
+   "title": "CBS: apuração, créditos, devoluções, acréscimos e uso pessoal",
+   "objectives": [
+    "Apurar o saldo da CBS",
+    "Aplicar as regras de crédito e de consumo pessoal"
+   ],
+   "sections": [
+    {
+     "heading": "Regimes de apuração (arts. 41 a 46)",
+     "body": "O regime regular vale para quem não optou pelo Simples ou MEI; optante do Simples pode escolher apurar IBS e CBS pelo regular. A apuração é mensal e consolidada para todos os estabelecimentos. O Fisco pode oferecer apuração assistida: se confirmada ou não contestada no prazo, vale como confissão de dívida. Há ainda regimes específicos e diferenciados para certos setores."
+    },
+    {
+     "heading": "Não cumulatividade (arts. 47 a 55)",
+     "body": "O contribuinte se credita da CBS cobrada nas aquisições, em regra quando o débito do fornecedor é extinto, com documento fiscal eletrônico. Operações isentas, imunes, com alíquota zero, suspensas ou diferidas não geram crédito ao comprador. Nas saídas com imunidade ou isenção, estornam-se os créditos (a exportação é exceção); com alíquota zero, mantêm-se. O crédito não usado prescreve em cinco anos e, em regra, não se transfere."
+    },
+    {
+     "heading": "Devolução e cancelamento",
+     "body": "A operação desfeita usa a mesma base e alíquota da original (arts. 12 e 17). O fornecedor pode estornar o débito ou apropriar crédito (art. 47), para anular o efeito da venda que não se concretizou."
+    },
+    {
+     "heading": "Correção e acréscimos (art. 29)",
+     "body": "O pagamento em atraso sofre multa de mora de 0,33% por dia, limitada a 20%, e juros pela Selic, com 1% no mês do pagamento."
+    },
+    {
+     "heading": "Uso ou consumo pessoal (art. 57)",
+     "body": "Joias, obras de arte, bebidas alcoólicas, tabaco, armas, bens recreativos e estéticos e bens dados a sócios, empregados e familiares sem cobrança não geram crédito, salvo quando necessários à atividade nas hipóteses legais (por exemplo, quem revende bebidas). A lógica: consumo final não pode ser creditado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "No mês, uma empresa tem débitos de CBS de R$ 52.000 e créditos de R$ 31.000, dos quais R$ 1.000 referentes a bebidas para festa de sócios. Crédito válido: 30.000. Saldo a pagar: R$ 22.000."
+   },
+   "pitfalls": [
+    "Alíquota zero mantém crédito; isenção anula.",
+    "Apuração assistida não contestada vira confissão.",
+    "Consumo pessoal não gera crédito."
+   ],
+   "summary": [
+    "Mensal e consolidada.",
+    "Crédito depende da extinção do débito anterior.",
+    "Multa 0,33% ao dia, teto 20%, mais Selic."
+   ],
+   "sourceIds": [
+    "leg-lc214"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "arts. 4 a 57 da LC 214/2025 consultados em 1º/1/2027 (resumo); detalhes podem exigir leitura do texto"
+  },
+  {
+   "id": "leg-l31",
+   "topicCode": "9.3",
+   "covers": [
+    "9.3",
+    "9.4",
+    "9.5"
+   ],
+   "title": "Imposto Seletivo: sujeito passivo, base, apuração e o início em 2027",
+   "objectives": [
+    "Identificar contribuintes e base do IS",
+    "Conhecer o cronograma de 2027"
+   ],
+   "sections": [
+    {
+     "heading": "Contribuintes (LC 214)",
+     "body": "Em regra, o fabricante no primeiro fornecimento, o importador, o arrematante em leilão e o produtor extrativista de bens minerais. Também responde quem transporta ou mantém o produto sem documentação. A incidência é única: não há crédito nem nova cobrança nas etapas seguintes."
+    },
+    {
+     "heading": "Base de cálculo",
+     "body": "Em regra, o valor da operação na venda; na importação, o valor aduaneiro acrescido do II; para alguns produtos, o valor de referência ou de mercado; nas alíquotas específicas, a quantidade (litro, unidade). O IS não integra a própria base, mas integra a base do IBS e da CBS."
+    },
+    {
+     "heading": "Imunidades",
+     "body": "Não incide sobre exportações, salvo a extração de bens minerais, sobre energia elétrica e telecomunicações, nem sobre itens beneficiados com redução no IBS/CBS nas hipóteses legais."
+    },
+    {
+     "heading": "Início em 2027",
+     "body": "A Lei 15.588/2026 trouxe regras transitórias com efeitos a partir de 2 de fevereiro de 2027, baseadas na carga atual do IPI, com minerais em alíquota zero até o fim de 2027. Uma proposta de emenda (PEC 26/2026) manteve o IPI sobre os produtos do IS até essa data. O Executivo deve enviar até 31/5/2027 o projeto das alíquotas de 2028."
+    },
+    {
+     "heading": "Apuração",
+     "body": "Mensal, centralizada, com extinção por pagamento, split payment, responsável ou compensação de devoluções. A Receita pode apresentar apuração assistida, e a confirmação equivale a confissão de dívida."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Fabricante vende refrigerante ao distribuidor, que revende ao mercado. O IS é cobrado só na venda do fabricante; o distribuidor não debita nem se credita. O valor do IS entra na base do IBS e da CBS."
+   },
+   "pitfalls": [
+    "IS é monofásico, sem créditos.",
+    "Integra a base do IBS/CBS.",
+    "Extração mineral alcança exportação."
+   ],
+   "summary": [
+    "Contribuintes: fabricante, importador, extrator, arrematante.",
+    "Incidência única.",
+    "Cobrança a partir de 2/2/2027."
+   ],
+   "sourceIds": [
+    "leg-lc214",
+    "leg-l15588",
+    "leg-pec26"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "início em 2/2/2027 e minerais a zero (fontes jornalísticas; conferir texto oficial da Lei 15.588/2026)"
   }
  ],
  "cards": [
@@ -2416,6 +2716,186 @@
    "lessonId": "leg-l26",
    "front": "A alíquota pode ser alterada por decreto?",
    "back": "Sim, reduzida e restabelecida."
+  },
+  {
+   "id": "leg-c140",
+   "lessonId": "leg-l27",
+   "front": "Qual emenda criou a CBS?",
+   "back": "EC 132/2023."
+  },
+  {
+   "id": "leg-c141",
+   "lessonId": "leg-l27",
+   "front": "A CBS integra a própria base?",
+   "back": "Não; é calculada por fora."
+  },
+  {
+   "id": "leg-c142",
+   "lessonId": "leg-l27",
+   "front": "Fusão gera CBS?",
+   "back": "Não (art. 6º)."
+  },
+  {
+   "id": "leg-c143",
+   "lessonId": "leg-l27",
+   "front": "Livros pagam CBS?",
+   "back": "Não: imunes."
+  },
+  {
+   "id": "leg-c144",
+   "lessonId": "leg-l27",
+   "front": "Brindes podem ser tributados?",
+   "back": "Sim, pelo valor de mercado, nos casos do art. 5º."
+  },
+  {
+   "id": "leg-c145",
+   "lessonId": "leg-l27",
+   "front": "Exportações?",
+   "back": "Imunes, com créditos mantidos."
+  },
+  {
+   "id": "leg-c146",
+   "lessonId": "leg-l28",
+   "front": "Fato gerador na regra geral?",
+   "back": "No momento do fornecimento."
+  },
+  {
+   "id": "leg-c147",
+   "lessonId": "leg-l28",
+   "front": "Local na venda de bem móvel?",
+   "back": "Onde ele é entregue."
+  },
+  {
+   "id": "leg-c148",
+   "lessonId": "leg-l28",
+   "front": "Desconto incondicional integra a base?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c149",
+   "lessonId": "leg-l28",
+   "front": "Quem fixa a alíquota de referência?",
+   "back": "O Senado Federal."
+  },
+  {
+   "id": "leg-c150",
+   "lessonId": "leg-l28",
+   "front": "Alíquota da CBS em 2027?",
+   "back": "10,4% (referência de 10,5% menos 0,1)."
+  },
+  {
+   "id": "leg-c151",
+   "lessonId": "leg-l28",
+   "front": "IBS em 2027?",
+   "back": "0,1% (0,05 estadual e 0,05 municipal)."
+  },
+  {
+   "id": "leg-c152",
+   "lessonId": "leg-l29",
+   "front": "Cite formas de extinção do débito.",
+   "back": "Compensação, pagamento, split payment, recolhimento pelo adquirente, responsável."
+  },
+  {
+   "id": "leg-c153",
+   "lessonId": "leg-l29",
+   "front": "O que é split payment?",
+   "back": "Separação e recolhimento do tributo na liquidação financeira."
+  },
+  {
+   "id": "leg-c154",
+   "lessonId": "leg-l29",
+   "front": "Condição para restituir indébito?",
+   "back": "Não ter gerado crédito ao adquirente, com art. 166 do CTN."
+  },
+  {
+   "id": "leg-c155",
+   "lessonId": "leg-l29",
+   "front": "Prazo de ressarcimento em programa de conformidade?",
+   "back": "Até 30 dias."
+  },
+  {
+   "id": "leg-c156",
+   "lessonId": "leg-l29",
+   "front": "Prazo geral?",
+   "back": "Até 180 dias."
+  },
+  {
+   "id": "leg-c157",
+   "lessonId": "leg-l29",
+   "front": "Grupo econômico gera solidariedade por si só?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c158",
+   "lessonId": "leg-l30",
+   "front": "Periodicidade da apuração?",
+   "back": "Mensal, consolidada."
+  },
+  {
+   "id": "leg-c159",
+   "lessonId": "leg-l30",
+   "front": "Quando nasce o crédito, em regra?",
+   "back": "Quando o débito do fornecedor é extinto."
+  },
+  {
+   "id": "leg-c160",
+   "lessonId": "leg-l30",
+   "front": "Alíquota zero mantém créditos?",
+   "back": "Sim."
+  },
+  {
+   "id": "leg-c161",
+   "lessonId": "leg-l30",
+   "front": "Multa de mora da CBS?",
+   "back": "0,33% ao dia, até 20%."
+  },
+  {
+   "id": "leg-c162",
+   "lessonId": "leg-l30",
+   "front": "Prazo para usar o crédito?",
+   "back": "Cinco anos."
+  },
+  {
+   "id": "leg-c163",
+   "lessonId": "leg-l30",
+   "front": "Bebida para sócios gera crédito?",
+   "back": "Não (uso pessoal)."
+  },
+  {
+   "id": "leg-c164",
+   "lessonId": "leg-l31",
+   "front": "Quantas vezes o IS incide na cadeia?",
+   "back": "Uma só."
+  },
+  {
+   "id": "leg-c165",
+   "lessonId": "leg-l31",
+   "front": "O IS gera crédito?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c166",
+   "lessonId": "leg-l31",
+   "front": "O IS integra a base da CBS?",
+   "back": "Sim."
+  },
+  {
+   "id": "leg-c167",
+   "lessonId": "leg-l31",
+   "front": "Quando começa a cobrança?",
+   "back": "2 de fevereiro de 2027."
+  },
+  {
+   "id": "leg-c168",
+   "lessonId": "leg-l31",
+   "front": "Quem é contribuinte na extração mineral?",
+   "back": "O produtor extrativista."
+  },
+  {
+   "id": "leg-c169",
+   "lessonId": "leg-l31",
+   "front": "Alíquota dos minerais em 2027?",
+   "back": "Zero (regra transitória)."
   }
  ],
  "questions": [
@@ -5274,6 +5754,606 @@
     "Tributo é exigido."
    ],
    "trap": "Manter o benefício."
+  },
+  {
+   "id": "leg-q120",
+   "lessonId": "leg-l27",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A CBS incide, como regra, sobre",
+   "options": [
+    "operações onerosas com bens e serviços.",
+    "o lucro líquido das empresas.",
+    "a propriedade de bens duráveis.",
+    "a folha de salários da firma.",
+    "as transmissões por herança."
+   ],
+   "answer": 0,
+   "explanation": "Art. 4º.",
+   "optionNotes": [
+    "Correta.",
+    "É CSLL e IRPJ.",
+    "É patrimônio.",
+    "É previdenciária.",
+    "É ITCD."
+   ],
+   "trap": "Confundir com tributo sobre renda."
+  },
+  {
+   "id": "leg-q121",
+   "lessonId": "leg-l27",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A transferência de mercadorias entre filiais do mesmo contribuinte",
+   "options": [
+    "é tributada a valor de mercado.",
+    "é imune por força da Constituição.",
+    "gera crédito presumido ao destino.",
+    "não sofre incidência da CBS.",
+    "paga a CBS com redução de 60%."
+   ],
+   "answer": 3,
+   "explanation": "Art. 6º.",
+   "optionNotes": [
+    "Não há operação com terceiro.",
+    "É não incidência legal.",
+    "Não há.",
+    "Correta.",
+    "Não se aplica."
+   ],
+   "trap": "Chamar de imunidade."
+  },
+  {
+   "id": "leg-q122",
+   "lessonId": "leg-l27",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A imunidade de uma entidade religiosa, quanto às compras que ela faz,",
+   "options": [
+    "alcança todos os fornecedores.",
+    "em regra não se estende.",
+    "gera crédito para a entidade.",
+    "depende de ato do Senado Federal.",
+    "reduz a alíquota à metade."
+   ],
+   "answer": 1,
+   "explanation": "Art. 9º, § 4º.",
+   "optionNotes": [
+    "Não se estende.",
+    "Correta.",
+    "Não há.",
+    "Não há.",
+    "Não existe."
+   ],
+   "trap": "Estender ao fornecedor."
+  },
+  {
+   "id": "leg-q123",
+   "lessonId": "leg-l27",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Por ser contribuição social, o aumento da CBS observa",
+   "options": [
+    "a anterioridade do exercício apenas.",
+    "nenhuma espécie de anterioridade.",
+    "um prazo de cento e vinte dias.",
+    "somente a edição de decreto.",
+    "a anterioridade de noventa dias."
+   ],
+   "answer": 4,
+   "explanation": "Art. 195, § 6º.",
+   "optionNotes": [
+    "Regra de impostos.",
+    "Há noventena.",
+    "Não existe.",
+    "Exige lei.",
+    "Correta."
+   ],
+   "trap": "Aplicar regra de impostos."
+  },
+  {
+   "id": "leg-q124",
+   "lessonId": "leg-l27",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Entre as imunidades da CBS previstas na LC 214 está a de",
+   "options": [
+    "medicamentos de uso contínuo.",
+    "transporte aéreo regional.",
+    "livros e o papel de impressão.",
+    "cesta básica nacional.",
+    "serviços de advocacia."
+   ],
+   "answer": 2,
+   "explanation": "Art. 9º.",
+   "optionNotes": [
+    "Há redução, não imunidade.",
+    "Há regime, não imunidade.",
+    "Correta.",
+    "Alíquota zero.",
+    "Há redução de alíquota."
+   ],
+   "trap": "Confundir imunidade e alíquota zero."
+  },
+  {
+   "id": "leg-q125",
+   "lessonId": "leg-l28",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não integra a base de cálculo da CBS o",
+   "options": [
+    "desconto sem condição.",
+    "juro cobrado do cliente.",
+    "desconto sob condição.",
+    "frete cobrado na nota.",
+    "encargo por atraso."
+   ],
+   "answer": 0,
+   "explanation": "Art. 12.",
+   "optionNotes": [
+    "Correta.",
+    "Integra.",
+    "Integra.",
+    "Integra.",
+    "Integra."
+   ],
+   "trap": "Confundir os descontos."
+  },
+  {
+   "id": "leg-q126",
+   "lessonId": "leg-l28",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em serviço de execução continuada, o fato gerador ocorre no",
+   "options": [
+    "encerramento total do contrato.",
+    "último dia do ano-calendário.",
+    "ato de assinatura do contrato.",
+    "vencimento ou pagamento, o primeiro.",
+    "registro contábil no prestador."
+   ],
+   "answer": 3,
+   "explanation": "Art. 10.",
+   "optionNotes": [
+    "Não se espera o fim.",
+    "Não é o critério.",
+    "Ainda não há fornecimento.",
+    "Correta.",
+    "Não é o critério."
+   ],
+   "trap": "Esperar o fim."
+  },
+  {
+   "id": "leg-q127",
+   "lessonId": "leg-l28",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A venda de um bem móvel é considerada realizada, para fins de local, onde",
+   "options": [
+    "o vendedor tem a matriz.",
+    "o bem é entregue.",
+    "o contrato foi assinado.",
+    "a nota fiscal é impressa.",
+    "o pagamento é processado."
+   ],
+   "answer": 1,
+   "explanation": "Art. 11, I.",
+   "optionNotes": [
+    "Lógica de origem.",
+    "Correta.",
+    "Irrelevante.",
+    "Irrelevante.",
+    "Irrelevante."
+   ],
+   "trap": "Pensar na origem."
+  },
+  {
+   "id": "leg-q128",
+   "lessonId": "leg-l28",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 2027, a alíquota efetiva padrão da CBS é de",
+   "options": [
+    "10,5% sobre a base.",
+    "8,8% sobre a base.",
+    "26,5% sobre a base.",
+    "0,9% sobre a base.",
+    "10,4% sobre a base."
+   ],
+   "answer": 4,
+   "explanation": "Redução de 0,1.",
+   "optionNotes": [
+    "É a de referência.",
+    "Estimativa antiga.",
+    "Soma estimada futura.",
+    "Teste de 2026.",
+    "Correta."
+   ],
+   "trap": "Usar a de referência."
+  },
+  {
+   "id": "leg-q129",
+   "lessonId": "leg-l28",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Se a lei federal não fixar alíquota própria, aplica-se",
+   "options": [
+    "a alíquota zero temporária.",
+    "a soma de PIS e Cofins.",
+    "a alíquota de referência.",
+    "a alíquota do IPI anterior.",
+    "a média das alíquotas do IBS."
+   ],
+   "answer": 2,
+   "explanation": "Art. 14.",
+   "optionNotes": [
+    "Não existe tal regra.",
+    "Extintos.",
+    "Correta.",
+    "Tributo diverso.",
+    "São separadas."
+   ],
+   "trap": "Achar que fica sem alíquota."
+  },
+  {
+   "id": "leg-q130",
+   "lessonId": "leg-l29",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No split payment, o tributo é segregado e recolhido",
+   "options": [
+    "na liquidação do pagamento.",
+    "na declaração anual.",
+    "na entrada em estoque.",
+    "na emissão do pedido.",
+    "na auditoria fiscal."
+   ],
+   "answer": 0,
+   "explanation": "Arts. 31 a 35.",
+   "optionNotes": [
+    "Correta.",
+    "Não há declaração anual.",
+    "Não é o momento.",
+    "Não há pagamento.",
+    "Não é o meio."
+   ],
+   "trap": "Confundir com substituição."
+  },
+  {
+   "id": "leg-q131",
+   "lessonId": "leg-l29",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O saldo credor acumulado por um exportador é objeto de pedido de",
+   "options": [
+    "restituição de indébito.",
+    "compensação com IRPJ.",
+    "anistia da contribuição.",
+    "ressarcimento do saldo.",
+    "transferência a terceiros."
+   ],
+   "answer": 3,
+   "explanation": "Art. 39.",
+   "optionNotes": [
+    "Não houve erro.",
+    "Tributo diverso.",
+    "É perdão de multa.",
+    "Correta.",
+    "Vedada em regra."
+   ],
+   "trap": "Trocar por restituição."
+  },
+  {
+   "id": "leg-q132",
+   "lessonId": "leg-l29",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A restituição de CBS paga a maior exige que a operação",
+   "options": [
+    "tenha sido à vista.",
+    "não tenha gerado crédito.",
+    "envolva exportação.",
+    "seja de serviço público.",
+    "use o split payment."
+   ],
+   "answer": 1,
+   "explanation": "Art. 38.",
+   "optionNotes": [
+    "Irrelevante.",
+    "Correta.",
+    "Irrelevante.",
+    "Irrelevante.",
+    "Irrelevante."
+   ],
+   "trap": "Restituir em duplicidade."
+  },
+  {
+   "id": "leg-q133",
+   "lessonId": "leg-l29",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sem programa de conformidade nem hipótese especial, o prazo de apreciação é de",
+   "options": [
+    "trinta dias corridos.",
+    "sessenta dias corridos.",
+    "quinze dias corridos.",
+    "trezentos e sessenta dias.",
+    "cento e oitenta dias."
+   ],
+   "answer": 4,
+   "explanation": "Art. 39.",
+   "optionNotes": [
+    "Conformidade.",
+    "Hipóteses especiais.",
+    "Pagamento posterior.",
+    "Não há.",
+    "Correta."
+   ],
+   "trap": "Trocar prazos."
+  },
+  {
+   "id": "leg-q134",
+   "lessonId": "leg-l29",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Responde solidariamente pela CBS, entre outros, quem",
+   "options": [
+    "apenas integra o mesmo grupo.",
+    "emite nota e paga no prazo.",
+    "adquire sem documento fiscal.",
+    "consome o bem em casa.",
+    "financia a compra como banco."
+   ],
+   "answer": 2,
+   "explanation": "Art. 24.",
+   "optionNotes": [
+    "Insuficiente.",
+    "Cumpre a obrigação.",
+    "Correta.",
+    "Consumidor regular.",
+    "Não há regra geral."
+   ],
+   "trap": "Responsabilizar o grupo."
+  },
+  {
+   "id": "leg-q135",
+   "lessonId": "leg-l30",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A apuração da CBS no regime regular é",
+   "options": [
+    "mensal e centralizada.",
+    "anual e por filial.",
+    "trimestral e por filial.",
+    "diária e por operação.",
+    "mensal e por produto."
+   ],
+   "answer": 0,
+   "explanation": "Arts. 42 e 43.",
+   "optionNotes": [
+    "Correta.",
+    "Errado nos dois pontos.",
+    "Não é.",
+    "O split é que é por operação.",
+    "É por contribuinte."
+   ],
+   "trap": "Apurar por filial."
+  },
+  {
+   "id": "leg-q136",
+   "lessonId": "leg-l30",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em vendas tributadas à alíquota zero, os créditos das compras são",
+   "options": [
+    "estornados por inteiro.",
+    "transferidos ao comprador.",
+    "reduzidos à metade.",
+    "mantidos pelo vendedor.",
+    "convertidos em custo."
+   ],
+   "answer": 3,
+   "explanation": "Art. 52.",
+   "optionNotes": [
+    "Regra da isenção.",
+    "Não se transferem.",
+    "Não há.",
+    "Correta.",
+    "Podem ser usados."
+   ],
+   "trap": "Igualar à isenção."
+  },
+  {
+   "id": "leg-q137",
+   "lessonId": "leg-l30",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compra de obra de arte para a sala do diretor, sem ligação com a atividade,",
+   "options": [
+    "gera crédito integral.",
+    "não gera crédito.",
+    "gera crédito em cinco anos.",
+    "gera crédito presumido.",
+    "gera crédito pela metade."
+   ],
+   "answer": 1,
+   "explanation": "Art. 57.",
+   "optionNotes": [
+    "Consumo pessoal.",
+    "Correta.",
+    "Não há.",
+    "Não há.",
+    "Não há."
+   ],
+   "trap": "Creditar tudo."
+  },
+  {
+   "id": "leg-q138",
+   "lessonId": "leg-l30",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Débito pago com trinta dias de atraso sofre multa de mora de",
+   "options": [
+    "20% sobre o valor.",
+    "0,33% sobre o valor.",
+    "1% sobre o valor.",
+    "30% sobre o valor.",
+    "9,9% sobre o valor."
+   ],
+   "answer": 4,
+   "explanation": "30 × 0,33%.",
+   "optionNotes": [
+    "Teto após 61 dias.",
+    "É por dia.",
+    "Juro do mês.",
+    "Supera o teto.",
+    "Correta."
+   ],
+   "trap": "Esquecer a contagem diária."
+  },
+  {
+   "id": "leg-q139",
+   "lessonId": "leg-l30",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A apuração assistida apresentada pelo Fisco, sem manifestação no prazo,",
+   "options": [
+    "é descartada sem efeitos.",
+    "gera multa de ofício imediata.",
+    "vale como confissão de dívida.",
+    "suspende a exigência do tributo.",
+    "transfere a apuração ao Senado."
+   ],
+   "answer": 2,
+   "explanation": "Art. 46.",
+   "optionNotes": [
+    "Produz efeitos.",
+    "Não automaticamente.",
+    "Correta.",
+    "Ao contrário.",
+    "Sem sentido."
+   ],
+   "trap": "Supor que é só sugestão."
+  },
+  {
+   "id": "leg-q140",
+   "lessonId": "leg-l31",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Quanto às etapas da cadeia, o Imposto Seletivo",
+   "options": [
+    "incide uma única vez.",
+    "incide em todas, com crédito.",
+    "incide só no varejo final.",
+    "incide em todas, sem crédito.",
+    "incide a cada importação e revenda."
+   ],
+   "answer": 0,
+   "explanation": "Monofásico.",
+   "optionNotes": [
+    "Correta.",
+    "É o modelo do IVA.",
+    "É na origem.",
+    "Seria cumulativo.",
+    "Única."
+   ],
+   "trap": "Tratar como CBS."
+  },
+  {
+   "id": "leg-q141",
+   "lessonId": "leg-l31",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O valor do Imposto Seletivo, em relação à base da CBS,",
+   "options": [
+    "é excluído dessa base.",
+    "gera crédito contra ela.",
+    "substitui a própria CBS.",
+    "é incluído nessa base.",
+    "reduz a alíquota dela."
+   ],
+   "answer": 3,
+   "explanation": "LC 214.",
+   "optionNotes": [
+    "Integra.",
+    "Não há crédito.",
+    "São cumulados.",
+    "Correta.",
+    "Não há efeito."
+   ],
+   "trap": "Excluir."
+  },
+  {
+   "id": "leg-q142",
+   "lessonId": "leg-l31",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É contribuinte do IS na importação o",
+   "options": [
+    "consumidor do mercado interno.",
+    "próprio importador do bem.",
+    "exportador no exterior.",
+    "transportador internacional.",
+    "varejista que revende."
+   ],
+   "answer": 1,
+   "explanation": "LC 214.",
+   "optionNotes": [
+    "Não é contribuinte.",
+    "Correta.",
+    "Fora do alcance.",
+    "Não é a regra.",
+    "Incidência única."
+   ],
+   "trap": "Cobrar na revenda."
+  },
+  {
+   "id": "leg-q143",
+   "lessonId": "leg-l31",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 2027, os bens minerais extraídos, pela regra transitória, têm alíquota",
+   "options": [
+    "de um por cento fixo.",
+    "igual à do IPI antigo.",
+    "definida pelo Senado.",
+    "de vinte e cinco centésimos.",
+    "reduzida a zero."
+   ],
+   "answer": 4,
+   "explanation": "Lei 15.588 e MP 1.399/2026.",
+   "optionNotes": [
+    "É o teto constitucional.",
+    "Vale para outros itens.",
+    "É por lei.",
+    "Teto da LC.",
+    "Correta."
+   ],
+   "trap": "Aplicar o teto."
+  },
+  {
+   "id": "leg-q144",
+   "lessonId": "leg-l31",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A exportação de bem mineral extraído, quanto ao IS,",
+   "options": [
+    "é sempre imune ao tributo.",
+    "gera ressarcimento de IS.",
+    "pode ser alcançada.",
+    "sofre alíquota de vinte por cento.",
+    "depende de autorização estadual."
+   ],
+   "answer": 2,
+   "explanation": "CF, art. 153, § 6º, VII.",
+   "optionNotes": [
+    "Há exceção constitucional.",
+    "Não há crédito.",
+    "Correta.",
+    "Acima do teto.",
+    "É federal."
+   ],
+   "trap": "Estender a imunidade."
   }
  ]
 }
