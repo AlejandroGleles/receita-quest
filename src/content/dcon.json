@@ -6,6 +6,18 @@
    "title": "Constituição Federal de 1988",
    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
    "type": "norma"
+  },
+  {
+   "id": "dcon-l9868",
+   "title": "Lei nº 9.868/1999 (ADI e ADC)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dcon-l9882",
+   "title": "Lei nº 9.882/1999 (ADPF)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9882.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -131,6 +143,455 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "dcon-l4",
+   "topicCode": "1",
+   "covers": [
+    "1",
+    "2"
+   ],
+   "title": "Estado e separação de Poderes",
+   "objectives": [
+    "Identificar os elementos do Estado",
+    "Distinguir formas de Estado, de governo e sistemas",
+    "Separar funções típicas e atípicas"
+   ],
+   "sections": [
+    {
+     "heading": "Começando do zero",
+     "body": "Estado é a organização política de um POVO, em um TERRITÓRIO, com SOBERANIA (alguns acrescentam a finalidade). Nação é um vínculo cultural; povo é o vínculo jurídico (os nacionais); população é quem está no território."
+    },
+    {
+     "heading": "Três classificações que a prova mistura",
+     "body": "FORMA DE ESTADO: unitário ou federado (distribuição territorial do poder).\nFORMA DE GOVERNO: república ou monarquia (como se chega e permanece no poder; república: eletividade, temporariedade, responsabilização).\nSISTEMA DE GOVERNO: presidencialismo ou parlamentarismo (relação entre Executivo e Legislativo).\nREGIME: democracia ou autocracia.\nBrasil: federação, república, presidencialismo, Estado Democrático de Direito."
+    },
+    {
+     "heading": "Soberania x autonomia",
+     "body": "Soberana é a República Federativa do Brasil. União, estados, DF e municípios são AUTÔNOMOS: auto-organização, autogoverno, autoadministração e autolegislação."
+    },
+    {
+     "heading": "Poderes e funções",
+     "body": "O poder é uno; dividem-se funções (Montesquieu). Legislativo: legisla e FISCALIZA (ambas típicas). Executivo: administra. Judiciário: julga. Cada um exerce funções ATÍPICAS: o Executivo edita medida provisória; o Senado julga crime de responsabilidade; o tribunal administra seus servidores e elabora seu regimento."
+    },
+    {
+     "heading": "Freios e contrapesos",
+     "body": "Independentes e harmônicos (art. 2º). Exemplos: veto presidencial e sua derrubada; controle de constitucionalidade; aprovação pelo Senado de ministros do STF. A separação de Poderes é cláusula pétrea."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Classifique: o Congresso julga anualmente as contas do Presidente. É fiscalização (função típica do Legislativo), não julgamento jurisdicional. Já o Senado julgar o Presidente por crime de responsabilidade é função atípica (julgar)."
+   },
+   "pitfalls": [
+    "Fiscalizar é função TÍPICA do Legislativo, junto com legislar.",
+    "Municípios integram a federação no Brasil (arts. 1º e 18).",
+    "Territórios federais não são entes federativos."
+   ],
+   "summary": [
+    "Povo, território, soberania.",
+    "Forma de Estado, forma e sistema de governo são coisas diferentes.",
+    "Funções típicas e atípicas."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l5",
+   "topicCode": "3",
+   "covers": [
+    "3",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+   ],
+   "title": "Teoria da Constituição: conceito, origem, conteúdo, estrutura e classificação",
+   "objectives": [
+    "Distinguir os sentidos de Constituição",
+    "Classificar a CF/88",
+    "Conhecer a estrutura do texto"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Constituição é a norma fundamental que organiza o Estado, limita o poder e assegura direitos. Sentidos: SOCIOLÓGICO (Lassalle: soma dos fatores reais de poder); POLÍTICO (Schmitt: decisão política fundamental, distinta das 'leis constitucionais'); JURÍDICO (Kelsen: norma suprema do ordenamento)."
+    },
+    {
+     "heading": "Origens",
+     "body": "O constitucionalismo moderno nasce com as constituições escritas dos EUA (1787) e da França (1791), focadas em limitar o poder e garantir liberdades. Depois vem o constitucionalismo social (México 1917, Weimar 1919), com direitos sociais."
+    },
+    {
+     "heading": "Conteúdo e elementos",
+     "body": "Materialmente constitucional: matéria essencial (organização do poder e direitos). Formalmente constitucional: tudo o que está no texto. Elementos (José Afonso): orgânicos (Poderes), limitativos (direitos fundamentais), socioideológicos, de estabilização constitucional (intervenção, emendas, controle) e formais de aplicabilidade (ADCT, preâmbulo)."
+    },
+    {
+     "heading": "Estrutura da CF/88",
+     "body": "PREÂMBULO (sem força normativa autônoma, segundo o STF), parte permanente (9 títulos) e ADCT (normas de transição, com a mesma hierarquia)."
+    },
+    {
+     "heading": "Classificação da CF/88",
+     "body": "Promulgada (democrática), escrita, analítica, formal, dogmática, eclética, rígida (alteração por processo mais difícil), e considerada dirigente. Outorgada é a imposta; flexível altera-se como lei comum; semirrígida tem parte rígida e parte flexível (Império, 1824)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma norma do texto sobre um colégio federal (art. 242, §2º) é apenas FORMALMENTE constitucional: não trata de matéria essencial, mas só muda por emenda."
+   },
+   "pitfalls": [
+    "Preâmbulo não é parâmetro de controle.",
+    "Rigidez é o pressuposto do controle de constitucionalidade.",
+    "Dogmática (feita de uma vez) se opõe a histórica (formada ao longo do tempo)."
+   ],
+   "summary": [
+    "Lassalle, Schmitt, Kelsen.",
+    "CF/88: promulgada, escrita, rígida, analítica, formal.",
+    "Preâmbulo, permanente, ADCT."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l6",
+   "topicCode": "3.6",
+   "covers": [
+    "3.6",
+    "4",
+    "10"
+   ],
+   "title": "Interpretação constitucional, supremacia e hierarquia das normas",
+   "objectives": [
+    "Aplicar os princípios de interpretação",
+    "Explicar a supremacia",
+    "Posicionar tratados, leis e atos"
+   ],
+   "sections": [
+    {
+     "heading": "Por que há métodos próprios",
+     "body": "As normas constitucionais são abertas. Métodos: jurídico clássico (gramatical, histórico, sistemático, teleológico), tópico-problemático (parte do problema), hermenêutico-concretizador (parte da norma e da pré-compreensão) e normativo-estruturante (norma não se confunde com texto)."
+    },
+    {
+     "heading": "Princípios",
+     "body": "UNIDADE: sem antinomia real entre normas originárias. MÁXIMA EFETIVIDADE: sentido que dê mais eficácia, sobretudo a direitos. CONCORDÂNCIA PRÁTICA: harmonizar bens em conflito sem sacrificar um. FORÇA NORMATIVA. JUSTEZA (conformidade funcional): não subverter a repartição de funções. EFEITO INTEGRADOR. INTERPRETAÇÃO CONFORME: entre sentidos possíveis, o compatível com a CF, sem reescrever a lei."
+    },
+    {
+     "heading": "Mutação",
+     "body": "Muda o SENTIDO sem mudar o TEXTO, por interpretação ou costume, respeitados os limites do texto. É poder constituinte difuso."
+    },
+    {
+     "heading": "Supremacia",
+     "body": "Material (pelo conteúdo) e FORMAL (pela posição obtida com a rigidez). Dela decorre o controle de constitucionalidade."
+    },
+    {
+     "heading": "Hierarquia",
+     "body": "Topo: CF, emendas e tratados de direitos humanos aprovados em cada Casa, em dois turnos, por 3/5 (art. 5º, §3º). Tratados de direitos humanos sem esse rito: SUPRALEGAIS (STF). Demais tratados, leis complementares, ordinárias, delegadas, medidas provisórias, decretos legislativos e resoluções: nível legal. Decretos regulamentares e atos normativos: infralegais. Lei complementar NÃO é hierarquicamente superior à ordinária: têm campos e quóruns distintos. Não há hierarquia entre lei federal, estadual e municipal: há repartição de competências."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lei ordinária trata de matéria reservada à lei complementar: é inconstitucional por vício formal. Já uma LC que trate de matéria comum vale como lei ordinária e pode ser revogada por lei ordinária."
+   },
+   "pitfalls": [
+    "Interpretação conforme só cabe se a lei admitir mais de um sentido.",
+    "Tratado de direitos humanos sem o rito especial está abaixo da CF e acima das leis.",
+    "Mutação não é emenda."
+   ],
+   "summary": [
+    "Unidade, efetividade, concordância prática.",
+    "Rigidez gera supremacia formal.",
+    "LC x LO: competência e quórum."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l7",
+   "topicCode": "5",
+   "covers": [
+    "5",
+    "5.2"
+   ],
+   "title": "Eficácia das normas e normas programáticas",
+   "objectives": [
+    "Classificar a eficácia (José Afonso da Silva)",
+    "Reconhecer normas programáticas",
+    "Saber os remédios para a omissão"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia",
+     "body": "Toda norma constitucional tem ALGUMA eficácia. O que varia é se ela já produz todos os efeitos ou depende de lei."
+    },
+    {
+     "heading": "Três tipos",
+     "body": "PLENA: aplica-se direta, imediata e integralmente (ex.: art. 2º). CONTIDA (ou restringível): aplica-se de imediato, mas a lei pode restringir (ex.: art. 5º, XIII, liberdade de profissão, 'atendidas as qualificações que a lei estabelecer'). LIMITADA: depende de regulação para os efeitos principais (ex.: participação nos lucros, art. 7º, XI; greve do servidor, art. 37, VII)."
+    },
+    {
+     "heading": "Dois subtipos de limitada",
+     "body": "De princípio INSTITUTIVO (manda criar ou organizar órgãos e institutos) e de princípio PROGRAMÁTICO (fixa fins e programas ao Estado, como saúde e educação)."
+    },
+    {
+     "heading": "Efeitos mínimos das programáticas",
+     "body": "Mesmo sem lei, revogam normas anteriores incompatíveis, impedem leis contrárias, orientam a interpretação e vinculam o legislador. Não são mero conselho."
+    },
+    {
+     "heading": "Omissão",
+     "body": "Mandado de injunção (caso concreto: falta de norma inviabiliza direito) e ADI por omissão (controle abstrato)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Teste rápido: 'Posso exercer o direito hoje, sem lei?' Não: limitada. Sim, e a lei pode reduzir: contida. Sim, e a lei não pode reduzir: plena."
+   },
+   "pitfalls": [
+    "Contida nasce com eficácia total; a restrição vem depois.",
+    "Limitada não é norma sem eficácia.",
+    "Programática vincula o legislador."
+   ],
+   "summary": [
+    "Plena, contida, limitada.",
+    "Limitada: institutiva ou programática.",
+    "Omissão: MI e ADO."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l8",
+   "topicCode": "6",
+   "covers": [
+    "6",
+    "9"
+   ],
+   "title": "Poder constituinte, emenda, reforma e revisão",
+   "objectives": [
+    "Distinguir originário e derivados",
+    "Aplicar o processo de emenda",
+    "Reconhecer limites e cláusulas pétreas"
+   ],
+   "sections": [
+    {
+     "heading": "Originário",
+     "body": "Cria a Constituição. É inicial, ilimitado juridicamente (visão positivista), incondicionado e permanente. Por isso não há direito adquirido contra norma originária."
+    },
+    {
+     "heading": "Derivados",
+     "body": "REFORMADOR (emendas), REVISOR (revisão única, art. 3º do ADCT, já realizada em 1993-1994, por maioria absoluta em sessão unicameral) e DECORRENTE (constituições estaduais). São limitados e condicionados."
+    },
+    {
+     "heading": "Emenda (art. 60)",
+     "body": "INICIATIVA: 1/3 da Câmara ou do Senado; Presidente da República; mais da metade das Assembleias, cada uma por maioria relativa. Não há iniciativa popular expressa.\nTRAMITAÇÃO: cada Casa, DOIS turnos, 3/5 dos membros. Promulgação pelas MESAS da Câmara e do Senado. NÃO há sanção nem veto."
+    },
+    {
+     "heading": "Limites",
+     "body": "CIRCUNSTANCIAIS: intervenção federal, estado de defesa, estado de sítio. FORMAL: matéria de PEC rejeitada ou prejudicada não volta na mesma SESSÃO LEGISLATIVA. MATERIAIS (cláusulas pétreas, §4º): não se delibera proposta TENDENTE A ABOLIR a forma federativa; o voto direto, secreto, universal e periódico; a separação dos Poderes; os direitos e garantias individuais. Não há limite temporal na CF/88."
+    },
+    {
+     "heading": "Controle",
+     "body": "Emenda pode ser inconstitucional. O parlamentar tem legitimidade para mandado de segurança contra a tramitação de PEC que viole cláusula pétrea ou o devido processo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "PEC apresentada por 1/3 dos senadores, aprovada em dois turnos na Câmara e no Senado por 3/5: segue direto à promulgação pelas Mesas. Se rejeitada, não pode ser reapresentada na mesma sessão legislativa (já o projeto de lei rejeitado pode, com maioria absoluta)."
+   },
+   "pitfalls": [
+    "República e presidencialismo não estão no rol expresso do §4º.",
+    "Alterar cláusula pétrea é possível; abolir ou tender a abolir, não.",
+    "Sessão legislativa é anual; legislatura dura quatro anos."
+   ],
+   "summary": [
+    "Originário cria; derivado reforma.",
+    "3/5, dois turnos, sem sanção.",
+    "Pétreas: federação, voto, Poderes, direitos individuais."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l9",
+   "topicCode": "7",
+   "covers": [
+    "7",
+    "11"
+   ],
+   "title": "Princípios constitucionais e princípios fundamentais",
+   "objectives": [
+    "Decorar fundamentos, objetivos e princípios internacionais",
+    "Diferenciar os três grupos",
+    "Classificar os princípios"
+   ],
+   "sections": [
+    {
+     "heading": "Princípio x regra",
+     "body": "Regra: comando fechado (tudo ou nada). Princípio: mandado de otimização, aplicado por ponderação. Há princípios sensíveis (art. 34, VII: sua violação autoriza intervenção), extensíveis (aplicáveis aos estados) e estabelecidos (limitações espalhadas no texto)."
+    },
+    {
+     "heading": "Art. 1º: FUNDAMENTOS (SO-CI-DI-VA-PLU)",
+     "body": "SOberania, CIdadania, DIgnidade da pessoa humana, VAlores sociais do trabalho e da livre iniciativa, PLUralismo político. Parágrafo único: todo poder emana do povo, por representantes ou diretamente."
+    },
+    {
+     "heading": "Art. 3º: OBJETIVOS (verbos)",
+     "body": "Construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir desigualdades; promover o bem de todos, sem preconceitos."
+    },
+    {
+     "heading": "Art. 4º: RELAÇÕES INTERNACIONAIS",
+     "body": "Independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre os Estados; defesa da paz; solução pacífica dos conflitos; repúdio ao terrorismo e ao racismo; cooperação entre os povos; concessão de asilo político. Parágrafo único: integração latino-americana."
+    },
+    {
+     "heading": "Art. 2º",
+     "body": "Poderes: Legislativo, Executivo e Judiciário, independentes e harmônicos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Truque de prova: verbo no infinitivo indica objetivo (art. 3º); substantivo sobre o Estado interno, fundamento (art. 1º); relação com outros países, art. 4º."
+   },
+   "pitfalls": [
+    "Soberania é fundamento; independência nacional é princípio internacional.",
+    "Dignidade é fundamento, não objetivo.",
+    "Não confundir pluralismo político com pluripartidarismo apenas."
+   ],
+   "summary": [
+    "Art. 1º fundamentos; 3º objetivos; 4º internacionais."
+   ],
+   "sourceIds": [
+    "dcon-cf"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l10",
+   "topicCode": "8.1",
+   "covers": [
+    "8.1",
+    "8.2",
+    "8"
+   ],
+   "title": "Controle de constitucionalidade: conceito, modelos, ação e omissão",
+   "objectives": [
+    "Distinguir vícios e momentos do controle",
+    "Separar difuso e concentrado",
+    "Tratar a omissão"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Verificar se um ato é compatível com a Constituição. Pressupostos: Constituição rígida e um órgão competente. Parâmetro: CF (e o que tem o mesmo nível, o bloco de constitucionalidade)."
+    },
+    {
+     "heading": "Espécies de inconstitucionalidade",
+     "body": "FORMAL (vício no procedimento ou na competência: iniciativa, quórum) ou MATERIAL (conteúdo). Por AÇÃO (praticar ato contrário) ou por OMISSÃO (deixar de regulamentar). Originária ou superveniente: norma ANTERIOR à CF incompatível é tratada como NÃO RECEPÇÃO, não como inconstitucionalidade."
+    },
+    {
+     "heading": "Momento e órgão",
+     "body": "PREVENTIVO: Comissão de Constituição e Justiça, veto jurídico, mandado de segurança de parlamentar. REPRESSIVO: em regra judicial; o Congresso pode sustar atos que exorbitem o poder regulamentar ou a delegação (art. 49, V)."
+    },
+    {
+     "heading": "Modelos",
+     "body": "DIFUSO (norte-americano): qualquer juiz, em caso concreto, como questão incidental. CONCENTRADO (austríaco): um tribunal, em ação abstrata. O Brasil é MISTO."
+    },
+    {
+     "heading": "Omissão",
+     "body": "ADO: controle abstrato; o STF dá ciência ao Poder competente e, sendo órgão administrativo, fixa 30 dias. Mandado de injunção: concreto e subjetivo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lei de iniciativa de parlamentar cria cargo no Executivo: vício formal de iniciativa (art. 61, §1º). A sanção do Presidente NÃO corrige o vício."
+   },
+   "pitfalls": [
+    "Sanção não convalida vício de iniciativa.",
+    "Lei anterior incompatível: revogada/não recepcionada.",
+    "Difuso não é exclusivo de tribunais."
+   ],
+   "summary": [
+    "Formal x material; ação x omissão.",
+    "Difuso incidental; concentrado abstrato.",
+    "Brasil: sistema misto."
+   ],
+   "sourceIds": [
+    "dcon-cf",
+    "dcon-l9868"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
+  },
+  {
+   "id": "dcon-l11",
+   "topicCode": "8.3",
+   "covers": [
+    "8.3",
+    "8.4",
+    "8.5"
+   ],
+   "title": "Controle difuso e concentrado: ações, competências e efeitos",
+   "objectives": [
+    "Identificar ação cabível e legitimados",
+    "Aplicar a reserva de plenário",
+    "Prever os efeitos das decisões"
+   ],
+   "sections": [
+    {
+     "heading": "Ações no STF",
+     "body": "ADI: lei ou ato normativo FEDERAL ou ESTADUAL. ADC: somente FEDERAL, exige controvérsia judicial relevante. ADO: omissão. ADPF: preceito fundamental, subsidiária (só se não houver outro meio eficaz); alcança lei municipal e pré-constitucional. Representação interventiva."
+    },
+    {
+     "heading": "Legitimados (art. 103)",
+     "body": "Presidente; Mesa do Senado; Mesa da Câmara; Mesa de Assembleia ou da Câmara Legislativa do DF; Governador; PGR; Conselho Federal da OAB; partido com representação no Congresso; confederação sindical ou entidade de classe de âmbito nacional. Pertinência temática é exigida de Mesas de Assembleia, Governadores e confederações/entidades de classe. A Mesa do CONGRESSO não está no rol."
+    },
+    {
+     "heading": "Tribunais (reserva de plenário, art. 97)",
+     "body": "Tribunal só declara inconstitucionalidade pela maioria absoluta do plenário ou órgão especial. Órgão fracionário não pode afastar a lei (Súmula Vinculante 10). Dispensa-se se o plenário ou o STF já decidiu. TJs julgam representação de lei estadual ou municipal em face da Constituição ESTADUAL."
+    },
+    {
+     "heading": "Efeitos no abstrato",
+     "body": "Erga omnes, vinculante (Judiciário e Administração, não o legislador) e, em regra, ex tunc. MODULAÇÃO: 2/3 dos ministros, por segurança jurídica ou interesse social (art. 27 da Lei 9.868). Não cabe desistência nem ação rescisória. ADI e ADC são ações de sinal trocado (dúplices)."
+    },
+    {
+     "heading": "Efeitos no difuso",
+     "body": "Em regra, entre as partes e ex tunc. No recurso extraordinário exige-se repercussão geral. O art. 52, X, prevê suspensão pelo Senado; o STF já sinalizou que, mesmo no difuso, sua decisão em plenário pode ter efeito geral, cabendo ao Senado dar publicidade: leia o enunciado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lei municipal contraria a CF: não cabe ADI no STF. Caminhos: controle difuso, ADPF (se não houver outro meio) ou representação no TJ tendo como parâmetro norma da Constituição estadual."
+   },
+   "pitfalls": [
+    "ADC só de norma federal.",
+    "Lei municipal não é objeto de ADI no STF.",
+    "Modulação exige 2/3, não maioria absoluta.",
+    "Efeito vinculante não prende o Legislativo."
+   ],
+   "summary": [
+    "ADI federal e estadual; ADC federal; ADPF subsidiária.",
+    "Plenário: maioria absoluta.",
+    "Modulação: 2/3."
+   ],
+   "sourceIds": [
+    "dcon-cf",
+    "dcon-l9868",
+    "dcon-l9882"
+   ],
+   "reviewedAt": "2026-12-31",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -187,6 +648,294 @@
    "lessonId": "dcon-l3",
    "front": "Prazo do mandado de segurança?",
    "back": "120 dias da ciência do ato (Lei 12.016/2009)."
+  },
+  {
+   "id": "dcon-c10",
+   "lessonId": "dcon-l4",
+   "front": "Soberania x autonomia na federação",
+   "back": "Soberana: a República; autônomos: os entes."
+  },
+  {
+   "id": "dcon-c11",
+   "lessonId": "dcon-l4",
+   "front": "Funções típicas do Legislativo",
+   "back": "Legislar e fiscalizar."
+  },
+  {
+   "id": "dcon-c12",
+   "lessonId": "dcon-l4",
+   "front": "Forma de governo do Brasil",
+   "back": "República."
+  },
+  {
+   "id": "dcon-c13",
+   "lessonId": "dcon-l4",
+   "front": "Sistema de governo do Brasil",
+   "back": "Presidencialismo."
+  },
+  {
+   "id": "dcon-c14",
+   "lessonId": "dcon-l4",
+   "front": "Exemplo de função atípica do Executivo",
+   "back": "Editar medida provisória."
+  },
+  {
+   "id": "dcon-c15",
+   "lessonId": "dcon-l4",
+   "front": "Territórios são entes federativos?",
+   "back": "Não; integram a União."
+  },
+  {
+   "id": "dcon-c16",
+   "lessonId": "dcon-l5",
+   "front": "Sentido sociológico (Lassalle)",
+   "back": "Fatores reais de poder."
+  },
+  {
+   "id": "dcon-c17",
+   "lessonId": "dcon-l5",
+   "front": "Sentido político (Schmitt)",
+   "back": "Decisão política fundamental."
+  },
+  {
+   "id": "dcon-c18",
+   "lessonId": "dcon-l5",
+   "front": "Constituição rígida",
+   "back": "Alteração por processo mais solene que o das leis."
+  },
+  {
+   "id": "dcon-c19",
+   "lessonId": "dcon-l5",
+   "front": "Outorgada x promulgada",
+   "back": "Imposta x democrática."
+  },
+  {
+   "id": "dcon-c20",
+   "lessonId": "dcon-l5",
+   "front": "Força normativa do preâmbulo",
+   "back": "Não é parâmetro de controle (STF)."
+  },
+  {
+   "id": "dcon-c21",
+   "lessonId": "dcon-l5",
+   "front": "Semirrígida no Brasil",
+   "back": "Constituição de 1824."
+  },
+  {
+   "id": "dcon-c22",
+   "lessonId": "dcon-l6",
+   "front": "Concordância prática",
+   "back": "Harmonizar bens em conflito sem anular nenhum."
+  },
+  {
+   "id": "dcon-c23",
+   "lessonId": "dcon-l6",
+   "front": "Mutação constitucional",
+   "back": "Novo sentido sem mudança de texto."
+  },
+  {
+   "id": "dcon-c24",
+   "lessonId": "dcon-l6",
+   "front": "Tratado de DH aprovado com 3/5 em 2 turnos",
+   "back": "Equivale a emenda."
+  },
+  {
+   "id": "dcon-c25",
+   "lessonId": "dcon-l6",
+   "front": "Tratado de DH sem o rito",
+   "back": "Supralegal."
+  },
+  {
+   "id": "dcon-c26",
+   "lessonId": "dcon-l6",
+   "front": "LC é superior à LO?",
+   "back": "Não; diferem em matéria e quórum."
+  },
+  {
+   "id": "dcon-c27",
+   "lessonId": "dcon-l6",
+   "front": "Quórum da lei complementar",
+   "back": "Maioria absoluta."
+  },
+  {
+   "id": "dcon-c28",
+   "lessonId": "dcon-l7",
+   "front": "Eficácia contida",
+   "back": "Imediata, mas restringível por lei."
+  },
+  {
+   "id": "dcon-c29",
+   "lessonId": "dcon-l7",
+   "front": "Exemplo clássico de contida",
+   "back": "Liberdade de profissão (art. 5º, XIII)."
+  },
+  {
+   "id": "dcon-c30",
+   "lessonId": "dcon-l7",
+   "front": "Eficácia limitada",
+   "back": "Depende de regulação para os efeitos principais."
+  },
+  {
+   "id": "dcon-c31",
+   "lessonId": "dcon-l7",
+   "front": "Programática sem lei produz efeito?",
+   "back": "Sim: revoga e impede normas contrárias."
+  },
+  {
+   "id": "dcon-c32",
+   "lessonId": "dcon-l7",
+   "front": "Remédio concreto contra omissão",
+   "back": "Mandado de injunção."
+  },
+  {
+   "id": "dcon-c33",
+   "lessonId": "dcon-l7",
+   "front": "Exemplo de limitada",
+   "back": "Greve do servidor público."
+  },
+  {
+   "id": "dcon-c34",
+   "lessonId": "dcon-l8",
+   "front": "Quórum de PEC",
+   "back": "3/5, em dois turnos, em cada Casa."
+  },
+  {
+   "id": "dcon-c35",
+   "lessonId": "dcon-l8",
+   "front": "Quem promulga emenda",
+   "back": "Mesas da Câmara e do Senado."
+  },
+  {
+   "id": "dcon-c36",
+   "lessonId": "dcon-l8",
+   "front": "Limites circunstanciais",
+   "back": "Intervenção, defesa e sítio."
+  },
+  {
+   "id": "dcon-c37",
+   "lessonId": "dcon-l8",
+   "front": "PEC rejeitada pode voltar quando?",
+   "back": "Só em outra sessão legislativa."
+  },
+  {
+   "id": "dcon-c38",
+   "lessonId": "dcon-l8",
+   "front": "Voto obrigatório é cláusula pétrea?",
+   "back": "Não; direto, secreto, universal e periódico são."
+  },
+  {
+   "id": "dcon-c39",
+   "lessonId": "dcon-l8",
+   "front": "Decorrente",
+   "back": "Poder das constituições estaduais."
+  },
+  {
+   "id": "dcon-c40",
+   "lessonId": "dcon-l9",
+   "front": "Fundamentos da República",
+   "back": "Soberania, cidadania, dignidade, trabalho e livre iniciativa, pluralismo."
+  },
+  {
+   "id": "dcon-c41",
+   "lessonId": "dcon-l9",
+   "front": "Como reconhecer objetivo do art. 3º",
+   "back": "Começa com verbo."
+  },
+  {
+   "id": "dcon-c42",
+   "lessonId": "dcon-l9",
+   "front": "Integração latino-americana",
+   "back": "Parágrafo único do art. 4º."
+  },
+  {
+   "id": "dcon-c43",
+   "lessonId": "dcon-l9",
+   "front": "Princípios sensíveis",
+   "back": "Art. 34, VII; violação admite intervenção."
+  },
+  {
+   "id": "dcon-c44",
+   "lessonId": "dcon-l9",
+   "front": "Repúdio ao racismo está no",
+   "back": "Art. 4º."
+  },
+  {
+   "id": "dcon-c45",
+   "lessonId": "dcon-l9",
+   "front": "Parágrafo único do art. 1º",
+   "back": "Soberania popular."
+  },
+  {
+   "id": "dcon-c46",
+   "lessonId": "dcon-l10",
+   "front": "Vício formal",
+   "back": "De competência ou procedimento."
+  },
+  {
+   "id": "dcon-c47",
+   "lessonId": "dcon-l10",
+   "front": "Norma pré-constitucional incompatível",
+   "back": "Não recepcionada."
+  },
+  {
+   "id": "dcon-c48",
+   "lessonId": "dcon-l10",
+   "front": "Quem faz controle difuso",
+   "back": "Qualquer juiz ou tribunal."
+  },
+  {
+   "id": "dcon-c49",
+   "lessonId": "dcon-l10",
+   "front": "Controle preventivo judicial",
+   "back": "MS impetrado por parlamentar."
+  },
+  {
+   "id": "dcon-c50",
+   "lessonId": "dcon-l10",
+   "front": "ADO dirigida a órgão administrativo",
+   "back": "Providências em 30 dias."
+  },
+  {
+   "id": "dcon-c51",
+   "lessonId": "dcon-l10",
+   "front": "Sanção sana vício de iniciativa?",
+   "back": "Não."
+  },
+  {
+   "id": "dcon-c52",
+   "lessonId": "dcon-l11",
+   "front": "Objeto da ADC",
+   "back": "Lei ou ato normativo federal."
+  },
+  {
+   "id": "dcon-c53",
+   "lessonId": "dcon-l11",
+   "front": "ADPF é",
+   "back": "Subsidiária."
+  },
+  {
+   "id": "dcon-c54",
+   "lessonId": "dcon-l11",
+   "front": "Reserva de plenário",
+   "back": "Maioria absoluta do plenário ou órgão especial."
+  },
+  {
+   "id": "dcon-c55",
+   "lessonId": "dcon-l11",
+   "front": "Quórum de modulação",
+   "back": "2/3 dos ministros."
+  },
+  {
+   "id": "dcon-c56",
+   "lessonId": "dcon-l11",
+   "front": "Vinculante alcança o legislador?",
+   "back": "Não."
+  },
+  {
+   "id": "dcon-c57",
+   "lessonId": "dcon-l11",
+   "front": "Legitimado com representação partidária",
+   "back": "Partido com parlamentar no Congresso."
   }
  ],
  "questions": [
@@ -477,6 +1226,966 @@
     "O art. 5º, LV, alcança expressamente."
    ],
    "trap": "Aplicação imediata não significa caráter absoluto."
+  },
+  {
+   "id": "dcon-q13",
+   "lessonId": "dcon-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No Brasil, república, federação e presidencialismo correspondem, respectivamente, a:",
+   "options": [
+    "forma de Estado, forma de governo e sistema de governo.",
+    "sistema de governo, forma de Estado e forma de governo.",
+    "regime político, sistema de governo e forma de Estado.",
+    "forma de governo, sistema de governo e regime político.",
+    "forma de governo, forma de Estado e sistema de governo."
+   ],
+   "answer": 4,
+   "explanation": "Três eixos distintos.",
+   "optionNotes": [
+    "Inverte as duas primeiras.",
+    "Troca as pontas.",
+    "Nenhuma correta.",
+    "Federação é forma de Estado.",
+    "Classificação correta."
+   ],
+   "trap": "Trocar forma e sistema."
+  },
+  {
+   "id": "dcon-q14",
+   "lessonId": "dcon-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O julgamento do Presidente da República pelo Senado em crime de responsabilidade representa:",
+   "options": [
+    "exercício de função típica pelo Poder Judiciário.",
+    "violação da separação entre os Poderes da União.",
+    "exercício de função atípica pelo Poder Legislativo.",
+    "exercício de função legislativa pelo Senado Federal.",
+    "controle jurisdicional exercido pelo STF sobre o ato."
+   ],
+   "answer": 2,
+   "explanation": "Freios e contrapesos.",
+   "optionNotes": [
+    "Quem julga é o Senado.",
+    "É previsto na CF.",
+    "Legislativo julgando.",
+    "Não se cria norma.",
+    "Não é o STF que julga."
+   ],
+   "trap": "Achar que só juiz julga."
+  },
+  {
+   "id": "dcon-q15",
+   "lessonId": "dcon-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre os entes da federação brasileira, é correto afirmar que:",
+   "options": [
+    "são autônomos, cabendo a soberania à República Federativa.",
+    "são soberanos nos limites de seus respectivos territórios.",
+    "a União é soberana e os demais entes são autônomos.",
+    "os municípios são descentralizações dos estados-membros.",
+    "os territórios federais têm autonomia política própria."
+   ],
+   "answer": 0,
+   "explanation": "Art. 18.",
+   "optionNotes": [
+    "Autonomia x soberania.",
+    "Não há soberania interna.",
+    "A União também é autônoma.",
+    "São entes federativos.",
+    "Integram a União."
+   ],
+   "trap": "Chamar a União de soberana."
+  },
+  {
+   "id": "dcon-q16",
+   "lessonId": "dcon-l4",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "São elementos tradicionalmente apontados como constitutivos do Estado:",
+   "options": [
+    "nação, idioma e religião oficial.",
+    "governo, partidos e eleições.",
+    "população, moeda e constituição escrita.",
+    "povo, território e soberania.",
+    "território, religião e forças armadas."
+   ],
+   "answer": 3,
+   "explanation": "Conceito.",
+   "optionNotes": [
+    "Elementos culturais.",
+    "Não constituem o Estado.",
+    "Moeda e texto não são exigidos.",
+    "Tríade clássica.",
+    "Religião não é elemento."
+   ],
+   "trap": "Confundir nação e povo."
+  },
+  {
+   "id": "dcon-q17",
+   "lessonId": "dcon-l4",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A função de fiscalização exercida pelo Congresso sobre o Executivo é:",
+   "options": [
+    "função atípica de natureza jurisdicional.",
+    "função típica do Poder Legislativo.",
+    "função atípica de natureza administrativa.",
+    "competência privativa do Poder Judiciário.",
+    "atribuição exclusiva do Tribunal de Contas."
+   ],
+   "answer": 1,
+   "explanation": "Art. 70.",
+   "optionNotes": [
+    "Não é julgamento judicial.",
+    "Legislar e fiscalizar.",
+    "Não é gestão interna.",
+    "Não.",
+    "O TCU auxilia o Congresso."
+   ],
+   "trap": "Marcar como atípica."
+  },
+  {
+   "id": "dcon-q18",
+   "lessonId": "dcon-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Quanto à origem e à estabilidade, a Constituição de 1988 é:",
+   "options": [
+    "outorgada e rígida.",
+    "promulgada e flexível.",
+    "cesarista e semirrígida.",
+    "outorgada e semirrígida.",
+    "promulgada e rígida."
+   ],
+   "answer": 4,
+   "explanation": "Constituinte de 1987-1988.",
+   "optionNotes": [
+    "Não foi imposta.",
+    "Exige 3/5 em dois turnos.",
+    "Não houve plebiscito imposto.",
+    "Descreve a de 1824.",
+    "Democrática e de alteração qualificada."
+   ],
+   "trap": "Confundir com 1824."
+  },
+  {
+   "id": "dcon-q19",
+   "lessonId": "dcon-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A concepção da Constituição como soma dos fatores reais de poder é de:",
+   "options": [
+    "Carl Schmitt, no sentido político.",
+    "Hans Kelsen, no sentido jurídico.",
+    "Ferdinand Lassalle.",
+    "Konrad Hesse, na força normativa.",
+    "Montesquieu, na divisão dos poderes."
+   ],
+   "answer": 2,
+   "explanation": "Autores.",
+   "optionNotes": [
+    "Decisão fundamental.",
+    "Norma suprema.",
+    "Sentido sociológico.",
+    "Reage a Lassalle.",
+    "Outro tema."
+   ],
+   "trap": "Trocar Schmitt e Lassalle."
+  },
+  {
+   "id": "dcon-q20",
+   "lessonId": "dcon-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Norma inserida no texto constitucional sem tratar de matéria essencial do Estado é:",
+   "options": [
+    "constitucional em sentido apenas formal.",
+    "materialmente constitucional e de eficácia limitada.",
+    "infraconstitucional, podendo ser revogada por lei.",
+    "de hierarquia inferior às demais normas do texto.",
+    "inconstitucional por vício de conteúdo originário."
+   ],
+   "answer": 0,
+   "explanation": "Forma x matéria.",
+   "optionNotes": [
+    "Está no texto.",
+    "Não é matéria essencial.",
+    "Só muda por emenda.",
+    "Não há hierarquia interna.",
+    "Norma originária não é inconstitucional."
+   ],
+   "trap": "Achar que lei pode alterá-la."
+  },
+  {
+   "id": "dcon-q21",
+   "lessonId": "dcon-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre o preâmbulo da Constituição de 1988, segundo o STF:",
+   "options": [
+    "é norma de reprodução obrigatória pelos estados.",
+    "integra o ADCT com a mesma força das demais regras.",
+    "é cláusula pétrea insuscetível de qualquer revisão.",
+    "não tem força normativa própria para o controle.",
+    "prevalece sobre os artigos da parte permanente."
+   ],
+   "answer": 3,
+   "explanation": "Entendimento consolidado.",
+   "optionNotes": [
+    "Não é obrigatória.",
+    "Não integra o ADCT.",
+    "Não.",
+    "Vetor de interpretação apenas.",
+    "Não."
+   ],
+   "trap": "Tratar como parâmetro."
+  },
+  {
+   "id": "dcon-q22",
+   "lessonId": "dcon-l5",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Normas que tratam da intervenção federal e do controle de constitucionalidade são elementos:",
+   "options": [
+    "orgânicos, que estruturam os Poderes.",
+    "de estabilização constitucional.",
+    "limitativos, que asseguram as liberdades.",
+    "socioideológicos, sobre o papel social do Estado.",
+    "formais de aplicabilidade, como as transitórias."
+   ],
+   "answer": 1,
+   "explanation": "Classificação de José Afonso.",
+   "optionNotes": [
+    "São os da organização.",
+    "Defesa da própria Constituição.",
+    "São os direitos.",
+    "Ordem econômica e social.",
+    "ADCT e preâmbulo."
+   ],
+   "trap": "Confundir com orgânicos."
+  },
+  {
+   "id": "dcon-q23",
+   "lessonId": "dcon-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Tratado de direitos humanos aprovado pelo rito ordinário tem, para o STF, posição:",
+   "options": [
+    "constitucional, equivalente a uma emenda.",
+    "de lei ordinária, como os demais tratados.",
+    "de lei complementar, pela relevância.",
+    "infralegal, como um decreto regulamentar.",
+    "supralegal, abaixo da Constituição."
+   ],
+   "answer": 4,
+   "explanation": "Art. 5º, §3º.",
+   "optionNotes": [
+    "Exigiria 3/5 em dois turnos.",
+    "São supralegais.",
+    "Não.",
+    "Não.",
+    "Entendimento consolidado."
+   ],
+   "trap": "Dar status constitucional automático."
+  },
+  {
+   "id": "dcon-q24",
+   "lessonId": "dcon-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quando há dois bens constitucionais em tensão, harmonizá-los sem sacrificar um deles atende à:",
+   "options": [
+    "máxima efetividade da norma de direito.",
+    "justeza ou conformidade funcional.",
+    "concordância prática ou harmonização.",
+    "interpretação conforme a Constituição.",
+    "supremacia formal do texto constitucional."
+   ],
+   "answer": 2,
+   "explanation": "Ponderação.",
+   "optionNotes": [
+    "Busca maior eficácia de uma.",
+    "Respeita a divisão de funções.",
+    "Definição.",
+    "Escolhe sentido de lei.",
+    "Hierarquia."
+   ],
+   "trap": "Confundir com unidade."
+  },
+  {
+   "id": "dcon-q25",
+   "lessonId": "dcon-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a relação entre lei complementar e lei ordinária, é correto afirmar:",
+   "options": [
+    "não há hierarquia, mas reserva de matéria e quórum próprios.",
+    "a lei complementar é superior e sempre prevalece.",
+    "a lei ordinária pode tratar de matéria reservada à complementar.",
+    "ambas exigem maioria absoluta para aprovação.",
+    "a lei complementar se equipara a uma emenda."
+   ],
+   "answer": 0,
+   "explanation": "Art. 69.",
+   "optionNotes": [
+    "STF.",
+    "Não há hierarquia.",
+    "Vício formal.",
+    "LO: maioria simples.",
+    "Não."
+   ],
+   "trap": "Afirmar hierarquia."
+  },
+  {
+   "id": "dcon-q26",
+   "lessonId": "dcon-l6",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A alteração do significado de um dispositivo sem mudança de seu texto chama-se:",
+   "options": [
+    "revisão constitucional do art. 3º do ADCT.",
+    "emenda constitucional aditiva.",
+    "recepção de norma anterior.",
+    "mutação constitucional.",
+    "desconstitucionalização."
+   ],
+   "answer": 3,
+   "explanation": "Poder difuso.",
+   "optionNotes": [
+    "Alterou o texto.",
+    "Muda o texto.",
+    "Trata de direito pré-constitucional.",
+    "Processo informal.",
+    "Norma antiga vira lei."
+   ],
+   "trap": "Chamar de reforma."
+  },
+  {
+   "id": "dcon-q27",
+   "lessonId": "dcon-l6",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A interpretação conforme a Constituição é adequada quando:",
+   "options": [
+    "a lei tem um só sentido, contrário à Constituição.",
+    "a norma admite sentidos e um deles é compatível.",
+    "o juiz deseja criar nova regra no lugar da lei.",
+    "há conflito entre duas normas originárias.",
+    "se trata de emenda ainda em tramitação."
+   ],
+   "answer": 1,
+   "explanation": "Limite: o texto.",
+   "optionNotes": [
+    "Declara-se inconstitucional.",
+    "Preserva a lei.",
+    "Não pode legislar.",
+    "Unidade.",
+    "Outro tema."
+   ],
+   "trap": "Usar para reescrever."
+  },
+  {
+   "id": "dcon-q28",
+   "lessonId": "dcon-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "'É livre o exercício de qualquer profissão, atendidas as qualificações que a lei estabelecer' é norma de eficácia:",
+   "options": [
+    "plena, que não admite nenhuma restrição legal.",
+    "limitada, dependente de lei para produzir efeitos.",
+    "programática, fixando metas ao legislador.",
+    "institutiva, mandando criar órgão profissional.",
+    "contida, com aplicação imediata e restringível."
+   ],
+   "answer": 4,
+   "explanation": "Sem lei, liberdade ampla.",
+   "optionNotes": [
+    "O texto admite lei.",
+    "Já vale sem lei.",
+    "Não é programa.",
+    "Não cria órgão.",
+    "A lei só restringe."
+   ],
+   "trap": "Marcar como limitada."
+  },
+  {
+   "id": "dcon-q29",
+   "lessonId": "dcon-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma norma programática, ainda sem regulamentação:",
+   "options": [
+    "não produz nenhum efeito até a edição da lei.",
+    "é mera recomendação sem caráter jurídico.",
+    "impede a edição de leis contrárias ao seu conteúdo.",
+    "autoriza o juiz a criar a política pública inteira.",
+    "tem eficácia plena e aplicação integral imediata."
+   ],
+   "answer": 2,
+   "explanation": "Efeitos mínimos.",
+   "optionNotes": [
+    "Tem eficácia mínima.",
+    "É norma.",
+    "Eficácia negativa.",
+    "Não é efeito automático.",
+    "Depende de atuação."
+   ],
+   "trap": "Achar que não vale nada."
+  },
+  {
+   "id": "dcon-q30",
+   "lessonId": "dcon-l7",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A falta de norma que torna inviável o exercício de direito em caso concreto autoriza:",
+   "options": [
+    "mandado de injunção.",
+    "habeas data perante o tribunal competente.",
+    "ação popular proposta por qualquer cidadão.",
+    "mandado de segurança contra lei em tese.",
+    "ação declaratória de constitucionalidade."
+   ],
+   "answer": 0,
+   "explanation": "Omissão.",
+   "optionNotes": [
+    "Art. 5º, LXXI.",
+    "Informações pessoais.",
+    "Anula ato lesivo.",
+    "Não cabe.",
+    "Confirma lei."
+   ],
+   "trap": "Usar mandado de segurança."
+  },
+  {
+   "id": "dcon-q31",
+   "lessonId": "dcon-l7",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A participação nos lucros 'conforme definido em lei' é exemplo de norma de eficácia:",
+   "options": [
+    "plena, exigível de imediato em todos os termos.",
+    "contida, já exigível e apenas restringível.",
+    "exaurida, típica das disposições transitórias.",
+    "limitada, que depende de regulamentação.",
+    "supralegal, posta acima da própria lei."
+   ],
+   "answer": 3,
+   "explanation": "'Conforme definido em lei'.",
+   "optionNotes": [
+    "Falta definição.",
+    "Não é exigível sem lei.",
+    "Não.",
+    "Precisa de lei.",
+    "Categoria de tratados."
+   ],
+   "trap": "Confundir com contida."
+  },
+  {
+   "id": "dcon-q32",
+   "lessonId": "dcon-l7",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Normas que determinam a criação ou estruturação de órgãos por lei são:",
+   "options": [
+    "limitadas de princípio programático.",
+    "limitadas de princípio institutivo.",
+    "contidas de princípio restringível.",
+    "plenas de princípio organizatório.",
+    "programáticas de eficácia exaurida."
+   ],
+   "answer": 1,
+   "explanation": "Subtipos.",
+   "optionNotes": [
+    "Fixam fins sociais.",
+    "Organizam institutos.",
+    "Não é o caso.",
+    "Dependem de lei.",
+    "Não."
+   ],
+   "trap": "Trocar institutivo e programático."
+  },
+  {
+   "id": "dcon-q33",
+   "lessonId": "dcon-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Aprovada a proposta de emenda nas duas Casas, a etapa seguinte é:",
+   "options": [
+    "a sanção ou o veto do Presidente da República.",
+    "o referendo popular obrigatório do texto.",
+    "a promulgação pelo Presidente do Senado, apenas.",
+    "o controle prévio obrigatório pelo Supremo.",
+    "a promulgação pelas Mesas da Câmara e do Senado."
+   ],
+   "answer": 4,
+   "explanation": "Sem sanção.",
+   "optionNotes": [
+    "Não há em emenda.",
+    "Não exigido.",
+    "São as Mesas.",
+    "Não existe.",
+    "Art. 60, §3º."
+   ],
+   "trap": "Aplicar o rito de lei."
+  },
+  {
+   "id": "dcon-q34",
+   "lessonId": "dcon-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não integra o rol expresso de cláusulas pétreas:",
+   "options": [
+    "a forma federativa de Estado.",
+    "o voto direto, secreto, universal e periódico.",
+    "a forma republicana de governo.",
+    "a separação dos Poderes da União.",
+    "os direitos e garantias individuais."
+   ],
+   "answer": 2,
+   "explanation": "Rol literal.",
+   "optionNotes": [
+    "Inciso I.",
+    "Inciso II.",
+    "Não está no §4º.",
+    "Inciso III.",
+    "Inciso IV."
+   ],
+   "trap": "Incluir república."
+  },
+  {
+   "id": "dcon-q35",
+   "lessonId": "dcon-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A Constituição não pode ser emendada na vigência de:",
+   "options": [
+    "intervenção federal, estado de defesa ou de sítio.",
+    "recesso parlamentar ou período eleitoral geral.",
+    "calamidade pública ou guerra cambial declarada.",
+    "medida provisória pendente de apreciação.",
+    "primeiro ano de cada legislatura federal."
+   ],
+   "answer": 0,
+   "explanation": "§1º.",
+   "optionNotes": [
+    "Limite circunstancial.",
+    "Não são vedações.",
+    "Não previstas.",
+    "Não impede.",
+    "Não há limite temporal."
+   ],
+   "trap": "Incluir calamidade."
+  },
+  {
+   "id": "dcon-q36",
+   "lessonId": "dcon-l8",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pode apresentar proposta de emenda à Constituição:",
+   "options": [
+    "um por cento do eleitorado nacional, por subscrição.",
+    "qualquer deputado federal ou senador, sozinho.",
+    "o Presidente do Supremo Tribunal Federal.",
+    "um terço, no mínimo, dos membros do Senado.",
+    "a maioria das Câmaras Municipais do país."
+   ],
+   "answer": 3,
+   "explanation": "Legitimados.",
+   "optionNotes": [
+    "É iniciativa de lei.",
+    "Exige 1/3.",
+    "Sem legitimidade.",
+    "Art. 60, I.",
+    "São as Assembleias."
+   ],
+   "trap": "Aplicar iniciativa popular."
+  },
+  {
+   "id": "dcon-q37",
+   "lessonId": "dcon-l8",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sobre a revisão prevista no ADCT, é correto afirmar:",
+   "options": [
+    "pode ser repetida a cada cinco anos pelo Congresso.",
+    "foi feita uma vez, em sessão unicameral e maioria absoluta.",
+    "exige três quintos em dois turnos em cada Casa.",
+    "não se sujeitava às cláusulas pétreas da Constituição.",
+    "foi realizada por assembleia eleita exclusivamente."
+   ],
+   "answer": 1,
+   "explanation": "1993-1994.",
+   "optionNotes": [
+    "Foi única.",
+    "Art. 3º.",
+    "É o rito da emenda.",
+    "Sujeitava-se.",
+    "Foi o Congresso."
+   ],
+   "trap": "Igualar a emenda."
+  },
+  {
+   "id": "dcon-q38",
+   "lessonId": "dcon-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É fundamento da República Federativa do Brasil:",
+   "options": [
+    "a garantia do desenvolvimento nacional.",
+    "a solução pacífica dos conflitos.",
+    "a erradicação da pobreza e da marginalização.",
+    "a autodeterminação dos povos.",
+    "o pluralismo político."
+   ],
+   "answer": 4,
+   "explanation": "SO-CI-DI-VA-PLU.",
+   "optionNotes": [
+    "Objetivo.",
+    "Relação internacional.",
+    "Objetivo.",
+    "Relação internacional.",
+    "Art. 1º, V."
+   ],
+   "trap": "Misturar com objetivos."
+  },
+  {
+   "id": "dcon-q39",
+   "lessonId": "dcon-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É objetivo fundamental previsto no art. 3º:",
+   "options": [
+    "a prevalência dos direitos humanos no mundo.",
+    "a dignidade da pessoa humana.",
+    "reduzir as desigualdades sociais e regionais.",
+    "os valores sociais do trabalho.",
+    "a concessão de asilo político."
+   ],
+   "answer": 2,
+   "explanation": "Verbo.",
+   "optionNotes": [
+    "Art. 4º.",
+    "Fundamento.",
+    "Inciso III.",
+    "Fundamento.",
+    "Art. 4º."
+   ],
+   "trap": "Substantivos."
+  },
+  {
+   "id": "dcon-q40",
+   "lessonId": "dcon-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Rege as relações internacionais do Brasil o princípio da:",
+   "options": [
+    "não intervenção.",
+    "cidadania ativa e participativa.",
+    "soberania, tal como prevista no art. 1º.",
+    "livre iniciativa entre as nações.",
+    "construção de sociedade solidária."
+   ],
+   "answer": 0,
+   "explanation": "Rol do art. 4º.",
+   "optionNotes": [
+    "Art. 4º, IV.",
+    "Fundamento.",
+    "Fundamento interno.",
+    "Fundamento.",
+    "Objetivo."
+   ],
+   "trap": "Confundir."
+  },
+  {
+   "id": "dcon-q41",
+   "lessonId": "dcon-l9",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A violação de princípio constitucional sensível por um estado autoriza:",
+   "options": [
+    "a dissolução da Assembleia Legislativa pelo Presidente.",
+    "a intervenção federal decretada de ofício, sem controle.",
+    "a perda da autonomia do estado por lei federal.",
+    "a intervenção federal, após representação ao STF.",
+    "apenas a recomendação do Senado ao Governador."
+   ],
+   "answer": 3,
+   "explanation": "ADI interventiva.",
+   "optionNotes": [
+    "Não existe.",
+    "Exige representação provida.",
+    "Vedado.",
+    "Art. 36, III.",
+    "Há intervenção."
+   ],
+   "trap": "Achar discricionária."
+  },
+  {
+   "id": "dcon-q42",
+   "lessonId": "dcon-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Segundo o art. 1º, parágrafo único, o povo exerce o poder:",
+   "options": [
+    "exclusivamente por representantes eleitos.",
+    "por representantes eleitos ou diretamente.",
+    "somente por plebiscitos e referendos periódicos.",
+    "por meio dos partidos políticos, apenas.",
+    "por delegação do Poder Executivo."
+   ],
+   "answer": 1,
+   "explanation": "Soberania popular.",
+   "optionNotes": [
+    "Há meios diretos.",
+    "Democracia semidireta.",
+    "Há representantes.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Só representação."
+  },
+  {
+   "id": "dcon-q43",
+   "lessonId": "dcon-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei de iniciativa parlamentar sobre matéria reservada ao Presidente, depois sancionada:",
+   "options": [
+    "é convalidada pela sanção do Chefe do Executivo.",
+    "é materialmente inconstitucional pelo conteúdo.",
+    "é válida se aprovada por maioria absoluta.",
+    "é apenas não recepcionada pela Constituição.",
+    "é formalmente inconstitucional, sem convalidação."
+   ],
+   "answer": 4,
+   "explanation": "Art. 61, §1º.",
+   "optionNotes": [
+    "Não convalida.",
+    "O vício é de procedimento.",
+    "Quórum não supre iniciativa.",
+    "É posterior.",
+    "STF."
+   ],
+   "trap": "Achar que a sanção cura."
+  },
+  {
+   "id": "dcon-q44",
+   "lessonId": "dcon-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei anterior a 1988, incompatível em conteúdo com a Constituição, é considerada:",
+   "options": [
+    "inconstitucional de forma superveniente, via ADI.",
+    "válida até que outra lei a revogue expressamente.",
+    "não recepcionada, ou seja, revogada.",
+    "recepcionada com força de emenda constitucional.",
+    "nula desde a sua própria publicação original."
+   ],
+   "answer": 2,
+   "explanation": "Recepção.",
+   "optionNotes": [
+    "ADI não alcança.",
+    "Não subsiste.",
+    "Direito pré-constitucional.",
+    "Não.",
+    "Era válida antes."
+   ],
+   "trap": "Cogitar ADI."
+  },
+  {
+   "id": "dcon-q45",
+   "lessonId": "dcon-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No controle difuso, a inconstitucionalidade é apreciada:",
+   "options": [
+    "como questão incidental em um caso concreto.",
+    "como pedido principal em ação abstrata no STF.",
+    "somente pelo Supremo, em plenário virtual.",
+    "apenas pelo Senado Federal, por resolução.",
+    "exclusivamente por tribunais de justiça."
+   ],
+   "answer": 0,
+   "explanation": "Incidenter tantum.",
+   "optionNotes": [
+    "Causa de pedir.",
+    "Concentrado.",
+    "Qualquer juiz.",
+    "Não julga.",
+    "Juízes também."
+   ],
+   "trap": "Restringir a tribunais."
+  },
+  {
+   "id": "dcon-q46",
+   "lessonId": "dcon-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Constitui controle preventivo de constitucionalidade:",
+   "options": [
+    "a ação direta contra lei já publicada.",
+    "a suspensão pelo Senado após decisão do STF.",
+    "a sustação de decreto que exorbite o poder.",
+    "o veto presidencial por inconstitucionalidade.",
+    "a arguição de inconstitucionalidade em apelação."
+   ],
+   "answer": 3,
+   "explanation": "Veto jurídico.",
+   "optionNotes": [
+    "Repressivo.",
+    "Posterior.",
+    "Repressivo.",
+    "Antes de virar lei.",
+    "Repressivo."
+   ],
+   "trap": "Confundir veto político."
+  },
+  {
+   "id": "dcon-q47",
+   "lessonId": "dcon-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Reconhecida a omissão em ação direta por órgão administrativo, o STF:",
+   "options": [
+    "edita a norma faltante em caráter definitivo.",
+    "determina providências no prazo de trinta dias.",
+    "intervém no órgão omisso e nomeia gestor.",
+    "apenas arquiva o processo com recomendação.",
+    "converte a ação em mandado de segurança."
+   ],
+   "answer": 1,
+   "explanation": "Texto constitucional.",
+   "optionNotes": [
+    "Não substitui na regra do §2º.",
+    "Art. 103, §2º.",
+    "Não há.",
+    "Há ciência e prazo.",
+    "Não."
+   ],
+   "trap": "Esquecer o prazo."
+  },
+  {
+   "id": "dcon-q48",
+   "lessonId": "dcon-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lei municipal anterior à Constituição, sem outro meio eficaz, pode ser discutida no STF por:",
+   "options": [
+    "ação direta de inconstitucionalidade genérica.",
+    "ação declaratória de constitucionalidade.",
+    "ação direta por omissão do município.",
+    "representação interventiva do Procurador.",
+    "arguição de descumprimento de preceito fundamental."
+   ],
+   "answer": 4,
+   "explanation": "Art. 1º da Lei 9.882.",
+   "optionNotes": [
+    "Não alcança municipal nem anterior.",
+    "Só federal.",
+    "Não é omissão.",
+    "Outro objeto.",
+    "ADPF subsidiária."
+   ],
+   "trap": "Usar ADI."
+  },
+  {
+   "id": "dcon-q49",
+   "lessonId": "dcon-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na declaração de inconstitucionalidade, a modulação de efeitos exige:",
+   "options": [
+    "maioria absoluta dos ministros do Supremo.",
+    "maioria simples dos presentes na sessão.",
+    "dois terços dos ministros do Supremo.",
+    "três quintos, como nas emendas à Constituição.",
+    "unanimidade dos ministros em plenário."
+   ],
+   "answer": 2,
+   "explanation": "Quórum qualificado.",
+   "optionNotes": [
+    "É para declarar.",
+    "Insuficiente.",
+    "Art. 27.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Confundir com declaração."
+  },
+  {
+   "id": "dcon-q50",
+   "lessonId": "dcon-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Câmara de tribunal afasta a incidência de lei sem declará-la inconstitucional. Isso:",
+   "options": [
+    "viola a cláusula de reserva de plenário.",
+    "é válido, pois não houve declaração expressa.",
+    "é válido, por ser controle difuso em caso concreto.",
+    "configura usurpação de competência do Senado.",
+    "exige apenas ratificação do presidente do tribunal."
+   ],
+   "answer": 0,
+   "explanation": "Art. 97.",
+   "optionNotes": [
+    "Súmula Vinculante 10.",
+    "O afastamento equivale.",
+    "Órgão fracionário não pode.",
+    "Não.",
+    "Não supre."
+   ],
+   "trap": "Aceitar afastamento disfarçado."
+  },
+  {
+   "id": "dcon-q51",
+   "lessonId": "dcon-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não é legitimada para propor ação direta de inconstitucionalidade:",
+   "options": [
+    "a Mesa da Câmara dos Deputados.",
+    "a Mesa de Assembleia Legislativa.",
+    "o Conselho Federal da OAB.",
+    "a Mesa do Congresso Nacional.",
+    "o Governador do Distrito Federal."
+   ],
+   "answer": 3,
+   "explanation": "Rol literal.",
+   "optionNotes": [
+    "Legitimada.",
+    "Com pertinência.",
+    "Universal.",
+    "Não está no art. 103.",
+    "Com pertinência."
+   ],
+   "trap": "Incluir Mesa do Congresso."
+  },
+  {
+   "id": "dcon-q52",
+   "lessonId": "dcon-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A eficácia vinculante das decisões em ADI não alcança:",
+   "options": [
+    "os demais órgãos do Poder Judiciário.",
+    "o Poder Legislativo em sua função de legislar.",
+    "a Administração Pública federal direta.",
+    "a Administração indireta dos municípios.",
+    "os tribunais e juízes dos estados."
+   ],
+   "answer": 1,
+   "explanation": "Art. 102, §2º.",
+   "optionNotes": [
+    "Alcança.",
+    "Evita fossilização.",
+    "Alcança.",
+    "Alcança.",
+    "Alcança."
+   ],
+   "trap": "Achar que proíbe nova lei."
   }
  ]
 }

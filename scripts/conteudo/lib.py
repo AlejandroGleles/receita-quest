@@ -1,5 +1,6 @@
 """Autoria compacta de conteúdo -> src/content/<id>.json. Uso: python3 scripts/conteudo/<lote>.py"""
 import json, pathlib
+from datetime import date
 
 def Q(d, stem, right, rnote, wrongs, why, trap):
     return (d, stem, right, rnote, wrongs, why, trap)
@@ -47,7 +48,7 @@ def append(sid, sources, lessons):
         lid = f"{sid}-l{n}"
         out["lessons"].append(dict(id=lid, topicCode=l["topic"], covers=l["covers"], title=l["title"], objectives=l["objectives"],
             sections=[dict(heading=h, body=b) for h, b in l["sections"]], example=dict(title="Exemplo resolvido", body=l["example"]),
-            pitfalls=l["pitfalls"], summary=l["summary"], sourceIds=[f"{sid}-{k}" for k in l["src"]], reviewedAt="2026-12-30",
+            pitfalls=l["pitfalls"], summary=l["summary"], sourceIds=[f"{sid}-{k}" for k in l["src"]], reviewedAt=date.today().isoformat(),
             verification=l["verification"], **({"checked": l["checked"]} if l["checked"] else {})))
         for front, back in l["cards"]:
             nc += 1
