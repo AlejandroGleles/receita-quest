@@ -90,6 +90,42 @@
    "title": "Lei Complementar nº 224/2025",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm",
    "type": "norma"
+  },
+  {
+   "id": "leg-l9249",
+   "title": "Lei nº 9.249/1995",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l8981",
+   "title": "Lei nº 8.981/1995",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8981.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-dl1598",
+   "title": "Decreto-Lei nº 1.598/1977",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1598.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l12973",
+   "title": "Lei nº 12.973/2014",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12973.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-l14596",
+   "title": "Lei nº 14.596/2023 (preços de transferência)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14596.htm",
+   "type": "norma"
+  },
+  {
+   "id": "leg-rir",
+   "title": "Decreto nº 9.580/2018 (Regulamento do IR)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -948,6 +984,339 @@
    "reviewedAt": "2027-01-01",
    "verification": "parcial",
    "checked": "limites da tributação mínima (Lei 15.270/2025); prazos e multa de memória"
+  },
+  {
+   "id": "leg-l17",
+   "topicCode": "1.4.1",
+   "covers": [
+    "1.4",
+    "1.4.1",
+    "1.4.2",
+    "1.4.3"
+   ],
+   "title": "IRPJ: fato gerador, contribuintes e base de cálculo",
+   "objectives": [
+    "Saber quando o lucro é apurado",
+    "Identificar contribuintes e as três formas de base"
+   ],
+   "sections": [
+    {
+     "heading": "Do zero: o que o IRPJ tributa",
+     "body": "O Imposto de Renda das Pessoas Jurídicas incide sobre o acréscimo patrimonial da empresa, isto é, o lucro. Não é a receita: receita é tudo que entra pela atividade; lucro é o que sobra segundo as regras fiscais. A base legal geral é o art. 43 do CTN, com detalhamento no Regulamento do IR (Decreto 9.580/2018)."
+    },
+    {
+     "heading": "Quando o fato gerador se completa",
+     "body": "A regra é a apuração trimestral, em períodos encerrados em 31/3, 30/6, 30/9 e 31/12 (Lei 9.430/1996, art. 1º). Quem está no lucro real pode optar pela apuração anual, em 31/12, pagando estimativas mensais. Há ainda apuração na data do evento em incorporação, fusão, cisão e extinção."
+    },
+    {
+     "heading": "Quem é contribuinte",
+     "body": "Pessoas jurídicas de direito privado domiciliadas no país, filiais e representantes de empresas estrangeiras e as pessoas físicas equiparadas (empresa individual que explora atividade econômica com habitualidade, incorporação imobiliária). Sociedade em conta de participação também apura, sob responsabilidade do sócio ostensivo. Consórcio de empresas não é contribuinte: cada consorciada tributa sua parte. Entidades imunes e isentas ficam fora dentro dos requisitos legais."
+    },
+    {
+     "heading": "Base de cálculo e alíquotas",
+     "body": "O art. 44 do CTN prevê três bases: lucro real, presumido ou arbitrado. Sobre qualquer delas, aplica-se 15% e, sobre a parcela que exceder R$ 20.000 multiplicados pelo número de meses do período, o adicional de 10%. No trimestre, o limite é R$ 60.000; no ano, R$ 240.000."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa apura lucro de R$ 100.000 no trimestre. IRPJ: 15% × 100.000 = R$ 15.000. Adicional: 10% × (100.000 − 60.000) = R$ 4.000. Total R$ 19.000. A CSLL é calculada separadamente."
+   },
+   "pitfalls": [
+    "Base é lucro, não receita.",
+    "Adicional só incide sobre o excedente.",
+    "Consórcio não é contribuinte."
+   ],
+   "summary": [
+    "Trimestral por regra; anual por opção no lucro real.",
+    "Bases: real, presumido, arbitrado.",
+    "15% + 10% sobre o excedente de R$ 20 mil/mês."
+   ],
+   "sourceIds": [
+    "leg-rir",
+    "leg-l8981"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l18",
+   "topicCode": "1.4.4",
+   "covers": [
+    "1.4.4"
+   ],
+   "title": "Despesas dedutíveis e indedutíveis",
+   "objectives": [
+    "Aplicar o critério de necessidade e usualidade",
+    "Reconhecer as principais vedações"
+   ],
+   "sections": [
+    {
+     "heading": "A regra geral",
+     "body": "No lucro real, parte-se do lucro contábil e ajusta-se. Uma despesa é dedutível quando é necessária à atividade, usual naquele tipo de negócio e comprovada (Lei 4.506/1964, art. 47, reproduzida no RIR). Se a contabilidade registrou uma despesa que a lei não aceita, ela é adicionada de volta no LALUR."
+    },
+    {
+     "heading": "Vedações da Lei 9.249, art. 13",
+     "body": "Provisões, salvo as de férias, 13º salário e as técnicas de seguradoras e previdência; depreciação, aluguel e manutenção de bens não ligados à produção ou comercialização; brindes; alimentação de sócios e administradores; e doações, exceto as previstas (por exemplo, instituições de ensino e pesquisa até 1,5% do lucro operacional e entidades civis de utilidade pública até 2%)."
+    },
+    {
+     "heading": "Tributos e multas",
+     "body": "Tributos são dedutíveis pela competência, exceto os com exigibilidade suspensa por depósito, reclamação, recurso ou liminar. A CSLL não é dedutível da própria base nem da do IRPJ. Multas por infração fiscal punitiva não são dedutíveis; as de natureza compensatória, como a de mora, são. Multas não tributárias (trânsito, por exemplo) também não."
+    },
+    {
+     "heading": "Perdas com créditos",
+     "body": "Não se deduz a provisão para devedores duvidosos, mas a perda efetiva, segundo a Lei 9.430, arts. 9º a 12. Créditos sem garantia até R$ 15.000, vencidos há mais de seis meses, independem de cobrança; de R$ 15.000 a R$ 100.000, vencidos há mais de um ano, exigem cobrança administrativa; acima de R$ 100.000, exigem cobrança judicial."
+    },
+    {
+     "heading": "Adicionar, excluir, compensar",
+     "body": "Adição: despesa contábil não aceita (soma). Exclusão: receita contábil não tributável ou benefício (subtrai). Compensação: prejuízo fiscal de períodos anteriores, limitado a 30% do lucro ajustado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lucro antes do IRPJ: R$ 500.000, já com CSLL de R$ 40.000, brindes de R$ 10.000 e multa punitiva de R$ 5.000 como despesas, e resultado positivo de equivalência de R$ 30.000 como receita. Lucro real: 500.000 + 40.000 + 10.000 + 5.000 − 30.000 = R$ 525.000."
+   },
+   "pitfalls": [
+    "Provisão é indedutível, salvo exceções.",
+    "Multa de mora é dedutível; multa de ofício não.",
+    "Tributo suspenso não se deduz."
+   ],
+   "summary": [
+    "Necessária, usual e comprovada.",
+    "Art. 13 da Lei 9.249 lista vedações.",
+    "Adições somam; exclusões subtraem."
+   ],
+   "sourceIds": [
+    "leg-l9249",
+    "leg-rir"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l19",
+   "topicCode": "1.4.6",
+   "covers": [
+    "1.4.6",
+    "1.4.7"
+   ],
+   "title": "Lucro presumido e lucro arbitrado",
+   "objectives": [
+    "Calcular a base presumida",
+    "Saber quando há arbitramento"
+   ],
+   "sections": [
+    {
+     "heading": "Lucro presumido: a ideia",
+     "body": "Em vez de apurar despesas, a lei presume que uma porcentagem da receita é lucro. Pode optar quem teve receita total de até R$ 78 milhões no ano anterior e não está obrigado ao lucro real (como bancos e quem tem lucros do exterior). A opção se manifesta no primeiro pagamento do ano e vale para todo o ano."
+    },
+    {
+     "heading": "Percentuais do IRPJ",
+     "body": "Comércio e indústria: 8%. Revenda de combustíveis: 1,6%. Transporte de passageiros: 16%. Serviços em geral: 32%. Serviços hospitalares e de transporte de cargas: 8%. A CSLL usa 12% para comércio e indústria e 32% para serviços. Somam-se integralmente à base os ganhos de capital e os rendimentos financeiros."
+    },
+    {
+     "heading": "Acréscimo da LC 224/2025",
+     "body": "Sobre a parcela da receita bruta que exceder R$ 5 milhões no ano, os percentuais de presunção são aumentados em 10% (8% vira 8,8%; 32% vira 35,2%). Vale para o IRPJ desde janeiro de 2026 e para a CSLL desde abril de 2026. O ponto tem sido discutido judicialmente."
+    },
+    {
+     "heading": "Arbitramento: quando",
+     "body": "Lei 8.981, art. 47: o contribuinte obrigado ao lucro real não mantém escrituração regular; a escrituração é imprestável ou revela fraude; não apresenta livros e documentos; optou indevidamente pelo presumido; entre outras. É uma forma de apuração, não uma penalidade."
+    },
+    {
+     "heading": "Arbitramento: como",
+     "body": "Com receita conhecida, usam-se os percentuais do presumido acrescidos de 20% (8% vira 9,6%; serviços, 32% vira 38,4%). Sem receita conhecida, a lei manda usar coeficientes sobre ativo, capital, patrimônio, compras ou folha. O próprio contribuinte pode se autoarbitrar quando a receita é conhecida."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Prestadora de serviços no presumido com receita trimestral de R$ 400.000 (abaixo do limite da LC 224): base = 32% × 400.000 = 128.000. IRPJ = 15% × 128.000 = 19.200 + 10% × (128.000 − 60.000) = 6.800. Total R$ 26.000."
+   },
+   "pitfalls": [
+    "Presunção aplica-se à receita, não ao lucro.",
+    "Arbitrado tem percentual maior, mas não é multa.",
+    "Ganho de capital entra inteiro."
+   ],
+   "summary": [
+    "Presumido: até R$ 78 milhões; opção anual.",
+    "8% geral; 32% serviços; +10% acima de R$ 5 milhões.",
+    "Arbitrado: presumido + 20%."
+   ],
+   "sourceIds": [
+    "leg-rir",
+    "leg-l8981",
+    "leg-l9249"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "parcial",
+   "checked": "acréscimo de 10% da LC 224/2025; demais regras de memória"
+  },
+  {
+   "id": "leg-l20",
+   "topicCode": "1.4.8",
+   "covers": [
+    "1.4.8",
+    "1.4.9"
+   ],
+   "title": "Lucros no exterior e preços de transferência",
+   "objectives": [
+    "Aplicar a tributação em bases universais",
+    "Explicar o princípio arm's length"
+   ],
+   "sections": [
+    {
+     "heading": "Bases universais",
+     "body": "Desde a Lei 9.249/1995, a pessoa jurídica brasileira é tributada pelo que ganha aqui e fora. Lucros, rendimentos e ganhos de capital do exterior entram no lucro real, e quem os tem é obrigado a esse regime. O imposto pago lá fora pode ser compensado, limitado ao imposto brasileiro sobre o mesmo resultado."
+    },
+    {
+     "heading": "Controladas e coligadas (Lei 12.973/2014)",
+     "body": "Controladas: a variação do investimento correspondente ao lucro da controlada é computada no lucro real em 31 de dezembro, mesmo sem distribuição. Coligadas: em regra, tributa-se quando o lucro é disponibilizado, se atendidos os requisitos (como não estar em paraíso fiscal nem ser controlada por quem esteja). Prejuízo no exterior não reduz o lucro obtido no Brasil."
+    },
+    {
+     "heading": "Preços de transferência: o problema",
+     "body": "Empresas do mesmo grupo podem combinar preços para levar lucro a países de menor tributação: exportar barato ou importar caro. O controle de preços de transferência ajusta a base quando o preço entre partes relacionadas diverge do que seria praticado entre independentes."
+    },
+    {
+     "heading": "Lei 14.596/2023",
+     "body": "Adotou o princípio arm's length (preço de plena concorrência), alinhado à OCDE, obrigatório desde 2024 e substituindo as margens fixas antigas. Primeiro delineia-se a transação; depois escolhe-se o método mais apropriado: preço independente comparável (PIC), preço de revenda menos lucro (PRL), custo mais lucro (MCL), margem líquida da transação (MLT), divisão do lucro (MDL) ou outro. Não há ordem obrigatória, mas o PIC é preferido quando há comparáveis confiáveis."
+    },
+    {
+     "heading": "Ajustes",
+     "body": "Se o preço praticado reduzir a base brasileira, adiciona-se a diferença. A lei trata de ajustes espontâneos, compensatórios e primários. Transações com países de tributação favorecida ou regimes privilegiados também são controladas, ainda que as partes não sejam relacionadas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Brasileira exporta à controlada um produto por R$ 70, quando independentes pagam R$ 100. A diferença de R$ 30 por unidade é adicionada à base do IRPJ e da CSLL: o lucro é tributado como se a venda fosse a preço de mercado."
+   },
+   "pitfalls": [
+    "Controlada: tributa mesmo sem distribuir.",
+    "Prejuízo externo não compensa lucro brasileiro.",
+    "Margens fixas antigas deixaram de ser a regra."
+   ],
+   "summary": [
+    "Renda mundial com crédito do imposto externo.",
+    "Arm's length e método mais apropriado.",
+    "Paraísos fiscais atraem controle."
+   ],
+   "sourceIds": [
+    "leg-l12973",
+    "leg-l14596",
+    "leg-l9249"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l21",
+   "topicCode": "1.4.10",
+   "covers": [
+    "1.4.10",
+    "1.4.11"
+   ],
+   "title": "Equivalência patrimonial e reorganizações societárias",
+   "objectives": [
+    "Tratar fiscalmente o MEP e o ágio",
+    "Saber os efeitos de incorporação, fusão e cisão"
+   ],
+   "sections": [
+    {
+     "heading": "Método da equivalência patrimonial",
+     "body": "Investimentos em coligadas e controladas são avaliados pela parte que a investidora tem no patrimônio líquido da investida. Se a investida lucra, o investimento cresce. Fiscalmente, esse ganho é excluído do lucro real (a investida já pagou o imposto), e a perda é adicionada. Dividendos recebidos reduzem o valor do investimento, sem virar receita."
+    },
+    {
+     "heading": "Custo desdobrado e goodwill",
+     "body": "Na aquisição, o custo é dividido (DL 1.598, art. 20): valor patrimonial; mais ou menos-valia dos ativos líquidos a valor justo; e ágio por rentabilidade futura (goodwill), que é o restante. Enquanto o investimento existe, esses valores não são deduzidos. Depois de incorporação, fusão ou cisão, o goodwill pode ser excluído à razão de, no máximo, 1/60 por mês (Lei 12.973, art. 22). Ágio entre partes dependentes não é aceito."
+    },
+    {
+     "heading": "As três operações",
+     "body": "Incorporação: uma sociedade absorve outra, que se extingue. Fusão: duas ou mais se unem em uma nova. Cisão: a sociedade transfere patrimônio para outras, total ou parcialmente. Há balanço específico e apuração do IRPJ na data do evento."
+    },
+    {
+     "heading": "Responsabilidade e prejuízos",
+     "body": "A sucessora responde pelos tributos devidos até o ato (CTN, art. 132). Ela não pode compensar os prejuízos fiscais da sucedida. Na cisão parcial, a cindida compensa apenas a parcela proporcional ao patrimônio que restou. Também se perde o direito se houver, ao mesmo tempo, mudança de controle e de ramo de atividade."
+    },
+    {
+     "heading": "Avaliação dos bens transferidos",
+     "body": "Em reorganizações, os bens podem ser transferidos pelo valor contábil ou de mercado. Se a mercado, a diferença é ganho de capital, tributável. Na devolução de capital a sócios em bens, vale a mesma lógica (Lei 9.249, art. 22)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Cindida com prejuízo fiscal de R$ 1 milhão transfere 40% do patrimônio líquido. Ela só mantém o direito a 60% do prejuízo (R$ 600 mil), e a sucessora da parcela não herda os outros R$ 400 mil."
+   },
+   "pitfalls": [
+    "Resultado de equivalência não é tributado.",
+    "Sucessora não aproveita prejuízo da sucedida.",
+    "Goodwill só após o evento societário."
+   ],
+   "summary": [
+    "MEP: ganho excluído, perda adicionada.",
+    "Goodwill: até 1/60 por mês após o evento.",
+    "Cisão parcial: prejuízo proporcional."
+   ],
+   "sourceIds": [
+    "leg-dl1598",
+    "leg-l12973",
+    "leg-l9249"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
+  },
+  {
+   "id": "leg-l22",
+   "topicCode": "1.4.12",
+   "covers": [
+    "1.4.12",
+    "1.4.13",
+    "1.4.14"
+   ],
+   "title": "Fonte, regimes de reconhecimento e apuração",
+   "objectives": [
+    "Distinguir retenção antecipada de exclusiva",
+    "Aplicar caixa e competência e fechar a conta"
+   ],
+   "sections": [
+    {
+     "heading": "Retenção na fonte da pessoa jurídica",
+     "body": "Muitos pagamentos a empresas sofrem IRRF: serviços profissionais (1,5%), limpeza e vigilância (1%), juros sobre capital próprio (17,5% desde 2026) e aplicações financeiras. Para quem está no lucro real ou presumido, é antecipação, compensada na apuração. Para isentas e optantes do Simples, em aplicações financeiras, costuma ser definitiva. Pagamento sem causa ou a beneficiário não identificado sofre 35% exclusivamente na fonte. Remessas ao exterior, em regra, 15%, ou 25% em casos como países de tributação favorecida."
+    },
+    {
+     "heading": "Competência e caixa",
+     "body": "Competência: reconhece receita e despesa quando ocorrem, pagas ou não; é a regra do lucro real, como na contabilidade societária. Caixa: reconhece quando o dinheiro circula; o presumido pode optar por ele, mantendo o controle dos recebimentos. Exceções no lucro real incluem o diferimento de lucro em contratos de longo prazo com o poder público e a variação cambial, tributada em regra na liquidação."
+    },
+    {
+     "heading": "Erro de período",
+     "body": "Registrar receita depois ou despesa antes só gera lançamento se houver postergação do imposto ou redução indevida do lucro em algum período (DL 1.598, art. 6º, § 5º)."
+    },
+    {
+     "heading": "Apuração trimestral ou anual",
+     "body": "Trimestral: encerra a cada três meses; o saldo pode ser pago em até três quotas; o prejuízo de um trimestre só compensa 30% do lucro dos seguintes. Anual: estimativas mensais sobre a receita, que podem ser reduzidas ou suspensas com balancete; ajuste em 31/12, pago até o fim de março. Estimativa paga a maior vira saldo negativo, restituível ou compensável."
+    },
+    {
+     "heading": "Obrigações",
+     "body": "As adições e exclusões ficam no e-Lalur e e-Lacs, dentro da Escrituração Contábil Fiscal (ECF), entregue normalmente até o fim de julho. Incentivos, como o PAT, são deduzidos do imposto, com limites."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Empresa no lucro real anual pagou R$ 90 mil em estimativas e sofreu R$ 10 mil de IRRF. O imposto devido no ano é R$ 80 mil. Resultado: saldo negativo de R$ 20 mil, que pode ser restituído ou compensado."
+   },
+   "pitfalls": [
+    "IRRF de PJ no lucro real é, em regra, antecipação.",
+    "Caixa no presumido é opção, não no lucro real.",
+    "Anual permite compensar prejuízo dentro do ano."
+   ],
+   "summary": [
+    "Fonte: antecipação ou exclusiva.",
+    "Competência é a regra.",
+    "Estimativas geram saldo a pagar ou negativo."
+   ],
+   "sourceIds": [
+    "leg-rir",
+    "leg-dl1598",
+    "leg-l8981"
+   ],
+   "reviewedAt": "2027-01-01",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1424,6 +1793,222 @@
    "lessonId": "leg-l16",
    "front": "Por que duas fontes geram saldo a pagar?",
    "back": "Porque a tabela é aplicada sobre a soma."
+  },
+  {
+   "id": "leg-c80",
+   "lessonId": "leg-l17",
+   "front": "Qual a regra de periodicidade do IRPJ?",
+   "back": "Trimestral."
+  },
+  {
+   "id": "leg-c81",
+   "lessonId": "leg-l17",
+   "front": "Quem pode apurar anualmente?",
+   "back": "Quem está no lucro real, com estimativas mensais."
+  },
+  {
+   "id": "leg-c82",
+   "lessonId": "leg-l17",
+   "front": "Limite do adicional no trimestre?",
+   "back": "R$ 60.000."
+  },
+  {
+   "id": "leg-c83",
+   "lessonId": "leg-l17",
+   "front": "As três bases do IRPJ?",
+   "back": "Lucro real, presumido e arbitrado."
+  },
+  {
+   "id": "leg-c84",
+   "lessonId": "leg-l17",
+   "front": "Consórcio é contribuinte?",
+   "back": "Não; as consorciadas tributam sua parte."
+  },
+  {
+   "id": "leg-c85",
+   "lessonId": "leg-l17",
+   "front": "Quem responde pela SCP?",
+   "back": "O sócio ostensivo."
+  },
+  {
+   "id": "leg-c86",
+   "lessonId": "leg-l18",
+   "front": "Critérios gerais de dedutibilidade?",
+   "back": "Necessidade, usualidade e comprovação."
+  },
+  {
+   "id": "leg-c87",
+   "lessonId": "leg-l18",
+   "front": "Quais provisões são dedutíveis?",
+   "back": "Férias, 13º e técnicas de seguro e previdência."
+  },
+  {
+   "id": "leg-c88",
+   "lessonId": "leg-l18",
+   "front": "Brindes são dedutíveis?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c89",
+   "lessonId": "leg-l18",
+   "front": "A CSLL é dedutível do IRPJ?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c90",
+   "lessonId": "leg-l18",
+   "front": "Multa de mora é dedutível?",
+   "back": "Sim, por ser compensatória."
+  },
+  {
+   "id": "leg-c91",
+   "lessonId": "leg-l18",
+   "front": "Resultado positivo de equivalência patrimonial?",
+   "back": "É excluído do lucro real."
+  },
+  {
+   "id": "leg-c92",
+   "lessonId": "leg-l19",
+   "front": "Limite para o lucro presumido?",
+   "back": "Receita total de R$ 78 milhões no ano anterior."
+  },
+  {
+   "id": "leg-c93",
+   "lessonId": "leg-l19",
+   "front": "Percentual de presunção do comércio (IRPJ)?",
+   "back": "8%."
+  },
+  {
+   "id": "leg-c94",
+   "lessonId": "leg-l19",
+   "front": "Percentual dos serviços em geral?",
+   "back": "32%."
+  },
+  {
+   "id": "leg-c95",
+   "lessonId": "leg-l19",
+   "front": "Como é o percentual do lucro arbitrado?",
+   "back": "O do presumido acrescido de 20%."
+  },
+  {
+   "id": "leg-c96",
+   "lessonId": "leg-l19",
+   "front": "A opção pelo presumido pode mudar no meio do ano?",
+   "back": "Não, é definitiva para o ano."
+  },
+  {
+   "id": "leg-c97",
+   "lessonId": "leg-l19",
+   "front": "O arbitramento é penalidade?",
+   "back": "Não, é forma de apurar a base."
+  },
+  {
+   "id": "leg-c98",
+   "lessonId": "leg-l20",
+   "front": "O que é tributação em bases universais?",
+   "back": "Tributar o que a empresa ganha no Brasil e no exterior."
+  },
+  {
+   "id": "leg-c99",
+   "lessonId": "leg-l20",
+   "front": "Quando se tributa o lucro de controlada no exterior?",
+   "back": "Em 31 de dezembro, independentemente de distribuição."
+  },
+  {
+   "id": "leg-c100",
+   "lessonId": "leg-l20",
+   "front": "Qual o princípio da Lei 14.596?",
+   "back": "Arm's length (plena concorrência)."
+  },
+  {
+   "id": "leg-c101",
+   "lessonId": "leg-l20",
+   "front": "O que significa PIC?",
+   "back": "Preço Independente Comparável."
+  },
+  {
+   "id": "leg-c102",
+   "lessonId": "leg-l20",
+   "front": "Há ordem obrigatória entre os métodos?",
+   "back": "Não; aplica-se o mais apropriado."
+  },
+  {
+   "id": "leg-c103",
+   "lessonId": "leg-l20",
+   "front": "Pode compensar imposto pago fora?",
+   "back": "Sim, até o limite do imposto brasileiro sobre o resultado."
+  },
+  {
+   "id": "leg-c104",
+   "lessonId": "leg-l21",
+   "front": "O resultado positivo de equivalência é tributado?",
+   "back": "Não; é excluído do lucro real."
+  },
+  {
+   "id": "leg-c105",
+   "lessonId": "leg-l21",
+   "front": "Como se desdobra o custo de aquisição?",
+   "back": "Patrimônio líquido, mais ou menos-valia e goodwill."
+  },
+  {
+   "id": "leg-c106",
+   "lessonId": "leg-l21",
+   "front": "Qual o ritmo máximo de exclusão do goodwill?",
+   "back": "1/60 por mês."
+  },
+  {
+   "id": "leg-c107",
+   "lessonId": "leg-l21",
+   "front": "A sucessora compensa prejuízo da sucedida?",
+   "back": "Não."
+  },
+  {
+   "id": "leg-c108",
+   "lessonId": "leg-l21",
+   "front": "E na cisão parcial?",
+   "back": "A cindida mantém a parcela proporcional ao PL remanescente."
+  },
+  {
+   "id": "leg-c109",
+   "lessonId": "leg-l21",
+   "front": "Quem responde pelos tributos da incorporada?",
+   "back": "A incorporadora (CTN, art. 132)."
+  },
+  {
+   "id": "leg-c110",
+   "lessonId": "leg-l22",
+   "front": "IRRF de serviços profissionais entre PJs?",
+   "back": "1,5%, como antecipação."
+  },
+  {
+   "id": "leg-c111",
+   "lessonId": "leg-l22",
+   "front": "Alíquota em pagamento sem causa?",
+   "back": "35%, exclusiva na fonte."
+  },
+  {
+   "id": "leg-c112",
+   "lessonId": "leg-l22",
+   "front": "Regra de reconhecimento no lucro real?",
+   "back": "Competência."
+  },
+  {
+   "id": "leg-c113",
+   "lessonId": "leg-l22",
+   "front": "Quem pode optar por caixa?",
+   "back": "O optante pelo lucro presumido."
+  },
+  {
+   "id": "leg-c114",
+   "lessonId": "leg-l22",
+   "front": "Em quantas quotas se paga o trimestral?",
+   "back": "Até três."
+  },
+  {
+   "id": "leg-c115",
+   "lessonId": "leg-l22",
+   "front": "O que é saldo negativo?",
+   "back": "Antecipações maiores que o imposto devido."
   }
  ],
  "questions": [
@@ -3082,6 +3667,726 @@
     "Há alíquota progressiva."
    ],
    "trap": "Somar sem compensar."
+  },
+  {
+   "id": "leg-q70",
+   "lessonId": "leg-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A apuração do IRPJ tem como regra geral a periodicidade",
+   "options": [
+    "trimestral, em datas fixas.",
+    "mensal, com ajuste em março.",
+    "anual, encerrada em dezembro.",
+    "semestral, em junho e dezembro.",
+    "por operação, a cada venda."
+   ],
+   "answer": 0,
+   "explanation": "Lei 9.430, art. 1º.",
+   "optionNotes": [
+    "Correta.",
+    "Mensal é a estimativa.",
+    "É opção do lucro real.",
+    "Não existe.",
+    "Não é o modelo."
+   ],
+   "trap": "Tratar o anual como regra."
+  },
+  {
+   "id": "leg-q71",
+   "lessonId": "leg-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lucro de R$ 80.000 em um trimestre gera IRPJ total de",
+   "options": [
+    "doze mil reais.",
+    "vinte mil reais.",
+    "dezoito mil reais.",
+    "quatorze mil reais.",
+    "oito mil reais."
+   ],
+   "answer": 3,
+   "explanation": "12.000 + 2.000.",
+   "optionNotes": [
+    "Esqueceu o adicional.",
+    "Aplicou 10% a tudo.",
+    "Usou limite mensal no trimestre.",
+    "Correta.",
+    "Aplicou só 10%."
+   ],
+   "trap": "Adicional sobre o total."
+  },
+  {
+   "id": "leg-q72",
+   "lessonId": "leg-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em um consórcio de empresas, o IRPJ é devido",
+   "options": [
+    "pelo consórcio como entidade.",
+    "por cada consorciada.",
+    "apenas pela empresa líder.",
+    "pelo contratante da obra.",
+    "somente ao final do contrato."
+   ],
+   "answer": 1,
+   "explanation": "Consórcio não é PJ.",
+   "optionNotes": [
+    "Não tem personalidade.",
+    "Correta.",
+    "Cada uma tributa sua parte.",
+    "Não é contribuinte.",
+    "Segue os períodos."
+   ],
+   "trap": "Achar que é contribuinte."
+  },
+  {
+   "id": "leg-q73",
+   "lessonId": "leg-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na incorporação, a apuração do imposto da incorporada ocorre",
+   "options": [
+    "no fim do ano seguinte.",
+    "somente em 31 de dezembro.",
+    "no trimestre posterior.",
+    "quando distribuir lucros.",
+    "na data do próprio evento."
+   ],
+   "answer": 4,
+   "explanation": "Apuração no evento.",
+   "optionNotes": [
+    "Não se espera.",
+    "Há evento especial.",
+    "Não há adiamento.",
+    "Não é o critério.",
+    "Correta."
+   ],
+   "trap": "Aguardar o fim do período."
+  },
+  {
+   "id": "leg-q74",
+   "lessonId": "leg-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A pessoa física que explora habitualmente atividade comercial",
+   "options": [
+    "paga apenas o carnê-leão.",
+    "fica fora do imposto de renda.",
+    "é equiparada à jurídica.",
+    "só responde pelo Simples.",
+    "tem tributação exclusiva na fonte."
+   ],
+   "answer": 2,
+   "explanation": "Empresa individual equiparada.",
+   "optionNotes": [
+    "Há equiparação.",
+    "É tributada.",
+    "Correta.",
+    "Não é automático.",
+    "Não se aplica."
+   ],
+   "trap": "Manter como pessoa física."
+  },
+  {
+   "id": "leg-q75",
+   "lessonId": "leg-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É dedutível no lucro real a provisão para",
+   "options": [
+    "férias dos empregados.",
+    "contingências trabalhistas.",
+    "devedores duvidosos.",
+    "garantia de produtos.",
+    "manutenção futura."
+   ],
+   "answer": 0,
+   "explanation": "Lei 9.249, art. 13, I.",
+   "optionNotes": [
+    "Correta.",
+    "Vedada.",
+    "Só a perda efetiva.",
+    "Vedada.",
+    "Vedada."
+   ],
+   "trap": "Aceitar provisão contábil."
+  },
+  {
+   "id": "leg-q76",
+   "lessonId": "leg-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A multa de ofício por falta de pagamento de tributo é",
+   "options": [
+    "excluída do lucro líquido.",
+    "dedutível por competência.",
+    "dedutível quando paga.",
+    "adicionada ao lucro líquido.",
+    "compensada como prejuízo."
+   ],
+   "answer": 3,
+   "explanation": "Punitiva é indedutível.",
+   "optionNotes": [
+    "Seria deduzir duas vezes.",
+    "É punitiva.",
+    "O pagamento não muda.",
+    "Correta.",
+    "Não é prejuízo."
+   ],
+   "trap": "Confundir com mora."
+  },
+  {
+   "id": "leg-q77",
+   "lessonId": "leg-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Tributo discutido e com exigibilidade suspensa por liminar",
+   "options": [
+    "é deduzido pela competência.",
+    "não pode ser deduzido agora.",
+    "é excluído como receita.",
+    "reduz o adicional de 10%.",
+    "vira crédito no ano seguinte."
+   ],
+   "answer": 1,
+   "explanation": "Lei 8.981, art. 41, § 1º.",
+   "optionNotes": [
+    "Há exceção legal.",
+    "Correta.",
+    "Não é receita.",
+    "Não há efeito.",
+    "Não há crédito."
+   ],
+   "trap": "Aplicar a competência."
+  },
+  {
+   "id": "leg-q78",
+   "lessonId": "leg-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Lucro contábil de 100 mil com brindes de 5 mil já registrados gera lucro real de",
+   "options": [
+    "noventa e cinco mil.",
+    "cem mil exatos.",
+    "cento e dez mil.",
+    "cinco mil apenas.",
+    "cento e cinco mil."
+   ],
+   "answer": 4,
+   "explanation": "Adição.",
+   "optionNotes": [
+    "Deveria somar.",
+    "Há adição.",
+    "Somou em dobro.",
+    "Não é a conta.",
+    "Correta."
+   ],
+   "trap": "Subtrair de novo."
+  },
+  {
+   "id": "leg-q79",
+   "lessonId": "leg-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Crédito sem garantia de R$ 12.000, vencido há oito meses, pode ser deduzido",
+   "options": [
+    "só após ação judicial.",
+    "só após cobrança administrativa.",
+    "mesmo sem cobrança.",
+    "apenas depois de um ano.",
+    "somente como provisão."
+   ],
+   "answer": 2,
+   "explanation": "Lei 9.430, art. 9º.",
+   "optionNotes": [
+    "Exigida acima de 100 mil.",
+    "Exigida acima de 15 mil.",
+    "Correta.",
+    "Bastam seis meses.",
+    "É perda."
+   ],
+   "trap": "Exigir cobrança."
+  },
+  {
+   "id": "leg-q80",
+   "lessonId": "leg-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "No lucro presumido, a base do IRPJ de um comércio parte de",
+   "options": [
+    "oito por cento da receita.",
+    "doze por cento da receita.",
+    "trinta e dois por cento dela.",
+    "oito por cento do lucro.",
+    "quinze por cento das vendas."
+   ],
+   "answer": 0,
+   "explanation": "Lei 9.249, art. 15.",
+   "optionNotes": [
+    "Correta.",
+    "É o da CSLL.",
+    "É de serviços.",
+    "Incide na receita.",
+    "É a alíquota."
+   ],
+   "trap": "Confundir IRPJ e CSLL."
+  },
+  {
+   "id": "leg-q81",
+   "lessonId": "leg-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Empresa com escrituração imprestável fica sujeita ao",
+   "options": [
+    "lucro presumido de ofício.",
+    "regime do Simples Nacional.",
+    "imposto sobre o ativo total.",
+    "arbitramento do lucro.",
+    "diferimento do imposto."
+   ],
+   "answer": 3,
+   "explanation": "Art. 47.",
+   "optionNotes": [
+    "Não é opção do Fisco.",
+    "Não se impõe.",
+    "Não é o tributo.",
+    "Correta.",
+    "Não há."
+   ],
+   "trap": "Escolher presumido."
+  },
+  {
+   "id": "leg-q82",
+   "lessonId": "leg-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com receita conhecida, o percentual arbitrado para comércio é",
+   "options": [
+    "oito por cento sem acréscimo.",
+    "nove vírgula seis por cento.",
+    "vinte e oito por cento.",
+    "trinta e oito vírgula quatro.",
+    "dez por cento da receita."
+   ],
+   "answer": 1,
+   "explanation": "8 × 1,2.",
+   "optionNotes": [
+    "Faltam os 20%.",
+    "Correta.",
+    "Somou pontos.",
+    "É o de serviços.",
+    "Não é o cálculo."
+   ],
+   "trap": "Somar 20 pontos."
+  },
+  {
+   "id": "leg-q83",
+   "lessonId": "leg-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A opção pelo lucro presumido é exercida",
+   "options": [
+    "na entrega da escrituração.",
+    "em cada trimestre, livremente.",
+    "por requerimento à Receita.",
+    "no último mês do exercício.",
+    "no primeiro pagamento do ano."
+   ],
+   "answer": 4,
+   "explanation": "Definitiva no ano.",
+   "optionNotes": [
+    "É depois.",
+    "Vale o ano.",
+    "Não há pedido.",
+    "É no início.",
+    "Correta."
+   ],
+   "trap": "Trocar a cada trimestre."
+  },
+  {
+   "id": "leg-q84",
+   "lessonId": "leg-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pela LC 224/2025, o acréscimo de presunção alcança",
+   "options": [
+    "toda a receita do exercício.",
+    "o lucro acima de cinco milhões.",
+    "a receita acima de cinco milhões.",
+    "apenas os ganhos de capital.",
+    "somente empresas no lucro real."
+   ],
+   "answer": 2,
+   "explanation": "Parcela excedente.",
+   "optionNotes": [
+    "Só o excedente.",
+    "O critério é receita.",
+    "Correta.",
+    "Eles já entram inteiros.",
+    "É do presumido."
+   ],
+   "trap": "Aplicar a toda a receita."
+  },
+  {
+   "id": "leg-q85",
+   "lessonId": "leg-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O lucro de controlada no exterior é computado pela controladora brasileira",
+   "options": [
+    "no balanço do fim do ano.",
+    "somente quando for remetido.",
+    "apenas na venda da controlada.",
+    "após cinco anos do exercício.",
+    "quando o outro país autorizar."
+   ],
+   "answer": 0,
+   "explanation": "Lei 12.973, art. 77.",
+   "optionNotes": [
+    "Correta.",
+    "Regra de coligada.",
+    "Não se espera.",
+    "Não há prazo assim.",
+    "Irrelevante."
+   ],
+   "trap": "Exigir distribuição."
+  },
+  {
+   "id": "leg-q86",
+   "lessonId": "leg-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O princípio arm's length manda comparar o preço entre relacionadas com o",
+   "options": [
+    "custo histórico da produção.",
+    "preço mínimo fixado em lei.",
+    "valor declarado na aduana.",
+    "praticado entre independentes.",
+    "lucro médio do setor público."
+   ],
+   "answer": 3,
+   "explanation": "Plena concorrência.",
+   "optionNotes": [
+    "Não é o padrão.",
+    "Não há.",
+    "É outro controle.",
+    "Correta.",
+    "Não faz sentido."
+   ],
+   "trap": "Confundir com valor aduaneiro."
+  },
+  {
+   "id": "leg-q87",
+   "lessonId": "leg-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na Lei 14.596/2023, a escolha do método segue o critério do",
+   "options": [
+    "método mais favorável.",
+    "método mais apropriado.",
+    "método de maior margem.",
+    "método definido no contrato.",
+    "método de menor custo."
+   ],
+   "answer": 1,
+   "explanation": "Best method.",
+   "optionNotes": [
+    "Não é à escolha.",
+    "Correta.",
+    "Não há essa regra.",
+    "O contrato não vincula.",
+    "Não é o critério."
+   ],
+   "trap": "Escolher o mais barato."
+  },
+  {
+   "id": "leg-q88",
+   "lessonId": "leg-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O imposto pago no exterior sobre o lucro computado no Brasil",
+   "options": [
+    "é dedutível sem qualquer limite.",
+    "é ignorado na apuração local.",
+    "gera restituição em dinheiro.",
+    "reduz o IPI da importadora.",
+    "pode ser compensado, com limite."
+   ],
+   "answer": 4,
+   "explanation": "Limite do imposto brasileiro.",
+   "optionNotes": [
+    "Há teto.",
+    "Há crédito.",
+    "Não se restitui.",
+    "Tributo diverso.",
+    "Correta."
+   ],
+   "trap": "Crédito ilimitado."
+  },
+  {
+   "id": "leg-q89",
+   "lessonId": "leg-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Prejuízo apurado por controlada no exterior",
+   "options": [
+    "é abatido integralmente aqui.",
+    "reduz até trinta por cento.",
+    "não reduz o lucro no Brasil.",
+    "é somado à base brasileira.",
+    "gera crédito de CSLL."
+   ],
+   "answer": 2,
+   "explanation": "Lei 9.249, art. 25, § 5º.",
+   "optionNotes": [
+    "Vedado.",
+    "Trava é do prejuízo interno.",
+    "Correta.",
+    "Não faz sentido.",
+    "Não há crédito."
+   ],
+   "trap": "Aplicar a trava."
+  },
+  {
+   "id": "leg-q90",
+   "lessonId": "leg-l21",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O ganho registrado por equivalência patrimonial, no lucro real, é",
+   "options": [
+    "excluído do lucro líquido.",
+    "adicionado ao lucro líquido.",
+    "tributado em separado.",
+    "diferido por cinco anos.",
+    "compensado como prejuízo."
+   ],
+   "answer": 0,
+   "explanation": "DL 1.598, art. 23.",
+   "optionNotes": [
+    "Correta.",
+    "Vale para perda.",
+    "Não há tributação.",
+    "Não há prazo.",
+    "É ganho."
+   ],
+   "trap": "Inverter adição e exclusão."
+  },
+  {
+   "id": "leg-q91",
+   "lessonId": "leg-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Dividendos recebidos de investimento avaliado por equivalência",
+   "options": [
+    "são receita operacional nova.",
+    "aumentam o goodwill pago.",
+    "viram provisão dedutível.",
+    "reduzem o valor do investimento.",
+    "geram ganho de capital."
+   ],
+   "answer": 3,
+   "explanation": "Evita contagem dupla.",
+   "optionNotes": [
+    "Já foram reconhecidos.",
+    "Sem relação.",
+    "Não há.",
+    "Correta.",
+    "Não há venda."
+   ],
+   "trap": "Tratar como receita."
+  },
+  {
+   "id": "leg-q92",
+   "lessonId": "leg-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Incorporadora, quanto ao prejuízo fiscal da empresa incorporada",
+   "options": [
+    "compensa até trinta por cento.",
+    "não pode compensá-lo.",
+    "compensa em sessenta meses.",
+    "compensa tudo de imediato.",
+    "compensa só se for controlada."
+   ],
+   "answer": 1,
+   "explanation": "DL 2.341, art. 33.",
+   "optionNotes": [
+    "Vedado integralmente.",
+    "Correta.",
+    "É regra do goodwill.",
+    "Vedado.",
+    "Não há exceção."
+   ],
+   "trap": "Aplicar a trava."
+  },
+  {
+   "id": "leg-q93",
+   "lessonId": "leg-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na cisão parcial de 30% do patrimônio, a cindida conserva do prejuízo fiscal",
+   "options": [
+    "trinta por cento.",
+    "cem por cento.",
+    "nenhuma parcela.",
+    "cinquenta por cento.",
+    "setenta por cento."
+   ],
+   "answer": 4,
+   "explanation": "Proporção do PL remanescente.",
+   "optionNotes": [
+    "É a parcela que se perde.",
+    "Há redução.",
+    "Mantém o proporcional.",
+    "Não há divisão fixa.",
+    "Correta."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "leg-q94",
+   "lessonId": "leg-l21",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O ágio por rentabilidade futura passa a ser excluído quando",
+   "options": [
+    "o investimento é registrado.",
+    "a investida distribui lucros.",
+    "há incorporação, fusão ou cisão.",
+    "o mercado desvaloriza a ação.",
+    "passam sessenta meses da compra."
+   ],
+   "answer": 2,
+   "explanation": "Lei 12.973, art. 22.",
+   "optionNotes": [
+    "Antes não se deduz.",
+    "Não é o gatilho.",
+    "Correta.",
+    "Perda não realizada.",
+    "O tempo não basta."
+   ],
+   "trap": "Amortizar desde a compra."
+  },
+  {
+   "id": "leg-q95",
+   "lessonId": "leg-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para empresa no lucro real, o IRRF sobre serviços profissionais é",
+   "options": [
+    "antecipação do imposto.",
+    "tributação exclusiva.",
+    "despesa indedutível.",
+    "receita da tomadora.",
+    "multa compensatória."
+   ],
+   "answer": 0,
+   "explanation": "Compensa na apuração.",
+   "optionNotes": [
+    "Correta.",
+    "É compensável.",
+    "É imposto a compensar.",
+    "Não é receita.",
+    "Não é multa."
+   ],
+   "trap": "Considerar definitivo."
+  },
+  {
+   "id": "leg-q96",
+   "lessonId": "leg-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Pagamento a beneficiário não identificado sujeita a empresa a IRRF de",
+   "options": [
+    "quinze por cento.",
+    "vinte e cinco por cento.",
+    "um e meio por cento.",
+    "trinta e cinco por cento.",
+    "dezessete e meio."
+   ],
+   "answer": 3,
+   "explanation": "Lei 8.981, art. 61.",
+   "optionNotes": [
+    "Regra geral de remessa.",
+    "Paraíso fiscal.",
+    "Serviços.",
+    "Correta.",
+    "JCP."
+   ],
+   "trap": "Confundir alíquotas."
+  },
+  {
+   "id": "leg-q97",
+   "lessonId": "leg-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A venda a prazo, no lucro real, é reconhecida",
+   "options": [
+    "no recebimento de cada parcela.",
+    "na realização da venda.",
+    "ao final do parcelamento.",
+    "na entrega da escrituração.",
+    "na distribuição de lucros."
+   ],
+   "answer": 1,
+   "explanation": "Competência.",
+   "optionNotes": [
+    "Seria caixa.",
+    "Correta.",
+    "Não se espera.",
+    "Não é o critério.",
+    "Sem relação."
+   ],
+   "trap": "Aplicar caixa."
+  },
+  {
+   "id": "leg-q98",
+   "lessonId": "leg-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Estimativas mensais superiores ao imposto do ano resultam em",
+   "options": [
+    "prejuízo fiscal adicional.",
+    "crédito de IPI da empresa.",
+    "perda definitiva do excesso.",
+    "lucro arbitrado no ano.",
+    "saldo negativo do imposto."
+   ],
+   "answer": 4,
+   "explanation": "Restituível ou compensável.",
+   "optionNotes": [
+    "São coisas diferentes.",
+    "Tributo diverso.",
+    "Pode reaver.",
+    "Sem relação.",
+    "Correta."
+   ],
+   "trap": "Confundir com prejuízo."
+  },
+  {
+   "id": "leg-q99",
+   "lessonId": "leg-l22",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Antecipar uma despesa para período anterior só autoriza lançamento se",
+   "options": [
+    "a despesa for indedutível.",
+    "o lucro anual for negativo.",
+    "houver postergação ou redução.",
+    "a empresa for presumida.",
+    "houver dolo comprovado."
+   ],
+   "answer": 2,
+   "explanation": "DL 1.598, art. 6º, § 5º.",
+   "optionNotes": [
+    "Outro problema.",
+    "Não é o critério.",
+    "Correta.",
+    "Não é o caso.",
+    "Não se exige."
+   ],
+   "trap": "Autuar sempre."
   }
  ]
 }
