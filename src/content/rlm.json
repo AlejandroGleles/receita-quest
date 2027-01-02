@@ -12,6 +12,18 @@
    "title": "Referência de estudo: matemática, lógica e estatística",
    "url": "https://openstax.org/subjects/math",
    "type": "referencia"
+  },
+  {
+   "id": "rlm-mat2",
+   "title": "Material autoral do Receita Quest (matemática básica)",
+   "url": "https://www.gov.br/receitafederal/pt-br",
+   "type": "referencia"
+  },
+  {
+   "id": "rlm-est",
+   "title": "NIST/SEMATECH e-Handbook of Statistical Methods",
+   "url": "https://www.itl.nist.gov/div898/handbook/",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -473,6 +485,763 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "rlm-l9",
+   "topicCode": "1.7",
+   "covers": [
+    "1",
+    "1.7",
+    "1.7.1",
+    "1.7.2",
+    "1.7.3"
+   ],
+   "title": "Como raciocinar: verbal, matemático e sequencial",
+   "objectives": [
+    "Seguir um método para problemas de lógica",
+    "Achar regras em sequências"
+   ],
+   "sections": [
+    {
+     "heading": "Método em quatro passos",
+     "body": "1) Leia a pergunta antes dos dados. 2) Anote o que é dado, sem acrescentar nada. 3) Escolha a representação: frase, equação, tabela ou desenho. 4) Confira a resposta em todas as condições."
+    },
+    {
+     "heading": "Raciocínio verbal",
+     "body": "Conclua apenas o que o texto garante. 'Todos os fiscais são servidores' não permite dizer que todo servidor é fiscal. Analogias pedem a mesma relação: médico está para hospital como professor para escola."
+    },
+    {
+     "heading": "Raciocínio matemático",
+     "body": "Traduza a frase: 'o dobro de um número, mais 5, é 17' vira 2x + 5 = 17, logo x = 6."
+    },
+    {
+     "heading": "Sequências",
+     "body": "Teste diferenças (3, 7, 11: soma 4), razões (2, 6, 18: vezes 3), segundas diferenças (1, 4, 9, 16: quadrados), soma dos anteriores (1, 1, 2, 3, 5) e sequências intercaladas (2, 10, 4, 9, 6, 8)."
+    },
+    {
+     "heading": "Ciclos",
+     "body": "Quando um padrão se repete de n em n, o termo de posição p depende do resto de p dividido por n."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Sequência A, B, C, D, A, B, C, D... Qual o 30º termo? 30 ÷ 4 dá resto 2, logo é o 2º do ciclo: B."
+   },
+   "pitfalls": [
+    "Não inverta 'todo A é B'.",
+    "Verifique se há duas sequências alternadas.",
+    "Resto zero indica o último do ciclo."
+   ],
+   "summary": [
+    "Leia a pergunta, represente, confira.",
+    "Diferenças e razões.",
+    "Ciclos usam resto."
+   ],
+   "sourceIds": [
+    "rlm-mat2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l10",
+   "topicCode": "1.7.4",
+   "covers": [
+    "1.7.4",
+    "1.7.5"
+   ],
+   "title": "Orientação espacial e temporal",
+   "objectives": [
+    "Resolver percursos, direções e calendários"
+   ],
+   "sections": [
+    {
+     "heading": "Direções",
+     "body": "Desenhe a rosa dos ventos. Virar à direita estando voltado para o norte leva ao leste; para o sul, ao oeste. A direita depende de para onde se olha."
+    },
+    {
+     "heading": "Percursos",
+     "body": "Some deslocamentos no mesmo eixo, com sinais; a distância em linha reta vem de Pitágoras."
+    },
+    {
+     "heading": "Objetos e faces",
+     "body": "Em um dado comum, faces opostas somam 7. Em planificações de cubo, faces separadas por uma no meio de uma fileira são opostas."
+    },
+    {
+     "heading": "Calendário",
+     "body": "A semana tem ciclo 7. Um ano comum avança o dia da semana em 1; bissexto, em 2. Bissexto: divisível por 4, exceto séculos não divisíveis por 400."
+    },
+    {
+     "heading": "Relógio",
+     "body": "O ponteiro dos minutos anda 6° por minuto; o das horas, 0,5°. Às 3h30 o ângulo é 75°."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Anda 3 km ao norte, vira à direita e anda 4 km. Está a leste do trecho inicial; a distância da origem é √(9 + 16) = 5 km."
+   },
+   "pitfalls": [
+    "O ponteiro das horas também se move.",
+    "2100 não é bissexto.",
+    "Direita e esquerda são relativas."
+   ],
+   "summary": [
+    "Desenhe.",
+    "Semana: resto por 7.",
+    "Relógio: 6° e 0,5° por minuto."
+   ],
+   "sourceIds": [
+    "rlm-mat2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l11",
+   "topicCode": "1.6",
+   "covers": [
+    "1.6",
+    "1.6.1",
+    "1.6.2"
+   ],
+   "title": "Problemas de relações: pessoas, objetos e lugares",
+   "objectives": [
+    "Montar tabelas de associação",
+    "Deduzir e testar condições"
+   ],
+   "sections": [
+    {
+     "heading": "O formato",
+     "body": "Há grupos (pessoas, cargos, cidades) em correspondência um a um e algumas pistas. Deve-se descobrir quem é quem."
+    },
+    {
+     "heading": "A tabela",
+     "body": "Cruze pessoas com atributos. Cada pista vira X (impossível) ou O (certo). Marcado um O, o restante da linha e da coluna vira X."
+    },
+    {
+     "heading": "Ordem das pistas",
+     "body": "Comece pelas afirmativas diretas, depois as negativas, depois as condicionais. Volte às pistas antigas a cada descoberta."
+    },
+    {
+     "heading": "Testar condições",
+     "body": "Para saber se algo PODE ser verdade, basta um arranjo válido; para saber se TEM de ser, todos os arranjos válidos devem mostrá-lo."
+    },
+    {
+     "heading": "Hipóteses",
+     "body": "Quando travar, suponha um caso, siga até o fim e descarte se contradizer uma pista."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ana, Bia e Caio são auditor, analista e técnico. Ana não é auditora nem analista: é técnica. Bia não é auditora: é analista. Logo Caio é auditor."
+   },
+   "pitfalls": [
+    "Pista negativa só elimina uma célula.",
+    "'Pode' difere de 'deve'.",
+    "Não use informação fora do enunciado."
+   ],
+   "summary": [
+    "Tabela de X e O.",
+    "Afirmativas primeiro.",
+    "Testar por contradição."
+   ],
+   "sourceIds": [
+    "rlm-mat2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l12",
+   "topicCode": "1.7.6",
+   "covers": [
+    "1.7.6",
+    "1.7.7",
+    "1.13"
+   ],
+   "title": "Conceitos, discriminação e problemas clássicos de lógica",
+   "objectives": [
+    "Classificar e achar o intruso",
+    "Resolver verdade e mentira, e casas de pombo"
+   ],
+   "sections": [
+    {
+     "heading": "Formar conceitos",
+     "body": "Identifique o que os itens têm em comum e o critério que separa. 2, 3, 5, 7: primos."
+    },
+    {
+     "heading": "Discriminar",
+     "body": "No 'qual não pertence', teste critérios diferentes e prefira o que isola exatamente um item."
+    },
+    {
+     "heading": "Verdade e mentira",
+     "body": "Suponha que um falou a verdade e verifique se o número de verdades bate com o enunciado. Frases contraditórias: uma é verdadeira e a outra falsa."
+    },
+    {
+     "heading": "Casa dos pombos",
+     "body": "Com n categorias, n + 1 objetos garantem repetição. Para garantir k iguais: n(k − 1) + 1."
+    },
+    {
+     "heading": "Pior caso",
+     "body": "Perguntas com 'para ter certeza' pedem imaginar o máximo de azar antes do sucesso."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Gaveta com meias pretas, brancas e azuis. Para garantir um par: 3 cores, logo 4 meias."
+   },
+   "pitfalls": [
+    "Garantir é pensar no pior caso.",
+    "Contradição fixa uma verdade.",
+    "Um critério deve valer para todos os outros."
+   ],
+   "summary": [
+    "Critério comum.",
+    "Testar hipóteses.",
+    "Pombos: n+1."
+   ],
+   "sourceIds": [
+    "rlm-mat2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l13",
+   "topicCode": "1.8",
+   "covers": [
+    "1.8"
+   ],
+   "title": "Leitura de gráficos e tabelas",
+   "objectives": [
+    "Extrair, comparar e calcular sem cair em armadilhas"
+   ],
+   "sections": [
+    {
+     "heading": "Antes de calcular",
+     "body": "Leia título, unidades, período e legenda. 'Em milhares' muda tudo."
+    },
+    {
+     "heading": "Variação",
+     "body": "Variação absoluta: final − inicial. Relativa: (final − inicial) ÷ inicial."
+    },
+    {
+     "heading": "Percentual e ponto percentual",
+     "body": "De 10% para 15% há 5 pontos percentuais e aumento relativo de 50%."
+    },
+    {
+     "heading": "Participação",
+     "body": "Parte ÷ total. Participação pode cair mesmo com o valor subindo, se o total subir mais."
+    },
+    {
+     "heading": "Gráficos acumulados",
+     "body": "Em gráfico acumulado, o valor do mês é a diferença entre pontos consecutivos."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Tabela: 2025: A = 40, B = 60. 2026: A = 50, B = 100. A cresceu 25%, mas sua participação caiu de 40% para 33,3%."
+   },
+   "pitfalls": [
+    "Confira o eixo.",
+    "Ponto percentual não é percentual.",
+    "Base da variação é o inicial."
+   ],
+   "summary": [
+    "Unidades primeiro.",
+    "Absoluta x relativa.",
+    "Participação depende do total."
+   ],
+   "sourceIds": [
+    "rlm-mat2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l14",
+   "topicCode": "1.9",
+   "covers": [
+    "1.9"
+   ],
+   "title": "Problemas aritméticos, geométricos e matriciais",
+   "objectives": [
+    "Aplicar PA, PG, áreas e matrizes"
+   ],
+   "sections": [
+    {
+     "heading": "PA e PG",
+     "body": "PA soma uma razão: termo n = a1 + (n−1)r; soma = (a1 + an)n/2. PG multiplica: termo n = a1·q^(n−1)."
+    },
+    {
+     "heading": "Problemas aritméticos",
+     "body": "Divisão proporcional, médias e trabalho conjunto: se A faz em 6 h e B em 3 h, juntos fazem 1/6 + 1/3 = 1/2 por hora, ou seja, em 2 h."
+    },
+    {
+     "heading": "Geométricos",
+     "body": "Área do retângulo b·h, triângulo b·h/2, círculo πr². Dobrar os lados quadruplica a área."
+    },
+    {
+     "heading": "Matrizes",
+     "body": "Tabela de m linhas por n colunas; a(i,j) é linha i, coluna j. Soma termo a termo. O produto A·B exige colunas de A iguais às linhas de B."
+    },
+    {
+     "heading": "Determinante 2×2",
+     "body": "ad − bc. Se for zero, a matriz não tem inversa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A = [[1,2],[3,4]] e B = [[5],[6]]. A·B = [[1·5+2·6],[3·5+4·6]] = [[17],[39]]. det A = 4 − 6 = −2."
+   },
+   "pitfalls": [
+    "Índice: primeiro linha.",
+    "Produto de matrizes não comuta.",
+    "Área cresce com o quadrado."
+   ],
+   "summary": [
+    "PA soma; PG multiplica.",
+    "Trabalho conjunto soma taxas.",
+    "det 2×2 = ad−bc."
+   ],
+   "sourceIds": [
+    "rlm-mat2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l15",
+   "topicCode": "2.1.1",
+   "covers": [
+    "2",
+    "2.1",
+    "2.1.1",
+    "2.1.2"
+   ],
+   "title": "Estatística descritiva: variáveis, tabelas e gráficos",
+   "objectives": [
+    "Classificar variáveis",
+    "Montar e ler distribuições de frequência"
+   ],
+   "sections": [
+    {
+     "heading": "Do zero",
+     "body": "Estatística descritiva resume dados. População é o conjunto todo; amostra, uma parte."
+    },
+    {
+     "heading": "Variáveis",
+     "body": "Qualitativa nominal (UF) ou ordinal (grau de risco). Quantitativa discreta (número de notas) ou contínua (valor)."
+    },
+    {
+     "heading": "Tabela de frequências",
+     "body": "Absoluta (contagem), relativa (contagem ÷ total) e acumulada (soma até a classe). Classes contínuas costumam incluir o limite inferior e excluir o superior."
+    },
+    {
+     "heading": "Gráficos",
+     "body": "Barras para categorias; histograma para contínuas (barras coladas, área proporcional à frequência); boxplot para quartis; setores para partes do todo; linhas para tempo."
+    },
+    {
+     "heading": "Forma",
+     "body": "Cauda longa à direita: assimetria positiva, e a média costuma superar a mediana."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Notas 0, 1, 1, 2, 2, 2: frequência de 2 é 3; relativa 50%; acumulada até 1 é 3."
+   },
+   "pitfalls": [
+    "Histograma não é gráfico de barras comum.",
+    "Código numérico pode ser qualitativo.",
+    "Acumulada relativa termina em 100%."
+   ],
+   "summary": [
+    "Nominal, ordinal, discreta, contínua.",
+    "Absoluta, relativa, acumulada.",
+    "Gráfico conforme a variável."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l16",
+   "topicCode": "2.1.4",
+   "covers": [
+    "2.1.4"
+   ],
+   "title": "Medidas de dispersão na prática",
+   "objectives": [
+    "Calcular amplitude, variância, desvio e coeficiente de variação"
+   ],
+   "sections": [
+    {
+     "heading": "Por que medir espalhamento",
+     "body": "Duas equipes com média 10 podem ser muito diferentes: 10, 10, 10 e 0, 10, 20."
+    },
+    {
+     "heading": "Amplitude e desvio interquartil",
+     "body": "Amplitude = máximo − mínimo, sensível a extremos. IQR = Q3 − Q1, cobre os 50% centrais e resiste a extremos."
+    },
+    {
+     "heading": "Variância e desvio padrão",
+     "body": "Média dos quadrados dos desvios. Na amostra divide-se por n − 1. A raiz volta à unidade original."
+    },
+    {
+     "heading": "Atalho",
+     "body": "Variância populacional = média dos quadrados − quadrado da média."
+    },
+    {
+     "heading": "Coeficiente de variação",
+     "body": "Desvio padrão ÷ média: compara dispersões de escalas diferentes. O escore z = (x − média) ÷ desvio indica a distância em desvios."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Dados 0, 10, 20: média 10; média dos quadrados = 500/3; variância = 166,7 − 100 = 66,7; desvio ≈ 8,16."
+   },
+   "pitfalls": [
+    "Variância está em unidade ao quadrado.",
+    "n − 1 é só na amostral.",
+    "CV pede média positiva."
+   ],
+   "summary": [
+    "Amplitude, IQR.",
+    "Variância e desvio.",
+    "CV e z."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l17",
+   "topicCode": "2.1.5",
+   "covers": [
+    "2.1.5"
+   ],
+   "title": "Medidas de posição: quartis, percentis e boxplot",
+   "objectives": [
+    "Localizar quartis e identificar atípicos"
+   ],
+   "sections": [
+    {
+     "heading": "Posição",
+     "body": "Indicam onde um valor está na ordenação: média, mediana, moda e as separatrizes."
+    },
+    {
+     "heading": "Quartis, decis e percentis",
+     "body": "Quartis dividem em quatro partes; decis, em dez; percentis, em cem. Mediana = Q2 = P50."
+    },
+    {
+     "heading": "Como achar",
+     "body": "Ordene. A mediana divide os dados; Q1 é a mediana da metade inferior e Q3 da superior. Há outros métodos, com pequenas diferenças."
+    },
+    {
+     "heading": "Boxplot",
+     "body": "Caixa de Q1 a Q3 com linha na mediana; hastes até os valores não atípicos."
+    },
+    {
+     "heading": "Atípicos",
+     "body": "Regra usual: abaixo de Q1 − 1,5·IQR ou acima de Q3 + 1,5·IQR."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Dados 1, 3, 4, 6, 8, 9, 10, 30: mediana (6+8)/2 = 7; Q1 = 3,5; Q3 = 9,5; IQR = 6; limite superior 18,5, logo 30 é atípico."
+   },
+   "pitfalls": [
+    "Ordene antes.",
+    "Percentil 90: 90% não o superam.",
+    "Atípico não é necessariamente erro."
+   ],
+   "summary": [
+    "Mediana = P50.",
+    "Boxplot resume cinco números.",
+    "Regra 1,5·IQR."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l18",
+   "topicCode": "2.3",
+   "covers": [
+    "2.3",
+    "2.3.1",
+    "2.3.2",
+    "2.3.3"
+   ],
+   "title": "Inferência: amostragem e estimação",
+   "objectives": [
+    "Escolher amostras e interpretar intervalos"
+   ],
+   "sections": [
+    {
+     "heading": "O que é inferir",
+     "body": "Usar a amostra para concluir sobre a população, com medida de incerteza. Parâmetro é da população; estatística, da amostra."
+    },
+    {
+     "heading": "Amostragem",
+     "body": "Aleatória simples (todos com igual chance), sistemática (de k em k), estratificada (sorteio dentro de grupos homogêneos), por conglomerados (sorteiam-se grupos inteiros). Por conveniência não é probabilística."
+    },
+    {
+     "heading": "Estimação pontual",
+     "body": "Um número: média amostral estima a média; proporção amostral, a proporção. Bom estimador é não viesado e de pouca variância."
+    },
+    {
+     "heading": "Erro padrão",
+     "body": "Da média: σ/√n. Quadruplicar a amostra reduz o erro à metade. Pelo teorema central do limite, a média de amostras grandes é aproximadamente normal."
+    },
+    {
+     "heading": "Intervalo de confiança",
+     "body": "Estimativa ± z·erro padrão; z ≈ 1,96 para 95%. Interpretação: em amostragens repetidas, 95% dos intervalos assim construídos conteriam o parâmetro."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Média 200, σ = 40, n = 64: erro padrão 5; intervalo de 95%: 200 ± 9,8."
+   },
+   "pitfalls": [
+    "Confiança não é probabilidade do parâmetro mudar.",
+    "Mais confiança, intervalo mais largo.",
+    "Amostra grande não cura viés."
+   ],
+   "summary": [
+    "Estratos x conglomerados.",
+    "Erro padrão σ/√n.",
+    "IC = estimativa ± margem."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l19",
+   "topicCode": "2.3.4",
+   "covers": [
+    "2.3.4",
+    "2.3.5",
+    "2.3.6"
+   ],
+   "title": "Testes de hipóteses, valor-p e poder",
+   "objectives": [
+    "Formular hipóteses e decidir",
+    "Distinguir os erros"
+   ],
+   "sections": [
+    {
+     "heading": "Hipóteses",
+     "body": "H0 é a afirmação de referência (sem efeito); H1, a alternativa. Testa-se se os dados são incompatíveis com H0."
+    },
+    {
+     "heading": "Decisão",
+     "body": "Fixa-se o nível de significância α (por exemplo 5%). Rejeita-se H0 se a estatística cair na região crítica ou se o valor-p ≤ α."
+    },
+    {
+     "heading": "Valor-p",
+     "body": "Probabilidade de obter resultado tão ou mais extremo que o observado, supondo H0 verdadeira. Não é a probabilidade de H0 ser verdadeira."
+    },
+    {
+     "heading": "Erros",
+     "body": "Tipo I: rejeitar H0 verdadeira (probabilidade α). Tipo II: não rejeitar H0 falsa (β). Poder = 1 − β."
+    },
+    {
+     "heading": "Aumentar o poder",
+     "body": "Amostra maior, efeito maior, menor variabilidade ou α maior."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "H0: média = 100. Obtém-se p = 0,03. Com α = 5%, rejeita-se H0; com α = 1%, não se rejeita."
+   },
+   "pitfalls": [
+    "Não rejeitar não prova H0.",
+    "Significância não é importância prática.",
+    "Reduzir α aumenta β, tudo o mais igual."
+   ],
+   "summary": [
+    "p ≤ α: rejeita.",
+    "Tipo I = α; Tipo II = β.",
+    "Poder = 1 − β."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l20",
+   "topicCode": "2.4",
+   "covers": [
+    "2.4",
+    "2.4.1",
+    "2.4.1.2"
+   ],
+   "title": "Correlação e regressão linear",
+   "objectives": [
+    "Interpretar r, a reta e o R²"
+   ],
+   "sections": [
+    {
+     "heading": "Correlação",
+     "body": "O coeficiente de Pearson r vai de −1 a 1 e mede associação linear. r = 0 não exclui relação curva."
+    },
+    {
+     "heading": "Causa",
+     "body": "Correlação não prova causa: pode haver terceira variável ou coincidência."
+    },
+    {
+     "heading": "Regressão simples",
+     "body": "y = a + b·x + erro. Mínimos quadrados: b = covariância(x,y) ÷ variância(x); a = média de y − b·média de x. b é a variação média de y por unidade de x."
+    },
+    {
+     "heading": "Ajuste",
+     "body": "R² é a fração da variação de y explicada; na regressão simples, R² = r². Resíduo = observado − previsto."
+    },
+    {
+     "heading": "Múltipla",
+     "body": "y = a + b1x1 + b2x2 + ...; cada coeficiente é o efeito mantendo os outros constantes. Variáveis muito correlacionadas entre si (multicolinearidade) deixam os coeficientes instáveis. R² ajustado penaliza variáveis inúteis."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Cov = 12, var(x) = 4, médias x = 5 e y = 20: b = 3, a = 5. Previsão para x = 7: 26."
+   },
+   "pitfalls": [
+    "r forte não é causa.",
+    "Extrapolar é arriscado.",
+    "R² nunca cai ao incluir variável."
+   ],
+   "summary": [
+    "r entre −1 e 1.",
+    "b = cov/var.",
+    "R² explicada."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l21",
+   "topicCode": "2.4.1.3",
+   "covers": [
+    "2.4.1.3",
+    "2.4.1.3.1",
+    "2.4.1.3.2"
+   ],
+   "title": "Regressão logística: predição e classificação",
+   "objectives": [
+    "Transformar probabilidades em decisões e avaliar"
+   ],
+   "sections": [
+    {
+     "heading": "Quando usar",
+     "body": "Quando y é sim ou não (inconsistente ou não). A reta comum daria valores fora de 0 a 1."
+    },
+    {
+     "heading": "O modelo",
+     "body": "p = 1 ÷ (1 + e^−z), com z = a + b·x. O logito, ln(p/(1−p)), é linear. e^b é a razão de chances por unidade de x."
+    },
+    {
+     "heading": "Predição",
+     "body": "O modelo entrega uma probabilidade. Em z = 0, p = 0,5."
+    },
+    {
+     "heading": "Classificação",
+     "body": "Escolhe-se um corte (0,5 ou outro). Baixar o corte apanha mais positivos e gera mais falsos alarmes."
+    },
+    {
+     "heading": "Avaliar",
+     "body": "Matriz de confusão: VP, FP, VN, FN. Acurácia = acertos/total. Precisão = VP/(VP+FP). Sensibilidade = VP/(VP+FN). Em classes desbalanceadas, a acurácia engana."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "VP = 30, FP = 10, FN = 20, VN = 940: acurácia 97%, precisão 75%, sensibilidade 60%."
+   },
+   "pitfalls": [
+    "Probabilidade não é classe.",
+    "Corte é decisão, não dado.",
+    "Acurácia alta pode esconder falhas."
+   ],
+   "summary": [
+    "Curva em S.",
+    "Corte define a classe.",
+    "Precisão x sensibilidade."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "rlm-l22",
+   "topicCode": "2.5",
+   "covers": [
+    "2.5",
+    "2.5.1",
+    "2.5.2",
+    "2.5.3"
+   ],
+   "title": "Séries temporais: tendência, sazonalidade e previsão",
+   "objectives": [
+    "Decompor e prever séries"
+   ],
+   "sections": [
+    {
+     "heading": "Componentes",
+     "body": "Tendência (T), sazonalidade (S), ciclo e irregular. No modelo aditivo, Y = T + S + I; no multiplicativo, Y = T × S × I, quando a oscilação cresce com o nível."
+    },
+    {
+     "heading": "Tendência",
+     "body": "Obtida por média móvel ou reta ajustada ao tempo."
+    },
+    {
+     "heading": "Sazonalidade",
+     "body": "Índice sazonal mostra quanto um período costuma ficar acima ou abaixo da tendência. Índice 1,20 em dezembro: 20% acima."
+    },
+    {
+     "heading": "Estacionariedade",
+     "body": "Série com média e variância estáveis; diferenciar (Yt − Yt−1) ajuda a remover tendência. Autocorrelação mede a ligação com valores passados."
+    },
+    {
+     "heading": "Previsão",
+     "body": "Ingênua, média móvel, suavização exponencial (peso α no recente), ARIMA. Teste em dados posteriores, respeitando a ordem do tempo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Tendência prevista para dezembro: 500. Índice 1,20: previsão 600 no modelo multiplicativo. Suavização com α = 0,3, observado 120 e previsão anterior 100: 106."
+   },
+   "pitfalls": [
+    "Não embaralhe o tempo ao validar.",
+    "Ciclo não tem período fixo.",
+    "Previsão longe tem mais incerteza."
+   ],
+   "summary": [
+    "T, S, C, I.",
+    "Índice sazonal.",
+    "Suavização: α·real + (1−α)·previsto."
+   ],
+   "sourceIds": [
+    "rlm-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -739,6 +1508,426 @@
    "lessonId": "rlm-l8",
    "front": "Condição de existência do triângulo",
    "back": "Cada lado menor que a soma dos outros."
+  },
+  {
+   "id": "rlm-c45",
+   "lessonId": "rlm-l9",
+   "front": "'Todo A é B' permite concluir 'todo B é A'?",
+   "back": "Não."
+  },
+  {
+   "id": "rlm-c46",
+   "lessonId": "rlm-l9",
+   "front": "Próximo termo de 2, 6, 18?",
+   "back": "54."
+  },
+  {
+   "id": "rlm-c47",
+   "lessonId": "rlm-l9",
+   "front": "Como achar o termo em um ciclo?",
+   "back": "Pelo resto da divisão da posição pelo tamanho do ciclo."
+  },
+  {
+   "id": "rlm-c48",
+   "lessonId": "rlm-l9",
+   "front": "1, 4, 9, 16 são?",
+   "back": "Quadrados perfeitos."
+  },
+  {
+   "id": "rlm-c49",
+   "lessonId": "rlm-l9",
+   "front": "Primeiro passo de um problema?",
+   "back": "Entender o que se pede."
+  },
+  {
+   "id": "rlm-c50",
+   "lessonId": "rlm-l10",
+   "front": "Faces opostas de um dado somam?",
+   "back": "7."
+  },
+  {
+   "id": "rlm-c51",
+   "lessonId": "rlm-l10",
+   "front": "2100 é bissexto?",
+   "back": "Não."
+  },
+  {
+   "id": "rlm-c52",
+   "lessonId": "rlm-l10",
+   "front": "Graus por minuto do ponteiro das horas?",
+   "back": "0,5."
+  },
+  {
+   "id": "rlm-c53",
+   "lessonId": "rlm-l10",
+   "front": "Voltado ao sul, a direita aponta para?",
+   "back": "Oeste."
+  },
+  {
+   "id": "rlm-c54",
+   "lessonId": "rlm-l10",
+   "front": "Hoje é segunda; daqui a 10 dias?",
+   "back": "Quinta."
+  },
+  {
+   "id": "rlm-c55",
+   "lessonId": "rlm-l11",
+   "front": "Ao marcar um O, o que se faz?",
+   "back": "Preencher com X o resto da linha e coluna."
+  },
+  {
+   "id": "rlm-c56",
+   "lessonId": "rlm-l11",
+   "front": "Como provar que algo pode ocorrer?",
+   "back": "Mostrar um arranjo válido."
+  },
+  {
+   "id": "rlm-c57",
+   "lessonId": "rlm-l11",
+   "front": "Como provar que deve ocorrer?",
+   "back": "Mostrar que vale em todos os arranjos."
+  },
+  {
+   "id": "rlm-c58",
+   "lessonId": "rlm-l11",
+   "front": "Que pista usar primeiro?",
+   "back": "A mais direta."
+  },
+  {
+   "id": "rlm-c59",
+   "lessonId": "rlm-l11",
+   "front": "O que fazer ao travar?",
+   "back": "Testar uma hipótese."
+  },
+  {
+   "id": "rlm-c60",
+   "lessonId": "rlm-l12",
+   "front": "Quantas pessoas garantem dois nascidos no mesmo mês?",
+   "back": "13."
+  },
+  {
+   "id": "rlm-c61",
+   "lessonId": "rlm-l12",
+   "front": "Duas frases contraditórias: quantas verdadeiras?",
+   "back": "Exatamente uma."
+  },
+  {
+   "id": "rlm-c62",
+   "lessonId": "rlm-l12",
+   "front": "Qual o intruso: 4, 9, 16, 20?",
+   "back": "20, não é quadrado."
+  },
+  {
+   "id": "rlm-c63",
+   "lessonId": "rlm-l12",
+   "front": "Fórmula para garantir k iguais?",
+   "back": "n(k−1)+1."
+  },
+  {
+   "id": "rlm-c64",
+   "lessonId": "rlm-l12",
+   "front": "O que é pensar no pior caso?",
+   "back": "Supor o máximo de resultados desfavoráveis."
+  },
+  {
+   "id": "rlm-c65",
+   "lessonId": "rlm-l13",
+   "front": "Como calcular variação relativa?",
+   "back": "Diferença dividida pelo valor inicial."
+  },
+  {
+   "id": "rlm-c66",
+   "lessonId": "rlm-l13",
+   "front": "De 20% para 30%: quantos p.p.?",
+   "back": "10."
+  },
+  {
+   "id": "rlm-c67",
+   "lessonId": "rlm-l13",
+   "front": "E em termos relativos?",
+   "back": "50%."
+  },
+  {
+   "id": "rlm-c68",
+   "lessonId": "rlm-l13",
+   "front": "Como obter o mensal num acumulado?",
+   "back": "Subtraindo pontos consecutivos."
+  },
+  {
+   "id": "rlm-c69",
+   "lessonId": "rlm-l13",
+   "front": "O que é participação?",
+   "back": "Parte sobre o total."
+  },
+  {
+   "id": "rlm-c70",
+   "lessonId": "rlm-l14",
+   "front": "Termo geral da PA?",
+   "back": "a1 + (n−1)r."
+  },
+  {
+   "id": "rlm-c71",
+   "lessonId": "rlm-l14",
+   "front": "Quando existe A·B?",
+   "back": "Colunas de A = linhas de B."
+  },
+  {
+   "id": "rlm-c72",
+   "lessonId": "rlm-l14",
+   "front": "det [[a,b],[c,d]]?",
+   "back": "ad − bc."
+  },
+  {
+   "id": "rlm-c73",
+   "lessonId": "rlm-l14",
+   "front": "Dobrando o raio, a área do círculo?",
+   "back": "Quadruplica."
+  },
+  {
+   "id": "rlm-c74",
+   "lessonId": "rlm-l14",
+   "front": "Como somar trabalhos conjuntos?",
+   "back": "Somando as frações feitas por unidade de tempo."
+  },
+  {
+   "id": "rlm-c75",
+   "lessonId": "rlm-l15",
+   "front": "Tipo da variável 'UF'?",
+   "back": "Qualitativa nominal."
+  },
+  {
+   "id": "rlm-c76",
+   "lessonId": "rlm-l15",
+   "front": "Frequência relativa?",
+   "back": "Absoluta dividida pelo total."
+  },
+  {
+   "id": "rlm-c77",
+   "lessonId": "rlm-l15",
+   "front": "Gráfico de variável contínua?",
+   "back": "Histograma."
+  },
+  {
+   "id": "rlm-c78",
+   "lessonId": "rlm-l15",
+   "front": "Assimetria positiva?",
+   "back": "Cauda à direita."
+  },
+  {
+   "id": "rlm-c79",
+   "lessonId": "rlm-l15",
+   "front": "População x amostra?",
+   "back": "Todo x parte."
+  },
+  {
+   "id": "rlm-c80",
+   "lessonId": "rlm-l16",
+   "front": "O que é IQR?",
+   "back": "Q3 menos Q1."
+  },
+  {
+   "id": "rlm-c81",
+   "lessonId": "rlm-l16",
+   "front": "Divisor da variância amostral?",
+   "back": "n − 1."
+  },
+  {
+   "id": "rlm-c82",
+   "lessonId": "rlm-l16",
+   "front": "Fórmula do CV?",
+   "back": "Desvio padrão sobre média."
+  },
+  {
+   "id": "rlm-c83",
+   "lessonId": "rlm-l16",
+   "front": "Somar constante altera o desvio?",
+   "back": "Não."
+  },
+  {
+   "id": "rlm-c84",
+   "lessonId": "rlm-l16",
+   "front": "z = 2 significa?",
+   "back": "Dois desvios acima da média."
+  },
+  {
+   "id": "rlm-c85",
+   "lessonId": "rlm-l17",
+   "front": "Q2 equivale a?",
+   "back": "Mediana."
+  },
+  {
+   "id": "rlm-c86",
+   "lessonId": "rlm-l17",
+   "front": "Limite superior de atípicos?",
+   "back": "Q3 + 1,5 IQR."
+  },
+  {
+   "id": "rlm-c87",
+   "lessonId": "rlm-l17",
+   "front": "O que é P90?",
+   "back": "Valor abaixo do qual estão cerca de 90% dos dados."
+  },
+  {
+   "id": "rlm-c88",
+   "lessonId": "rlm-l17",
+   "front": "Linha dentro da caixa?",
+   "back": "Mediana."
+  },
+  {
+   "id": "rlm-c89",
+   "lessonId": "rlm-l17",
+   "front": "Primeiro passo?",
+   "back": "Ordenar."
+  },
+  {
+   "id": "rlm-c90",
+   "lessonId": "rlm-l18",
+   "front": "Parâmetro x estatística?",
+   "back": "População x amostra."
+  },
+  {
+   "id": "rlm-c91",
+   "lessonId": "rlm-l18",
+   "front": "Erro padrão da média?",
+   "back": "σ/√n."
+  },
+  {
+   "id": "rlm-c92",
+   "lessonId": "rlm-l18",
+   "front": "z para 95%?",
+   "back": "1,96."
+  },
+  {
+   "id": "rlm-c93",
+   "lessonId": "rlm-l18",
+   "front": "Amostra estratificada?",
+   "back": "Sorteio dentro de cada estrato."
+  },
+  {
+   "id": "rlm-c94",
+   "lessonId": "rlm-l18",
+   "front": "Efeito de aumentar n no intervalo?",
+   "back": "Estreita."
+  },
+  {
+   "id": "rlm-c95",
+   "lessonId": "rlm-l19",
+   "front": "O que é o valor-p?",
+   "back": "Probabilidade de resultado tão extremo, supondo H0."
+  },
+  {
+   "id": "rlm-c96",
+   "lessonId": "rlm-l19",
+   "front": "Erro tipo I?",
+   "back": "Rejeitar H0 verdadeira."
+  },
+  {
+   "id": "rlm-c97",
+   "lessonId": "rlm-l19",
+   "front": "Poder?",
+   "back": "1 − β."
+  },
+  {
+   "id": "rlm-c98",
+   "lessonId": "rlm-l19",
+   "front": "p = 0,20 com α = 0,05?",
+   "back": "Não se rejeita H0."
+  },
+  {
+   "id": "rlm-c99",
+   "lessonId": "rlm-l19",
+   "front": "Como aumentar o poder?",
+   "back": "Aumentando a amostra."
+  },
+  {
+   "id": "rlm-c100",
+   "lessonId": "rlm-l20",
+   "front": "Intervalo de r?",
+   "back": "−1 a 1."
+  },
+  {
+   "id": "rlm-c101",
+   "lessonId": "rlm-l20",
+   "front": "Inclinação na regressão simples?",
+   "back": "Cov(x,y)/Var(x)."
+  },
+  {
+   "id": "rlm-c102",
+   "lessonId": "rlm-l20",
+   "front": "R² com r = 0,6?",
+   "back": "0,36."
+  },
+  {
+   "id": "rlm-c103",
+   "lessonId": "rlm-l20",
+   "front": "O que é resíduo?",
+   "back": "Observado menos previsto."
+  },
+  {
+   "id": "rlm-c104",
+   "lessonId": "rlm-l20",
+   "front": "O que é multicolinearidade?",
+   "back": "Forte correlação entre explicativas."
+  },
+  {
+   "id": "rlm-c105",
+   "lessonId": "rlm-l21",
+   "front": "Saída da logística?",
+   "back": "Probabilidade entre 0 e 1."
+  },
+  {
+   "id": "rlm-c106",
+   "lessonId": "rlm-l21",
+   "front": "p quando z = 0?",
+   "back": "0,5."
+  },
+  {
+   "id": "rlm-c107",
+   "lessonId": "rlm-l21",
+   "front": "Precisão?",
+   "back": "VP/(VP+FP)."
+  },
+  {
+   "id": "rlm-c108",
+   "lessonId": "rlm-l21",
+   "front": "Sensibilidade?",
+   "back": "VP/(VP+FN)."
+  },
+  {
+   "id": "rlm-c109",
+   "lessonId": "rlm-l21",
+   "front": "Baixar o corte faz o quê?",
+   "back": "Aumenta positivos previstos."
+  },
+  {
+   "id": "rlm-c110",
+   "lessonId": "rlm-l22",
+   "front": "Modelo multiplicativo?",
+   "back": "Y = T × S × I."
+  },
+  {
+   "id": "rlm-c111",
+   "lessonId": "rlm-l22",
+   "front": "Índice sazonal 0,9?",
+   "back": "10% abaixo da tendência."
+  },
+  {
+   "id": "rlm-c112",
+   "lessonId": "rlm-l22",
+   "front": "Para que diferenciar?",
+   "back": "Remover tendência."
+  },
+  {
+   "id": "rlm-c113",
+   "lessonId": "rlm-l22",
+   "front": "Fórmula da suavização simples?",
+   "back": "α·Y + (1−α)·previsão anterior."
+  },
+  {
+   "id": "rlm-c114",
+   "lessonId": "rlm-l22",
+   "front": "Como validar?",
+   "back": "Em período posterior ao do ajuste."
   }
  ],
  "questions": [
@@ -1629,6 +2818,1350 @@
     "11 > 10."
    ],
    "trap": "Aceitar igualdade."
+  },
+  {
+   "id": "rlm-q38",
+   "lessonId": "rlm-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O próximo termo de 5, 8, 12, 17 é",
+   "options": [
+    "21.",
+    "22.",
+    "24.",
+    "25.",
+    "23."
+   ],
+   "answer": 4,
+   "explanation": "Diferenças 3, 4, 5, 6.",
+   "optionNotes": [
+    "Repetiu a diferença 4.",
+    "Repetiu a diferença 5.",
+    "Somou 7.",
+    "Somou 8.",
+    "Correta."
+   ],
+   "trap": "Diferença fixa."
+  },
+  {
+   "id": "rlm-q39",
+   "lessonId": "rlm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 2, 10, 4, 9, 6, 8, o próximo número é",
+   "options": [
+    "7.",
+    "10.",
+    "8.",
+    "5.",
+    "12."
+   ],
+   "answer": 2,
+   "explanation": "Posições ímpares: 2, 4, 6, 8.",
+   "optionNotes": [
+    "É o outro subpadrão.",
+    "Repetição.",
+    "Correta.",
+    "Sem regra.",
+    "Soma indevida."
+   ],
+   "trap": "Olhar uma só sequência."
+  },
+  {
+   "id": "rlm-q40",
+   "lessonId": "rlm-l9",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No ciclo seg, ter, qua, qui, sex, sáb, dom, o 100º dia contando seg como 1º é",
+   "options": [
+    "terça-feira.",
+    "segunda-feira.",
+    "quarta-feira.",
+    "quinta-feira.",
+    "domingo."
+   ],
+   "answer": 0,
+   "explanation": "100 = 14×7 + 2.",
+   "optionNotes": [
+    "Correta.",
+    "Resto 1.",
+    "Resto 3.",
+    "Resto 4.",
+    "Resto 0."
+   ],
+   "trap": "Errar o resto."
+  },
+  {
+   "id": "rlm-q41",
+   "lessonId": "rlm-l9",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O triplo de um número menos 4 é 20. O número é",
+   "options": [
+    "6.",
+    "12.",
+    "24.",
+    "8.",
+    "5."
+   ],
+   "answer": 3,
+   "explanation": "3x = 24.",
+   "optionNotes": [
+    "18 − 4 = 14.",
+    "36 − 4.",
+    "É 20 + 4.",
+    "Correta.",
+    "15 − 4."
+   ],
+   "trap": "Não isolar."
+  },
+  {
+   "id": "rlm-q42",
+   "lessonId": "rlm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Às 3h30, o menor ângulo entre os ponteiros mede",
+   "options": [
+    "90 graus.",
+    "75 graus.",
+    "105 graus.",
+    "60 graus.",
+    "120 graus."
+   ],
+   "answer": 1,
+   "explanation": "180 − 105.",
+   "optionNotes": [
+    "Ignora o avanço das horas.",
+    "Correta.",
+    "Somou o avanço.",
+    "Errado.",
+    "Errado."
+   ],
+   "trap": "Ponteiro parado no 3."
+  },
+  {
+   "id": "rlm-q43",
+   "lessonId": "rlm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Virado para o leste, alguém gira à esquerda duas vezes. Passa a olhar para o",
+   "options": [
+    "norte.",
+    "sul.",
+    "leste.",
+    "nordeste.",
+    "oeste."
+   ],
+   "answer": 4,
+   "explanation": "Dois giros de 90°.",
+   "optionNotes": [
+    "Um giro só.",
+    "Giro à direita.",
+    "Nenhum giro.",
+    "Não é 90°.",
+    "Correta."
+   ],
+   "trap": "Parar no primeiro."
+  },
+  {
+   "id": "rlm-q44",
+   "lessonId": "rlm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Se 1º de março é sexta, 31 de março é",
+   "options": [
+    "sábado.",
+    "sexta.",
+    "domingo.",
+    "segunda.",
+    "quinta."
+   ],
+   "answer": 2,
+   "explanation": "30 dias depois, resto 2.",
+   "optionNotes": [
+    "Resto 1.",
+    "Resto 0.",
+    "Correta.",
+    "Resto 3.",
+    "Antes."
+   ],
+   "trap": "Somar 31."
+  },
+  {
+   "id": "rlm-q45",
+   "lessonId": "rlm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Andando 6 m para o norte e 8 m para o leste, a distância em linha reta é",
+   "options": [
+    "10 metros.",
+    "14 metros.",
+    "2 metros.",
+    "48 metros.",
+    "100 metros."
+   ],
+   "answer": 0,
+   "explanation": "Pitágoras.",
+   "optionNotes": [
+    "Correta.",
+    "Somou.",
+    "Subtraiu.",
+    "Multiplicou.",
+    "Sem raiz."
+   ],
+   "trap": "Somar trechos."
+  },
+  {
+   "id": "rlm-q46",
+   "lessonId": "rlm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Rui, Lia e Edu moram em Recife, Natal e Belém. Lia não mora em Recife nem em Natal; Rui não mora em Recife. Edu mora em",
+   "options": [
+    "Natal.",
+    "Belém.",
+    "Manaus.",
+    "Recife.",
+    "Maceió."
+   ],
+   "answer": 3,
+   "explanation": "Lia: Belém; Rui: Natal.",
+   "optionNotes": [
+    "É de Rui.",
+    "É de Lia.",
+    "Fora dos dados.",
+    "Correta.",
+    "Fora dos dados."
+   ],
+   "trap": "Parar antes."
+  },
+  {
+   "id": "rlm-q47",
+   "lessonId": "rlm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Três caixas têm rótulos trocados: 'maçãs', 'peras', 'mistas', todos errados. Para descobrir tudo, tira-se uma fruta da caixa",
+   "options": [
+    "rotulada 'maçãs'.",
+    "rotulada 'mistas'.",
+    "rotulada 'peras'.",
+    "que for a mais pesada.",
+    "de qualquer uma delas."
+   ],
+   "answer": 1,
+   "explanation": "A 'mistas' é pura.",
+   "optionNotes": [
+    "Pode ser mista.",
+    "Correta.",
+    "Pode ser mista.",
+    "Não é dado.",
+    "Não basta."
+   ],
+   "trap": "Escolher ao acaso."
+  },
+  {
+   "id": "rlm-q48",
+   "lessonId": "rlm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em uma fila, A está antes de B e C está depois de B. É necessariamente verdade que",
+   "options": [
+    "A é o primeiro da fila.",
+    "B está no meio exato.",
+    "C é o último da fila.",
+    "A e B são vizinhos.",
+    "A está antes de C."
+   ],
+   "answer": 4,
+   "explanation": "Transitividade.",
+   "optionNotes": [
+    "Pode haver outros.",
+    "Não se sabe.",
+    "Pode haver outros.",
+    "Não se sabe.",
+    "Correta."
+   ],
+   "trap": "Supor fila de três."
+  },
+  {
+   "id": "rlm-q49",
+   "lessonId": "rlm-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Quatro pessoas em mesa redonda: Gil à frente de Hugo. Ivo e Jô então",
+   "options": [
+    "sentam lado a lado.",
+    "ocupam a mesma cadeira.",
+    "ficam frente a frente.",
+    "ficam à esquerda de Gil.",
+    "não se pode saber nada."
+   ],
+   "answer": 2,
+   "explanation": "Restam dois lugares opostos.",
+   "optionNotes": [
+    "Restam os lugares opostos.",
+    "Impossível.",
+    "Correta.",
+    "Só um fica.",
+    "Há dedução."
+   ],
+   "trap": "Desenhar em linha."
+  },
+  {
+   "id": "rlm-q50",
+   "lessonId": "rlm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com meias de quatro cores, o mínimo para garantir um par é",
+   "options": [
+    "cinco.",
+    "quatro.",
+    "dois.",
+    "oito.",
+    "nove."
+   ],
+   "answer": 0,
+   "explanation": "n + 1.",
+   "optionNotes": [
+    "Correta.",
+    "Podem ser todas diferentes.",
+    "Sorte.",
+    "Excesso.",
+    "Excesso."
+   ],
+   "trap": "Contar a sorte."
+  },
+  {
+   "id": "rlm-q51",
+   "lessonId": "rlm-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A: 'B mente'. B: 'C mente'. C: 'A e B mentem'. Há um só que diz a verdade. É",
+   "options": [
+    "A.",
+    "C.",
+    "A e C.",
+    "B.",
+    "ninguém."
+   ],
+   "answer": 3,
+   "explanation": "B verdadeiro: C mente, A mente.",
+   "optionNotes": [
+    "Levaria a contradição.",
+    "Faria B mentir e A dizer a verdade.",
+    "São dois.",
+    "Correta.",
+    "Há uma verdade."
+   ],
+   "trap": "Não testar."
+  },
+  {
+   "id": "rlm-q52",
+   "lessonId": "rlm-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Não pertence ao grupo 3, 5, 7, 9, 11 o número",
+   "options": [
+    "3.",
+    "9.",
+    "5.",
+    "7.",
+    "11."
+   ],
+   "answer": 1,
+   "explanation": "Não é primo.",
+   "optionNotes": [
+    "É primo.",
+    "Correta.",
+    "É primo.",
+    "É primo.",
+    "É primo."
+   ],
+   "trap": "Olhar só paridade."
+  },
+  {
+   "id": "rlm-q53",
+   "lessonId": "rlm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quantas pessoas garantem três nascidas no mesmo dia da semana?",
+   "options": [
+    "oito.",
+    "catorze.",
+    "vinte e um.",
+    "três.",
+    "quinze."
+   ],
+   "answer": 4,
+   "explanation": "7×2+1.",
+   "optionNotes": [
+    "Garante duas.",
+    "Podem ser duas por dia.",
+    "Excesso.",
+    "Sorte.",
+    "Correta."
+   ],
+   "trap": "Esquecer o +1."
+  },
+  {
+   "id": "rlm-q54",
+   "lessonId": "rlm-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Uma arrecadação que vai de 80 para 100 cresceu",
+   "options": [
+    "20%.",
+    "80%.",
+    "25%.",
+    "125%.",
+    "18%."
+   ],
+   "answer": 2,
+   "explanation": "20/80.",
+   "optionNotes": [
+    "Base no final.",
+    "Razão indevida.",
+    "Correta.",
+    "É o índice.",
+    "Errado."
+   ],
+   "trap": "Base errada."
+  },
+  {
+   "id": "rlm-q55",
+   "lessonId": "rlm-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A alíquota que passa de 8% para 10% teve aumento de",
+   "options": [
+    "2 pontos percentuais.",
+    "2 por cento relativos.",
+    "20 por cento relativos.",
+    "18 pontos percentuais.",
+    "25 pontos percentuais."
+   ],
+   "answer": 0,
+   "explanation": "Diferença.",
+   "optionNotes": [
+    "Correta.",
+    "Relativo é 25%.",
+    "Base errada.",
+    "Soma.",
+    "Confunde."
+   ],
+   "trap": "p.p. x %."
+  },
+  {
+   "id": "rlm-q56",
+   "lessonId": "rlm-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Acumulado: jan 30, fev 50, mar 90. O valor de março foi",
+   "options": [
+    "90.",
+    "60.",
+    "20.",
+    "40.",
+    "170."
+   ],
+   "answer": 3,
+   "explanation": "90 − 50.",
+   "optionNotes": [
+    "É o acumulado.",
+    "90 − 30.",
+    "É fevereiro.",
+    "Correta.",
+    "Soma."
+   ],
+   "trap": "Ler o acumulado."
+  },
+  {
+   "id": "rlm-q57",
+   "lessonId": "rlm-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Se X = 30 num total de 120, sua participação é",
+   "options": [
+    "30%.",
+    "25%.",
+    "33%.",
+    "40%.",
+    "4%."
+   ],
+   "answer": 1,
+   "explanation": "30/120.",
+   "optionNotes": [
+    "Usou o valor.",
+    "Correta.",
+    "Dividiu por 90.",
+    "Errado.",
+    "Inverteu."
+   ],
+   "trap": "Dividir pelo resto."
+  },
+  {
+   "id": "rlm-q58",
+   "lessonId": "rlm-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A soma dos 20 primeiros naturais positivos é",
+   "options": [
+    "200.",
+    "420.",
+    "190.",
+    "400.",
+    "210."
+   ],
+   "answer": 4,
+   "explanation": "(1+20)·20/2.",
+   "optionNotes": [
+    "Usou 10×20.",
+    "Não dividiu.",
+    "Até 19.",
+    "20².",
+    "Correta."
+   ],
+   "trap": "Não dividir."
+  },
+  {
+   "id": "rlm-q59",
+   "lessonId": "rlm-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O determinante de [[3,2],[4,5]] é",
+   "options": [
+    "23.",
+    "−7.",
+    "7.",
+    "15.",
+    "8."
+   ],
+   "answer": 2,
+   "explanation": "15 − 8.",
+   "optionNotes": [
+    "Somou.",
+    "Inverteu.",
+    "Correta.",
+    "Só a principal.",
+    "Só a secundária."
+   ],
+   "trap": "Somar."
+  },
+  {
+   "id": "rlm-q60",
+   "lessonId": "rlm-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma bomba enche o tanque em 4 h e outra em 12 h. Juntas, levam",
+   "options": [
+    "3 horas.",
+    "8 horas.",
+    "16 horas.",
+    "2 horas.",
+    "6 horas."
+   ],
+   "answer": 0,
+   "explanation": "1/4+1/12 = 1/3.",
+   "optionNotes": [
+    "Correta.",
+    "Média.",
+    "Soma.",
+    "Erro.",
+    "Erro."
+   ],
+   "trap": "Média dos tempos."
+  },
+  {
+   "id": "rlm-q61",
+   "lessonId": "rlm-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Numa PG de primeiro termo 3 e razão 2, o 6º termo é",
+   "options": [
+    "192.",
+    "48.",
+    "36.",
+    "96.",
+    "13."
+   ],
+   "answer": 3,
+   "explanation": "3·2^5.",
+   "optionNotes": [
+    "É o 7º.",
+    "É o 5º.",
+    "Fez PA.",
+    "Correta.",
+    "PA de razão 2."
+   ],
+   "trap": "Expoente n."
+  },
+  {
+   "id": "rlm-q62",
+   "lessonId": "rlm-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O grau de risco baixo, médio e alto é variável",
+   "options": [
+    "qualitativa nominal.",
+    "qualitativa ordinal.",
+    "quantitativa discreta.",
+    "quantitativa contínua.",
+    "binária numérica."
+   ],
+   "answer": 1,
+   "explanation": "Ordem.",
+   "optionNotes": [
+    "Há ordem.",
+    "Correta.",
+    "Não é contagem.",
+    "Não mede.",
+    "São três."
+   ],
+   "trap": "Nominal."
+  },
+  {
+   "id": "rlm-q63",
+   "lessonId": "rlm-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em 40 observações, uma classe com 10 tem frequência relativa de",
+   "options": [
+    "10%.",
+    "40%.",
+    "4%.",
+    "75%.",
+    "25%."
+   ],
+   "answer": 4,
+   "explanation": "10/40.",
+   "optionNotes": [
+    "Usou a contagem.",
+    "Errado.",
+    "Inverteu.",
+    "Complemento.",
+    "Correta."
+   ],
+   "trap": "Contagem = %."
+  },
+  {
+   "id": "rlm-q64",
+   "lessonId": "rlm-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para a distribuição de valores contínuos em classes, usa-se",
+   "options": [
+    "gráfico de setores.",
+    "gráfico de linhas.",
+    "histograma.",
+    "diagrama de Venn.",
+    "mapa de árvore."
+   ],
+   "answer": 2,
+   "explanation": "Classes adjacentes.",
+   "optionNotes": [
+    "Partes.",
+    "Tempo.",
+    "Correta.",
+    "Conjuntos.",
+    "Hierarquia."
+   ],
+   "trap": "Barras."
+  },
+  {
+   "id": "rlm-q65",
+   "lessonId": "rlm-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Salários com poucos valores muito altos apresentam, em geral,",
+   "options": [
+    "média acima da mediana.",
+    "média abaixo da mediana.",
+    "média igual à mediana.",
+    "moda acima da média.",
+    "mediana igual ao máximo."
+   ],
+   "answer": 0,
+   "explanation": "Extremos puxam a média.",
+   "optionNotes": [
+    "Correta.",
+    "Cauda à esquerda.",
+    "Simetria.",
+    "Incomum aqui.",
+    "Não."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "rlm-q66",
+   "lessonId": "rlm-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A variância populacional de 2, 4, 6 é",
+   "options": [
+    "4.",
+    "2.",
+    "8.",
+    "8/3.",
+    "16/3."
+   ],
+   "answer": 3,
+   "explanation": "(4+0+4)/3.",
+   "optionNotes": [
+    "É a amostral.",
+    "Errado.",
+    "Não dividiu.",
+    "Correta.",
+    "Errado."
+   ],
+   "trap": "n − 1."
+  },
+  {
+   "id": "rlm-q67",
+   "lessonId": "rlm-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com média 50 e desvio 5, o coeficiente de variação é",
+   "options": [
+    "5%.",
+    "10%.",
+    "25%.",
+    "1000%.",
+    "50%."
+   ],
+   "answer": 1,
+   "explanation": "5/50.",
+   "optionNotes": [
+    "É o desvio.",
+    "Correta.",
+    "Variância/100.",
+    "Inverteu.",
+    "É a média."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "rlm-q68",
+   "lessonId": "rlm-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com Q1 = 20 e Q3 = 35, o intervalo interquartil é",
+   "options": [
+    "55.",
+    "27,5.",
+    "35.",
+    "20.",
+    "15."
+   ],
+   "answer": 4,
+   "explanation": "35 − 20.",
+   "optionNotes": [
+    "Soma.",
+    "Média.",
+    "Só Q3.",
+    "Só Q1.",
+    "Correta."
+   ],
+   "trap": "Amplitude."
+  },
+  {
+   "id": "rlm-q69",
+   "lessonId": "rlm-l16",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Multiplicando todos os dados por 3, a variância fica multiplicada por",
+   "options": [
+    "3.",
+    "6.",
+    "9.",
+    "1.",
+    "27."
+   ],
+   "answer": 2,
+   "explanation": "k².",
+   "optionNotes": [
+    "É o desvio.",
+    "Erro.",
+    "Correta.",
+    "Não se mantém.",
+    "Cubo."
+   ],
+   "trap": "Igualar ao desvio."
+  },
+  {
+   "id": "rlm-q70",
+   "lessonId": "rlm-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A mediana de 9, 1, 5, 7, 3 é",
+   "options": [
+    "5.",
+    "7.",
+    "3.",
+    "25.",
+    "9."
+   ],
+   "answer": 0,
+   "explanation": "1,3,5,7,9.",
+   "optionNotes": [
+    "Correta.",
+    "Posição sem ordenar.",
+    "Segundo valor.",
+    "Soma.",
+    "Máximo."
+   ],
+   "trap": "Não ordenar."
+  },
+  {
+   "id": "rlm-q71",
+   "lessonId": "rlm-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com Q1 = 10 e Q3 = 18, o limite superior de atípicos é",
+   "options": [
+    "26.",
+    "18.",
+    "45.",
+    "30.",
+    "12."
+   ],
+   "answer": 3,
+   "explanation": "18 + 12.",
+   "optionNotes": [
+    "Somou IQR uma vez.",
+    "É Q3.",
+    "2,5×18.",
+    "Correta.",
+    "Só 1,5×IQR."
+   ],
+   "trap": "Somar à mediana."
+  },
+  {
+   "id": "rlm-q72",
+   "lessonId": "rlm-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Estar no percentil 80 de uma prova significa ter superado cerca de",
+   "options": [
+    "80 pontos na prova.",
+    "80% dos candidatos.",
+    "20% dos candidatos.",
+    "80 candidatos.",
+    "a média em 80%."
+   ],
+   "answer": 1,
+   "explanation": "Posição relativa.",
+   "optionNotes": [
+    "Não é a nota.",
+    "Correta.",
+    "Inverso.",
+    "Não é contagem.",
+    "Outra medida."
+   ],
+   "trap": "Nota."
+  },
+  {
+   "id": "rlm-q73",
+   "lessonId": "rlm-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "No boxplot, a altura da caixa representa o",
+   "options": [
+    "desvio padrão.",
+    "total de dados.",
+    "valor da moda.",
+    "intervalo de confiança.",
+    "intervalo interquartil."
+   ],
+   "answer": 4,
+   "explanation": "Q3 − Q1.",
+   "optionNotes": [
+    "Não aparece.",
+    "Não.",
+    "Não.",
+    "Outro.",
+    "Correta."
+   ],
+   "trap": "Amplitude."
+  },
+  {
+   "id": "rlm-q74",
+   "lessonId": "rlm-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sortear municípios inteiros e examinar todas as suas empresas é amostragem",
+   "options": [
+    "estratificada.",
+    "sistemática.",
+    "por conglomerados.",
+    "aleatória simples.",
+    "por cotas."
+   ],
+   "answer": 2,
+   "explanation": "Grupos inteiros.",
+   "optionNotes": [
+    "Sorteia dentro de todos.",
+    "De k em k.",
+    "Correta.",
+    "Unidades.",
+    "Não probabilística."
+   ],
+   "trap": "Estratos."
+  },
+  {
+   "id": "rlm-q75",
+   "lessonId": "rlm-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com σ = 30 e n = 100, o erro padrão da média é",
+   "options": [
+    "3.",
+    "0,3.",
+    "30.",
+    "300.",
+    "9."
+   ],
+   "answer": 0,
+   "explanation": "30/10.",
+   "optionNotes": [
+    "Correta.",
+    "Dividiu por 100.",
+    "Sem dividir.",
+    "Multiplicou.",
+    "Variância/n."
+   ],
+   "trap": "Dividir por n."
+  },
+  {
+   "id": "rlm-q76",
+   "lessonId": "rlm-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para reduzir o erro padrão à metade, a amostra deve ser",
+   "options": [
+    "duas vezes maior.",
+    "oito vezes maior.",
+    "a metade.",
+    "quatro vezes maior.",
+    "igual à anterior."
+   ],
+   "answer": 3,
+   "explanation": "√n.",
+   "optionNotes": [
+    "Reduz √2.",
+    "Excesso.",
+    "Aumenta erro.",
+    "Correta.",
+    "Nada muda."
+   ],
+   "trap": "Linear."
+  },
+  {
+   "id": "rlm-q77",
+   "lessonId": "rlm-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Elevar a confiança de 95% para 99%, com os mesmos dados, torna o intervalo",
+   "options": [
+    "mais estreito.",
+    "mais largo.",
+    "inalterado.",
+    "centrado em outro valor.",
+    "nulo."
+   ],
+   "answer": 1,
+   "explanation": "z maior.",
+   "optionNotes": [
+    "Precisaria mais dados.",
+    "Correta.",
+    "z muda.",
+    "Mesmo centro.",
+    "Não."
+   ],
+   "trap": "Mais confiança, mais precisão."
+  },
+  {
+   "id": "rlm-q78",
+   "lessonId": "rlm-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com valor-p de 0,02 e α de 5%, a decisão é",
+   "options": [
+    "aceitar H0 como provada.",
+    "aumentar o α depois.",
+    "não decidir nada.",
+    "rejeitar H1.",
+    "rejeitar H0."
+   ],
+   "answer": 4,
+   "explanation": "p < α.",
+   "optionNotes": [
+    "Não se prova.",
+    "Inadequado.",
+    "Há regra.",
+    "Inverso.",
+    "Correta."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "rlm-q79",
+   "lessonId": "rlm-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Rejeitar uma hipótese nula verdadeira é erro",
+   "options": [
+    "do tipo II.",
+    "amostral puro.",
+    "do tipo I.",
+    "de medição.",
+    "padrão."
+   ],
+   "answer": 2,
+   "explanation": "α.",
+   "optionNotes": [
+    "Não rejeitar falsa.",
+    "Genérico.",
+    "Correta.",
+    "Outro.",
+    "É uma medida."
+   ],
+   "trap": "Trocar."
+  },
+  {
+   "id": "rlm-q80",
+   "lessonId": "rlm-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Se β = 0,2, o poder do teste é",
+   "options": [
+    "0,8.",
+    "0,2.",
+    "1,2.",
+    "0,05.",
+    "0,4."
+   ],
+   "answer": 0,
+   "explanation": "1 − β.",
+   "optionNotes": [
+    "Correta.",
+    "É β.",
+    "Impossível.",
+    "É α usual.",
+    "Erro."
+   ],
+   "trap": "Usar α."
+  },
+  {
+   "id": "rlm-q81",
+   "lessonId": "rlm-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O valor-p representa a probabilidade de",
+   "options": [
+    "H0 ser verdadeira, dados os dados.",
+    "H1 ser verdadeira.",
+    "cometer erro tipo II.",
+    "dados extremos, dada H0.",
+    "o estudo se repetir."
+   ],
+   "answer": 3,
+   "explanation": "Condicional em H0.",
+   "optionNotes": [
+    "Invertido.",
+    "Não.",
+    "É β.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "P(H0)."
+  },
+  {
+   "id": "rlm-q82",
+   "lessonId": "rlm-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Se r = −0,9, a associação linear é",
+   "options": [
+    "fraca e negativa.",
+    "forte e negativa.",
+    "forte e positiva.",
+    "nula entre elas.",
+    "causal e certa."
+   ],
+   "answer": 1,
+   "explanation": "Módulo e sinal.",
+   "optionNotes": [
+    "Módulo alto.",
+    "Correta.",
+    "Sinal.",
+    "Não.",
+    "Não prova causa."
+   ],
+   "trap": "Causa."
+  },
+  {
+   "id": "rlm-q83",
+   "lessonId": "rlm-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na reta y = 4 + 2x, a previsão para x = 6 é",
+   "options": [
+    "12.",
+    "26.",
+    "10.",
+    "48.",
+    "16."
+   ],
+   "answer": 4,
+   "explanation": "4 + 12.",
+   "optionNotes": [
+    "Sem intercepto.",
+    "Inverteu.",
+    "Só soma.",
+    "Multiplicou.",
+    "Correta."
+   ],
+   "trap": "Omitir a."
+  },
+  {
+   "id": "rlm-q84",
+   "lessonId": "rlm-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com r = 0,8, o R² da regressão simples é",
+   "options": [
+    "0,80.",
+    "0,40.",
+    "0,64.",
+    "1,60.",
+    "0,89."
+   ],
+   "answer": 2,
+   "explanation": "r².",
+   "optionNotes": [
+    "É r.",
+    "Metade.",
+    "Correta.",
+    "Dobro.",
+    "Raiz."
+   ],
+   "trap": "r."
+  },
+  {
+   "id": "rlm-q85",
+   "lessonId": "rlm-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na regressão múltipla, o coeficiente de x1 é o efeito de x1",
+   "options": [
+    "com as demais constantes.",
+    "ignorando as demais.",
+    "somado ao das demais.",
+    "dividido pela média.",
+    "apenas se r = 1."
+   ],
+   "answer": 0,
+   "explanation": "Ceteris paribus.",
+   "optionNotes": [
+    "Correta.",
+    "Seria simples.",
+    "Não.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Efeito total."
+  },
+  {
+   "id": "rlm-q86",
+   "lessonId": "rlm-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na regressão logística, a variável resposta típica é",
+   "options": [
+    "contínua sem limite.",
+    "um texto livre.",
+    "sempre uma data.",
+    "binária, sim ou não.",
+    "a própria explicativa."
+   ],
+   "answer": 3,
+   "explanation": "Classificação.",
+   "optionNotes": [
+    "Regressão linear.",
+    "Não.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Linear."
+  },
+  {
+   "id": "rlm-q87",
+   "lessonId": "rlm-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com VP = 40 e FP = 10, a precisão é",
+   "options": [
+    "40%.",
+    "80%.",
+    "75%.",
+    "25%.",
+    "20%."
+   ],
+   "answer": 1,
+   "explanation": "40/50.",
+   "optionNotes": [
+    "Usou VP.",
+    "Correta.",
+    "Outro.",
+    "FP/VP.",
+    "Complemento."
+   ],
+   "trap": "Sensibilidade."
+  },
+  {
+   "id": "rlm-q88",
+   "lessonId": "rlm-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Reduzir o corte de 0,5 para 0,2 tende a",
+   "options": [
+    "elevar a precisão sempre.",
+    "zerar os falsos positivos.",
+    "alterar os coeficientes.",
+    "reduzir positivos previstos.",
+    "elevar a sensibilidade."
+   ],
+   "answer": 4,
+   "explanation": "Mais alertas.",
+   "optionNotes": [
+    "Em geral cai.",
+    "Aumentam.",
+    "Não mudam.",
+    "Aumentam.",
+    "Correta."
+   ],
+   "trap": "Precisão."
+  },
+  {
+   "id": "rlm-q89",
+   "lessonId": "rlm-l21",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Com 1% de casos positivos, prever sempre 'negativo' dá",
+   "options": [
+    "1% de acurácia total.",
+    "100% de sensibilidade.",
+    "99% de acurácia e nada acha.",
+    "precisão de 99%.",
+    "um modelo ideal."
+   ],
+   "answer": 2,
+   "explanation": "Desbalanceamento.",
+   "optionNotes": [
+    "Acerta negativos.",
+    "É zero.",
+    "Correta.",
+    "Sem positivos.",
+    "Inútil."
+   ],
+   "trap": "Confiar na acurácia."
+  },
+  {
+   "id": "rlm-q90",
+   "lessonId": "rlm-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Tendência de 200 e índice sazonal 1,15 geram previsão de",
+   "options": [
+    "230.",
+    "215.",
+    "200.",
+    "174.",
+    "315."
+   ],
+   "answer": 0,
+   "explanation": "200×1,15.",
+   "optionNotes": [
+    "Correta.",
+    "Somou 15.",
+    "Ignorou o índice.",
+    "Dividiu.",
+    "Somou 115."
+   ],
+   "trap": "Aditivo."
+  },
+  {
+   "id": "rlm-q91",
+   "lessonId": "rlm-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Com α = 0,5, real 80 e previsão anterior 60, a nova previsão é",
+   "options": [
+    "80.",
+    "60.",
+    "140.",
+    "70.",
+    "65."
+   ],
+   "answer": 3,
+   "explanation": "40 + 30.",
+   "optionNotes": [
+    "α = 1.",
+    "α = 0.",
+    "Soma.",
+    "Correta.",
+    "Outro α."
+   ],
+   "trap": "Usar só o real."
+  },
+  {
+   "id": "rlm-q92",
+   "lessonId": "rlm-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quando a amplitude sazonal cresce com o nível, prefere-se o modelo",
+   "options": [
+    "aditivo.",
+    "multiplicativo.",
+    "estacionário.",
+    "logístico.",
+    "ingênuo."
+   ],
+   "answer": 1,
+   "explanation": "Proporcional.",
+   "optionNotes": [
+    "Amplitude constante.",
+    "Correta.",
+    "Não é decomposição.",
+    "Classificação.",
+    "Repete."
+   ],
+   "trap": "Aditivo."
+  },
+  {
+   "id": "rlm-q93",
+   "lessonId": "rlm-l22",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para remover tendência linear, uma técnica usual é",
+   "options": [
+    "somar a média a cada ponto.",
+    "embaralhar as datas.",
+    "dobrar a amostra.",
+    "usar gráfico de pizza.",
+    "diferenciar a série."
+   ],
+   "answer": 4,
+   "explanation": "Yt − Yt−1.",
+   "optionNotes": [
+    "Não remove.",
+    "Destrói.",
+    "Não.",
+    "Não.",
+    "Correta."
+   ],
+   "trap": "Embaralhar."
   }
  ]
 }

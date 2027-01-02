@@ -6,6 +6,12 @@
    "title": "Edital RFB nº 1/2026 — Anexo I (conteúdo programático)",
    "url": "",
    "type": "edital"
+  },
+  {
+   "id": "ing-est",
+   "title": "Material autoral do Receita Quest (leitura em inglês)",
+   "url": "https://www.gov.br/receitafederal/pt-br",
+   "type": "referencia"
   }
  ],
  "lessons": [
@@ -200,6 +206,59 @@
    ],
    "reviewedAt": "2026-12-29",
    "verification": "memoria"
+  },
+  {
+   "id": "ing-l5",
+   "topicCode": "1",
+   "covers": [
+    "1"
+   ],
+   "title": "Reading comprehension: como atacar um texto em inglês",
+   "objectives": [
+    "Seguir um roteiro de leitura",
+    "Interpretar um texto curto sem traduzir tudo"
+   ],
+   "sections": [
+    {
+     "heading": "Compreender não é traduzir",
+     "body": "Você precisa achar a resposta, não verter cada palavra. Use título, cognatos (information, government), números e nomes próprios."
+    },
+    {
+     "heading": "Roteiro",
+     "body": "1) Leia o título e a pergunta. 2) Skimming: primeira frase de cada parágrafo. 3) Scanning: localize a palavra-chave. 4) Leia o entorno com atenção. 5) Confronte cada alternativa com o texto."
+    },
+    {
+     "heading": "Falsos cognatos",
+     "body": "actually = na verdade; eventually = por fim; pretend = fingir; library = biblioteca; policy = política pública ou diretriz; to realize = perceber."
+    },
+    {
+     "heading": "Gêneros comuns",
+     "body": "Notícia, artigo de opinião, relatório institucional. Em opinião, procure a tese e palavras como however, should, argue."
+    },
+    {
+     "heading": "Armadilhas",
+     "body": "Alternativas que exageram (always, only, never), trocam quem faz o quê, usam palavra do texto com outro sentido ou dizem algo verdadeiro que o texto não diz."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Texto: 'Many tax agencies now pre-fill returns. This saves time; however, taxpayers must still check the data, since third-party reports can be wrong.' Ideia: o pré-preenchimento ajuda, mas não dispensa conferência. 'Since' aqui significa 'porque'."
+   },
+   "pitfalls": [
+    "'Since' pode ser causa ou tempo.",
+    "Não use conhecimento externo.",
+    "Palavra repetida não garante alternativa certa."
+   ],
+   "summary": [
+    "Pergunta antes do texto.",
+    "Skimming e scanning.",
+    "Desconfie de absolutos."
+   ],
+   "sourceIds": [
+    "ing-est"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -322,6 +381,36 @@
    "lessonId": "ing-l4",
    "front": "'After' indica causa?",
    "back": "Não necessariamente; indica ordem temporal."
+  },
+  {
+   "id": "ing-c21",
+   "lessonId": "ing-l5",
+   "front": "O que é skimming?",
+   "back": "Leitura rápida para a ideia geral."
+  },
+  {
+   "id": "ing-c22",
+   "lessonId": "ing-l5",
+   "front": "O que é scanning?",
+   "back": "Busca de informação específica."
+  },
+  {
+   "id": "ing-c23",
+   "lessonId": "ing-l5",
+   "front": "'Actually' significa?",
+   "back": "Na verdade."
+  },
+  {
+   "id": "ing-c24",
+   "lessonId": "ing-l5",
+   "front": "'Eventually' significa?",
+   "back": "Por fim, com o tempo."
+  },
+  {
+   "id": "ing-c25",
+   "lessonId": "ing-l5",
+   "front": "'To pretend' significa?",
+   "back": "Fingir."
   }
  ],
  "questions": [
@@ -708,6 +797,102 @@
     "Nenhum diz isso."
    ],
    "trap": "Igualar 'shorter' a 'simpler'."
+  },
+  {
+   "id": "ing-q17",
+   "lessonId": "ing-l5",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Read: 'Many agencies pre-fill returns; however, taxpayers must still check the data.' The text says taxpayers",
+   "options": [
+    "no longer file returns.",
+    "still need to verify data.",
+    "must fill every field.",
+    "cannot change the data.",
+    "should avoid the service."
+   ],
+   "answer": 1,
+   "explanation": "however introduz a ressalva.",
+   "optionNotes": [
+    "Não dito.",
+    "Correta.",
+    "Há pré-preenchimento.",
+    "Contrário.",
+    "Não dito."
+   ],
+   "trap": "Ignorar however."
+  },
+  {
+   "id": "ing-q18",
+   "lessonId": "ing-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "In 'The error was eventually corrected', eventually means",
+   "options": [
+    "possibly, perhaps.",
+    "from time to time.",
+    "right away.",
+    "in any event.",
+    "in the end."
+   ],
+   "answer": 4,
+   "explanation": "Por fim.",
+   "optionNotes": [
+    "É o falso cognato.",
+    "Occasionally.",
+    "Immediately.",
+    "Anyway.",
+    "Correta."
+   ],
+   "trap": "Eventualmente."
+  },
+  {
+   "id": "ing-q19",
+   "lessonId": "ing-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: 'Since the system was launched, errors have fallen.' Since expresses",
+   "options": [
+    "a cause of the errors.",
+    "a contrast of ideas.",
+    "time from a past point.",
+    "a future condition.",
+    "an example given."
+   ],
+   "answer": 2,
+   "explanation": "Present perfect.",
+   "optionNotes": [
+    "Há launched e have fallen.",
+    "Seria although.",
+    "Correta.",
+    "Seria if.",
+    "Seria such as."
+   ],
+   "trap": "Sempre causa."
+  },
+  {
+   "id": "ing-q20",
+   "lessonId": "ing-l5",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Read: 'Audits can reduce evasion when risks are well targeted.' It is correct to infer that",
+   "options": [
+    "targeting affects results.",
+    "all audits end evasion.",
+    "audits are never useful.",
+    "evasion has no risks.",
+    "targets must be secret."
+   ],
+   "answer": 0,
+   "explanation": "when impõe condição.",
+   "optionNotes": [
+    "Correta.",
+    "Exagero.",
+    "Contrário.",
+    "Sem sentido.",
+    "Não dito."
+   ],
+   "trap": "Generalizar."
   }
  ]
 }
