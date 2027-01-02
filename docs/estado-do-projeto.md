@@ -1,48 +1,49 @@
-# Estado do projeto (30/12/2026)
+# Estado do projeto (02/01/2027)
 
 ## Concluído
 - Aplicação: mapa, aulas, batalhas, chefes, revisão espaçada, caderno de erros, simulados, discursivas, desempenho, biblioteca, backup, importador de prova oficial, PWA offline.
-- Conteúdo: tabela abaixo.
+- Conteúdo: todas as subdivisões do edital têm ao menos uma aula associada.
 
-| Disciplina | Itens do edital com aula | Aulas | Cartões | Questões |
-|---|---|---|---|---|
-| port | 4 de 40 | 4 | 20 | 16 |
-| ing | 4 de 5 | 4 | 20 | 16 |
-| rlm | 3 de 75 | 3 | 9 | 12 |
-| dcon | 3 de 56 | 3 | 9 | 12 |
-| dadm | 3 de 92 | 3 | 9 | 12 |
-| eco | 4 de 32 | 4 | 20 | 16 |
-| adm | 3 de 62 | 3 | 9 | 12 |
-| dados | 3 de 72 | 3 | 9 | 12 |
-| cont | 12 de 40 | 10 | 30 | 46 |
-| aud | 9 de 49 | 5 | 15 | 18 |
-| dtri | 33 de 53 | 10 | 31 | 47 |
-| prev | 6 de 47 | 5 | 15 | 18 |
-| leg | 32 de 116 | 10 | 30 | 39 |
-| comex | 9 de 56 | 5 | 15 | 18 |
-| adua | 14 de 117 | 7 | 21 | 24 |
-| **Total** | **142 de 912** | | | |
+| Disciplina | Itens cobertos | Aulas | Cartões | Questões | Aulas de memória | Conferidas em parte | Conferidas |
+|---|---|---|---|---|---|---|---|
+| Língua Portuguesa | 40/40 | 10 | 56 | 46 | 10 | 0 | 0 |
+| Inglês | 5/5 | 5 | 25 | 20 | 5 | 0 | 0 |
+| Raciocínio Lógico e Estatística | 75/75 | 22 | 114 | 93 | 22 | 0 | 0 |
+| Direito Constitucional | 56/56 | 19 | 105 | 92 | 19 | 0 | 0 |
+| Direito Administrativo | 92/92 | 26 | 134 | 110 | 26 | 0 | 0 |
+| Economia | 32/32 | 9 | 50 | 41 | 9 | 0 | 0 |
+| Administração | 62/62 | 12 | 69 | 57 | 12 | 0 | 0 |
+| Fluência em Dados | 72/72 | 26 | 133 | 107 | 25 | 1 | 0 |
+| Contabilidade | 40/40 | 25 | 120 | 139 | 20 | 5 | 0 |
+| Auditoria | 49/49 | 19 | 100 | 88 | 13 | 6 | 0 |
+| Direito Tributário | 53/53 | 20 | 93 | 109 | 8 | 12 | 0 |
+| Direito Previdenciário | 47/47 | 13 | 72 | 58 | 13 | 0 | 0 |
+| Legislação Tributária | 116/116 | 35 | 192 | 163 | 19 | 16 | 0 |
+| Comércio Internacional | 56/56 | 15 | 83 | 68 | 15 | 0 | 0 |
+| Legislação Aduaneira | 117/117 | 32 | 176 | 149 | 20 | 12 | 0 |
+| **Total** | **912/912** | **288** | **1522** | **1340** | | | |
 
-## Confiabilidade do conteúdo
-- "Conferida em parte": só os pontos listados em cada aula foram checados em fontes externas.
-- As demais aulas foram escritas de memória pela IA e exigem revisão nas fontes. Passar no validador não significa estar correta.
+## O que a cobertura significa
+- "Coberto" é associação item → aula. Muitas aulas agrupam vários itens, algumas em poucas linhas por item; isso não garante a profundidade exigida pela prova nem domínio do aluno.
+- "Memória": escrita pela IA sem conferência externa. "Parcial": só os pontos listados na aula foram checados.
+- Parte das mudanças de 2025-2027 veio de fontes jornalísticas ou de transcrição por terceiros (ex.: Lei 15.588/2026, PEC 26/2026, Portaria RFB 647/2026). Conferir no texto oficial.
+- Os gabaritos não passaram por revisão independente.
 - Nenhuma questão oficial da FGV está incluída.
 
-## Testes desta sessão
-18 unitários, build, e2e (inclui abrir todas as aulas), validador de conteúdo. O lint mostra avisos, sem erros.
+## Testes (02/01/2027)
+Validador de conteúdo (0 erros), 18 testes unitários, build e e2e (abre todas as aulas, instalação e backup) passaram. Em 15 questões a alternativa correta ainda é bem mais longa que as demais.
 
 ## Pendências
-- Cobrir os demais itens do edital; aprofundar as aulas (várias são curtas).
-- Revisar em fonte oficial as aulas marcadas como não conferidas, começando pelas de legislação.
-- Importar provas anteriores (depende de o usuário baixar os PDFs).
+- Revisão independente de gabaritos e de profundidade das aulas.
+- Conferir em fonte oficial as aulas "de memória", começando por legislação.
+- Importar provas anteriores (o usuário precisa baixar os PDFs).
 - Faltam docs/edital-matriz.md, fontes-questoes.md, arquitetura.md e metodologia-pedagogica.md.
-- O pacote JavaScript passou do tamanho recomendado pelo Vite (dividir por disciplina).
+- O pacote JavaScript passa do tamanho recomendado pelo Vite (dividir por disciplina).
 
 ## Próximo passo exato
-Criar scripts/conteudo/cont3.py com os itens de Contabilidade ainda sem aula (instrumentos financeiros, participações societárias, recuperabilidade, intangível, arrendamento), depois dtri 14 a 17 e 19. Antes da aula de processo fiscal, conferir as mudanças da LC 227/2026 no Decreto 70.235.
+Revisar, disciplina por disciplina, gabaritos e aulas mais curtas, começando por Legislação Tributária.
 
 ## Publicação (31/12/2026)
 - GitHub Pages via `.github/workflows/deploy.yml`; `base` do Vite = `/receita-quest/`.
 - Conferido localmente: build limpo, service worker e manifest no subcaminho, instalabilidade no Chromium (Android emulado), uso offline e backup computador → celular.
 - Não conferido: site já publicado e instalação em um aparelho Android real.
-- Interrompido pelo limite de uso: revisão independente das questões e da profundidade das aulas (roteiro a refazer). A tabela de cobertura acima está desatualizada: associação atual 388/912, o que não significa conteúdo dominado.
