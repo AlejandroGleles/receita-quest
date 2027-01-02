@@ -30,6 +30,18 @@
    "title": "Lei nº 8.429/1992 (com a Lei 14.230/2021)",
    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
    "type": "norma"
+  },
+  {
+   "id": "dadm-l4717",
+   "title": "Lei nº 4.717/1965 (Ação Popular), art. 2º",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l11107",
+   "title": "Lei nº 11.107/2005 (consórcios públicos)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -536,6 +548,387 @@
    ],
    "reviewedAt": "2026-12-30",
    "verification": "memoria"
+  },
+  {
+   "id": "dadm-l10",
+   "topicCode": "3.1",
+   "covers": [
+    "3.1"
+   ],
+   "title": "Elementos do ato, vícios e atributos em profundidade",
+   "objectives": [
+    "Reconhecer cada requisito e o vício correspondente",
+    "Aplicar os atributos a casos"
+   ],
+   "sections": [
+    {
+     "heading": "Os cinco requisitos como perguntas",
+     "body": "Competência: quem pode? Finalidade: para quê? Forma: como se exterioriza? Motivo: por que agora (fato e direito)? Objeto: o que o ato faz? Uma demissão tem competência (autoridade prevista), finalidade (interesse público), forma (portaria), motivo (a infração apurada) e objeto (o desligamento)."
+    },
+    {
+     "heading": "Vício por vício (Lei 4.717, art. 2º)",
+     "body": "Incompetência: o agente extrapola suas atribuições. Forma: omissão de formalidade indispensável. Ilegalidade do objeto: o resultado viola lei ou regulamento. Inexistência dos motivos: o fato alegado não existe ou é juridicamente inadequado. Desvio de finalidade: o agente pratica o ato visando fim diverso do previsto, como remover um servidor para puni-lo."
+    },
+    {
+     "heading": "Competência: delegar e avocar",
+     "body": "É irrenunciável. Pode ser delegada em parte, mesmo sem subordinação, por ato publicado e revogável, mas nunca para editar atos normativos, decidir recursos administrativos ou exercer competência exclusiva (Lei 9.784, arts. 12 e 13). A avocação é excepcional, temporária e parte do superior."
+    },
+    {
+     "heading": "Motivo e motivação",
+     "body": "Motivo é o fato; motivação é a explicação escrita. A teoria dos motivos determinantes prende o ato às razões declaradas: se forem falsas, o ato é nulo, mesmo que não precisasse ser motivado, como a exoneração de cargo em comissão."
+    },
+    {
+     "heading": "Atributos",
+     "body": "Presunção de legitimidade: inverte o ônus de provar o defeito. Imperatividade: cria obrigação sem consentimento. Autoexecutoriedade: execução direta, quando a lei prevê ou há urgência, como apreender mercadoria deteriorada. A multa é imperativa, mas sua cobrança forçada depende do Judiciário. Tipicidade: cada ato corresponde a uma figura prevista em lei."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um chefe exonera assessor comissionado 'por excesso de faltas'. Prova-se que não houve falta alguma. Embora a exoneração dispensasse motivação, o motivo declarado é falso e o ato é nulo."
+   },
+   "pitfalls": [
+    "Motivo não é motivação.",
+    "Multa não é autoexecutória na cobrança.",
+    "Delegação não vale para atos normativos e recursos."
+   ],
+   "summary": [
+    "Competência, finalidade, forma, motivo e objeto.",
+    "Motivos declarados vinculam.",
+    "Atributos: presunção, imperatividade, autoexecutoriedade, tipicidade."
+   ],
+   "sourceIds": [
+    "dadm-l4717",
+    "dadm-l9784"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l11",
+   "topicCode": "3.2",
+   "covers": [
+    "3.2"
+   ],
+   "title": "Anulação, revogação e convalidação",
+   "objectives": [
+    "Escolher a forma correta de desfazer ou salvar o ato",
+    "Aplicar prazo e limites"
+   ],
+   "sections": [
+    {
+     "heading": "Três perguntas",
+     "body": "O ato é ilegal e o defeito não tem conserto? Anula. O defeito tem conserto e ninguém é prejudicado? Convalida. O ato é legal, mas deixou de convir? Revoga. Há ainda a cassação (o beneficiário descumpriu as condições) e a caducidade (lei nova tornou a situação incompatível)."
+    },
+    {
+     "heading": "Anulação",
+     "body": "Cabe à própria Administração (autotutela, Súmula 473 do STF) e ao Judiciário provocado. Efeitos, em regra, retroativos, preservados os terceiros de boa-fé. O prazo decadencial é de 5 anos para anular atos com efeitos favoráveis, salvo má-fé (Lei 9.784, art. 54). Se a anulação atinge direito de alguém, é preciso antes ouvir o interessado (STF, Tema 138)."
+    },
+    {
+     "heading": "Revogação e seus limites",
+     "body": "Só quem tem competência administrativa sobre o ato revoga, por conveniência e oportunidade, com efeitos para o futuro e respeitando direitos adquiridos. Não se revogam atos vinculados, já exauridos, que geraram direito adquirido, meros atos declaratórios (certidões) nem etapas preclusas de um procedimento."
+    },
+    {
+     "heading": "Convalidação",
+     "body": "Art. 55: atos com defeitos sanáveis podem ser convalidados se não houver lesão ao interesse público nem prejuízo a terceiros. São sanáveis, em regra, a competência não exclusiva (ratificação) e a forma não essencial. Motivo falso e desvio de finalidade não se consertam. A convalidação retroage."
+    },
+    {
+     "heading": "Consequências",
+     "body": "A LINDB (arts. 20 e 21) exige que quem invalida considere as consequências práticas e as indique expressamente, podendo regular a transição."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Subordinado concede licença que cabia ao chefe, sem ser competência exclusiva, e o interessado preenchia os requisitos. O chefe ratifica: o ato é convalidado desde a origem, sem necessidade de anulá-lo."
+   },
+   "pitfalls": [
+    "O Judiciário anula, mas não revoga ato alheio.",
+    "Ato vinculado não se revoga.",
+    "Má-fé afasta o prazo de 5 anos."
+   ],
+   "summary": [
+    "Ilegal: anula; inconveniente: revoga; sanável: convalida.",
+    "Decadência de 5 anos.",
+    "Anulação ex tunc; revogação ex nunc."
+   ],
+   "sourceIds": [
+    "dadm-l9784"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l12",
+   "topicCode": "3.3",
+   "covers": [
+    "3.3"
+   ],
+   "title": "Discricionariedade e vinculação",
+   "objectives": [
+    "Localizar o mérito administrativo",
+    "Saber o que o juiz pode controlar"
+   ],
+   "sections": [
+    {
+     "heading": "Ato vinculado",
+     "body": "A lei define tudo: presentes os requisitos, o agente deve agir daquela forma. Exemplo: a aposentadoria compulsória e o lançamento tributário (CTN, art. 142, parágrafo único)."
+    },
+    {
+     "heading": "Ato discricionário",
+     "body": "A lei deixa margem de escolha sobre conveniência e oportunidade, dentro de limites. Ex.: autorização de uso de praça para uma feira. Discricionariedade não é arbitrariedade: arbítrio é agir fora da lei."
+    },
+    {
+     "heading": "Onde está o mérito",
+     "body": "Na visão clássica, competência, finalidade e forma são sempre vinculadas; a margem aparece no motivo e no objeto, que formam o mérito administrativo."
+    },
+    {
+     "heading": "Conceitos indeterminados",
+     "body": "Expressões como 'interesse público', 'urgência' ou 'conduta escandalosa' exigem interpretação. Há zonas de certeza (claramente é ou não é) e uma zona de dúvida, onde cabe apreciação do administrador."
+    },
+    {
+     "heading": "Controle judicial",
+     "body": "O juiz controla legalidade em sentido amplo: competência, finalidade, existência dos motivos, razoabilidade e proporcionalidade. Se encontrar vício, anula, mas em regra não substitui a escolha legítima do administrador pela sua."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A lei permite suspender o servidor por até 90 dias. Há escolha na dosagem (discricionariedade), mas aplicar 90 dias a uma falta mínima é desproporcional e o juiz pode anular. Ele não fixa, em regra, a nova pena."
+   },
+   "pitfalls": [
+    "Discricionário não é ilimitado.",
+    "Lançamento é vinculado.",
+    "O juiz não refaz o mérito."
+   ],
+   "summary": [
+    "Vinculado: sem escolha; discricionário: escolha nos limites.",
+    "Mérito: motivo e objeto.",
+    "Controle de legalidade e proporcionalidade."
+   ],
+   "sourceIds": [
+    "dadm-l9784"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l13",
+   "topicCode": "5",
+   "covers": [
+    "5"
+   ],
+   "title": "Consórcios públicos (Lei 11.107/2005)",
+   "objectives": [
+    "Descrever a formação e a natureza do consórcio",
+    "Distinguir os contratos envolvidos"
+   ],
+   "sections": [
+    {
+     "heading": "Para que serve",
+     "body": "Municípios pequenos não conseguem sozinhos manter um aterro sanitário ou um hospital regional. O consórcio permite a gestão associada de serviços entre entes federativos (CF, art. 241)."
+    },
+    {
+     "heading": "Natureza",
+     "body": "O consórcio ganha personalidade jurídica própria. Pode ser associação pública, de direito público, que integra a administração indireta de todos os consorciados, ou pessoa de direito privado. Em ambos, o pessoal é celetista e há licitação, contrato e prestação de contas. A União só participa de consórcio com Municípios se os respectivos Estados também participarem."
+    },
+    {
+     "heading": "Como se forma",
+     "body": "1) Protocolo de intenções assinado pelos chefes do Executivo. 2) Ratificação por lei de cada ente (dispensada se já houver lei prévia). 3) Contrato de consórcio, e aquisição da personalidade."
+    },
+    {
+     "heading": "Dois outros contratos",
+     "body": "Contrato de rateio: define quanto cada ente entrega de dinheiro, em regra a cada exercício. Contrato de programa: disciplina obrigações de um ente com outro ou com o consórcio na prestação de serviços."
+    },
+    {
+     "heading": "Poderes e saída",
+     "body": "Conforme o contrato, o consórcio pode firmar convênios, promover desapropriações e servidões, cobrar tarifas e outorgar concessões. A assembleia geral é a instância máxima. A retirada de um ente exige ato formal na assembleia e não apaga obrigações já assumidas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Três Municípios de um Estado querem um consórcio de resíduos. Assinam o protocolo, cada Câmara ratifica por lei, celebra-se o contrato e, no orçamento de cada ano, um contrato de rateio fixa as cotas."
+   },
+   "pitfalls": [
+    "Rateio é dinheiro; programa é serviço.",
+    "Direito privado não dispensa licitação nem CLT.",
+    "A União não se consorcia só com Municípios."
+   ],
+   "summary": [
+    "Gestão associada entre entes.",
+    "Protocolo, ratificação, contrato.",
+    "Público (associação pública) ou privado."
+   ],
+   "sourceIds": [
+    "dadm-l11107"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l14",
+   "topicCode": "6",
+   "covers": [
+    "6",
+    "6.1",
+    "6.2",
+    "6.3"
+   ],
+   "title": "Órgãos públicos: conceito, natureza e classificação",
+   "objectives": [
+    "Explicar a teoria do órgão",
+    "Classificar órgãos"
+   ],
+   "sections": [
+    {
+     "heading": "Conceito",
+     "body": "Órgão é um centro de competências, uma unidade de atuação sem personalidade jurídica, integrante de uma pessoa jurídica (Lei 9.784, art. 1º, § 2º). Surge da desconcentração: repartir tarefas dentro da mesma pessoa. A Receita Federal é um órgão da União."
+    },
+    {
+     "heading": "Natureza: teoria do órgão",
+     "body": "Como o Estado age? A teoria do mandato e a da representação foram superadas. Pela teoria do órgão, o agente é parte do Estado e sua atuação é imputada à pessoa jurídica. Por isso o ato do auditor é ato da União."
+    },
+    {
+     "heading": "Capacidade processual",
+     "body": "Sem personalidade, o órgão em regra não é parte em juízo: quem responde é a pessoa jurídica. Órgãos de cúpula podem defender em juízo suas próprias prerrogativas (é a chamada personalidade judiciária, como a das Câmaras Municipais, Súmula 525 do STJ)."
+    },
+    {
+     "heading": "Criação e extinção",
+     "body": "Dependem de lei (CF, art. 48, XI). A organização interna, sem aumento de despesa nem criação ou extinção de órgãos, pode ser feita por decreto (art. 84, VI, a)."
+    },
+    {
+     "heading": "Classificações",
+     "body": "Pela posição: independentes (cúpula dos Poderes: Presidência, Congresso, tribunais); autônomos (logo abaixo, com autonomia: ministérios); superiores (direção sem autonomia: secretarias, coordenações); subalternos (execução). Pela estrutura: simples ou compostos. Pela atuação: singulares (um titular) ou colegiados (decisão coletiva, como o Carf)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um contribuinte quer processar 'a Receita Federal' por dano. A ação é contra a União, pois a Receita é órgão e não tem personalidade."
+   },
+   "pitfalls": [
+    "Órgão não é entidade.",
+    "Desconcentração fica na mesma pessoa.",
+    "Criar órgão exige lei."
+   ],
+   "summary": [
+    "Sem personalidade jurídica.",
+    "Atos imputados à pessoa.",
+    "Independentes, autônomos, superiores e subalternos."
+   ],
+   "sourceIds": [
+    "dadm-l9784"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l15",
+   "topicCode": "8.2",
+   "covers": [
+    "8.2",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3"
+   ],
+   "title": "Lei 8.112: vencimento, remuneração e vantagens",
+   "objectives": [
+    "Diferenciar as parcelas da retribuição",
+    "Conhecer indenizações, gratificações e adicionais"
+   ],
+   "sections": [
+    {
+     "heading": "Vencimento e remuneração",
+     "body": "Vencimento é a retribuição pelo exercício do cargo, com valor fixado em lei. Remuneração é o vencimento somado às vantagens permanentes. A remuneração é irredutível e sujeita ao teto constitucional. Há carreiras pagas por subsídio, em parcela única."
+    },
+    {
+     "heading": "Proteções e descontos",
+     "body": "Nenhum desconto sem lei ou ordem judicial, salvo consignação autorizada. O servidor perde a remuneração do dia em que faltar sem justificativa. Reposições ao erário podem ser parceladas, com parcela mínima de 10% da remuneração. Não há penhora, salvo para pensão alimentícia."
+    },
+    {
+     "heading": "Três tipos de vantagens (art. 49)",
+     "body": "Indenizações, gratificações e adicionais. Indenizações ressarcem gastos e nunca se incorporam; as outras duas podem incorporar-se nos casos da lei."
+    },
+    {
+     "heading": "Indenizações",
+     "body": "Ajuda de custo (mudança de sede no interesse do serviço), diárias (deslocamento eventual), transporte (uso de meio próprio) e auxílio-moradia."
+    },
+    {
+     "heading": "Gratificações e adicionais",
+     "body": "Retribuição por chefia; gratificação natalina (13º); adicionais de insalubridade, periculosidade ou penosidade; serviço extraordinário (50% a mais, no máximo 2 horas por dia); adicional noturno (25%, entre 22h e 5h); adicional de férias (um terço); gratificação por encargo de curso ou concurso."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Auditor viaja três dias a trabalho e recebe diárias. Elas indenizam despesas: não integram a remuneração nem se incorporam."
+   },
+   "pitfalls": [
+    "Vencimento não é remuneração.",
+    "Diária é indenização, não vantagem salarial.",
+    "Hora extra: 50% e limite de 2h."
+   ],
+   "summary": [
+    "Remuneração = vencimento + vantagens permanentes.",
+    "Indenização não incorpora.",
+    "Descontos só por lei ou ordem judicial."
+   ],
+   "sourceIds": [
+    "dadm-l8112"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l16",
+   "topicCode": "8.2.4",
+   "covers": [
+    "8.2.4",
+    "8.2.5",
+    "8.2.6",
+    "8.2.7"
+   ],
+   "title": "Lei 8.112: férias, licenças, afastamentos e direito de petição",
+   "objectives": [
+    "Distinguir licença, afastamento e concessão",
+    "Aplicar prazos de petição"
+   ],
+   "sections": [
+    {
+     "heading": "Férias",
+     "body": "Trinta dias por ano, acumuláveis até dois períodos por necessidade do serviço. O primeiro período exige 12 meses de exercício. Podem ser parceladas em até três etapas, a pedido e no interesse da Administração. Só se interrompem por calamidade, comoção interna, júri, serviço militar ou eleitoral ou necessidade declarada pela autoridade máxima."
+    },
+    {
+     "heading": "Licenças (art. 81)",
+     "body": "Por doença em pessoa da família; por afastamento do cônjuge (sem remuneração); serviço militar; atividade política; capacitação (até 3 meses a cada 5 anos); tratar de interesses particulares (até 3 anos, sem remuneração, vedada no estágio probatório); mandato classista. Há ainda as de saúde, gestante, adotante e paternidade."
+    },
+    {
+     "heading": "Afastamentos e concessões",
+     "body": "Afastamentos: servir a outro órgão ou entidade, exercer mandato eletivo, estudar ou atuar no exterior (até 4 anos) e cursar pós-graduação no país. Vereador com horários compatíveis acumula; prefeito se afasta e escolhe a remuneração. Concessões: ausências como 1 dia para doar sangue e 8 dias por casamento ou falecimento de parente próximo."
+    },
+    {
+     "heading": "Direito de petição",
+     "body": "O servidor pode requerer, pedir reconsideração à autoridade que decidiu (não se renova) e recorrer à autoridade superior. O prazo para reconsideração ou recurso é de 30 dias."
+    },
+    {
+     "heading": "Prescrição",
+     "body": "O direito de requerer prescreve em 5 anos para demissão, cassação de aposentadoria ou disponibilidade e interesses patrimoniais e créditos; em 120 dias nos demais casos. Pedido de reconsideração e recurso, quando cabíveis, interrompem o prazo. A prescrição é de ordem pública."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Servidor tem indeferido um pedido de vantagem em dinheiro. Tem 30 dias para pedir reconsideração ou recorrer, e o direito de requerer nessa matéria patrimonial prescreve em 5 anos."
+   },
+   "pitfalls": [
+    "Licença para interesses particulares não vale no estágio probatório.",
+    "Reconsideração vai à mesma autoridade.",
+    "120 dias é a regra residual."
+   ],
+   "summary": [
+    "30 dias de férias, até 3 parcelas.",
+    "Várias licenças; algumas sem remuneração.",
+    "Petição: 30 dias para recorrer."
+   ],
+   "sourceIds": [
+    "dadm-l8112"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -832,6 +1225,216 @@
    "lessonId": "dadm-l9",
    "front": "Judiciário controla o mérito?",
    "back": "Não; controla a legalidade."
+  },
+  {
+   "id": "dadm-c50",
+   "lessonId": "dadm-l10",
+   "front": "Quais matérias não podem ser delegadas?",
+   "back": "Atos normativos, decisão de recursos e competência exclusiva."
+  },
+  {
+   "id": "dadm-c51",
+   "lessonId": "dadm-l10",
+   "front": "O que é desvio de finalidade?",
+   "back": "Praticar o ato visando fim diverso do legal."
+  },
+  {
+   "id": "dadm-c52",
+   "lessonId": "dadm-l10",
+   "front": "Teoria dos motivos determinantes?",
+   "back": "Os motivos declarados vinculam a validade do ato."
+  },
+  {
+   "id": "dadm-c53",
+   "lessonId": "dadm-l10",
+   "front": "Motivo x motivação?",
+   "back": "Motivo é o fato e o direito; motivação é sua exposição."
+  },
+  {
+   "id": "dadm-c54",
+   "lessonId": "dadm-l10",
+   "front": "Quando há autoexecutoriedade?",
+   "back": "Quando a lei prevê ou em situação de urgência."
+  },
+  {
+   "id": "dadm-c55",
+   "lessonId": "dadm-l11",
+   "front": "Efeitos da revogação?",
+   "back": "Apenas futuros (ex nunc)."
+  },
+  {
+   "id": "dadm-c56",
+   "lessonId": "dadm-l11",
+   "front": "Prazo para anular ato favorável?",
+   "back": "5 anos, salvo má-fé."
+  },
+  {
+   "id": "dadm-c57",
+   "lessonId": "dadm-l11",
+   "front": "Cite atos irrevogáveis.",
+   "back": "Vinculados, exauridos, com direito adquirido, certidões."
+  },
+  {
+   "id": "dadm-c58",
+   "lessonId": "dadm-l11",
+   "front": "Que defeitos são sanáveis?",
+   "back": "Competência não exclusiva e forma não essencial."
+  },
+  {
+   "id": "dadm-c59",
+   "lessonId": "dadm-l11",
+   "front": "O que é cassação?",
+   "back": "Desfazimento porque o beneficiário descumpriu as condições."
+  },
+  {
+   "id": "dadm-c60",
+   "lessonId": "dadm-l12",
+   "front": "O que é mérito administrativo?",
+   "back": "A valoração de conveniência e oportunidade."
+  },
+  {
+   "id": "dadm-c61",
+   "lessonId": "dadm-l12",
+   "front": "Quais elementos são sempre vinculados?",
+   "back": "Competência, finalidade e forma (visão clássica)."
+  },
+  {
+   "id": "dadm-c62",
+   "lessonId": "dadm-l12",
+   "front": "O lançamento tributário é?",
+   "back": "Vinculado e obrigatório."
+  },
+  {
+   "id": "dadm-c63",
+   "lessonId": "dadm-l12",
+   "front": "Discricionariedade x arbitrariedade?",
+   "back": "Escolha dentro da lei x atuação fora dela."
+  },
+  {
+   "id": "dadm-c64",
+   "lessonId": "dadm-l12",
+   "front": "O juiz pode controlar proporcionalidade?",
+   "back": "Sim, como parte da legalidade."
+  },
+  {
+   "id": "dadm-c65",
+   "lessonId": "dadm-l13",
+   "front": "Que natureza pode ter o consórcio?",
+   "back": "Associação pública ou pessoa de direito privado."
+  },
+  {
+   "id": "dadm-c66",
+   "lessonId": "dadm-l13",
+   "front": "Primeiro documento da formação?",
+   "back": "Protocolo de intenções."
+  },
+  {
+   "id": "dadm-c67",
+   "lessonId": "dadm-l13",
+   "front": "O que é o contrato de rateio?",
+   "back": "O que fixa os repasses financeiros dos consorciados."
+  },
+  {
+   "id": "dadm-c68",
+   "lessonId": "dadm-l13",
+   "front": "Regime de pessoal?",
+   "back": "CLT."
+  },
+  {
+   "id": "dadm-c69",
+   "lessonId": "dadm-l13",
+   "front": "Quando a União participa de consórcio com Municípios?",
+   "back": "Quando os Estados respectivos também participam."
+  },
+  {
+   "id": "dadm-c70",
+   "lessonId": "dadm-l14",
+   "front": "O órgão tem personalidade jurídica?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c71",
+   "lessonId": "dadm-l14",
+   "front": "Qual teoria explica a atuação estatal?",
+   "back": "A teoria do órgão (imputação)."
+  },
+  {
+   "id": "dadm-c72",
+   "lessonId": "dadm-l14",
+   "front": "Desconcentração é?",
+   "back": "Distribuição interna de competências."
+  },
+  {
+   "id": "dadm-c73",
+   "lessonId": "dadm-l14",
+   "front": "Como se cria um órgão?",
+   "back": "Por lei."
+  },
+  {
+   "id": "dadm-c74",
+   "lessonId": "dadm-l14",
+   "front": "Órgão colegiado?",
+   "back": "Decide por manifestação conjunta de vários membros."
+  },
+  {
+   "id": "dadm-c75",
+   "lessonId": "dadm-l15",
+   "front": "Vencimento x remuneração?",
+   "back": "Vencimento é a parcela do cargo; remuneração soma vantagens permanentes."
+  },
+  {
+   "id": "dadm-c76",
+   "lessonId": "dadm-l15",
+   "front": "As indenizações se incorporam?",
+   "back": "Nunca."
+  },
+  {
+   "id": "dadm-c77",
+   "lessonId": "dadm-l15",
+   "front": "Adicional noturno?",
+   "back": "25%, das 22h às 5h."
+  },
+  {
+   "id": "dadm-c78",
+   "lessonId": "dadm-l15",
+   "front": "Adicional por serviço extraordinário?",
+   "back": "50%, até 2 horas diárias."
+  },
+  {
+   "id": "dadm-c79",
+   "lessonId": "dadm-l15",
+   "front": "O que é ajuda de custo?",
+   "back": "Compensa despesas de mudança de sede no interesse do serviço."
+  },
+  {
+   "id": "dadm-c80",
+   "lessonId": "dadm-l16",
+   "front": "Quantas parcelas de férias?",
+   "back": "Até três."
+  },
+  {
+   "id": "dadm-c81",
+   "lessonId": "dadm-l16",
+   "front": "Prazo máximo da licença para interesses particulares?",
+   "back": "Três anos, sem remuneração."
+  },
+  {
+   "id": "dadm-c82",
+   "lessonId": "dadm-l16",
+   "front": "A quem se pede reconsideração?",
+   "back": "À autoridade que proferiu a decisão."
+  },
+  {
+   "id": "dadm-c83",
+   "lessonId": "dadm-l16",
+   "front": "Prazo de recurso?",
+   "back": "30 dias."
+  },
+  {
+   "id": "dadm-c84",
+   "lessonId": "dadm-l16",
+   "front": "Prescrição para demissão?",
+   "back": "5 anos."
   }
  ],
  "questions": [
@@ -1842,6 +2445,678 @@
     "Ato lícito também pode indenizar."
    ],
    "trap": "Exigir culpa."
+  },
+  {
+   "id": "dadm-q43",
+   "lessonId": "dadm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Remover um servidor para puni-lo, usando ato de remoção regular na aparência, é",
+   "options": [
+    "vício de competência.",
+    "defeito de forma do ato.",
+    "ausência de imperatividade.",
+    "revogação disfarçada.",
+    "desvio de finalidade."
+   ],
+   "answer": 4,
+   "explanation": "Lei 4.717, art. 2º, e.",
+   "optionNotes": [
+    "A autoridade podia remover.",
+    "A forma foi seguida.",
+    "Atributo, não vício.",
+    "Não há ato anterior.",
+    "Correta."
+   ],
+   "trap": "Olhar só a forma."
+  },
+  {
+   "id": "dadm-q44",
+   "lessonId": "dadm-l10",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Nos termos da Lei 9.784, não pode ser objeto de delegação",
+   "options": [
+    "a assinatura de ofícios.",
+    "a gestão de contratos.",
+    "a decisão de recursos.",
+    "a emissão de certidões.",
+    "a concessão de férias."
+   ],
+   "answer": 2,
+   "explanation": "Art. 13, II.",
+   "optionNotes": [
+    "Delegável.",
+    "Delegável.",
+    "Correta.",
+    "Delegável.",
+    "Delegável."
+   ],
+   "trap": "Delegar recurso."
+  },
+  {
+   "id": "dadm-q45",
+   "lessonId": "dadm-l10",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A presunção de legitimidade do ato tem como efeito",
+   "options": [
+    "inverter o ônus da prova.",
+    "impedir o controle judicial.",
+    "dispensar a lei autorizadora.",
+    "tornar o ato irrevogável.",
+    "eliminar o direito de defesa."
+   ],
+   "answer": 0,
+   "explanation": "Presunção relativa.",
+   "optionNotes": [
+    "Correta.",
+    "Ela é relativa.",
+    "Legalidade permanece.",
+    "Pode ser revogado.",
+    "Não elimina."
+   ],
+   "trap": "Achar absoluta."
+  },
+  {
+   "id": "dadm-q46",
+   "lessonId": "dadm-l10",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Exonerado comissionado por motivo que se prova falso, o ato é",
+   "options": [
+    "válido, pois dispensava motivação.",
+    "apenas irregular na forma escrita.",
+    "revogável a critério do chefe.",
+    "nulo, pelos motivos determinantes.",
+    "convalidável por nova assinatura."
+   ],
+   "answer": 3,
+   "explanation": "Motivos determinantes.",
+   "optionNotes": [
+    "O motivo declarado vincula.",
+    "O defeito é de motivo.",
+    "É ilegal, não inconveniente.",
+    "Correta.",
+    "Motivo falso não se sana."
+   ],
+   "trap": "Ignorar a motivação dada."
+  },
+  {
+   "id": "dadm-q47",
+   "lessonId": "dadm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Licença para construir é extinta porque o titular descumpriu suas condições. Trata-se de",
+   "options": [
+    "revogação do ato.",
+    "cassação do ato.",
+    "anulação do ato.",
+    "caducidade do ato.",
+    "convalidação do ato."
+   ],
+   "answer": 1,
+   "explanation": "Descumprimento posterior.",
+   "optionNotes": [
+    "Não é conveniência.",
+    "Correta.",
+    "O ato nasceu válido.",
+    "Não houve lei nova.",
+    "Não há conserto."
+   ],
+   "trap": "Chamar de anulação."
+  },
+  {
+   "id": "dadm-q48",
+   "lessonId": "dadm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não pode ser revogado o ato",
+   "options": [
+    "discricionário e eficaz.",
+    "precário e sem prazo.",
+    "normativo em vigor.",
+    "autorizativo de uso.",
+    "vinculado e já praticado."
+   ],
+   "answer": 4,
+   "explanation": "Não há mérito a rever.",
+   "optionNotes": [
+    "É revogável.",
+    "É revogável.",
+    "É revogável.",
+    "É revogável.",
+    "Correta."
+   ],
+   "trap": "Revogar direito garantido."
+  },
+  {
+   "id": "dadm-q49",
+   "lessonId": "dadm-l11",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O prazo para a Administração anular ato favorável a beneficiário de boa-fé é de",
+   "options": [
+    "dois anos.",
+    "três anos.",
+    "cinco anos.",
+    "dez anos.",
+    "vinte anos."
+   ],
+   "answer": 2,
+   "explanation": "Art. 54.",
+   "optionNotes": [
+    "Não é o legal.",
+    "Não é o legal.",
+    "Correta.",
+    "Não na Lei 9.784.",
+    "Não há."
+   ],
+   "trap": "Achar imprescritível."
+  },
+  {
+   "id": "dadm-q50",
+   "lessonId": "dadm-l11",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Convalidação é incabível quando o ato apresenta",
+   "options": [
+    "desvio de finalidade.",
+    "competência não exclusiva.",
+    "forma não essencial falha.",
+    "erro de numeração.",
+    "assinatura do substituído."
+   ],
+   "answer": 0,
+   "explanation": "Vício insanável.",
+   "optionNotes": [
+    "Correta.",
+    "Pode ser ratificada.",
+    "É sanável.",
+    "Simples retificação.",
+    "Sanável se não exclusiva."
+   ],
+   "trap": "Salvar tudo."
+  },
+  {
+   "id": "dadm-q51",
+   "lessonId": "dadm-l12",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A atividade de lançamento tributário é",
+   "options": [
+    "discricionária e facultativa.",
+    "política e insindicável.",
+    "vinculada, mas facultativa.",
+    "vinculada e obrigatória.",
+    "livre quanto à alíquota."
+   ],
+   "answer": 3,
+   "explanation": "CTN, art. 142.",
+   "optionNotes": [
+    "Há dever legal.",
+    "Há controle.",
+    "É obrigatória.",
+    "Correta.",
+    "Segue a lei."
+   ],
+   "trap": "Supor escolha do fiscal."
+  },
+  {
+   "id": "dadm-q52",
+   "lessonId": "dadm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Segundo a visão clássica, o mérito administrativo reside",
+   "options": [
+    "na competência e forma.",
+    "no motivo e no objeto.",
+    "na finalidade do ato.",
+    "na forma e no prazo.",
+    "na publicação oficial."
+   ],
+   "answer": 1,
+   "explanation": "Margem de escolha.",
+   "optionNotes": [
+    "São vinculadas.",
+    "Correta.",
+    "É vinculada.",
+    "Não é mérito.",
+    "É eficácia."
+   ],
+   "trap": "Incluir finalidade."
+  },
+  {
+   "id": "dadm-q53",
+   "lessonId": "dadm-l12",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Diante de ato discricionário desproporcional, o Judiciário pode",
+   "options": [
+    "revogá-lo por conveniência.",
+    "ignorar, pois é só mérito.",
+    "refazê-lo a seu critério.",
+    "convalidá-lo de ofício.",
+    "anulá-lo por ilegalidade."
+   ],
+   "answer": 4,
+   "explanation": "Proporcionalidade integra a legalidade.",
+   "optionNotes": [
+    "Não revoga.",
+    "Há controle.",
+    "Não substitui.",
+    "Não convalida.",
+    "Correta."
+   ],
+   "trap": "Achar incontrolável."
+  },
+  {
+   "id": "dadm-q54",
+   "lessonId": "dadm-l12",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A presença de conceito indeterminado na lei",
+   "options": [
+    "torna o ato sempre vinculado.",
+    "libera qualquer interpretação.",
+    "não afasta o controle judicial.",
+    "impede que o ato seja motivado.",
+    "transfere a decisão ao juiz."
+   ],
+   "answer": 2,
+   "explanation": "Zonas de certeza.",
+   "optionNotes": [
+    "Há zona de dúvida.",
+    "Há limites.",
+    "Correta.",
+    "Ao contrário.",
+    "Não transfere."
+   ],
+   "trap": "Total liberdade."
+  },
+  {
+   "id": "dadm-q55",
+   "lessonId": "dadm-l13",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O instrumento pelo qual os entes entregam recursos ao consórcio é o",
+   "options": [
+    "contrato de rateio.",
+    "contrato de programa.",
+    "protocolo de intenções.",
+    "termo de parceria.",
+    "contrato de gestão."
+   ],
+   "answer": 0,
+   "explanation": "Art. 8º.",
+   "optionNotes": [
+    "Correta.",
+    "Trata de serviços.",
+    "É a fase inicial.",
+    "É das OSCIPs.",
+    "É das OS."
+   ],
+   "trap": "Trocar com programa."
+  },
+  {
+   "id": "dadm-q56",
+   "lessonId": "dadm-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O consórcio com personalidade de direito público integra",
+   "options": [
+    "a administração direta de cada um.",
+    "somente a estrutura do ente líder.",
+    "o chamado terceiro setor privado.",
+    "a administração indireta dos consorciados.",
+    "os serviços sociais autônomos locais."
+   ],
+   "answer": 3,
+   "explanation": "Art. 6º, § 1º.",
+   "optionNotes": [
+    "Tem personalidade própria.",
+    "De todos.",
+    "É público.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Colocar fora do Estado."
+  },
+  {
+   "id": "dadm-q57",
+   "lessonId": "dadm-l13",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Após assinado, o protocolo de intenções deve ser",
+   "options": [
+    "homologado pelo tribunal de contas.",
+    "ratificado por lei de cada ente.",
+    "aprovado por decreto do Estado.",
+    "registrado apenas em cartório.",
+    "submetido a plebiscito local."
+   ],
+   "answer": 1,
+   "explanation": "Art. 5º.",
+   "optionNotes": [
+    "Não há exigência.",
+    "Correta.",
+    "É lei de cada ente.",
+    "Insuficiente.",
+    "Não há."
+   ],
+   "trap": "Bastar decreto."
+  },
+  {
+   "id": "dadm-q58",
+   "lessonId": "dadm-l13",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre o pessoal do consórcio de direito público, o regime é o da",
+   "options": [
+    "Lei 8.112 para todos.",
+    "livre contratação civil.",
+    "cessão obrigatória geral.",
+    "contratação temporária.",
+    "legislação trabalhista."
+   ],
+   "answer": 4,
+   "explanation": "Lei 13.822/2019.",
+   "optionNotes": [
+    "Não se aplica.",
+    "Há concurso e CLT.",
+    "Cessão é possível, não regra.",
+    "Não é a regra.",
+    "Correta."
+   ],
+   "trap": "Supor estatutário."
+  },
+  {
+   "id": "dadm-q59",
+   "lessonId": "dadm-l14",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Órgão público se caracteriza por",
+   "options": [
+    "ter patrimônio e direitos próprios.",
+    "resultar de descentralização.",
+    "não ter personalidade jurídica.",
+    "ser criado apenas por decreto.",
+    "responder sozinho por danos."
+   ],
+   "answer": 2,
+   "explanation": "Art. 1º, § 2º, I.",
+   "optionNotes": [
+    "É entidade.",
+    "É desconcentração.",
+    "Correta.",
+    "Exige lei.",
+    "Responde a pessoa."
+   ],
+   "trap": "Confundir com entidade."
+  },
+  {
+   "id": "dadm-q60",
+   "lessonId": "dadm-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A teoria pela qual o ato do agente é imputado diretamente à pessoa jurídica é a do",
+   "options": [
+    "órgão.",
+    "mandato.",
+    "representante.",
+    "risco.",
+    "funcionário."
+   ],
+   "answer": 0,
+   "explanation": "Imputação.",
+   "optionNotes": [
+    "Correta.",
+    "Supõe contrato.",
+    "Supõe tutela.",
+    "Trata de responsabilidade.",
+    "Trata do agente de fato."
+   ],
+   "trap": "Escolher mandato."
+  },
+  {
+   "id": "dadm-q61",
+   "lessonId": "dadm-l14",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um ministério é classificado, quanto à posição estatal, como órgão",
+   "options": [
+    "independente.",
+    "superior.",
+    "subalterno.",
+    "autônomo.",
+    "colegiado."
+   ],
+   "answer": 3,
+   "explanation": "Classificação de Hely.",
+   "optionNotes": [
+    "É cúpula de Poder.",
+    "Sem autonomia ampla.",
+    "De execução.",
+    "Correta.",
+    "Outra classificação."
+   ],
+   "trap": "Chamar de independente."
+  },
+  {
+   "id": "dadm-q62",
+   "lessonId": "dadm-l14",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Decreto do Presidente pode, sem lei,",
+   "options": [
+    "criar um ministério novo.",
+    "reorganizar sem criar despesa.",
+    "extinguir órgão público.",
+    "criar autarquia federal.",
+    "dar personalidade a órgão."
+   ],
+   "answer": 1,
+   "explanation": "Art. 84, VI, a.",
+   "optionNotes": [
+    "Exige lei.",
+    "Correta.",
+    "Exige lei.",
+    "Lei específica.",
+    "Não é possível."
+   ],
+   "trap": "Criar por decreto."
+  },
+  {
+   "id": "dadm-q63",
+   "lessonId": "dadm-l15",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na Lei 8.112, as diárias têm natureza de",
+   "options": [
+    "gratificação.",
+    "adicional.",
+    "vencimento.",
+    "subsídio.",
+    "indenização."
+   ],
+   "answer": 4,
+   "explanation": "Art. 51.",
+   "optionNotes": [
+    "É outra espécie.",
+    "É outra espécie.",
+    "É a parcela do cargo.",
+    "Parcela única.",
+    "Correta."
+   ],
+   "trap": "Chamar de adicional."
+  },
+  {
+   "id": "dadm-q64",
+   "lessonId": "dadm-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Remuneração, segundo o art. 41, é o vencimento acrescido de",
+   "options": [
+    "quaisquer indenizações.",
+    "diárias e transporte.",
+    "vantagens permanentes.",
+    "ajudas de custo.",
+    "auxílios eventuais."
+   ],
+   "answer": 2,
+   "explanation": "Art. 41.",
+   "optionNotes": [
+    "Não integram.",
+    "São indenizações.",
+    "Correta.",
+    "São indenizações.",
+    "Não permanentes."
+   ],
+   "trap": "Incluir diárias."
+  },
+  {
+   "id": "dadm-q65",
+   "lessonId": "dadm-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O serviço prestado às 23h gera adicional noturno de",
+   "options": [
+    "vinte e cinco por cento.",
+    "cinquenta por cento.",
+    "vinte por cento.",
+    "um terço da hora.",
+    "dez por cento."
+   ],
+   "answer": 0,
+   "explanation": "Art. 75.",
+   "optionNotes": [
+    "Correta.",
+    "É o extraordinário.",
+    "Regra da CLT.",
+    "É férias.",
+    "Não é."
+   ],
+   "trap": "Usar a CLT."
+  },
+  {
+   "id": "dadm-q66",
+   "lessonId": "dadm-l15",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Descontos na remuneração sem autorização do servidor exigem",
+   "options": [
+    "portaria do chefe.",
+    "decisão do sindicato.",
+    "ato do próprio setor.",
+    "lei ou ordem judicial.",
+    "aviso por escrito."
+   ],
+   "answer": 3,
+   "explanation": "Art. 45.",
+   "optionNotes": [
+    "Insuficiente.",
+    "Insuficiente.",
+    "Insuficiente.",
+    "Correta.",
+    "Insuficiente."
+   ],
+   "trap": "Bastar ato interno."
+  },
+  {
+   "id": "dadm-q67",
+   "lessonId": "dadm-l16",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O pedido de reconsideração é dirigido à autoridade que",
+   "options": [
+    "é superior à que decidiu.",
+    "proferiu a decisão.",
+    "chefia o órgão central.",
+    "preside o sindicato local.",
+    "atua no controle interno."
+   ],
+   "answer": 1,
+   "explanation": "Art. 106.",
+   "optionNotes": [
+    "Isso é recurso.",
+    "Correta.",
+    "Não é o critério.",
+    "Sem relação.",
+    "Não é a via."
+   ],
+   "trap": "Confundir com recurso."
+  },
+  {
+   "id": "dadm-q68",
+   "lessonId": "dadm-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Servidor em estágio probatório não pode obter licença para",
+   "options": [
+    "doença em pessoa da família.",
+    "acompanhar o cônjuge.",
+    "prestar serviço militar.",
+    "atividade política.",
+    "interesses particulares."
+   ],
+   "answer": 4,
+   "explanation": "Art. 20, § 4º.",
+   "optionNotes": [
+    "Permitida.",
+    "Permitida.",
+    "Permitida.",
+    "Permitida.",
+    "Correta."
+   ],
+   "trap": "Achar todas vedadas."
+  },
+  {
+   "id": "dadm-q69",
+   "lessonId": "dadm-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O prazo prescricional para requerer contra ato sem reflexo patrimonial ou demissório é de",
+   "options": [
+    "trinta dias corridos.",
+    "cinco anos corridos.",
+    "cento e vinte dias.",
+    "dois anos corridos.",
+    "um ano corrido."
+   ],
+   "answer": 2,
+   "explanation": "Art. 110, II.",
+   "optionNotes": [
+    "É o do recurso.",
+    "Casos específicos.",
+    "Correta.",
+    "Não é.",
+    "Não é."
+   ],
+   "trap": "Aplicar 5 anos a tudo."
+  },
+  {
+   "id": "dadm-q70",
+   "lessonId": "dadm-l16",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A ausência por oito dias consecutivos é concedida em razão de",
+   "options": [
+    "casamento do servidor.",
+    "doação de sangue.",
+    "alistamento eleitoral.",
+    "mudança de endereço.",
+    "aniversário próprio."
+   ],
+   "answer": 0,
+   "explanation": "Art. 97, III.",
+   "optionNotes": [
+    "Correta.",
+    "É um dia.",
+    "Até dois dias.",
+    "Não há.",
+    "Não há."
+   ],
+   "trap": "Trocar dias."
   }
  ]
 }
