@@ -42,6 +42,42 @@
    "title": "Lei nº 11.107/2005 (consórcios públicos)",
    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm",
    "type": "norma"
+  },
+  {
+   "id": "dadm-l8987",
+   "title": "Lei nº 8.987/1995 (concessões e permissões)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-cc",
+   "title": "Código Civil, arts. 98 a 103",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-dl3365",
+   "title": "Decreto-Lei nº 3.365/1941 (desapropriação)",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l9790",
+   "title": "Lei nº 9.790/1999 (OSCIP)",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9790.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l13709",
+   "title": "Lei nº 13.709/2018 (LGPD)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "type": "norma"
+  },
+  {
+   "id": "dadm-l12527",
+   "title": "Lei nº 12.527/2011 (LAI)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -929,6 +965,559 @@
    ],
    "reviewedAt": "2027-01-02",
    "verification": "memoria"
+  },
+  {
+   "id": "dadm-l17",
+   "topicCode": "14.1",
+   "covers": [
+    "14",
+    "14.1",
+    "14.1.1",
+    "14.1.2",
+    "14.1.3"
+   ],
+   "title": "Serviço público: conceito, fundamentos e regime",
+   "objectives": [
+    "Definir serviço público",
+    "Localizar a base constitucional e o regime"
+   ],
+   "sections": [
+    {
+     "heading": "Conceito",
+     "body": "Serviço público é uma atividade de utilidade ou comodidade que o ordenamento atribui ao Estado, prestada por ele ou por delegados, sob regime de direito público. Usam-se três critérios: subjetivo (quem presta), material (que necessidade atende) e formal (sob que regime). Hoje o formal pesa mais, combinado com os outros."
+    },
+    {
+     "heading": "Pressupostos constitucionais",
+     "body": "O art. 175 manda o Poder Público prestar diretamente ou por concessão ou permissão, sempre por licitação. O art. 21 lista serviços da União (postal, telecomunicações, energia, transporte interestadual); o art. 25, § 2º, dá aos Estados o gás canalizado; o art. 30, V, aos Municípios os serviços de interesse local, com destaque para o transporte coletivo."
+    },
+    {
+     "heading": "Serviços também livres",
+     "body": "Saúde e educação são deveres do Estado, mas o particular pode explorá-las por direito próprio, sem delegação."
+    },
+    {
+     "heading": "Regime jurídico",
+     "body": "Prevalecem normas de direito público: deveres de continuidade e igualdade, controle do poder concedente, responsabilidade objetiva do prestador (art. 37, § 6º) e possibilidade de intervenção."
+    },
+    {
+     "heading": "Classificações úteis",
+     "body": "Uti universi: prestados à coletividade, sem usuário identificável (iluminação pública), custeados por impostos. Uti singuli: fruíveis individualmente (água, energia), remunerados por taxa ou tarifa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Coleta domiciliar de lixo é uti singuli, pois cada imóvel é identificável e pode pagar taxa. A limpeza das praças é uti universi e não admite taxa."
+   },
+   "pitfalls": [
+    "Saúde privada não é delegação.",
+    "Gás canalizado é estadual.",
+    "Iluminação pública não comporta taxa (SV 41)."
+   ],
+   "summary": [
+    "Atividade de utilidade sob regime público.",
+    "Arts. 21, 25, 30 e 175.",
+    "Uti universi x uti singuli."
+   ],
+   "sourceIds": [
+    "dadm-cf"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l18",
+   "topicCode": "14.1.4",
+   "covers": [
+    "14.1.4",
+    "14.1.5",
+    "14.1.6"
+   ],
+   "title": "Serviço público: princípios, usuário e titularidade",
+   "objectives": [
+    "Aplicar o serviço adequado",
+    "Distinguir titularidade de execução"
+   ],
+   "sections": [
+    {
+     "heading": "Serviço adequado",
+     "body": "Lei 8.987, art. 6º: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas. Generalidade: serve a todos; modicidade: preço acessível."
+    },
+    {
+     "heading": "Continuidade e interrupção",
+     "body": "Não há descontinuidade em emergência, nem quando, após aviso, a parada ocorre por razões técnicas ou de segurança ou por inadimplência do usuário, considerado o interesse da coletividade. O corte por falta de pagamento não pode começar em sexta-feira, sábado, domingo, feriado ou véspera (Lei 14.015/2020)."
+    },
+    {
+     "heading": "Mutabilidade e igualdade",
+     "body": "O regime pode ser ajustado ao interesse público, respeitado o equilíbrio econômico-financeiro. Usuários em igual situação recebem igual tratamento, sem prejuízo de tarifas diferenciadas justificadas."
+    },
+    {
+     "heading": "Usuário",
+     "body": "Tem direito a serviço adequado, informação, escolha quando possível, reclamação e participação (art. 37, § 3º, e Lei 13.460/2017). Aplica-se também o Código de Defesa do Consumidor nas relações remuneradas por tarifa."
+    },
+    {
+     "heading": "Titularidade",
+     "body": "Titular é o ente a quem a Constituição atribui o serviço. Na delegação por contrato ou ato, transfere-se só a execução. Na descentralização por lei para entidade da administração indireta (outorga), a doutrina fala em transferência também da titularidade."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Concessionária corta energia de consumidor inadimplente numa sexta-feira, sem aviso. Violou a lei duas vezes: faltou aviso prévio e o dia é proibido."
+   },
+   "pitfalls": [
+    "Corte com aviso não fere continuidade.",
+    "Delegação não transfere titularidade.",
+    "Atualidade inclui modernização."
+   ],
+   "summary": [
+    "Serviço adequado: oito qualidades.",
+    "Interrupção só nas hipóteses.",
+    "Ente titular conserva o serviço."
+   ],
+   "sourceIds": [
+    "dadm-l8987"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l19",
+   "topicCode": "14.2",
+   "covers": [
+    "14.2",
+    "14.2.1",
+    "14.2.2",
+    "14.2.3"
+   ],
+   "title": "Delegação: concessão, permissão e autorização",
+   "objectives": [
+    "Comparar as três formas",
+    "Reconhecer as causas de extinção da concessão"
+   ],
+   "sections": [
+    {
+     "heading": "Concessão",
+     "body": "Contrato precedido de licitação na modalidade concorrência ou diálogo competitivo, com pessoa jurídica ou consórcio de empresas, por prazo determinado e por conta e risco do concessionário, remunerado em regra por tarifa."
+    },
+    {
+     "heading": "Permissão",
+     "body": "Delegação a título precário, precedida de licitação, a pessoa física ou jurídica, formalizada por contrato de adesão (Lei 8.987, arts. 2º, IV, e 40)."
+    },
+    {
+     "heading": "Autorização",
+     "body": "Ato unilateral, discricionário e precário, em regra sem licitação, para atividades de interesse predominantemente privado ou situações específicas previstas na Constituição (art. 21, XI e XII) e em leis setoriais."
+    },
+    {
+     "heading": "Parcerias público-privadas",
+     "body": "Concessão patrocinada (tarifa mais contraprestação pública) e administrativa (a Administração é usuária direta ou indireta), na Lei 11.079/2004."
+    },
+    {
+     "heading": "Extinção da concessão",
+     "body": "Advento do termo; encampação (retomada por interesse público, com lei autorizativa e indenização prévia); caducidade (inadimplemento da concessionária, após processo com defesa); rescisão (iniciativa da concessionária, por via judicial); anulação; falência ou extinção da empresa."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "O governo quer retomar uma rodovia concedida para mudar a política de transporte, sem falha da empresa. Isso é encampação: exige lei autorizativa e indenização antes da retomada."
+   },
+   "pitfalls": [
+    "Encampação não é punição; caducidade é.",
+    "Permissão admite pessoa física.",
+    "Concessionária não para o serviço por conta própria."
+   ],
+   "summary": [
+    "Concessão: contrato, PJ, prazo.",
+    "Permissão: precária, PF ou PJ.",
+    "Encampação x caducidade."
+   ],
+   "sourceIds": [
+    "dadm-l8987"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l20",
+   "topicCode": "15.1",
+   "covers": [
+    "15",
+    "15.1",
+    "15.1.1",
+    "15.1.2",
+    "15.1.3",
+    "15.1.4",
+    "15.1.5"
+   ],
+   "title": "Bens públicos: classificação, regime, aquisição e alienação",
+   "objectives": [
+    "Classificar bens públicos",
+    "Aplicar o regime protetivo"
+   ],
+   "sections": [
+    {
+     "heading": "Quais são",
+     "body": "São públicos os bens das pessoas jurídicas de direito público (CC, art. 98). Os demais são particulares, ainda que, quando afetados a serviço público, recebam certa proteção."
+    },
+    {
+     "heading": "Classificação (art. 99)",
+     "body": "Uso comum do povo: praças, rios, ruas. Uso especial: destinados a serviço ou estabelecimento, como um prédio de repartição. Dominicais: patrimônio disponível, sem destinação, como um terreno ocioso. A CF lista os bens da União (art. 20) e dos Estados (art. 26)."
+    },
+    {
+     "heading": "Regime",
+     "body": "Inalienabilidade (dos de uso comum e especial, enquanto assim qualificados), imprescritibilidade (não há usucapião, nem dos dominicais: STF, Súmula 340), impenhorabilidade e não onerabilidade. A afetação dá destinação; a desafetação a retira e torna o bem alienável."
+    },
+    {
+     "heading": "Administração e aquisição",
+     "body": "O ente deve conservar, fiscalizar e defender seus bens, podendo retomar a posse por autotutela. Adquire por compra, desapropriação, doação, permuta, usucapião (o Estado pode usucapir), acessão, herança vacante, confisco e perdimento."
+    },
+    {
+     "heading": "Alienação (Lei 14.133, art. 76)",
+     "body": "Exige interesse público justificado e avaliação; imóveis de órgãos, autarquias e fundações exigem também autorização legislativa; em regra, leilão. A lei prevê casos em que a licitação é dispensada, como dação em pagamento, doação a outro ente e permuta nas condições legais."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um terreno da União sem uso está há 30 anos ocupado por um particular. Não há usucapião. Para vendê-lo, a União justifica, avalia, obtém autorização e, em regra, faz leilão."
+   },
+   "pitfalls": [
+    "Dominical também não se usucape.",
+    "Desafetação torna alienável.",
+    "Bem de empresa estatal é privado."
+   ],
+   "summary": [
+    "Uso comum, especial e dominicais.",
+    "Imprescritíveis e impenhoráveis.",
+    "Alienação com justificativa e avaliação."
+   ],
+   "sourceIds": [
+    "dadm-cc",
+    "dadm-cf"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l21",
+   "topicCode": "15.2",
+   "covers": [
+    "15.2",
+    "15.2.1",
+    "15.2.2",
+    "15.2.3",
+    "15.2.4",
+    "15.2.5"
+   ],
+   "title": "Uso de bens públicos por terceiros",
+   "objectives": [
+    "Escolher o instrumento adequado"
+   ],
+   "sections": [
+    {
+     "heading": "Por que há instrumentos",
+     "body": "Além do uso comum (andar na praça), um particular pode precisar de uso exclusivo. O instrumento define precariedade, prazo e direitos."
+    },
+    {
+     "heading": "Autorização de uso",
+     "body": "Ato unilateral, discricionário e precário, em geral para interesse do próprio particular e curta duração, como fechar a rua para uma festa. Não exige licitação."
+    },
+    {
+     "heading": "Permissão de uso",
+     "body": "Também ato precário e discricionário, mas com interesse público mais evidente, como uma banca de jornal. Recomenda-se seleção quando há competição."
+    },
+    {
+     "heading": "Concessão de uso e CDRU",
+     "body": "A concessão de uso é contrato, com licitação e prazo, mais estável, como um restaurante em aeroporto. A concessão de direito real de uso (DL 271/1967) cria direito real, transferível, para fins como urbanização e regularização fundiária."
+    },
+    {
+     "heading": "Cessão de uso",
+     "body": "Transferência gratuita ou condicionada da posse entre órgãos ou entidades, em colaboração, como um Município ceder um andar à Receita. Há ainda a concessão de uso especial para moradia."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Para um food truck ocupar a praça num fim de semana, autorização. Para operar a lanchonete de um hospital por dez anos, concessão de uso após licitação."
+   },
+   "pitfalls": [
+    "Concessão é contrato; autorização e permissão são atos.",
+    "CDRU é direito real.",
+    "Cessão é típica entre entes."
+   ],
+   "summary": [
+    "Precários: autorização e permissão.",
+    "Estável: concessão.",
+    "Real: CDRU; colaboração: cessão."
+   ],
+   "sourceIds": [
+    "dadm-cc"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l22",
+   "topicCode": "16.1",
+   "covers": [
+    "16",
+    "16.1"
+   ],
+   "title": "Intervenção na propriedade: desapropriação",
+   "objectives": [
+    "Explicar fundamentos e fases",
+    "Identificar exceções à indenização em dinheiro"
+   ],
+   "sections": [
+    {
+     "heading": "Função social",
+     "body": "A propriedade é garantida, mas deve cumprir função social (CF, art. 5º, XXII e XXIII). O Estado pode restringi-la ou retirá-la."
+    },
+    {
+     "heading": "Desapropriação",
+     "body": "Transferência compulsória ao Poder Público por necessidade ou utilidade pública ou interesse social, mediante justa e prévia indenização em dinheiro (art. 5º, XXIV). É forma originária de aquisição."
+    },
+    {
+     "heading": "Exceções",
+     "body": "Urbana sancionatória: títulos da dívida pública, resgate em até 10 anos (art. 182, § 4º, III). Reforma agrária: títulos da dívida agrária em até 20 anos, com benfeitorias úteis e necessárias em dinheiro (art. 184). Expropriação-confisco: culturas ilegais de plantas psicotrópicas ou trabalho escravo, sem indenização (art. 243)."
+    },
+    {
+     "heading": "Fases",
+     "body": "Declaratória: decreto ou lei declara a utilidade ou o interesse. A declaração caduca em 5 anos (utilidade pública) ou 2 anos (interesse social). Executória: acordo ou ação judicial; com urgência e depósito, admite imissão provisória na posse."
+    },
+    {
+     "heading": "Competência e destino",
+     "body": "União pode desapropriar bens de Estados e Municípios, e Estados os de Municípios, nunca o inverso. Se o bem não é usado como previsto, cabe distinguir: outra finalidade pública (tredestinação lícita) ou desvio (abre retrocessão)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Decreto municipal declara utilidade pública de um terreno para uma escola. Seis anos depois, nada foi feito: a declaração caducou."
+   },
+   "pitfalls": [
+    "Regra: dinheiro e prévia.",
+    "Confisco não indeniza.",
+    "Município não desapropria bem estadual."
+   ],
+   "summary": [
+    "Utilidade, necessidade ou interesse social.",
+    "Declaratória e executória.",
+    "Exceções em títulos ou sem indenização."
+   ],
+   "sourceIds": [
+    "dadm-cf",
+    "dadm-dl3365"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l23",
+   "topicCode": "16.2",
+   "covers": [
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6"
+   ],
+   "title": "Servidão, tombamento, requisição, ocupação e limitação",
+   "objectives": [
+    "Diferenciar as modalidades restritivas"
+   ],
+   "sections": [
+    {
+     "heading": "Servidão administrativa",
+     "body": "Direito real sobre imóvel determinado, que passa a suportar um uso público, como a passagem de um oleoduto. Em regra permanente; indeniza-se o prejuízo efetivo."
+    },
+    {
+     "heading": "Tombamento (DL 25/1937)",
+     "body": "Protege o patrimônio histórico, artístico e cultural. O dono permanece proprietário, mas não pode destruir nem alterar sem autorização. Pode ser voluntário ou compulsório, provisório ou definitivo. Indenização só com prejuízo demonstrado."
+    },
+    {
+     "heading": "Requisição (art. 5º, XXV)",
+     "body": "Uso de bem ou serviço particular em caso de iminente perigo público, com indenização posterior, se houver dano. Ex.: usar um galpão numa enchente."
+    },
+    {
+     "heading": "Ocupação temporária",
+     "body": "Uso transitório de terreno, geralmente vizinho a obra pública, para guardar máquinas e materiais. Indeniza-se conforme o caso."
+    },
+    {
+     "heading": "Limitação administrativa",
+     "body": "Regra geral e abstrata que condiciona todos os proprietários em igual situação, como o limite de altura de prédios. Em regra, sem indenização."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Lei que proíbe construir acima de 10 andares num bairro é limitação. Cabo de energia passando sobre um sítio específico é servidão. Usar o sítio como abrigo numa enchente é requisição."
+   },
+   "pitfalls": [
+    "Limitação é geral; servidão é específica.",
+    "Requisição indeniza depois.",
+    "Tombamento não transfere propriedade."
+   ],
+   "summary": [
+    "Servidão: direito real.",
+    "Requisição: perigo iminente.",
+    "Limitação: geral e gratuita."
+   ],
+   "sourceIds": [
+    "dadm-cf"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l24",
+   "topicCode": "17",
+   "covers": [
+    "17",
+    "17.1"
+   ],
+   "title": "Terceiro setor e entes paraestatais",
+   "objectives": [
+    "Distinguir S, OS, OSCIP e OSC"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Entidades privadas sem fins lucrativos que colaboram com o Estado em atividades de interesse público. Não integram a Administração."
+    },
+    {
+     "heading": "Serviços sociais autônomos (Sistema S)",
+     "body": "Criados com autorização em lei, mantidos por contribuições parafiscais. Não precisam de concurso (STF, RE 789.874) nem seguem a Lei de Licitações, mas têm regulamentos próprios e controle do TCU."
+    },
+    {
+     "heading": "Organizações sociais (Lei 9.637/1998)",
+     "body": "Qualificação discricionária para ensino, pesquisa, tecnologia, meio ambiente, cultura e saúde; o vínculo é o contrato de gestão, com metas. O STF (ADI 1.923) exige processo objetivo e impessoal."
+    },
+    {
+     "heading": "OSCIP (Lei 9.790/1999)",
+     "body": "Qualificação vinculada: preenchidos os requisitos, o Ministério deve concedê-la. Vínculo por termo de parceria. Não podem ser OSCIP sociedades comerciais, sindicatos, partidos, entidades religiosas, cooperativas e OS, entre outras."
+    },
+    {
+     "heading": "Marco das OSC (Lei 13.019/2014)",
+     "body": "Termo de colaboração (plano proposto pela Administração, com repasse), termo de fomento (proposto pela entidade, com repasse) e acordo de cooperação (sem repasse), em regra com chamamento público."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma associação propõe um projeto cultural e pede verba: termo de fomento. Se a Secretaria define o programa e chama entidades para executá-lo com recursos, termo de colaboração."
+   },
+   "pitfalls": [
+    "OSCIP é vinculada; OS é discricionária.",
+    "Sistema S não faz concurso.",
+    "Acordo de cooperação não repassa dinheiro."
+   ],
+   "summary": [
+    "Privados sem fins lucrativos.",
+    "OS: contrato de gestão; OSCIP: parceria.",
+    "OSC: colaboração, fomento, cooperação."
+   ],
+   "sourceIds": [
+    "dadm-l9790"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l25",
+   "topicCode": "18",
+   "covers": [
+    "18"
+   ],
+   "title": "LGPD aplicada à Administração",
+   "objectives": [
+    "Reconhecer conceitos, princípios e bases legais"
+   ],
+   "sections": [
+    {
+     "heading": "Alcance",
+     "body": "A Lei 13.709/2018 protege dados pessoais de pessoas naturais tratados por pessoas naturais ou jurídicas, públicas ou privadas, em meio físico ou digital. Não se aplica a uso pessoal sem fins econômicos, a fins jornalísticos e artísticos e a segurança pública, defesa e investigação criminal, entre outros."
+    },
+    {
+     "heading": "Conceitos",
+     "body": "Dado pessoal: informação sobre pessoa identificada ou identificável. Sensível: origem racial ou étnica, religião, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico. Anonimizado, em regra, sai da lei. Controlador decide; operador trata por ordem dele; encarregado faz a ponte com titulares e a ANPD."
+    },
+    {
+     "heading": "Princípios (art. 6º)",
+     "body": "Finalidade, adequação, necessidade (o mínimo necessário), livre acesso, qualidade, transparência, segurança, prevenção, não discriminação e responsabilização."
+    },
+    {
+     "heading": "Bases legais e Poder Público",
+     "body": "O consentimento é só uma das bases: há obrigação legal, políticas públicas, execução de contrato, proteção da vida, legítimo interesse e outras. O Poder Público trata dados para cumprir finalidade pública e competências legais, informando o que faz (art. 23). Legítimo interesse não vale para dado sensível."
+    },
+    {
+     "heading": "Direitos e sanções",
+     "body": "O titular pode confirmar, acessar, corrigir, anonimizar ou eliminar excessos, portar dados e revogar consentimento. Sanções: advertência, multa (até 2% do faturamento, limitada a R$ 50 milhões por infração), bloqueio e eliminação; órgãos públicos não recebem as multas."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "A Receita usa dados da declaração para fiscalizar sem pedir consentimento: a base é a obrigação legal e a política pública, respeitada a finalidade e o sigilo fiscal."
+   },
+   "pitfalls": [
+    "Consentimento não é a única base.",
+    "Saúde é dado sensível.",
+    "Órgão público não paga multa da LGPD, mas pode sofrer outras sanções."
+   ],
+   "summary": [
+    "Controlador, operador, encarregado.",
+    "Dez princípios.",
+    "Poder Público: finalidade pública."
+   ],
+   "sourceIds": [
+    "dadm-l13709"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dadm-l26",
+   "topicCode": "19",
+   "covers": [
+    "19"
+   ],
+   "title": "Lei de Acesso à Informação",
+   "objectives": [
+    "Aplicar prazos, recursos e sigilo"
+   ],
+   "sections": [
+    {
+     "heading": "A ideia",
+     "body": "Publicidade é a regra; sigilo, a exceção (Lei 12.527/2011). Alcança órgãos dos Poderes, Ministérios Públicos, tribunais de contas, administração indireta e, quanto aos recursos recebidos, entidades privadas sem fins lucrativos."
+    },
+    {
+     "heading": "Transparência ativa e passiva",
+     "body": "Ativa: divulgar sem pedido, na internet. Passiva: responder a pedidos. O requerente se identifica, mas não precisa justificar o motivo. O serviço é gratuito, salvo o custo de reprodução."
+    },
+    {
+     "heading": "Prazos",
+     "body": "Acesso imediato; não sendo possível, até 20 dias, prorrogáveis por mais 10, com justificativa. Negado o acesso, há recurso em 10 dias à autoridade superior, que decide em 5; depois, no Executivo federal, à CGU e à Comissão Mista de Reavaliação de Informações."
+    },
+    {
+     "heading": "Classificação",
+     "body": "Ultrassecreta: 25 anos (prorrogável uma vez); secreta: 15; reservada: 5. Informações pessoais relativas à intimidade têm acesso restrito por até 100 anos."
+    },
+    {
+     "heading": "Limites",
+     "body": "A LAI não afasta outros sigilos legais, como o fiscal e o bancário. Informação necessária à tutela de direitos fundamentais ou sobre violações de direitos humanos por agentes públicos não pode ser negada."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Cidadão pede cópia de contratos de limpeza da repartição sem dizer por quê. O órgão deve fornecer imediatamente ou em até 20 dias, cobrando só a cópia."
+   },
+   "pitfalls": [
+    "Não se exige motivo.",
+    "Sigilo fiscal continua.",
+    "Prazo é de 20 mais 10."
+   ],
+   "summary": [
+    "Publicidade é regra.",
+    "20 + 10 dias; recurso em 10.",
+    "25, 15 e 5 anos."
+   ],
+   "sourceIds": [
+    "dadm-l12527"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1435,6 +2024,306 @@
    "lessonId": "dadm-l16",
    "front": "Prescrição para demissão?",
    "back": "5 anos."
+  },
+  {
+   "id": "dadm-c85",
+   "lessonId": "dadm-l17",
+   "front": "Quais critérios conceituam serviço público?",
+   "back": "Subjetivo, material e formal."
+  },
+  {
+   "id": "dadm-c86",
+   "lessonId": "dadm-l17",
+   "front": "Quem presta gás canalizado?",
+   "back": "Os Estados, diretamente ou por concessão."
+  },
+  {
+   "id": "dadm-c87",
+   "lessonId": "dadm-l17",
+   "front": "Transporte coletivo local?",
+   "back": "Competência do Município."
+  },
+  {
+   "id": "dadm-c88",
+   "lessonId": "dadm-l17",
+   "front": "O que é serviço uti universi?",
+   "back": "Prestado à coletividade, sem usuário individualizado."
+  },
+  {
+   "id": "dadm-c89",
+   "lessonId": "dadm-l17",
+   "front": "Educação privada depende de delegação?",
+   "back": "Não; é livre à iniciativa privada, sob controle."
+  },
+  {
+   "id": "dadm-c90",
+   "lessonId": "dadm-l18",
+   "front": "Cite condições do serviço adequado.",
+   "back": "Regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia, modicidade."
+  },
+  {
+   "id": "dadm-c91",
+   "lessonId": "dadm-l18",
+   "front": "O corte por inadimplência quebra a continuidade?",
+   "back": "Não, se houver aviso."
+  },
+  {
+   "id": "dadm-c92",
+   "lessonId": "dadm-l18",
+   "front": "Em que dias não pode começar o corte?",
+   "back": "Sexta, sábado, domingo, feriado e véspera."
+  },
+  {
+   "id": "dadm-c93",
+   "lessonId": "dadm-l18",
+   "front": "O que a delegação transfere?",
+   "back": "Apenas a execução."
+  },
+  {
+   "id": "dadm-c94",
+   "lessonId": "dadm-l18",
+   "front": "O que é modicidade?",
+   "back": "Tarifas acessíveis."
+  },
+  {
+   "id": "dadm-c95",
+   "lessonId": "dadm-l19",
+   "front": "Modalidades de licitação da concessão?",
+   "back": "Concorrência ou diálogo competitivo."
+  },
+  {
+   "id": "dadm-c96",
+   "lessonId": "dadm-l19",
+   "front": "A permissão aceita pessoa física?",
+   "back": "Sim."
+  },
+  {
+   "id": "dadm-c97",
+   "lessonId": "dadm-l19",
+   "front": "O que é encampação?",
+   "back": "Retomada por interesse público, com lei e indenização prévia."
+  },
+  {
+   "id": "dadm-c98",
+   "lessonId": "dadm-l19",
+   "front": "O que é caducidade?",
+   "back": "Extinção por inadimplência da concessionária."
+  },
+  {
+   "id": "dadm-c99",
+   "lessonId": "dadm-l19",
+   "front": "Como a concessionária rescinde?",
+   "back": "Por ação judicial, sem interromper o serviço até o trânsito em julgado."
+  },
+  {
+   "id": "dadm-c100",
+   "lessonId": "dadm-l20",
+   "front": "O que são bens dominicais?",
+   "back": "Patrimônio do ente sem destinação específica."
+  },
+  {
+   "id": "dadm-c101",
+   "lessonId": "dadm-l20",
+   "front": "Bem público pode ser usucapido?",
+   "back": "Não, nem o dominical."
+  },
+  {
+   "id": "dadm-c102",
+   "lessonId": "dadm-l20",
+   "front": "O que é desafetação?",
+   "back": "Retirada da destinação pública."
+  },
+  {
+   "id": "dadm-c103",
+   "lessonId": "dadm-l20",
+   "front": "Quais bens são alienáveis?",
+   "back": "Os dominicais, observadas as exigências legais."
+  },
+  {
+   "id": "dadm-c104",
+   "lessonId": "dadm-l20",
+   "front": "Dívidas do ente: pode penhorar o bem?",
+   "back": "Não; paga-se por precatório ou RPV."
+  },
+  {
+   "id": "dadm-c105",
+   "lessonId": "dadm-l21",
+   "front": "Qual instrumento é contratual e com prazo?",
+   "back": "Concessão de uso."
+  },
+  {
+   "id": "dadm-c106",
+   "lessonId": "dadm-l21",
+   "front": "Qual cria direito real?",
+   "back": "Concessão de direito real de uso."
+  },
+  {
+   "id": "dadm-c107",
+   "lessonId": "dadm-l21",
+   "front": "Autorização de uso exige licitação?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c108",
+   "lessonId": "dadm-l21",
+   "front": "Cessão de uso ocorre entre quem?",
+   "back": "Órgãos ou entes, em colaboração."
+  },
+  {
+   "id": "dadm-c109",
+   "lessonId": "dadm-l21",
+   "front": "O que é precariedade?",
+   "back": "Possibilidade de desfazer a qualquer tempo, em regra sem indenização."
+  },
+  {
+   "id": "dadm-c110",
+   "lessonId": "dadm-l22",
+   "front": "Regra de indenização?",
+   "back": "Justa, prévia e em dinheiro."
+  },
+  {
+   "id": "dadm-c111",
+   "lessonId": "dadm-l22",
+   "front": "Prazo de caducidade por utilidade pública?",
+   "back": "5 anos."
+  },
+  {
+   "id": "dadm-c112",
+   "lessonId": "dadm-l22",
+   "front": "Reforma agrária paga como?",
+   "back": "Títulos da dívida agrária; benfeitorias úteis e necessárias em dinheiro."
+  },
+  {
+   "id": "dadm-c113",
+   "lessonId": "dadm-l22",
+   "front": "Quando não há indenização?",
+   "back": "Na expropriação do art. 243."
+  },
+  {
+   "id": "dadm-c114",
+   "lessonId": "dadm-l22",
+   "front": "O que é imissão provisória?",
+   "back": "Posse antecipada com urgência e depósito."
+  },
+  {
+   "id": "dadm-c115",
+   "lessonId": "dadm-l23",
+   "front": "O que distingue limitação e servidão?",
+   "back": "Limitação é geral; servidão recai sobre bem determinado."
+  },
+  {
+   "id": "dadm-c116",
+   "lessonId": "dadm-l23",
+   "front": "Quando cabe requisição?",
+   "back": "Iminente perigo público."
+  },
+  {
+   "id": "dadm-c117",
+   "lessonId": "dadm-l23",
+   "front": "Tombamento retira a propriedade?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c118",
+   "lessonId": "dadm-l23",
+   "front": "Para que serve a ocupação temporária?",
+   "back": "Apoio transitório a obras ou serviços."
+  },
+  {
+   "id": "dadm-c119",
+   "lessonId": "dadm-l23",
+   "front": "A indenização na requisição é quando?",
+   "back": "Depois, se houver dano."
+  },
+  {
+   "id": "dadm-c120",
+   "lessonId": "dadm-l24",
+   "front": "Vínculo da OS?",
+   "back": "Contrato de gestão."
+  },
+  {
+   "id": "dadm-c121",
+   "lessonId": "dadm-l24",
+   "front": "Vínculo da OSCIP?",
+   "back": "Termo de parceria."
+  },
+  {
+   "id": "dadm-c122",
+   "lessonId": "dadm-l24",
+   "front": "A qualificação como OSCIP é?",
+   "back": "Ato vinculado."
+  },
+  {
+   "id": "dadm-c123",
+   "lessonId": "dadm-l24",
+   "front": "Termo de fomento é proposto por quem?",
+   "back": "Pela entidade."
+  },
+  {
+   "id": "dadm-c124",
+   "lessonId": "dadm-l24",
+   "front": "O Sistema S integra a Administração?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c125",
+   "lessonId": "dadm-l25",
+   "front": "O que é dado sensível?",
+   "back": "Origem racial, religião, política, sindicato, saúde, vida sexual, genética, biometria."
+  },
+  {
+   "id": "dadm-c126",
+   "lessonId": "dadm-l25",
+   "front": "Quem decide sobre o tratamento?",
+   "back": "O controlador."
+  },
+  {
+   "id": "dadm-c127",
+   "lessonId": "dadm-l25",
+   "front": "O que é o princípio da necessidade?",
+   "back": "Usar o mínimo de dados para a finalidade."
+  },
+  {
+   "id": "dadm-c128",
+   "lessonId": "dadm-l25",
+   "front": "Consentimento é sempre exigido?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c129",
+   "lessonId": "dadm-l25",
+   "front": "Multa máxima por infração?",
+   "back": "R$ 50 milhões (2% do faturamento)."
+  },
+  {
+   "id": "dadm-c130",
+   "lessonId": "dadm-l26",
+   "front": "Prazo de resposta?",
+   "back": "20 dias, mais 10 justificados."
+  },
+  {
+   "id": "dadm-c131",
+   "lessonId": "dadm-l26",
+   "front": "Precisa justificar o pedido?",
+   "back": "Não."
+  },
+  {
+   "id": "dadm-c132",
+   "lessonId": "dadm-l26",
+   "front": "Prazos de sigilo?",
+   "back": "Ultrassecreta 25, secreta 15, reservada 5."
+  },
+  {
+   "id": "dadm-c133",
+   "lessonId": "dadm-l26",
+   "front": "Prazo do recurso?",
+   "back": "10 dias."
+  },
+  {
+   "id": "dadm-c134",
+   "lessonId": "dadm-l26",
+   "front": "Informações pessoais: restrição?",
+   "back": "Até 100 anos."
   }
  ],
  "questions": [
@@ -3117,6 +4006,966 @@
     "Não há."
    ],
    "trap": "Trocar dias."
+  },
+  {
+   "id": "dadm-q71",
+   "lessonId": "dadm-l17",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Segundo o art. 175 da Constituição, a concessão de serviço público exige",
+   "options": [
+    "concurso.",
+    "credenciamento.",
+    "lei municipal.",
+    "licitação.",
+    "plebiscito."
+   ],
+   "answer": 3,
+   "explanation": "Sempre por licitação.",
+   "optionNotes": [
+    "Seleciona trabalhos e pessoas.",
+    "Não basta.",
+    "Não é o requisito do artigo.",
+    "Correta.",
+    "Não há."
+   ],
+   "trap": "Dispensar licitação."
+  },
+  {
+   "id": "dadm-q72",
+   "lessonId": "dadm-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É serviço uti universi o de",
+   "options": [
+    "fornecimento de água.",
+    "iluminação das vias.",
+    "energia domiciliar.",
+    "telefonia fixa.",
+    "gás nas residências."
+   ],
+   "answer": 1,
+   "explanation": "Não divisível.",
+   "optionNotes": [
+    "Individual.",
+    "Correta.",
+    "Individual.",
+    "Individual.",
+    "Individual."
+   ],
+   "trap": "Taxar iluminação."
+  },
+  {
+   "id": "dadm-q73",
+   "lessonId": "dadm-l17",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Compete aos Estados explorar os serviços locais de",
+   "options": [
+    "transporte coletivo.",
+    "correios e postal.",
+    "telecomunicações.",
+    "energia elétrica.",
+    "gás canalizado."
+   ],
+   "answer": 4,
+   "explanation": "Art. 25, § 2º.",
+   "optionNotes": [
+    "Municipal.",
+    "União.",
+    "União.",
+    "União.",
+    "Correta."
+   ],
+   "trap": "Atribuir à União."
+  },
+  {
+   "id": "dadm-q74",
+   "lessonId": "dadm-l17",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A prestação de ensino por escola particular constitui",
+   "options": [
+    "concessão de serviço público.",
+    "permissão a título precário.",
+    "atividade livre fiscalizada.",
+    "outorga por lei específica.",
+    "terceirização do Estado."
+   ],
+   "answer": 2,
+   "explanation": "Art. 209.",
+   "optionNotes": [
+    "Não há delegação.",
+    "Não há.",
+    "Correta.",
+    "Não há.",
+    "Não é."
+   ],
+   "trap": "Ver delegação onde não há."
+  },
+  {
+   "id": "dadm-q75",
+   "lessonId": "dadm-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O dever de oferecer o serviço a preços acessíveis é a",
+   "options": [
+    "modicidade tarifária.",
+    "generalidade.",
+    "atualidade.",
+    "cortesia.",
+    "regularidade."
+   ],
+   "answer": 0,
+   "explanation": "Art. 6º, § 1º.",
+   "optionNotes": [
+    "Correta.",
+    "É servir a todos.",
+    "É modernização.",
+    "É o trato.",
+    "É o padrão."
+   ],
+   "trap": "Confundir com generalidade."
+  },
+  {
+   "id": "dadm-q76",
+   "lessonId": "dadm-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Na concessão de serviço público, o poder concedente transfere",
+   "options": [
+    "a titularidade plena.",
+    "a competência legislativa.",
+    "o poder de polícia todo.",
+    "apenas a execução.",
+    "a propriedade dos bens públicos."
+   ],
+   "answer": 3,
+   "explanation": "Delegação.",
+   "optionNotes": [
+    "Permanece com o ente.",
+    "Não se delega.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Transferir titularidade."
+  },
+  {
+   "id": "dadm-q77",
+   "lessonId": "dadm-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não caracteriza descontinuidade a interrupção por",
+   "options": [
+    "falta de lucro da empresa.",
+    "inadimplência, após aviso.",
+    "decisão livre do gerente.",
+    "atraso do poder concedente.",
+    "férias coletivas da equipe."
+   ],
+   "answer": 1,
+   "explanation": "Art. 6º, § 3º, II.",
+   "optionNotes": [
+    "Não autoriza.",
+    "Correta.",
+    "Não autoriza.",
+    "Não na regra do art. 6º.",
+    "Não autoriza."
+   ],
+   "trap": "Proibir qualquer corte."
+  },
+  {
+   "id": "dadm-q78",
+   "lessonId": "dadm-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "O corte por falta de pagamento não pode ser iniciado em",
+   "options": [
+    "segunda-feira útil.",
+    "terça-feira útil.",
+    "quarta-feira útil.",
+    "quinta-feira comum.",
+    "véspera de feriado."
+   ],
+   "answer": 4,
+   "explanation": "Lei 14.015/2020.",
+   "optionNotes": [
+    "É permitido.",
+    "É permitido.",
+    "É permitido.",
+    "É permitido, se não for véspera.",
+    "Correta."
+   ],
+   "trap": "Esquecer a véspera."
+  },
+  {
+   "id": "dadm-q79",
+   "lessonId": "dadm-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A retomada do serviço por interesse público, sem culpa do concessionário, é a",
+   "options": [
+    "caducidade.",
+    "rescisão.",
+    "encampação.",
+    "anulação.",
+    "reversão."
+   ],
+   "answer": 2,
+   "explanation": "Art. 37.",
+   "optionNotes": [
+    "Há inadimplência.",
+    "Iniciativa da empresa.",
+    "Correta.",
+    "Há ilegalidade.",
+    "É o destino dos bens."
+   ],
+   "trap": "Chamar de caducidade."
+  },
+  {
+   "id": "dadm-q80",
+   "lessonId": "dadm-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Pode receber permissão de serviço público, além da pessoa jurídica,",
+   "options": [
+    "a pessoa física.",
+    "o consórcio público.",
+    "o órgão municipal.",
+    "a sociedade de fato.",
+    "o fundo contábil."
+   ],
+   "answer": 0,
+   "explanation": "Art. 2º, IV.",
+   "optionNotes": [
+    "Correta.",
+    "Não é o previsto.",
+    "Sem personalidade.",
+    "Não é o previsto.",
+    "Sem personalidade."
+   ],
+   "trap": "Exigir empresa."
+  },
+  {
+   "id": "dadm-q81",
+   "lessonId": "dadm-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A encampação depende de lei autorizativa e de",
+   "options": [
+    "sentença judicial.",
+    "processo punitivo.",
+    "falência decretada.",
+    "indenização prévia.",
+    "consulta popular."
+   ],
+   "answer": 3,
+   "explanation": "Art. 37.",
+   "optionNotes": [
+    "Não se exige.",
+    "Não é sanção.",
+    "Outra causa.",
+    "Correta.",
+    "Não há."
+   ],
+   "trap": "Indenizar depois."
+  },
+  {
+   "id": "dadm-q82",
+   "lessonId": "dadm-l19",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Na concessão administrativa (PPP), a usuária direta ou indireta é a",
+   "options": [
+    "população que paga tarifa.",
+    "própria Administração.",
+    "agência reguladora apenas.",
+    "empresa concessionária.",
+    "entidade do terceiro setor."
+   ],
+   "answer": 1,
+   "explanation": "Lei 11.079, art. 2º.",
+   "optionNotes": [
+    "Caso comum ou patrocinada.",
+    "Correta.",
+    "Regula.",
+    "É a prestadora.",
+    "Sem relação."
+   ],
+   "trap": "Confundir com patrocinada."
+  },
+  {
+   "id": "dadm-q83",
+   "lessonId": "dadm-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Edifício onde funciona uma delegacia da Receita é bem de",
+   "options": [
+    "uso comum.",
+    "domínio pleno privado.",
+    "natureza dominical.",
+    "uso temporário.",
+    "uso especial."
+   ],
+   "answer": 4,
+   "explanation": "Art. 99, II.",
+   "optionNotes": [
+    "Uso geral do povo.",
+    "É público.",
+    "Tem destinação.",
+    "Não é classe.",
+    "Correta."
+   ],
+   "trap": "Dominical."
+  },
+  {
+   "id": "dadm-q84",
+   "lessonId": "dadm-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Terreno público dominical ocupado há décadas",
+   "options": [
+    "pode ser usucapido em dez anos.",
+    "passa ao ocupante de boa-fé.",
+    "não pode ser usucapido.",
+    "converte-se em bem privado.",
+    "pode ser penhorado por ele."
+   ],
+   "answer": 2,
+   "explanation": "Súmula 340.",
+   "optionNotes": [
+    "Vedado.",
+    "Não passa.",
+    "Correta.",
+    "Não converte.",
+    "Vedado."
+   ],
+   "trap": "Liberar dominicais."
+  },
+  {
+   "id": "dadm-q85",
+   "lessonId": "dadm-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A venda de imóvel de autarquia exige, entre outros, avaliação e",
+   "options": [
+    "autorização legislativa.",
+    "parecer do Judiciário.",
+    "plebiscito regional.",
+    "concurso público.",
+    "consórcio entre entes."
+   ],
+   "answer": 0,
+   "explanation": "Lei 14.133, art. 76, I.",
+   "optionNotes": [
+    "Correta.",
+    "Não se exige.",
+    "Não se exige.",
+    "Seleção diversa.",
+    "Sem relação."
+   ],
+   "trap": "Bastar ato do dirigente."
+  },
+  {
+   "id": "dadm-q86",
+   "lessonId": "dadm-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "A perda da destinação pública de um bem chama-se",
+   "options": [
+    "afetação.",
+    "alienação.",
+    "encampação.",
+    "desafetação.",
+    "desapropriação."
+   ],
+   "answer": 3,
+   "explanation": "Torna alienável.",
+   "optionNotes": [
+    "É o contrário.",
+    "É transferir.",
+    "Serviços.",
+    "Correta.",
+    "Adquirir."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "dadm-q87",
+   "lessonId": "dadm-l21",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Para fechar uma rua por um dia, em festa de moradores, cabe",
+   "options": [
+    "concessão de uso.",
+    "autorização de uso.",
+    "concessão real de uso.",
+    "cessão entre entes.",
+    "desafetação da rua."
+   ],
+   "answer": 1,
+   "explanation": "Ato precário e breve.",
+   "optionNotes": [
+    "Contrato longo.",
+    "Correta.",
+    "Direito real.",
+    "Colaboração.",
+    "Desnecessária."
+   ],
+   "trap": "Exigir contrato."
+  },
+  {
+   "id": "dadm-q88",
+   "lessonId": "dadm-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "É instrumento de natureza contratual a",
+   "options": [
+    "autorização de uso.",
+    "permissão de uso.",
+    "licença ambiental.",
+    "ocupação temporária.",
+    "concessão de uso."
+   ],
+   "answer": 4,
+   "explanation": "Contrato.",
+   "optionNotes": [
+    "Ato unilateral.",
+    "Ato, em regra.",
+    "Não é uso de bem.",
+    "Intervenção.",
+    "Correta."
+   ],
+   "trap": "Igualar a permissão."
+  },
+  {
+   "id": "dadm-q89",
+   "lessonId": "dadm-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A concessão que gera direito real transferível é a",
+   "options": [
+    "de uso simples.",
+    "de serviço público.",
+    "de direito real de uso.",
+    "patrocinada em PPP.",
+    "administrativa em PPP."
+   ],
+   "answer": 2,
+   "explanation": "DL 271.",
+   "optionNotes": [
+    "Direito pessoal.",
+    "Outro instituto.",
+    "Correta.",
+    "Serviço.",
+    "Serviço."
+   ],
+   "trap": "Confundir concessões."
+  },
+  {
+   "id": "dadm-q90",
+   "lessonId": "dadm-l21",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Um Estado empresta salas a uma autarquia federal por meio de",
+   "options": [
+    "cessão de uso.",
+    "permissão de serviço.",
+    "autorização de lavra.",
+    "servidão de passagem.",
+    "requisição das salas."
+   ],
+   "answer": 0,
+   "explanation": "Colaboração.",
+   "optionNotes": [
+    "Correta.",
+    "Serviço, não bem.",
+    "Minerais.",
+    "Restrição.",
+    "Compulsória."
+   ],
+   "trap": "Achar que precisa licitar."
+  },
+  {
+   "id": "dadm-q91",
+   "lessonId": "dadm-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Na desapropriação ordinária, a indenização é",
+   "options": [
+    "posterior e em títulos.",
+    "prévia e em precatórios.",
+    "opcional e em serviços.",
+    "justa, prévia e em dinheiro.",
+    "justa, paga em dez anos."
+   ],
+   "answer": 3,
+   "explanation": "Art. 5º, XXIV.",
+   "optionNotes": [
+    "Não é a regra.",
+    "Não é a regra.",
+    "Não existe.",
+    "Correta.",
+    "Sancionatória."
+   ],
+   "trap": "Confundir com requisição."
+  },
+  {
+   "id": "dadm-q92",
+   "lessonId": "dadm-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Terra usada para trabalho escravo é",
+   "options": [
+    "desapropriada com títulos agrários.",
+    "expropriada sem indenização.",
+    "indenizada só pelas benfeitorias.",
+    "ocupada de forma temporária.",
+    "tombada pelo poder público."
+   ],
+   "answer": 1,
+   "explanation": "Art. 243.",
+   "optionNotes": [
+    "Reforma agrária.",
+    "Correta.",
+    "Não há indenização.",
+    "Outro instituto.",
+    "Patrimônio cultural."
+   ],
+   "trap": "Indenizar."
+  },
+  {
+   "id": "dadm-q93",
+   "lessonId": "dadm-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A declaração por interesse social caduca em",
+   "options": [
+    "cinco anos.",
+    "um ano apenas.",
+    "dez anos.",
+    "vinte anos.",
+    "dois anos."
+   ],
+   "answer": 4,
+   "explanation": "Lei 4.132.",
+   "optionNotes": [
+    "Utilidade pública.",
+    "Não é.",
+    "Não é.",
+    "Resgate de TDA.",
+    "Correta."
+   ],
+   "trap": "Usar 5 anos."
+  },
+  {
+   "id": "dadm-q94",
+   "lessonId": "dadm-l22",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Pode desapropriar bem de um Município",
+   "options": [
+    "um Município vizinho.",
+    "uma concessionária sozinha.",
+    "o respectivo Estado.",
+    "a Câmara do próprio ente.",
+    "um consórcio privado."
+   ],
+   "answer": 2,
+   "explanation": "DL 3.365, art. 2º, § 2º.",
+   "optionNotes": [
+    "Não há hierarquia.",
+    "Depende de declaração.",
+    "Correta.",
+    "Sem sentido.",
+    "Não declara."
+   ],
+   "trap": "Inverter a ordem."
+  },
+  {
+   "id": "dadm-q95",
+   "lessonId": "dadm-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Em iminente perigo público, o uso de bem particular chama-se",
+   "options": [
+    "requisição.",
+    "servidão.",
+    "tombamento.",
+    "limitação.",
+    "desapropriação."
+   ],
+   "answer": 0,
+   "explanation": "Art. 5º, XXV.",
+   "optionNotes": [
+    "Correta.",
+    "Permanente e real.",
+    "Proteção cultural.",
+    "Regra geral.",
+    "Transfere o bem."
+   ],
+   "trap": "Confundir com ocupação."
+  },
+  {
+   "id": "dadm-q96",
+   "lessonId": "dadm-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Restrição geral de altura de edificações é exemplo de",
+   "options": [
+    "servidão administrativa.",
+    "ocupação temporária.",
+    "requisição civil.",
+    "limitação administrativa.",
+    "desapropriação indireta."
+   ],
+   "answer": 3,
+   "explanation": "Geral e abstrata.",
+   "optionNotes": [
+    "Bem específico.",
+    "Uso transitório.",
+    "Perigo.",
+    "Correta.",
+    "Esvazia a propriedade."
+   ],
+   "trap": "Pedir indenização."
+  },
+  {
+   "id": "dadm-q97",
+   "lessonId": "dadm-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quanto ao imóvel tombado, o proprietário",
+   "options": [
+    "perde a propriedade ao Estado.",
+    "conserva o domínio com restrições.",
+    "pode demolir mediante aviso.",
+    "recebe sempre indenização.",
+    "fica proibido de vender."
+   ],
+   "answer": 1,
+   "explanation": "DL 25.",
+   "optionNotes": [
+    "Não perde.",
+    "Correta.",
+    "Precisa autorização.",
+    "Só com prejuízo.",
+    "Pode vender."
+   ],
+   "trap": "Igualar a desapropriação."
+  },
+  {
+   "id": "dadm-q98",
+   "lessonId": "dadm-l23",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Passagem permanente de tubulação por um imóvel determinado institui",
+   "options": [
+    "requisição.",
+    "ocupação.",
+    "limitação.",
+    "tombamento.",
+    "servidão."
+   ],
+   "answer": 4,
+   "explanation": "Direito real.",
+   "optionNotes": [
+    "Perigo e transitória.",
+    "Transitória.",
+    "Geral.",
+    "Cultural.",
+    "Correta."
+   ],
+   "trap": "Limitação."
+  },
+  {
+   "id": "dadm-q99",
+   "lessonId": "dadm-l24",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O instrumento que vincula a organização social ao Estado é o",
+   "options": [
+    "termo de parceria.",
+    "termo de fomento.",
+    "contrato de gestão.",
+    "contrato de rateio.",
+    "convênio de adesão."
+   ],
+   "answer": 2,
+   "explanation": "Lei 9.637.",
+   "optionNotes": [
+    "OSCIP.",
+    "OSC.",
+    "Correta.",
+    "Consórcio.",
+    "Não é o previsto."
+   ],
+   "trap": "Trocar com OSCIP."
+  },
+  {
+   "id": "dadm-q100",
+   "lessonId": "dadm-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A qualificação de entidade como OSCIP é ato",
+   "options": [
+    "vinculado.",
+    "discricionário.",
+    "legislativo.",
+    "judicial.",
+    "complexo e político."
+   ],
+   "answer": 0,
+   "explanation": "Art. 1º, § 2º.",
+   "optionNotes": [
+    "Correta.",
+    "É o caso da OS.",
+    "É administrativo.",
+    "É administrativo.",
+    "Não é."
+   ],
+   "trap": "Supor escolha livre."
+  },
+  {
+   "id": "dadm-q101",
+   "lessonId": "dadm-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Parceria com OSC sem transferência de recursos usa o",
+   "options": [
+    "termo de fomento.",
+    "termo de colaboração.",
+    "contrato de programa.",
+    "acordo de cooperação.",
+    "contrato de gestão."
+   ],
+   "answer": 3,
+   "explanation": "Lei 13.019, art. 2º, VIII-A.",
+   "optionNotes": [
+    "Há repasse.",
+    "Há repasse.",
+    "Consórcio.",
+    "Correta.",
+    "OS."
+   ],
+   "trap": "Qualquer termo."
+  },
+  {
+   "id": "dadm-q102",
+   "lessonId": "dadm-l24",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para contratar empregados, os serviços sociais autônomos",
+   "options": [
+    "devem realizar concurso.",
+    "dispensam concurso público.",
+    "usam o regime estatutário.",
+    "dependem de lei para cada vaga.",
+    "só cedem servidores."
+   ],
+   "answer": 1,
+   "explanation": "RE 789.874.",
+   "optionNotes": [
+    "STF decidiu que não.",
+    "Correta.",
+    "São celetistas.",
+    "Não.",
+    "Contratam próprios."
+   ],
+   "trap": "Tratar como estatal."
+  },
+  {
+   "id": "dadm-q103",
+   "lessonId": "dadm-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "É dado pessoal sensível a informação sobre",
+   "options": [
+    "o endereço do titular.",
+    "o CPF do titular.",
+    "o salário do titular.",
+    "o telefone do titular.",
+    "a saúde do titular."
+   ],
+   "answer": 4,
+   "explanation": "Art. 5º, II.",
+   "optionNotes": [
+    "Pessoal comum.",
+    "Pessoal comum.",
+    "Pessoal comum.",
+    "Pessoal comum.",
+    "Correta."
+   ],
+   "trap": "CPF sensível."
+  },
+  {
+   "id": "dadm-q104",
+   "lessonId": "dadm-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Quem realiza o tratamento em nome de outro, sob suas instruções, é o",
+   "options": [
+    "controlador.",
+    "encarregado.",
+    "operador.",
+    "titular.",
+    "auditor."
+   ],
+   "answer": 2,
+   "explanation": "Art. 5º, VII.",
+   "optionNotes": [
+    "Decide.",
+    "Comunica.",
+    "Correta.",
+    "É o dono dos dados.",
+    "Não é figura legal."
+   ],
+   "trap": "Inverter."
+  },
+  {
+   "id": "dadm-q105",
+   "lessonId": "dadm-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Coletar só os dados indispensáveis atende ao princípio da",
+   "options": [
+    "necessidade.",
+    "qualidade.",
+    "transparência.",
+    "segurança.",
+    "livre acesso."
+   ],
+   "answer": 0,
+   "explanation": "Art. 6º, III.",
+   "optionNotes": [
+    "Correta.",
+    "Exatidão.",
+    "Informar.",
+    "Proteger.",
+    "Consulta."
+   ],
+   "trap": "Confundir com adequação."
+  },
+  {
+   "id": "dadm-q106",
+   "lessonId": "dadm-l25",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Para tratar dado sensível, não serve como base legal o",
+   "options": [
+    "cumprimento de lei.",
+    "consentimento específico.",
+    "política pública legal.",
+    "legítimo interesse.",
+    "proteção da vida."
+   ],
+   "answer": 3,
+   "explanation": "Art. 11.",
+   "optionNotes": [
+    "É base.",
+    "É base.",
+    "É base.",
+    "Correta.",
+    "É base."
+   ],
+   "trap": "Usar as bases do art. 7º."
+  },
+  {
+   "id": "dadm-q107",
+   "lessonId": "dadm-l26",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Segundo a LAI, o pedido de informação",
+   "options": [
+    "exige interesse jurídico.",
+    "dispensa justificar o motivo.",
+    "exige advogado inscrito.",
+    "exige taxa de protocolo.",
+    "dispensa identificação."
+   ],
+   "answer": 1,
+   "explanation": "Art. 10.",
+   "optionNotes": [
+    "Não se exige.",
+    "Correta.",
+    "Não se exige.",
+    "É gratuito.",
+    "Deve haver identificação."
+   ],
+   "trap": "Pedir justificativa."
+  },
+  {
+   "id": "dadm-q108",
+   "lessonId": "dadm-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Não sendo possível o acesso imediato, o órgão tem até",
+   "options": [
+    "quinze dias, mais quinze.",
+    "trinta dias, mais trinta.",
+    "cinco dias, mais cinco.",
+    "dez dias, mais vinte.",
+    "vinte dias, mais dez."
+   ],
+   "answer": 4,
+   "explanation": "Art. 11.",
+   "optionNotes": [
+    "Não é.",
+    "Não é.",
+    "Não é.",
+    "Invertido.",
+    "Correta."
+   ],
+   "trap": "Prazo da 9.784."
+  },
+  {
+   "id": "dadm-q109",
+   "lessonId": "dadm-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A informação classificada como secreta tem prazo máximo de",
+   "options": [
+    "cinco anos.",
+    "vinte e cinco anos.",
+    "quinze anos.",
+    "cem anos.",
+    "dez anos."
+   ],
+   "answer": 2,
+   "explanation": "Art. 24.",
+   "optionNotes": [
+    "Reservada.",
+    "Ultrassecreta.",
+    "Correta.",
+    "Pessoais.",
+    "Não há."
+   ],
+   "trap": "Trocar graus."
+  },
+  {
+   "id": "dadm-q110",
+   "lessonId": "dadm-l26",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Em relação ao sigilo fiscal, a LAI",
+   "options": [
+    "preserva-o como sigilo legal.",
+    "revoga-o para qualquer pedido.",
+    "limita-o a cinco anos.",
+    "transfere-o à CGU.",
+    "exige decisão judicial sempre."
+   ],
+   "answer": 0,
+   "explanation": "Art. 22.",
+   "optionNotes": [
+    "Correta.",
+    "Não revoga.",
+    "Não há esse limite.",
+    "Sem sentido.",
+    "Não é a regra."
+   ],
+   "trap": "Achar que a LAI abre tudo."
   }
  ]
 }
