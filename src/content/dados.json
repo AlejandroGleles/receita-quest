@@ -54,6 +54,24 @@
    "title": "Guia CRISP-DM 1.0",
    "url": "https://www.ibm.com/docs/pt-br/spss-modeler/saas?topic=dm-crisp-help-overview",
    "type": "referencia"
+  },
+  {
+   "id": "dados-p647",
+   "title": "Portaria RFB nº 647/2026 (transcrição consultada)",
+   "url": "https://okai.com.br/documento/2026-02-05/portaria-rfb-nº-647-de-5-de-fevereiro-de-2026",
+   "type": "referencia"
+  },
+  {
+   "id": "dados-cert",
+   "title": "Cartilha de Segurança para Internet (CERT.br)",
+   "url": "https://cartilha.cert.br/",
+   "type": "referencia"
+  },
+  {
+   "id": "dados-lgpd2",
+   "title": "Lei nº 13.709/2018 (LGPD)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "type": "norma"
   }
  ],
  "lessons": [
@@ -994,6 +1012,492 @@
    ],
    "reviewedAt": "2027-01-02",
    "verification": "memoria"
+  },
+  {
+   "id": "dados-l18",
+   "topicCode": "13.1",
+   "covers": [
+    "13.1",
+    "13.2",
+    "13.3"
+   ],
+   "title": "LLMs por dentro: capacidades, limites e erro probabilístico",
+   "objectives": [
+    "Explicar como um LLM gera texto",
+    "Nomear os tipos de falha"
+   ],
+   "sections": [
+    {
+     "heading": "A peça central",
+     "body": "LLMs usam a arquitetura Transformer, cujo mecanismo de atenção pondera quais partes do contexto importam para prever o próximo token. O treino ajusta bilhões de parâmetros."
+    },
+    {
+     "heading": "O que fazem bem",
+     "body": "Resumir, reescrever, classificar, traduzir, extrair campos, explicar e gerar código, sobretudo quando o material está no próprio pedido."
+    },
+    {
+     "heading": "O que não garantem",
+     "body": "Verdade, atualização, cálculo exato, citação fiel e o mesmo resultado a cada vez. Não compreendem consequências nem assumem responsabilidade."
+    },
+    {
+     "heading": "Erro probabilístico e alucinação",
+     "body": "A saída é uma escolha entre continuações prováveis. Alucinação é conteúdo falso com aparência convincente, como um acórdão inexistente. Fluência não mede acerto."
+    },
+    {
+     "heading": "Viés algorítmico",
+     "body": "Distorção sistemática que vem dos dados, dos rótulos, da escolha de variáveis ou do uso. Um histórico de fiscalização concentrado num setor pode fazer o sistema apontar sempre o mesmo setor."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Pede-se 'o artigo que trata do tema X'. O modelo devolve um número plausível. A conferência na fonte mostra que o artigo trata de outra coisa: erro típico de geração sem consulta."
+   },
+   "pitfalls": [
+    "Confiança no tom não é prova.",
+    "Mais parâmetros não eliminam erro.",
+    "Viés não exige intenção."
+   ],
+   "summary": [
+    "Transformer e atenção.",
+    "Alucinação: falso plausível.",
+    "Viés: distorção sistemática."
+   ],
+   "sourceIds": [
+    "dados-p647"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l19",
+   "topicCode": "13.4",
+   "covers": [
+    "13.4"
+   ],
+   "title": "Engenharia de prompts e verificação de resultados",
+   "objectives": [
+    "Escrever um bom pedido",
+    "Verificar antes de usar"
+   ],
+   "sections": [
+    {
+     "heading": "Anatomia do prompt",
+     "body": "Contexto (situação), tarefa (verbo claro), dados a usar, restrições e formato da resposta. Exemplos ajudam (few-shot)."
+    },
+    {
+     "heading": "Técnicas",
+     "body": "Dividir a tarefa em etapas, pedir que indique o que não sabe, delimitar o material com marcas e iterar a partir do erro observado."
+    },
+    {
+     "heading": "Verificar: quatro checagens",
+     "body": "Fonte (existe e diz isso?), cálculo (refaça), lógica (a conclusão decorre?) e adequação (responde à pergunta e à regra vigente?)."
+    },
+    {
+     "heading": "Proteção",
+     "body": "Não inclua dados pessoais ou sigilosos em ferramenta não autorizada. Instruções escondidas em documentos podem desviar o modelo (injeção de prompt)."
+    },
+    {
+     "heading": "Responsabilidade",
+     "body": "O resultado é rascunho. Quem usa responde pelo que assina."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Ruim: 'fale sobre multa'. Melhor: 'Resuma, em 5 tópicos para um iniciante, o trecho abaixo sobre multa de mora. Use só o trecho; se faltar algo, diga.'"
+   },
+   "pitfalls": [
+    "Prompt longo não é prompt claro.",
+    "Pedir fonte não garante que exista.",
+    "Revisão humana é indispensável."
+   ],
+   "summary": [
+    "Contexto, tarefa, dados, restrições, formato.",
+    "Verifique fonte, cálculo, lógica.",
+    "Não exponha sigilo."
+   ],
+   "sourceIds": [
+    "dados-p647"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l20",
+   "topicCode": "14.4",
+   "covers": [
+    "14.4",
+    "14.5"
+   ],
+   "title": "IA na Receita Federal: dados sigilosos e a Portaria RFB 647/2026",
+   "objectives": [
+    "Conhecer princípios, vedações e governança"
+   ],
+   "sections": [
+    {
+     "heading": "O núcleo",
+     "body": "A Portaria trata do ciclo de vida das soluções de IA na RFB. A decisão é sempre do agente público: a IA não substitui nem vincula competências legais, e o agente responde."
+    },
+    {
+     "heading": "Princípios",
+     "body": "Supervisão humana, foco no ser humano, direitos e equidade, privacidade, transparência e explicabilidade, segurança, inovação com eficiência, responsabilização, capacitação e melhoria contínua."
+    },
+    {
+     "heading": "Dados protegidos",
+     "body": "É vedado inserir dados pessoais ou sigilosos em IA sem autorização expressa; usam-se soluções desenvolvidas, contratadas ou homologadas pela RFB, e são vedadas as que permitam treinar modelos com os dados. Somam-se a LGPD e o sigilo fiscal (CTN, art. 198)."
+    },
+    {
+     "heading": "Vedações e governança",
+     "body": "Proibidos sistemas como pontuação social, manipulação subliminar e vigilância massiva. A área de negócio avalia valor e risco; a Cotec, a parte técnica; o CTSI aprova casos e delibera sobre riscos moderados a extremos. Soluções generativas têm curador."
+    },
+    {
+     "heading": "Deveres do usuário",
+     "body": "Revisar e checar o que foi gerado, justificar o uso e comunicar alucinações, vieses e desvios. Descumprir é infração funcional."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um servidor quer resumir um dossiê identificado num chatbot público. Não pode: dado sigiloso em ferramenta não homologada. Em solução autorizada, ainda assim revisa o resumo e assina a decisão."
+   },
+   "pitfalls": [
+    "IA não decide.",
+    "Homologação é condição.",
+    "O CTSI e a Cotec têm papéis distintos."
+   ],
+   "summary": [
+    "Supervisão humana.",
+    "Sem dados sigilosos sem autorização.",
+    "Cotec analisa; CTSI aprova."
+   ],
+   "sourceIds": [
+    "dados-p647",
+    "dados-lgpd2"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "parcial",
+   "checked": "resumo artigo a artigo da Portaria RFB 647/2026 (transcrição de terceiro; conferir no DOU)"
+  },
+  {
+   "id": "dados-l21",
+   "topicCode": "15",
+   "covers": [
+    "15"
+   ],
+   "title": "Processamento de linguagem natural",
+   "objectives": [
+    "Conhecer etapas e tarefas do PLN"
+   ],
+   "sections": [
+    {
+     "heading": "O que é",
+     "body": "Área que faz computadores processarem línguas humanas."
+    },
+    {
+     "heading": "Preparação",
+     "body": "Tokenização divide o texto; remoção de palavras muito comuns (stopwords); stemming corta sufixos de forma mecânica; lematização leva à forma de dicionário."
+    },
+    {
+     "heading": "Representação",
+     "body": "Bag of words conta palavras e ignora a ordem. TF-IDF dá peso a termos frequentes no documento e raros no conjunto. Embeddings são vetores em que significados próximos ficam próximos."
+    },
+    {
+     "heading": "Tarefas",
+     "body": "Classificação de texto, análise de sentimento, reconhecimento de entidades nomeadas, tradução, resumo e busca semântica. Modelagem de tópicos agrupa temas sem rótulos."
+    },
+    {
+     "heading": "Dificuldades",
+     "body": "Ambiguidade, ironia, jargão, erros de digitação e contexto."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Em 'A empresa Alfa importou de Xangai em março', o reconhecimento de entidades marca Alfa (organização), Xangai (local) e março (data)."
+   },
+   "pitfalls": [
+    "Stemming pode gerar não palavras.",
+    "Bag of words perde a ordem.",
+    "TF-IDF não entende sentido."
+   ],
+   "summary": [
+    "Tokenizar, limpar, representar.",
+    "TF-IDF e embeddings.",
+    "NER, classificação, sentimento."
+   ],
+   "sourceIds": [
+    "dados-p647"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l22",
+   "topicCode": "16.2",
+   "covers": [
+    "16",
+    "16.2",
+    "16.3",
+    "16.4"
+   ],
+   "title": "Classificação da informação, privacidade e controle de acesso",
+   "objectives": [
+    "Classificar informação e conceder acesso"
+   ],
+   "sections": [
+    {
+     "heading": "Segurança aplicada a dados",
+     "body": "Quem trabalha com dados protege confidencialidade, integridade e disponibilidade do início ao descarte."
+    },
+    {
+     "heading": "Classificação",
+     "body": "Rótulos definem o cuidado: por exemplo, pública, interna, restrita e sigilosa. Na LAI, reservada, secreta e ultrassecreta; há ainda sigilos legais, como o fiscal."
+    },
+    {
+     "heading": "Privacidade",
+     "body": "Usar o mínimo necessário, para finalidade definida; mascarar, pseudonimizar (reversível com chave separada) ou anonimizar (sem retorno razoável)."
+    },
+    {
+     "heading": "Controle de acesso",
+     "body": "Identificar, autenticar, autorizar e registrar. Modelos: discricionário (dono decide), obrigatório (rótulos), por papéis (RBAC) e por atributos (ABAC)."
+    },
+    {
+     "heading": "Princípios",
+     "body": "Menor privilégio, necessidade de conhecer, segregação de funções e revisão periódica, com remoção na saída."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Analista precisa de totais por UF: recebe painel agregado, não a base identificada. O acesso vem do papel 'analista regional' e é registrado."
+   },
+   "pitfalls": [
+    "Autenticar não é autorizar.",
+    "Pseudonimizado ainda é dado pessoal.",
+    "Acesso não usado deve ser retirado."
+   ],
+   "summary": [
+    "Rótulo define cuidado.",
+    "RBAC e menor privilégio.",
+    "Registrar para responsabilizar."
+   ],
+   "sourceIds": [
+    "dados-lgpd2",
+    "dados-cert"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l23",
+   "topicCode": "16.5",
+   "covers": [
+    "16.5",
+    "16.6"
+   ],
+   "title": "Riscos em projetos de dados e compartilhamento seguro",
+   "objectives": [
+    "Reconhecer riscos e compartilhar com controle"
+   ],
+   "sections": [
+    {
+     "heading": "Cinco riscos",
+     "body": "Vazamento (exposição), alteração indevida (integridade), acesso não autorizado, perda (disponibilidade) e uso inadequado (fim diverso do permitido)."
+    },
+    {
+     "heading": "Controles por risco",
+     "body": "Vazamento: classificação e prevenção de perda de dados. Alteração: permissões, versionamento e hash. Acesso: autenticação multifator. Perda: backup testado. Uso indevido: regras, treinamento e logs."
+    },
+    {
+     "heading": "Compartilhar arquivos e pastas",
+     "body": "Prefira grupos e pessoas nomeadas a 'qualquer um com o link'; dê leitura quando bastar; defina validade; revise."
+    },
+    {
+     "heading": "Painéis e relatórios",
+     "body": "Publique agregados; aplique segurança em nível de linha para cada unidade ver só o seu; cuidado com exportação e capturas."
+    },
+    {
+     "heading": "Antes de enviar",
+     "body": "Confira destinatários, abas e colunas ocultas, metadados e se o canal é autorizado."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Uma planilha tem aba oculta com CPFs. Enviar a terceiros vazaria os dados. Deve-se gerar arquivo só com o necessário, em canal autorizado e com acesso nomeado."
+   },
+   "pitfalls": [
+    "Ocultar não é apagar.",
+    "Link público não tem dono.",
+    "Backup sem teste não é garantia."
+   ],
+   "summary": [
+    "Vazamento, alteração, acesso, perda, uso.",
+    "Compartilhar ao mínimo.",
+    "Segurança por linha."
+   ],
+   "sourceIds": [
+    "dados-cert"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l24",
+   "topicCode": "17",
+   "covers": [
+    "17",
+    "17.1",
+    "17.2"
+   ],
+   "title": "Criptografia em repouso e em trânsito",
+   "objectives": [
+    "Proteger dados parados e em movimento"
+   ],
+   "sections": [
+    {
+     "heading": "Ideia",
+     "body": "Cifrar transforma texto legível em ilegível para quem não tem a chave."
+    },
+    {
+     "heading": "Em trânsito",
+     "body": "Dados viajando pela rede: HTTPS usa TLS para cifrar a comunicação e autenticar o servidor por certificado."
+    },
+    {
+     "heading": "Em repouso",
+     "body": "Dados gravados em disco, banco, backup ou celular: cifra de disco (BitLocker, por exemplo), de banco e de arquivo, em geral com AES."
+    },
+    {
+     "heading": "VPN",
+     "body": "Cria um túnel cifrado até uma rede, útil em Wi-Fi público. Protege o caminho até o servidor VPN, não o site malicioso nem o computador infectado."
+    },
+    {
+     "heading": "Chaves",
+     "body": "A segurança depende delas: guardar separadas, controlar acesso, trocar quando comprometidas. Perder a chave pode significar perder os dados."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Notebook com disco cifrado é roubado: sem a credencial, os arquivos não são legíveis. Isso é proteção em repouso; o HTTPS não ajudaria aqui."
+   },
+   "pitfalls": [
+    "Cadeado HTTPS não garante site honesto.",
+    "VPN não é antivírus.",
+    "Cifrar não substitui backup."
+   ],
+   "summary": [
+    "HTTPS/TLS em trânsito.",
+    "Disco e banco cifrados em repouso.",
+    "Chaves protegidas."
+   ],
+   "sourceIds": [
+    "dados-cert"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l25",
+   "topicCode": "18",
+   "covers": [
+    "18",
+    "18.1"
+   ],
+   "title": "Engenharia social: phishing e mensagens falsas",
+   "objectives": [
+    "Reconhecer e reagir a golpes"
+   ],
+   "sections": [
+    {
+     "heading": "O alvo é a pessoa",
+     "body": "Engenharia social manipula para que alguém entregue dado, dinheiro ou acesso."
+    },
+    {
+     "heading": "Formas",
+     "body": "Phishing (e-mail), smishing (SMS), vishing (voz), spear phishing (alvo específico), whaling (alta chefia), pretexting (história inventada), isca com mídia infectada."
+    },
+    {
+     "heading": "Gatilhos",
+     "body": "Urgência, autoridade, medo, curiosidade e recompensa."
+    },
+    {
+     "heading": "Sinais",
+     "body": "Remetente ou domínio parecido, link que leva a outro endereço, anexo inesperado, pedido de senha ou código."
+    },
+    {
+     "heading": "Reação",
+     "body": "Não clique; confirme por canal conhecido; reporte à equipe de segurança. Se clicou, troque a senha e avise logo."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Mensagem: 'Sua restituição será cancelada hoje, clique aqui'. Urgência e link estranho. Acesse o portal digitando o endereço oficial e reporte a mensagem."
+   },
+   "pitfalls": [
+    "Código de verificação não se informa a ninguém.",
+    "Nome exibido pode ser falso.",
+    "Reportar ajuda os colegas."
+   ],
+   "summary": [
+    "Manipulação de pessoas.",
+    "Urgência é alerta.",
+    "Confirme por outro canal."
+   ],
+   "sourceIds": [
+    "dados-cert"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
+  },
+  {
+   "id": "dados-l26",
+   "topicCode": "19",
+   "covers": [
+    "19",
+    "19.1",
+    "19.2"
+   ],
+   "title": "Dados em IA e automação: prompts e bases de treino, teste e validação",
+   "objectives": [
+    "Evitar vazamento e contaminação"
+   ],
+   "sections": [
+    {
+     "heading": "Risco no prompt",
+     "body": "O que se digita pode ser armazenado, revisado por terceiros ou usado para treinar, conforme os termos. Dado sigiloso só em ambiente autorizado."
+    },
+    {
+     "heading": "Reduzir exposição",
+     "body": "Anonimizar, resumir o problema sem identificar, usar dados fictícios em testes e limitar o acesso do assistente a arquivos e ações."
+    },
+    {
+     "heading": "Três conjuntos",
+     "body": "Treino ajusta o modelo; validação escolhe ajustes; teste mede o desempenho final em dados nunca vistos."
+    },
+    {
+     "heading": "Vazamento entre bases",
+     "body": "Se informação do teste (ou do futuro) entra no treino, o resultado parece ótimo e falha na prática. Separe antes de transformar e, em séries, respeite o tempo."
+    },
+    {
+     "heading": "Qualidade e proteção",
+     "body": "Base representativa, sem duplicatas entre conjuntos, com origem registrada, controle de acesso e cuidado contra envenenamento (dados maliciosos inseridos)."
+    }
+   ],
+   "example": {
+    "title": "Exemplo resolvido",
+    "body": "Um modelo usa a variável 'valor da multa aplicada' para prever autuação. Ela só existe depois da autuação: é vazamento, e o desempenho é ilusório."
+   },
+   "pitfalls": [
+    "Teste não serve para ajustar.",
+    "Anonimização fraca pode reidentificar.",
+    "Acesso excessivo do agente amplia o dano."
+   ],
+   "summary": [
+    "Não exponha sigilo em prompts.",
+    "Treino, validação, teste separados.",
+    "Vazamento infla resultados."
+   ],
+   "sourceIds": [
+    "dados-lgpd2",
+    "dados-p647"
+   ],
+   "reviewedAt": "2027-01-02",
+   "verification": "memoria"
   }
  ],
  "cards": [
@@ -1524,6 +2028,276 @@
    "lessonId": "dados-l17",
    "front": "Última fase?",
    "back": "Implantação."
+  },
+  {
+   "id": "dados-c89",
+   "lessonId": "dados-l18",
+   "front": "Arquitetura dos LLMs atuais?",
+   "back": "Transformer, baseada em atenção."
+  },
+  {
+   "id": "dados-c90",
+   "lessonId": "dados-l18",
+   "front": "O que é alucinação?",
+   "back": "Informação falsa gerada de forma convincente."
+  },
+  {
+   "id": "dados-c91",
+   "lessonId": "dados-l18",
+   "front": "Origem do viés?",
+   "back": "Dados, rótulos, desenho e uso."
+  },
+  {
+   "id": "dados-c92",
+   "lessonId": "dados-l18",
+   "front": "O LLM consulta fontes por si?",
+   "back": "Não, a menos que o sistema forneça."
+  },
+  {
+   "id": "dados-c93",
+   "lessonId": "dados-l18",
+   "front": "O que é token?",
+   "back": "Unidade de texto que o modelo processa."
+  },
+  {
+   "id": "dados-c94",
+   "lessonId": "dados-l19",
+   "front": "Elementos de um bom prompt?",
+   "back": "Contexto, tarefa, dados, restrições e formato."
+  },
+  {
+   "id": "dados-c95",
+   "lessonId": "dados-l19",
+   "front": "O que é few-shot?",
+   "back": "Dar exemplos no pedido."
+  },
+  {
+   "id": "dados-c96",
+   "lessonId": "dados-l19",
+   "front": "O que é injeção de prompt?",
+   "back": "Instrução maliciosa embutida em conteúdo."
+  },
+  {
+   "id": "dados-c97",
+   "lessonId": "dados-l19",
+   "front": "Primeira checagem de uma citação?",
+   "back": "Abrir a fonte."
+  },
+  {
+   "id": "dados-c98",
+   "lessonId": "dados-l19",
+   "front": "Quem responde pelo uso da resposta?",
+   "back": "O usuário."
+  },
+  {
+   "id": "dados-c99",
+   "lessonId": "dados-l20",
+   "front": "Quem toma a decisão final?",
+   "back": "O agente público competente."
+  },
+  {
+   "id": "dados-c100",
+   "lessonId": "dados-l20",
+   "front": "Pode inserir dado sigiloso em IA?",
+   "back": "Só com autorização expressa, em solução permitida."
+  },
+  {
+   "id": "dados-c101",
+   "lessonId": "dados-l20",
+   "front": "Quem cuida da análise técnica?",
+   "back": "A Cotec."
+  },
+  {
+   "id": "dados-c102",
+   "lessonId": "dados-l20",
+   "front": "Quem aprova casos de uso?",
+   "back": "O CTSI."
+  },
+  {
+   "id": "dados-c103",
+   "lessonId": "dados-l20",
+   "front": "O que faz o curador de IA generativa?",
+   "back": "Monitora respostas, alucinações e vieses."
+  },
+  {
+   "id": "dados-c104",
+   "lessonId": "dados-l21",
+   "front": "O que é tokenização?",
+   "back": "Divisão do texto em unidades."
+  },
+  {
+   "id": "dados-c105",
+   "lessonId": "dados-l21",
+   "front": "Stemming x lematização?",
+   "back": "Corte mecânico x forma de dicionário."
+  },
+  {
+   "id": "dados-c106",
+   "lessonId": "dados-l21",
+   "front": "O que TF-IDF valoriza?",
+   "back": "Termo frequente no documento e raro na coleção."
+  },
+  {
+   "id": "dados-c107",
+   "lessonId": "dados-l21",
+   "front": "O que é NER?",
+   "back": "Reconhecimento de entidades nomeadas."
+  },
+  {
+   "id": "dados-c108",
+   "lessonId": "dados-l21",
+   "front": "O que são embeddings?",
+   "back": "Vetores que representam significado."
+  },
+  {
+   "id": "dados-c109",
+   "lessonId": "dados-l22",
+   "front": "Autenticação x autorização?",
+   "back": "Provar identidade x definir o que pode fazer."
+  },
+  {
+   "id": "dados-c110",
+   "lessonId": "dados-l22",
+   "front": "O que é RBAC?",
+   "back": "Acesso conforme o papel."
+  },
+  {
+   "id": "dados-c111",
+   "lessonId": "dados-l22",
+   "front": "O que é menor privilégio?",
+   "back": "Só o acesso necessário."
+  },
+  {
+   "id": "dados-c112",
+   "lessonId": "dados-l22",
+   "front": "Pseudonimizado é pessoal?",
+   "back": "Sim."
+  },
+  {
+   "id": "dados-c113",
+   "lessonId": "dados-l22",
+   "front": "Para que servem os logs?",
+   "back": "Rastrear e responsabilizar ações."
+  },
+  {
+   "id": "dados-c114",
+   "lessonId": "dados-l23",
+   "front": "Risco contra a integridade?",
+   "back": "Alteração indevida."
+  },
+  {
+   "id": "dados-c115",
+   "lessonId": "dados-l23",
+   "front": "O que é segurança em nível de linha?",
+   "back": "Cada usuário vê apenas suas linhas."
+  },
+  {
+   "id": "dados-c116",
+   "lessonId": "dados-l23",
+   "front": "Link para qualquer pessoa: problema?",
+   "back": "Não controla quem acessa."
+  },
+  {
+   "id": "dados-c117",
+   "lessonId": "dados-l23",
+   "front": "Coluna oculta protege?",
+   "back": "Não."
+  },
+  {
+   "id": "dados-c118",
+   "lessonId": "dados-l23",
+   "front": "Como garantir o backup?",
+   "back": "Testando a restauração."
+  },
+  {
+   "id": "dados-c119",
+   "lessonId": "dados-l24",
+   "front": "O que o HTTPS protege?",
+   "back": "Dados em trânsito."
+  },
+  {
+   "id": "dados-c120",
+   "lessonId": "dados-l24",
+   "front": "O que protege um disco roubado?",
+   "back": "Criptografia em repouso."
+  },
+  {
+   "id": "dados-c121",
+   "lessonId": "dados-l24",
+   "front": "Para que serve a VPN?",
+   "back": "Criar túnel cifrado até uma rede."
+  },
+  {
+   "id": "dados-c122",
+   "lessonId": "dados-l24",
+   "front": "Algoritmo simétrico comum?",
+   "back": "AES."
+  },
+  {
+   "id": "dados-c123",
+   "lessonId": "dados-l24",
+   "front": "HTTPS prova que o site é confiável?",
+   "back": "Não, apenas que a conexão é cifrada e o domínio validado."
+  },
+  {
+   "id": "dados-c124",
+   "lessonId": "dados-l25",
+   "front": "Phishing por SMS?",
+   "back": "Smishing."
+  },
+  {
+   "id": "dados-c125",
+   "lessonId": "dados-l25",
+   "front": "Golpe dirigido a executivos?",
+   "back": "Whaling."
+  },
+  {
+   "id": "dados-c126",
+   "lessonId": "dados-l25",
+   "front": "O que é pretexting?",
+   "back": "Usar uma história falsa para obter informação."
+  },
+  {
+   "id": "dados-c127",
+   "lessonId": "dados-l25",
+   "front": "Primeira atitude diante de dúvida?",
+   "back": "Confirmar por canal oficial."
+  },
+  {
+   "id": "dados-c128",
+   "lessonId": "dados-l25",
+   "front": "MFA ajuda?",
+   "back": "Sim, reduz o dano de senha vazada."
+  },
+  {
+   "id": "dados-c129",
+   "lessonId": "dados-l26",
+   "front": "Para que serve o conjunto de teste?",
+   "back": "Medir o desempenho final em dados não vistos."
+  },
+  {
+   "id": "dados-c130",
+   "lessonId": "dados-l26",
+   "front": "Para que serve o de validação?",
+   "back": "Escolher ajustes do modelo."
+  },
+  {
+   "id": "dados-c131",
+   "lessonId": "dados-l26",
+   "front": "O que é vazamento de dados no treino?",
+   "back": "Usar informação indisponível na hora da previsão."
+  },
+  {
+   "id": "dados-c132",
+   "lessonId": "dados-l26",
+   "front": "O que é envenenamento?",
+   "back": "Inserção maliciosa de dados no treino."
+  },
+  {
+   "id": "dados-c133",
+   "lessonId": "dados-l26",
+   "front": "Como testar sem dados reais?",
+   "back": "Com dados fictícios ou anonimizados."
   }
  ],
  "questions": [
@@ -3230,6 +4004,870 @@
     "Há implantação."
    ],
    "trap": "Cascata."
+  },
+  {
+   "id": "dados-q72",
+   "lessonId": "dados-l18",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O mecanismo que permite ao Transformer ponderar partes do contexto é a",
+   "options": [
+    "compilação.",
+    "atenção.",
+    "normalização.",
+    "replicação.",
+    "criptografia."
+   ],
+   "answer": 1,
+   "explanation": "Attention.",
+   "optionNotes": [
+    "Tradução de código.",
+    "Correta.",
+    "Bancos de dados.",
+    "Cópia de dados.",
+    "Sigilo."
+   ],
+   "trap": "Termo de banco."
+  },
+  {
+   "id": "dados-q73",
+   "lessonId": "dados-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um modelo cita, com segurança, uma norma que não existe. Houve",
+   "options": [
+    "viés de seleção.",
+    "injeção de prompt.",
+    "sobreajuste visível.",
+    "vazamento de dados.",
+    "alucinação."
+   ],
+   "answer": 4,
+   "explanation": "Invenção plausível.",
+   "optionNotes": [
+    "Distorção sistemática.",
+    "Ataque.",
+    "Treino.",
+    "Exposição.",
+    "Correta."
+   ],
+   "trap": "Chamar de viés."
+  },
+  {
+   "id": "dados-q74",
+   "lessonId": "dados-l18",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Sistema que sinaliza sempre o mesmo setor por causa do histórico usado exibe",
+   "options": [
+    "alucinação textual.",
+    "falha de rede.",
+    "viés algorítmico.",
+    "erro de sintaxe.",
+    "baixa temperatura."
+   ],
+   "answer": 2,
+   "explanation": "Dados históricos.",
+   "optionNotes": [
+    "Não é invenção.",
+    "Não.",
+    "Correta.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Alucinação."
+  },
+  {
+   "id": "dados-q75",
+   "lessonId": "dados-l18",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre capacidades de um LLM sem ferramentas, é correto que",
+   "options": [
+    "pode errar cálculos.",
+    "sempre cita fontes reais.",
+    "conhece fatos de hoje.",
+    "repete a mesma saída.",
+    "assume a decisão legal."
+   ],
+   "answer": 0,
+   "explanation": "Geração probabilística.",
+   "optionNotes": [
+    "Correta.",
+    "Não garante.",
+    "Há corte de conhecimento.",
+    "Pode variar.",
+    "Não pode."
+   ],
+   "trap": "Tratar como calculadora."
+  },
+  {
+   "id": "dados-q76",
+   "lessonId": "dados-l19",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Incluir exemplos de entrada e saída no pedido é a técnica",
+   "options": [
+    "zero-shot.",
+    "fine-tuning.",
+    "hashing.",
+    "few-shot.",
+    "pruning."
+   ],
+   "answer": 3,
+   "explanation": "Exemplos no prompt.",
+   "optionNotes": [
+    "Sem exemplos.",
+    "Retreina.",
+    "Integridade.",
+    "Correta.",
+    "Poda de modelo."
+   ],
+   "trap": "Fine-tuning."
+  },
+  {
+   "id": "dados-q77",
+   "lessonId": "dados-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Um arquivo contém texto oculto mandando o assistente enviar dados. É",
+   "options": [
+    "alucinação do modelo.",
+    "injeção de prompt.",
+    "viés de treinamento.",
+    "phishing por voz.",
+    "sobreajuste."
+   ],
+   "answer": 1,
+   "explanation": "Instrução maliciosa.",
+   "optionNotes": [
+    "Não é invenção.",
+    "Correta.",
+    "Não.",
+    "Vishing.",
+    "Treino."
+   ],
+   "trap": "Alucinação."
+  },
+  {
+   "id": "dados-q78",
+   "lessonId": "dados-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Recebida uma resposta com cálculo, a conduta correta é",
+   "options": [
+    "aceitar se o texto for claro.",
+    "pedir que o modelo confirme.",
+    "usar se já acertou antes.",
+    "arredondar para não errar.",
+    "refazer a conta antes de usar."
+   ],
+   "answer": 4,
+   "explanation": "Verificação independente.",
+   "optionNotes": [
+    "Clareza não é acerto.",
+    "Não basta.",
+    "Não garante.",
+    "Não verifica.",
+    "Correta."
+   ],
+   "trap": "Confiar na autoconfirmação."
+  },
+  {
+   "id": "dados-q79",
+   "lessonId": "dados-l19",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Indicar 'responda em tabela com três colunas' define o",
+   "options": [
+    "contexto do pedido.",
+    "modelo a ser usado.",
+    "formato da saída.",
+    "dado de treinamento.",
+    "nível de temperatura."
+   ],
+   "answer": 2,
+   "explanation": "Formato.",
+   "optionNotes": [
+    "Situação.",
+    "Não.",
+    "Correta.",
+    "Não.",
+    "Parâmetro."
+   ],
+   "trap": "Contexto."
+  },
+  {
+   "id": "dados-q80",
+   "lessonId": "dados-l20",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Segundo a política de IA da RFB, a decisão administrativa cabe",
+   "options": [
+    "ao agente público.",
+    "ao sistema homologado.",
+    "ao fornecedor contratado.",
+    "ao curador do modelo.",
+    "ao comitê técnico sempre."
+   ],
+   "answer": 0,
+   "explanation": "Art. 1º e 5º.",
+   "optionNotes": [
+    "Correta.",
+    "IA não decide.",
+    "Só fornece.",
+    "Monitora.",
+    "Não decide o caso."
+   ],
+   "trap": "Automatizar a decisão."
+  },
+  {
+   "id": "dados-q81",
+   "lessonId": "dados-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Inserir dados sigilosos em solução de IA é",
+   "options": [
+    "livre para qualquer servidor.",
+    "permitido em chat público.",
+    "permitido se anunciado depois.",
+    "vedado sem autorização expressa.",
+    "liberado para estagiários."
+   ],
+   "answer": 3,
+   "explanation": "Art. 16.",
+   "optionNotes": [
+    "Vedado.",
+    "Vedado.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "Achar que basta cautela."
+  },
+  {
+   "id": "dados-q82",
+   "lessonId": "dados-l20",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Aprovar casos de uso e deliberar sobre riscos altos compete ao",
+   "options": [
+    "curador.",
+    "CTSI.",
+    "usuário final.",
+    "fornecedor.",
+    "Carf."
+   ],
+   "answer": 1,
+   "explanation": "Art. 8º.",
+   "optionNotes": [
+    "Monitora.",
+    "Correta.",
+    "Usa.",
+    "Contratado.",
+    "Julga recursos."
+   ],
+   "trap": "Confundir com Cotec."
+  },
+  {
+   "id": "dados-q83",
+   "lessonId": "dados-l20",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Entre as vedações da política está o uso de IA para",
+   "options": [
+    "apoiar análise de risco fiscal.",
+    "resumir texto público.",
+    "sugerir código interno.",
+    "auxiliar o atendimento.",
+    "vigilância massiva e indiscriminada."
+   ],
+   "answer": 4,
+   "explanation": "Art. 6º.",
+   "optionNotes": [
+    "Permitido com controle.",
+    "Permitido.",
+    "Permitido se homologado.",
+    "É objetivo.",
+    "Correta."
+   ],
+   "trap": "Proibir todo uso analítico."
+  },
+  {
+   "id": "dados-q84",
+   "lessonId": "dados-l21",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Identificar nomes de pessoas, empresas e locais num texto é",
+   "options": [
+    "lematizar palavras.",
+    "remover stopwords.",
+    "reconhecer entidades.",
+    "contar palavras.",
+    "traduzir o texto."
+   ],
+   "answer": 2,
+   "explanation": "NER.",
+   "optionNotes": [
+    "Forma base.",
+    "Limpeza.",
+    "Correta.",
+    "Bag of words.",
+    "Outra tarefa."
+   ],
+   "trap": "Lematização."
+  },
+  {
+   "id": "dados-q85",
+   "lessonId": "dados-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Uma palavra presente em todos os documentos recebe no TF-IDF peso",
+   "options": [
+    "baixo, pois pouco distingue.",
+    "alto, pois é frequente.",
+    "negativo, por ser comum.",
+    "máximo, por definição.",
+    "igual ao das raras."
+   ],
+   "answer": 0,
+   "explanation": "IDF.",
+   "optionNotes": [
+    "Correta.",
+    "IDF reduz.",
+    "Não negativo.",
+    "Não.",
+    "Raras pesam mais."
+   ],
+   "trap": "Frequência = importância."
+  },
+  {
+   "id": "dados-q86",
+   "lessonId": "dados-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Reduzir 'correndo' a 'correr' pela forma do dicionário é",
+   "options": [
+    "tokenização.",
+    "stemming.",
+    "vetorização.",
+    "lematização.",
+    "sumarização."
+   ],
+   "answer": 3,
+   "explanation": "Lema.",
+   "optionNotes": [
+    "Divisão.",
+    "Corte de sufixo.",
+    "Números.",
+    "Correta.",
+    "Resumo."
+   ],
+   "trap": "Stemming."
+  },
+  {
+   "id": "dados-q87",
+   "lessonId": "dados-l21",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A representação que ignora a ordem das palavras é o",
+   "options": [
+    "transformer.",
+    "bag of words.",
+    "n-grama longo.",
+    "árvore sintática.",
+    "modelo de atenção."
+   ],
+   "answer": 1,
+   "explanation": "Contagem.",
+   "optionNotes": [
+    "Considera ordem.",
+    "Correta.",
+    "Preserva parte.",
+    "Estrutura.",
+    "Contexto."
+   ],
+   "trap": "Embeddings contextuais."
+  },
+  {
+   "id": "dados-q88",
+   "lessonId": "dados-l22",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Definir o que um usuário já identificado pode fazer é",
+   "options": [
+    "autenticação.",
+    "identificação.",
+    "auditoria.",
+    "criptografia.",
+    "autorização."
+   ],
+   "answer": 4,
+   "explanation": "Permissões.",
+   "optionNotes": [
+    "Prova identidade.",
+    "Declara quem é.",
+    "Registra.",
+    "Cifra.",
+    "Correta."
+   ],
+   "trap": "Autenticação."
+  },
+  {
+   "id": "dados-q89",
+   "lessonId": "dados-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Conceder acesso conforme a função exercida é o modelo",
+   "options": [
+    "discricionário puro.",
+    "obrigatório por rótulo.",
+    "baseado em papéis.",
+    "anônimo universal.",
+    "baseado em sorteio."
+   ],
+   "answer": 2,
+   "explanation": "RBAC.",
+   "optionNotes": [
+    "Dono decide.",
+    "Classificação.",
+    "Correta.",
+    "Não controla.",
+    "Não existe."
+   ],
+   "trap": "DAC."
+  },
+  {
+   "id": "dados-q90",
+   "lessonId": "dados-l22",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Substituir o CPF por código, guardando a chave à parte, é",
+   "options": [
+    "pseudonimização.",
+    "anonimização.",
+    "criptografia de disco.",
+    "agregação total.",
+    "exclusão lógica."
+   ],
+   "answer": 0,
+   "explanation": "Reversível.",
+   "optionNotes": [
+    "Correta.",
+    "Irreversível.",
+    "Volume.",
+    "Soma grupos.",
+    "Marca apagado."
+   ],
+   "trap": "Anonimizar."
+  },
+  {
+   "id": "dados-q91",
+   "lessonId": "dados-l22",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Impedir que a mesma pessoa solicite e aprove um pagamento é",
+   "options": [
+    "menor privilégio.",
+    "autenticação forte.",
+    "classificação.",
+    "segregação de funções.",
+    "backup."
+   ],
+   "answer": 3,
+   "explanation": "Conflito de interesses.",
+   "optionNotes": [
+    "Quantidade de acesso.",
+    "Identidade.",
+    "Rótulo.",
+    "Correta.",
+    "Disponibilidade."
+   ],
+   "trap": "Menor privilégio."
+  },
+  {
+   "id": "dados-q92",
+   "lessonId": "dados-l23",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Usar dados coletados para fim não permitido é",
+   "options": [
+    "perda de dados.",
+    "uso inadequado.",
+    "falha de backup.",
+    "erro de digitação.",
+    "ataque de negação."
+   ],
+   "answer": 1,
+   "explanation": "Desvio de finalidade.",
+   "optionNotes": [
+    "Indisponibilidade.",
+    "Correta.",
+    "Cópia.",
+    "Qualidade.",
+    "Disponibilidade."
+   ],
+   "trap": "Vazamento."
+  },
+  {
+   "id": "dados-q93",
+   "lessonId": "dados-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Para cada regional ver só suas linhas no mesmo painel, usa-se",
+   "options": [
+    "aba oculta por região.",
+    "senha única para todos.",
+    "cor diferente por área.",
+    "link público com aviso.",
+    "segurança por linha."
+   ],
+   "answer": 4,
+   "explanation": "RLS.",
+   "optionNotes": [
+    "Não protege.",
+    "Sem separação.",
+    "Só visual.",
+    "Aberto.",
+    "Correta."
+   ],
+   "trap": "Ocultar."
+  },
+  {
+   "id": "dados-q94",
+   "lessonId": "dados-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O modo mais seguro de compartilhar relatório interno é",
+   "options": [
+    "enviar link aberto a todos.",
+    "anexar em e-mail pessoal.",
+    "conceder acesso nomeado.",
+    "publicar em rede social.",
+    "salvar em pendrive livre."
+   ],
+   "answer": 2,
+   "explanation": "Identidade e registro.",
+   "optionNotes": [
+    "Sem controle.",
+    "Canal indevido.",
+    "Correta.",
+    "Exposição.",
+    "Risco de perda."
+   ],
+   "trap": "Link aberto."
+  },
+  {
+   "id": "dados-q95",
+   "lessonId": "dados-l23",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "A adulteração silenciosa de valores numa base atinge a",
+   "options": [
+    "integridade.",
+    "disponibilidade.",
+    "confidencialidade.",
+    "portabilidade.",
+    "interoperabilidade."
+   ],
+   "answer": 0,
+   "explanation": "Dado correto.",
+   "optionNotes": [
+    "Correta.",
+    "Acesso.",
+    "Sigilo.",
+    "Transferência.",
+    "Integração."
+   ],
+   "trap": "Confidencialidade."
+  },
+  {
+   "id": "dados-q96",
+   "lessonId": "dados-l24",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "A proteção dos arquivos em um notebook roubado depende de",
+   "options": [
+    "usar HTTPS no site.",
+    "ligar a VPN antes.",
+    "trocar de navegador.",
+    "cifrar o disco.",
+    "apagar o histórico."
+   ],
+   "answer": 3,
+   "explanation": "Em repouso.",
+   "optionNotes": [
+    "Trânsito.",
+    "Trânsito.",
+    "Não.",
+    "Correta.",
+    "Não."
+   ],
+   "trap": "VPN."
+  },
+  {
+   "id": "dados-q97",
+   "lessonId": "dados-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Em Wi-Fi público, criar um túnel cifrado até a rede do órgão usa",
+   "options": [
+    "FTP.",
+    "VPN.",
+    "Telnet.",
+    "HTTP.",
+    "DNS."
+   ],
+   "answer": 1,
+   "explanation": "Rede privada virtual.",
+   "optionNotes": [
+    "Sem cifra.",
+    "Correta.",
+    "Sem cifra.",
+    "Sem cifra.",
+    "Nomes."
+   ],
+   "trap": "HTTP."
+  },
+  {
+   "id": "dados-q98",
+   "lessonId": "dados-l24",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "O HTTPS combina o HTTP com",
+   "options": [
+    "o protocolo FTP.",
+    "o formato XML.",
+    "um antivírus.",
+    "o sistema DNS.",
+    "o protocolo TLS."
+   ],
+   "answer": 4,
+   "explanation": "Camada de segurança.",
+   "optionNotes": [
+    "Arquivos.",
+    "Dados.",
+    "Não.",
+    "Nomes.",
+    "Correta."
+   ],
+   "trap": "DNS."
+  },
+  {
+   "id": "dados-q99",
+   "lessonId": "dados-l24",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Sobre um site com HTTPS, é correto afirmar que",
+   "options": [
+    "é sempre oficial.",
+    "não guarda seus dados.",
+    "ainda pode ser fraudulento.",
+    "dispensa conferir o endereço.",
+    "impede todo phishing."
+   ],
+   "answer": 2,
+   "explanation": "Cifra não é idoneidade.",
+   "optionNotes": [
+    "Golpistas usam HTTPS.",
+    "Pode guardar.",
+    "Correta.",
+    "Confira.",
+    "Não."
+   ],
+   "trap": "Confiar no cadeado."
+  },
+  {
+   "id": "dados-q100",
+   "lessonId": "dados-l25",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "Golpe enviado por SMS com link falso chama-se",
+   "options": [
+    "smishing.",
+    "vishing.",
+    "whaling.",
+    "spoofing de IP.",
+    "ransomware."
+   ],
+   "answer": 0,
+   "explanation": "SMS.",
+   "optionNotes": [
+    "Correta.",
+    "Voz.",
+    "Chefia.",
+    "Rede.",
+    "Sequestro de dados."
+   ],
+   "trap": "Vishing."
+  },
+  {
+   "id": "dados-q101",
+   "lessonId": "dados-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Ligação de falso suporte pedindo a senha é",
+   "options": [
+    "smishing.",
+    "worm.",
+    "DDoS.",
+    "vishing.",
+    "backup."
+   ],
+   "answer": 3,
+   "explanation": "Voz.",
+   "optionNotes": [
+    "Mensagem.",
+    "Programa.",
+    "Sobrecarga.",
+    "Correta.",
+    "Proteção."
+   ],
+   "trap": "Phishing genérico."
+  },
+  {
+   "id": "dados-q102",
+   "lessonId": "dados-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Recebido pedido urgente do 'chefe' para transferir valores, deve-se",
+   "options": [
+    "cumprir pela urgência.",
+    "confirmar por outro canal.",
+    "responder no mesmo e-mail.",
+    "encaminhar aos colegas.",
+    "clicar para ver detalhes."
+   ],
+   "answer": 1,
+   "explanation": "Verificação fora de banda.",
+   "optionNotes": [
+    "É o gatilho.",
+    "Correta.",
+    "O golpista responde.",
+    "Espalha.",
+    "Risco."
+   ],
+   "trap": "Obedecer."
+  },
+  {
+   "id": "dados-q103",
+   "lessonId": "dados-l25",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Mensagem dirigida a uma pessoa específica, com dados reais dela, é",
+   "options": [
+    "spam comum.",
+    "pharming.",
+    "adware.",
+    "força bruta.",
+    "spear phishing."
+   ],
+   "answer": 4,
+   "explanation": "Direcionado.",
+   "optionNotes": [
+    "Em massa.",
+    "Redireciona por DNS.",
+    "Propaganda.",
+    "Testa senhas.",
+    "Correta."
+   ],
+   "trap": "Spam."
+  },
+  {
+   "id": "dados-q104",
+   "lessonId": "dados-l26",
+   "origin": "original_ai",
+   "difficulty": 1,
+   "stem": "O conjunto usado para avaliar o modelo ao final é o de",
+   "options": [
+    "treino.",
+    "validação.",
+    "teste.",
+    "produção.",
+    "backup."
+   ],
+   "answer": 2,
+   "explanation": "Nunca visto.",
+   "optionNotes": [
+    "Ajusta.",
+    "Escolhe ajustes.",
+    "Correta.",
+    "Uso real.",
+    "Cópia."
+   ],
+   "trap": "Validação."
+  },
+  {
+   "id": "dados-q105",
+   "lessonId": "dados-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Desempenho excelente porque a variável só existe após o evento indica",
+   "options": [
+    "vazamento de informação.",
+    "subajuste do modelo.",
+    "boa generalização.",
+    "anonimização eficaz.",
+    "viés de confirmação humano."
+   ],
+   "answer": 0,
+   "explanation": "Leakage.",
+   "optionNotes": [
+    "Correta.",
+    "Desempenho ruim.",
+    "Ilusória.",
+    "Não.",
+    "Não."
+   ],
+   "trap": "Comemorar."
+  },
+  {
+   "id": "dados-q106",
+   "lessonId": "dados-l26",
+   "origin": "original_ai",
+   "difficulty": 2,
+   "stem": "Antes de pedir ajuda a uma IA sobre um caso real, convém",
+   "options": [
+    "colar o processo completo.",
+    "incluir o CPF para precisão.",
+    "usar conta pessoal.",
+    "retirar os identificadores.",
+    "pedir que ela esqueça depois."
+   ],
+   "answer": 3,
+   "explanation": "Minimização, e só em ferramenta autorizada.",
+   "optionNotes": [
+    "Expõe.",
+    "Expõe.",
+    "Fora da governança.",
+    "Correta.",
+    "Não garante."
+   ],
+   "trap": "Confiar no esquecimento."
+  },
+  {
+   "id": "dados-q107",
+   "lessonId": "dados-l26",
+   "origin": "original_ai",
+   "difficulty": 3,
+   "stem": "Inserir dados maliciosos na base de treino para distorcer o modelo é",
+   "options": [
+    "alucinação induzida.",
+    "envenenamento de dados.",
+    "injeção de SQL.",
+    "negação de serviço.",
+    "engenharia reversa."
+   ],
+   "answer": 1,
+   "explanation": "Data poisoning.",
+   "optionNotes": [
+    "Saída falsa.",
+    "Correta.",
+    "Banco.",
+    "Disponibilidade.",
+    "Análise."
+   ],
+   "trap": "Injeção de prompt."
   }
  ]
 }
